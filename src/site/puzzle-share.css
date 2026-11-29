@@ -82,13 +82,16 @@
   background: #0f172a;
   overflow-wrap: anywhere;
 }
+.puzzle-share-artwork-reference { margin: 0; }
+.puzzle-share-artwork-reference figcaption { color: #94a3b8; font-size: 0.8rem; }
+.puzzle-share-description { white-space: pre-line; }
 .puzzle-share-artwork {
   display: block;
   width: 100%;
   height: clamp(5rem, 22vh, 9rem);
   object-fit: contain;
   border-radius: 0.4rem;
-  margin-bottom: 0.35rem;
+  margin-bottom: 0.25rem;
 }
 .puzzle-share-identity strong { color: #f8fafc; }
 .puzzle-share-identity span { color: #cbd5e1; font-size: 0.875rem; }

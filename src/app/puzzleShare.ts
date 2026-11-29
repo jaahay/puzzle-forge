@@ -1,11 +1,18 @@
 import { isCrosswordComplete, restoreCrosswordProgress, type CrosswordProgress } from "../games/crossword/progress";
 import type { CardStack, GeneratedPuzzle, PuzzleCell } from "../catalog/types";
+import { getPuzzleDefinition } from "../catalog/puzzleCatalog";
+import { getJigsawBoundaryMode, jigsawBoundaryModeLabels } from "../games/jigsaw/boundaryContours";
+import { jigsawCutStyleLabels } from "../games/jigsaw/cutStyle";
+import { jigsawSpecialPiecesModeLabels } from "../games/jigsaw/specialPieces";
+import { solitaireDrawModeLabels, solitaireRedealLimitLabels, solitaireWasteModeLabels } from "../games/solitaire/variation";
+import { normalizeSudokuVariation, sudokuVariationLabels } from "../games/sudoku/variation";
+import { getWordSearchThemeTitle } from "../games/wordSearch/themes";
 import type { ImageTileActionRuntime } from "../games/imageTiles/history";
 import { isImageTileSolved } from "../games/imageTiles/state";
 import { isJigsawAssemblySolved } from "../games/jigsaw/assembly";
 import type { JigsawActionRuntime } from "../games/jigsaw/history";
 import { isGridPuzzleSolved } from "../interactions/gridChecking";
-import { isWordSearchComplete, type WordSearchProgress } from "../games/wordSearch/progress";
+import { isWordSearchComplete, restoreWordSearchProgress, type WordSearchProgress } from "../games/wordSearch/progress";
 import { generatedPuzzleMatchesIdentity } from "./generationIdentity";
 import { resolvePuzzleResourceSegment } from "./puzzleResourceIdentity";
 import { appRoutePath, type AppRoute } from "./routes";
@@ -22,6 +29,55 @@ export type PuzzleShareResource = {
 
 export type PuzzleShareIntent = "puzzle" | "progress";
 
+// Compose for a recipient, not for the space-constrained workspace header.
+// Only public baseline facts belong here; progress is a separate opt-in report.
+const getShareIdentity = (puzzle: GeneratedPuzzle): { title: string; lines: string[] } => {
+  const title = getPuzzleDefinition(puzzle.puzzleId).title;
+  const size = `${puzzle.width} × ${puzzle.height}`;
+  const line = (...parts: (string | undefined)[]) => parts.filter(Boolean).join(" · ");
+
+  if (puzzle.kind === "crossword") {
+    return { title: "Mini Crossword", lines: [line(size, `${puzzle.entries.length} clues`)] };
+  }
+  if (puzzle.kind === "word-search") {
+    return { title, lines: [
+      line(getWordSearchThemeTitle(puzzle.theme), puzzle.difficulty),
+      line(size, `${puzzle.targets.length} words`),
+    ] };
+  }
+  if (puzzle.kind === "tiles") {
+    if (puzzle.puzzleId === "jigsaw") {
+      const mode = puzzle.specialPiecesMode;
+      return { title, lines: [
+        puzzle.asset.title,
+        line(`${puzzle.tiles.length} pieces`, size),
+        line(`${jigsawCutStyleLabels[puzzle.edgeModel.cutStyle]} cut`,
+          `${jigsawBoundaryModeLabels[getJigsawBoundaryMode(puzzle.tiles)]} edges`,
+          mode === "off" ? undefined : `Special pieces: ${jigsawSpecialPiecesModeLabels[mode]}`),
+      ] };
+    }
+    return { title, lines: [puzzle.asset.title, size] };
+  }
+  if (puzzle.kind === "cards") {
+    const variation = puzzle.solitaireVariation;
+    // The knownSolvable flag is not a solver proof. Do not advertise it.
+    return { title, lines: [
+      line("Klondike", solitaireDrawModeLabels[variation.drawMode]),
+      line(solitaireRedealLimitLabels[String(variation.redeals)], solitaireWasteModeLabels[variation.wasteMode]),
+    ] };
+  }
+  if (puzzle.puzzleId === "word-guess") {
+    return { title, lines: [line(`${puzzle.width} letters`, `${puzzle.height} guesses`)] };
+  }
+  if (puzzle.puzzleId === "sudoku") {
+    return { title, lines: [line(size, sudokuVariationLabels[normalizeSudokuVariation(puzzle.sudokuVariation)], puzzle.difficulty)] };
+  }
+  return { title, lines: [
+    line(size, puzzle.difficulty),
+    ...(puzzle.puzzleId === "nonogram" && puzzle.uniqueSolution === false ? ["Uniqueness not required"] : []),
+  ] };
+};
+
 export const getPuzzleShareResource = (
   route: AppRoute,
   puzzle: GeneratedPuzzle | null,
@@ -33,11 +89,15 @@ export const getPuzzleShareResource = (
 
   // Share the committed canonical resource, never the browser's mutable selector,
   // query, fragment, prospective settings, or an unrelated mounted puzzle.
+  const { title, lines } = getShareIdentity(puzzle);
+  const provenance = resolved.identity.provenance;
   return {
     puzzleInstanceId: puzzle.id,
-    title: puzzle.title,
-    ...(resolved.identity.provenance?.source === "daily"
-      ? { description: `Daily ${resolved.identity.provenance.dateStamp}` } : {}),
+    title,
+    description: [
+      ...(provenance?.source === "daily" ? [`Daily ${provenance.dateStamp}`] : []),
+      ...lines,
+    ].join("\n"),
     ...(puzzle.kind === "tiles" ? { artwork: { src: puzzle.asset.files.thumbnail, alt: puzzle.asset.alt } } : {}),
     url: new URL(appRoutePath({ kind: "resource", ...resolved.canonicalResource }), origin).href,
   };
@@ -67,8 +127,8 @@ export const formatPuzzleShareProgress = (
     return isCrosswordComplete(puzzle, state) ? "Solved" : `In progress · ${entered} ${entered === 1 ? "letter" : "letters"} entered`;
   }
   if (puzzle.kind === "word-search") {
-    const state = progress.wordSearchProgress;
-    if (!state || state.baselineChecksum !== puzzle.checksum || state.found.length === 0) return null;
+    const state = restoreWordSearchProgress(puzzle, progress.wordSearchProgress);
+    if (!state || state.found.length === 0) return null;
     return `${isWordSearchComplete(puzzle, state) ? "Solved" : "In progress"} · ${state.found.length}/${puzzle.targets.length} words found`;
   }
 
@@ -93,7 +153,8 @@ export const formatPuzzleShareProgress = (
     const solved = isSolitaireSolved(progress.cardStacks);
     if (!solved && foundationCount === 0 && moves === 0 && progress.solitaireStats.drawCount === 0 &&
         progress.solitaireStats.recycleCount === 0) return null;
-    return `${solved ? "Solved" : "In progress"} · ${foundationCount}/52 cards in foundations · ${moves} ${moves === 1 ? "move" : "moves"}`;
+    const moveLabel = `${moves} ${moves === 1 ? "move" : "moves"}`;
+    return solved ? `Won · ${moveLabel}` : `In progress · ${foundationCount}/52 cards in foundations · ${moveLabel}`;
   }
 
   // New puzzle families can publish their own progress via the shared workspace hook.
@@ -105,7 +166,7 @@ export const formatPuzzleShareProgress = (
     const { assembly } = runtime.snapshot;
     const largestGroup = Math.max(0, ...assembly.joinedComponents.map(component => component.length));
     const solved = isJigsawAssemblySolved(assembly, puzzle.tiles.length);
-    if (solved) return "Solved";
+    if (solved) return "Completed";
     if (largestGroup === 0 && !assembly.anchoredPieceIds?.length && runtime.history.undoStack.length === 0) return null;
     return largestGroup > 1 ? `In progress · Largest group: ${largestGroup} pieces` : "In progress";
   }
@@ -137,12 +198,14 @@ export const makePuzzleSharePayload = (
   intent: PuzzleShareIntent,
   progress: string | null,
 ): PuzzleSharePayload => {
-  const title = `Puzzle Forge · ${resource.title}`;
-  const report = intent === "progress" && progress
-    ? [title, ...(resource.description ? [resource.description] : []), "", progress].join("\n") : null;
+  const title = `${resource.title} · Puzzle Forge`;
+  const identity = [title, ...(resource.description ? [resource.description] : [])].join("\n");
+  const text = intent === "progress" && progress ? `${identity}\n\n${progress}` : identity;
   return {
-    native: { title, url: resource.url, ...(report ? { text: report } : {}) },
-    copyText: report ? `${report}\n\nPlay this puzzle: ${resource.url}` : resource.url,
+    // Native targets receive the message and URL separately; clipboard and manual
+    // copy serialize the same content with the link on its own line.
+    native: { title, text, url: resource.url },
+    copyText: `${text}\n\n${resource.url}`,
   };
 };
 

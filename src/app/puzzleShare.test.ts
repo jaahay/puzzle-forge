@@ -64,6 +64,33 @@ describe("canonical puzzle sharing", () => {
       expect(url.search).toBe("");
       expect(url.hash).toBe("");
       expect(parseAppRoute(url.pathname, "")).toEqual(route);
+      const invitation = makePuzzleSharePayload(resource!, "puzzle", "Private progress");
+      expect(invitation.native.text).toBe(`${resource!.title} · Puzzle Forge\n${resource!.description}`);
+      const size = `${puzzle.width} × ${puzzle.height}`;
+      if (puzzle.kind === "crossword") {
+        expect(resource!.title).toBe("Mini Crossword");
+        expect(resource!.description).toBe(`${size} · ${puzzle.entries.length} clues`);
+      } else if (puzzle.kind === "word-search") {
+        expect(resource!.description).toBe(`Mixed · Medium\n${size} · ${puzzle.targets.length} words`);
+      } else if (puzzle.kind === "tiles") {
+        expect(resource!.description).toBe(puzzle.puzzleId === "jigsaw"
+          ? `${puzzle.asset.title}\n${puzzle.tiles.length} pieces · ${size}\nClassic cut · Flat edges`
+          : `${puzzle.asset.title}\n${size}`);
+      } else if (puzzle.kind === "cards") {
+        expect(resource!.title).toBe("Solitaire");
+        expect(resource!.description).toBe("Klondike · Draw 1\nUnlimited redeals · Top card only");
+      } else if (puzzle.puzzleId === "word-guess") {
+        expect(resource!.description).toBe("5 letters · 6 guesses");
+      } else if (puzzle.puzzleId === "sudoku") {
+        expect(resource!.description).toBe("9 × 9 · Classic · Medium");
+      } else if (puzzle.puzzleId === "nonogram") {
+        expect(resource!.description).toBe(`${size} · Medium\nUniqueness not required`);
+      } else {
+        expect(resource!.description).toBe(`${size} · Medium`);
+      }
+      expect(invitation.native.url).toBe(resource!.url);
+      expect(invitation.copyText).toBe(`${invitation.native.text}\n\n${resource!.url}`);
+      expect(invitation.copyText).not.toContain("Private progress");
     }
   });
 
@@ -73,7 +100,7 @@ describe("canonical puzzle sharing", () => {
     const generationId = encodeGenerationId(identity);
     const route = { kind: "resource" as const, puzzleId: "word-guess" as const, generationId };
     for (const runtimeOrigin of ["https://preview.example", "https://puzzles.example.org", "http://localhost:5173"]) {
-      const resource = { ...getPuzzleShareResource(route, puzzle, runtimeOrigin)!, description: "5 letters · 6 guesses" };
+      const resource = getPuzzleShareResource(route, puzzle, runtimeOrigin)!;
       expect(resource.url).toBe(`${runtimeOrigin}/word-guess/${generationId}`);
       const report = "Solved · 3/6";
       const preview = getPuzzleSharePreview(resource, "puzzle", report);
@@ -83,7 +110,7 @@ describe("canonical puzzle sharing", () => {
       });
       expect(JSON.stringify(preview)).not.toContain(generationId);
       expect(getPuzzleSharePreview(resource, "progress", report).report).toBe(report);
-      expect(makePuzzleSharePayload(resource, "puzzle", report).copyText).toBe(resource.url);
+      expect(makePuzzleSharePayload(resource, "puzzle", report).copyText).toBe(`${resource.title} · Puzzle Forge\n${resource.description}\n\n${resource.url}`);
       expect(makePuzzleSharePayload(resource, "progress", report).native.url).toBe(resource.url);
     }
   });
@@ -97,7 +124,7 @@ describe("canonical puzzle sharing", () => {
     const generationId = encodeGenerationId(identity);
     const resource = getPuzzleShareResource({ kind: "resource", puzzleId: "word-guess", generationId }, puzzle, origin);
     expect(resource?.url).toBe(`${origin}/word-guess/${generationId}`);
-    expect(resource?.description).toBe("Daily 2026-11-23");
+    expect(resource?.description).toBe("Daily 2026-11-23\n5 letters · 8 guesses");
     const decoded = decodeGenerationId("word-guess", generationId);
     expect(decoded).toMatchObject({ ok: true, identity: { height: 8, provenance: identity.provenance } });
   });
@@ -110,7 +137,26 @@ describe("canonical puzzle sharing", () => {
     expect(getPuzzleSharePreview(resource, "puzzle", null).artwork).toEqual({
       src: puzzle.asset.files.thumbnail, alt: puzzle.asset.alt,
     });
-    expect(makePuzzleSharePayload(resource, "puzzle", null).copyText).toBe(resource.url);
+    expect(makePuzzleSharePayload(resource, "puzzle", null).copyText).toBe(`${resource.title} · Puzzle Forge\n${resource.description}\n\n${resource.url}`);
+  });
+
+  it("uses committed non-default settings in the production composition", () => {
+    const resourceFor = (identity: GenerationIdentity) => getPuzzleShareResource(
+      { kind: "resource", puzzleId: identity.puzzleId, generationId: encodeGenerationId(identity) },
+      generate(identity), origin,
+    )!;
+    const jigsaw = resourceFor(identityFor("jigsaw", {
+      jigsawCutStyle: "flowing", jigsawBoundaryMode: "contoured", jigsawSpecialPiecesMode: "rare",
+    }));
+    expect(jigsaw.description).toContain("Flowing cut · Contoured edges · Special pieces: Rare");
+    const solitaire = resourceFor(identityFor("klondike-solitaire", {
+      solitaireVariation: { drawMode: "draw-3", redeals: 1, wasteMode: "relaxed", knownSolvable: true },
+    }));
+    expect(solitaire.description).toBe("Klondike · Draw 3\n1 redeal · Any visible card");
+    const sudoku = resourceFor(identityFor("sudoku", { sudokuVariation: "diagonal", difficulty: "Hard" }));
+    expect(sudoku.description).toBe("9 × 9 · Diagonal · Hard");
+    const wordSearch = resourceFor(identityFor("word-search", { wordSearchTheme: "ocean" }));
+    expect(wordSearch.description).toBe("Ocean · Medium\n10 × 10 · 9 words");
   });
 
   it("does not share an uncommitted or mismatched resource", () => {
@@ -124,16 +170,19 @@ describe("canonical puzzle sharing", () => {
     }, puzzle, origin)).toBeNull();
   });
 
-  it("includes only the URL for a puzzle invitation and the same URL alongside a progress report", () => {
+  it("composes invitations and optional reports with the same canonical URL", () => {
     const resource = { puzzleInstanceId: "local", title: "Word Guess", description: "5 letters · 6 guesses · Daily 2026-11-23", url: `${origin}/word-guess/example` };
     const report = formatWordGuessShareText({ answer: "CRANE",
       guesses: ["SLATE"], maxGuesses: 6, status: "playing" });
     const invitation = makePuzzleSharePayload(resource, "puzzle", report);
-    expect(invitation.copyText).toBe(resource.url);
-    expect(invitation.native).toEqual({ title: "Puzzle Forge · Word Guess", url: resource.url });
+    const identity = `Word Guess · Puzzle Forge\n${resource.description}`;
+    expect(invitation.copyText).toBe(`${identity}\n\n${resource.url}`);
+    expect(invitation.native).toEqual({ title: "Word Guess · Puzzle Forge", text: identity, url: resource.url });
+    expect(invitation.copyText).not.toContain(report);
     const progress = makePuzzleSharePayload(resource, "progress", report);
     expect(progress.native.url).toBe(resource.url);
-    expect(progress.copyText).toContain(resource.url);
+    expect(progress.copyText).toBe(`${identity}\n\n${report}\n\n${resource.url}`);
+    expect(progress.native.text).toBe(`${identity}\n\n${report}`);
     expect(progress.copyText).toContain(resource.description);
     expect(progress.native.text).toContain(resource.description);
     expect(progress.copyText).toContain("🟩");
@@ -170,6 +219,8 @@ describe("spoiler-safe progress reports", () => {
     const progress = { ...emptyProgress(), wordSearchProgress: { baselineChecksum: puzzle.checksum, found } };
     expect(formatPuzzleShareProgress(puzzle, progress)).toBe(`In progress · 1/${puzzle.targets.length} words found`);
     expect(formatPuzzleShareProgress(puzzle, { ...progress, wordSearchProgress: { baselineChecksum: "wrong", found } })).toBeNull();
+    expect(formatPuzzleShareProgress(puzzle, { ...progress, wordSearchProgress: { baselineChecksum: puzzle.checksum, found: [...found, ...found] } })).toBeNull();
+    expect(formatPuzzleShareProgress(puzzle, { ...progress, wordSearchProgress: { baselineChecksum: puzzle.checksum, found: ["INVALID TARGET"] } })).toBeNull();
     expect(formatPuzzleShareProgress(puzzle, { ...progress, wordSearchProgress: { baselineChecksum: puzzle.checksum, found: puzzle.targets.map(target => target.word) } })).toBe(`Solved · ${puzzle.targets.length}/${puzzle.targets.length} words found`);
   });
 
@@ -187,6 +238,11 @@ describe("spoiler-safe progress reports", () => {
     expect(formatPuzzleShareProgress(puzzle, { ...progress, solitaireStats: {
       ...initialSolitaireStats, moveCount: 3,
     } })).toBe("In progress · 0/52 cards in foundations · 3 moves");
+    const cards = puzzle.stacks.flatMap(stack => stack.cards);
+    const cardStacks = puzzle.stacks.map(stack => ({ ...stack, cards: stack.role === "foundation" ? cards.filter(card => stack.id === `foundation-${card.suit}`) : [] }));
+    expect(formatPuzzleShareProgress(puzzle, { ...progress, cardStacks, solitaireStats: {
+      ...initialSolitaireStats, moveCount: 104,
+    } })).toBe("Won · 104 moves");
   });
 
   it("reports Jigsaw assembly membership without revealing positions", () => {
@@ -213,7 +269,7 @@ describe("spoiler-safe progress reports", () => {
       },
     });
     expect(assemblyReport(groups)).toBe("In progress · Largest group: 8 pieces");
-    expect(assemblyReport([ids])).toBe("Solved");
+    expect(assemblyReport([ids])).toBe("Completed");
   });
 
   it.each(["tile-swap", "sliding-puzzle"] as const)("reports %s move count without tile order", (puzzleId) => {
