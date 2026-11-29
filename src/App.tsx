@@ -15,7 +15,6 @@ import { PuzzleCatalog } from "./components/PuzzleCatalog";
 import { ResourceUnavailableView } from "./components/ResourceUnavailableView";
 import { PuzzleWorkspace } from "./components/PuzzleWorkspace";
 import { PuzzleShareProvider } from "./components/PuzzleShare";
-import { getCurrentPuzzleIdentity } from "./components/CurrentPuzzleIdentity";
 import { formatPuzzleShareProgress, getPuzzleShareResource } from "./app/puzzleShare";
 import { StartView } from "./components/StartView";
 import { getLocalDateStamp } from "./games/shared/daily";
@@ -1017,21 +1016,7 @@ export const App = () => {
 
   const shareResource = useMemo(() => {
     if (workspaceIsGenerating || !puzzle || typeof window === "undefined") return null;
-    const resource = getPuzzleShareResource(route, puzzle, window.location.origin);
-    if (!resource) return null;
-    const identity = getCurrentPuzzleIdentity(puzzle, getLocalDateStamp());
-    return {
-      ...resource,
-      title: identity.puzzleLabel,
-      description: [
-        resource.description,
-        ...identity.details,
-        puzzle.kind === "grid" && puzzle.puzzleId !== "word-guess" &&
-          !identity.details.includes(`${puzzle.width}×${puzzle.height}`) ? `${puzzle.width}×${puzzle.height}` : null,
-        puzzle.kind === "word-search" ? `${puzzle.width}×${puzzle.height}` : null,
-        identity.difficultyLabel,
-      ].filter(Boolean).join(" · "),
-    };
+    return getPuzzleShareResource(route, puzzle, window.location.origin);
   }, [route, puzzle, workspaceIsGenerating]);
   const getShareProgress = () => puzzle ? formatPuzzleShareProgress(puzzle, {
     gridCells: grid.gridCells,

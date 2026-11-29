@@ -153,9 +153,14 @@ const PuzzleShareDialog = ({ request, onClose }: { request: ShareRequest; onClos
         <button type="button" onClick={onClose}>Close</button>
       </header>
       <div class="puzzle-share-identity">
-        {preview.artwork ? <img class="puzzle-share-artwork" src={preview.artwork.src} alt={preview.artwork.alt} /> : null}
         <strong>{preview.title}</strong>
-        {preview.description ? <span>{preview.description}</span> : null}
+        {preview.artwork ? (
+          <figure class="puzzle-share-artwork-reference">
+            <img class="puzzle-share-artwork" src={preview.artwork.src} alt={preview.artwork.alt} />
+            <figcaption>Artwork reference · not attached</figcaption>
+          </figure>
+        ) : null}
+        {preview.description ? <span class="puzzle-share-description">{preview.description}</span> : null}
         {preview.report ? <div class="puzzle-share-report">{preview.report}</div> : null}
         <span class="puzzle-share-destination">{preview.destination}</span>
       </div>
