@@ -143,7 +143,7 @@
           "language"
         ],
         "clues": [
-          "Agreement reached after negotiations"
+          "Agreement ending a dispute"
         ],
         "expression": "accord"
       }
@@ -1418,7 +1418,7 @@
           "language"
         ],
         "clues": [
-          "Greatest in size"
+          "Of greater size than every other member of a group"
         ],
         "expression": "biggest"
       }
@@ -1428,12 +1428,12 @@
     "answer": "BINDING",
     "senses": [
       {
-        "meaning": "book covering",
+        "meaning": "book covering and fastening",
         "topics": [
           "everyday"
         ],
         "clues": [
-          "Cover and spine that hold a book together"
+          "Outer covering and attached spine of a hardback"
         ],
         "expression": "binding"
       }
@@ -1458,12 +1458,12 @@
     "answer": "BITTEN",
     "senses": [
       {
-        "meaning": "wounded by teeth",
+        "meaning": "having received a bite",
         "topics": [
           "language"
         ],
         "clues": [
-          "Like an apple with a mouthful missing"
+          "Like an arm with a dog's tooth marks"
         ],
         "expression": "bitten"
       }
@@ -1838,7 +1838,7 @@
           "language"
         ],
         "clues": [
-          "Easier to understand than before"
+          "Less likely to be misunderstood than before"
         ],
         "expression": "clearer"
       }
@@ -2303,7 +2303,7 @@
           "language"
         ],
         "clues": [
-          "Satisfied with what one has"
+          "Satisfied with one's circumstances"
         ],
         "expression": "content"
       }
@@ -2933,7 +2933,7 @@
           "language"
         ],
         "clues": [
-          "Request made as a matter of right"
+          "Insistent request that leaves little room for refusal"
         ],
         "expression": "demand"
       }
@@ -4298,7 +4298,7 @@
           "everyday"
         ],
         "clues": [
-          "Male parent"
+          "Dad, more formally"
         ],
         "expression": "father"
       }
@@ -4463,7 +4463,7 @@
           "everyday"
         ],
         "clues": [
-          "Digits at the ends of one's hands, excluding thumbs"
+          "What a pianist uses to press the keys"
         ],
         "expression": "fingers"
       }
@@ -5573,7 +5573,7 @@
           "language"
         ],
         "clues": [
-          "Moment at which two moving objects strike"
+          "Forceful contact between two colliding objects"
         ],
         "expression": "impact"
       }
@@ -6038,7 +6038,7 @@
           "language"
         ],
         "clues": [
-          "Greatest in size"
+          "Taking up the most space of all"
         ],
         "expression": "largest"
       }
@@ -6413,7 +6413,7 @@
           "language"
         ],
         "clues": [
-          "Still alive"
+          "Like a tree that still produces new leaves"
         ],
         "expression": "living"
       }
@@ -7178,7 +7178,7 @@
           "everyday"
         ],
         "clues": [
-          "Female parent"
+          "Mom, more formally"
         ],
         "expression": "mother"
       }
@@ -7208,7 +7208,7 @@
           "language"
         ],
         "clues": [
-          "Like a story that brings tears to one's eyes"
+          "Like a farewell speech that brings tears to one's eyes"
         ],
         "expression": "moving"
       }
@@ -9008,7 +9008,7 @@
           "language"
         ],
         "clues": [
-          "One fourth of a whole"
+          "Share received by each of four equal beneficiaries"
         ],
         "expression": "quarter"
       },
@@ -9073,12 +9073,12 @@
     "answer": "RANDOM",
     "senses": [
       {
-        "meaning": "not predictable",
+        "meaning": "selected by chance",
         "topics": [
           "language"
         ],
         "clues": [
-          "Selected by chance rather than a predictable rule"
+          "Like numbers selected by drawing slips from a hat"
         ],
         "expression": "random"
       }
@@ -10728,7 +10728,7 @@
           "language"
         ],
         "clues": [
-          "Easier to understand than before"
+          "With fewer complications than before"
         ],
         "expression": "simpler"
       }
@@ -11743,12 +11743,12 @@
     "answer": "SUSPECT",
     "senses": [
       {
-        "meaning": "doubt or believe",
+        "meaning": "consider possibly true",
         "topics": [
           "language"
         ],
         "clues": [
-          "Think that something may be true without proof"
+          "Believe something may be true without definite proof"
         ],
         "expression": "suspect"
       }
@@ -11973,7 +11973,7 @@
           "language"
         ],
         "clues": [
-          "Even if, as a conjunction"
+          "Despite the fact that"
         ],
         "expression": "though"
       }
@@ -11988,7 +11988,7 @@
           "language"
         ],
         "clues": [
-          "Idea that occurs to one's mind"
+          "Idea that crosses one's mind"
         ],
         "expression": "thought"
       }
@@ -11998,12 +11998,12 @@
     "answer": "THREAT",
     "senses": [
       {
-        "meaning": "source of possible harm",
+        "meaning": "expression of intent to harm",
         "topics": [
           "language"
         ],
         "clues": [
-          "Warning of possible harm"
+          "Warning that someone intends to do harm"
         ],
         "expression": "threat"
       }
@@ -12033,7 +12033,7 @@
           "language"
         ],
         "clues": [
-          "Sent flying through the air"
+          "Sent through the air with a flick of the arm"
         ],
         "expression": "thrown"
       }
