@@ -1,0 +1,8252 @@
+[
+  {
+    "answer": "ACCESSCODE",
+    "senses": [
+      {
+        "meaning": "entry credential",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Digits or characters typed to unlock restricted access"
+        ],
+        "expression": "access code"
+      }
+    ]
+  },
+  {
+    "answer": "ACCESSPOINT",
+    "senses": [
+      {
+        "meaning": "wireless network device",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Device connecting Wi-Fi clients to a local network"
+        ],
+        "expression": "access point"
+      }
+    ]
+  },
+  {
+    "answer": "ACCOUNTBALANCE",
+    "senses": [
+      {
+        "meaning": "net funds in account",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Amount shown as available or owed in a financial account"
+        ],
+        "expression": "account balance"
+      }
+    ]
+  },
+  {
+    "answer": "ACCOUNTNUMBER",
+    "senses": [
+      {
+        "meaning": "financial account identifier",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Identifier printed beside routing details on many checks"
+        ],
+        "expression": "account number"
+      }
+    ]
+  },
+  {
+    "answer": "AIRPLANEMODE",
+    "senses": [
+      {
+        "meaning": "wireless disabling setting",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Phone setting named for use on a flight"
+        ],
+        "expression": "airplane mode"
+      }
+    ]
+  },
+  {
+    "answer": "ALARMCLOCK",
+    "senses": [
+      {
+        "meaning": "timed wake-up device",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Bedside device that interrupts sleep at a chosen time"
+        ],
+        "expression": "alarm clock"
+      }
+    ]
+  },
+  {
+    "answer": "ALLEYOOP",
+    "senses": [
+      {
+        "meaning": "lob and finish",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Basketball play with an airborne catch and immediate shot"
+        ],
+        "expression": "alley-oop"
+      }
+    ]
+  },
+  {
+    "answer": "ANALOGCLOCK",
+    "senses": [
+      {
+        "meaning": "clock with hands",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Timepiece read by the positions of moving hands"
+        ],
+        "expression": "analog clock"
+      }
+    ]
+  },
+  {
+    "answer": "ANNUALLEAVE",
+    "senses": [
+      {
+        "meaning": "yearly paid vacation",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Time off allocated to an employee for vacation"
+        ],
+        "expression": "annual leave"
+      }
+    ]
+  },
+  {
+    "answer": "ANNUALREPORT",
+    "senses": [
+      {
+        "meaning": "yearly corporate statement",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Publication summarizing an organization's performance over a year"
+        ],
+        "expression": "annual report"
+      }
+    ]
+  },
+  {
+    "answer": "ASKINGPRICE",
+    "senses": [
+      {
+        "meaning": "requested sale amount",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Amount a seller initially wants for a property"
+        ],
+        "expression": "asking price"
+      }
+    ]
+  },
+  {
+    "answer": "AUDIOJACK",
+    "senses": [
+      {
+        "meaning": "sound connector socket",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Small socket for a wired headset"
+        ],
+        "expression": "audio jack"
+      }
+    ]
+  },
+  {
+    "answer": "BACKNINE",
+    "senses": [
+      {
+        "meaning": "latter half of golf round",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Holes ten through eighteen"
+        ],
+        "expression": "back nine"
+      }
+    ]
+  },
+  {
+    "answer": "BACKUPDRIVE",
+    "senses": [
+      {
+        "meaning": "secondary storage device",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Storage device kept in case the primary copy fails"
+        ],
+        "expression": "backup drive"
+      }
+    ]
+  },
+  {
+    "answer": "BALANCESHEET",
+    "senses": [
+      {
+        "meaning": "statement of financial position",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Financial statement listing assets liabilities and equity"
+        ],
+        "expression": "balance sheet"
+      }
+    ]
+  },
+  {
+    "answer": "BANKDRAFT",
+    "senses": [
+      {
+        "meaning": "bank-issued payment instrument",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Payment instrument drawn on a bank's own funds"
+        ],
+        "expression": "bank draft"
+      }
+    ]
+  },
+  {
+    "answer": "BANKHOLIDAY",
+    "senses": [
+      {
+        "meaning": "public holiday",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "British term for a day when many financial institutions close"
+        ],
+        "expression": "bank holiday"
+      }
+    ]
+  },
+  {
+    "answer": "BANKSTATEMENT",
+    "senses": [
+      {
+        "meaning": "account transaction summary",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Document showing deposits withdrawals and balances"
+        ],
+        "expression": "bank statement"
+      }
+    ]
+  },
+  {
+    "answer": "BARCODE",
+    "senses": [
+      {
+        "meaning": "machine-readable stripe code",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Pattern of stripes read at a checkout counter"
+        ],
+        "expression": "barcode"
+      }
+    ]
+  },
+  {
+    "answer": "BARCODEREADER",
+    "senses": [
+      {
+        "meaning": "scanner of printed codes",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Checkout device that reads stripes on packaging"
+        ],
+        "expression": "barcode reader"
+      }
+    ]
+  },
+  {
+    "answer": "BASELINE",
+    "senses": [
+      {
+        "meaning": "court boundary",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Boundary behind a tennis player serving"
+        ],
+        "expression": "baseline"
+      }
+    ]
+  },
+  {
+    "answer": "BASESALARY",
+    "senses": [
+      {
+        "meaning": "fixed pay before extras",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Regular pay before bonuses or commissions"
+        ],
+        "expression": "base salary"
+      }
+    ]
+  },
+  {
+    "answer": "BATTERYPACK",
+    "senses": [
+      {
+        "meaning": "portable power supply",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Bundle of cells supplying portable electrical power"
+        ],
+        "expression": "battery pack"
+      }
+    ]
+  },
+  {
+    "answer": "BATTINGCAGE",
+    "senses": [
+      {
+        "meaning": "practice enclosure",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Netted area for practicing swings"
+        ],
+        "expression": "batting cage"
+      }
+    ]
+  },
+  {
+    "answer": "BATTINGORDER",
+    "senses": [
+      {
+        "meaning": "sequence of hitters",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Lineup specifying who comes to the plate next"
+        ],
+        "expression": "batting order"
+      }
+    ]
+  },
+  {
+    "answer": "BEACHVOLLEYBALL",
+    "senses": [
+      {
+        "meaning": "sand court sport",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Net game commonly played barefoot in pairs"
+        ],
+        "expression": "beach volleyball"
+      }
+    ]
+  },
+  {
+    "answer": "BENCHPRESS",
+    "senses": [
+      {
+        "meaning": "chest strength exercise",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Lift performed while lying on one's back"
+        ],
+        "expression": "bench press"
+      }
+    ]
+  },
+  {
+    "answer": "BILLOFSALE",
+    "senses": [
+      {
+        "meaning": "sale transfer document",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Document recording transfer of ownership in a transaction"
+        ],
+        "expression": "bill of sale"
+      }
+    ]
+  },
+  {
+    "answer": "BINARYCODE",
+    "senses": [
+      {
+        "meaning": "two-symbol encoding",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Representation using ones and zeros"
+        ],
+        "expression": "binary code"
+      }
+    ]
+  },
+  {
+    "answer": "BIRDIEPUTT",
+    "senses": [
+      {
+        "meaning": "one-under-par attempt",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Stroke on the green that could finish a hole one under par"
+        ],
+        "expression": "birdie putt"
+      }
+    ]
+  },
+  {
+    "answer": "BITRATE",
+    "senses": [
+      {
+        "meaning": "digital transmission rate",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Amount of digital information transferred per second"
+        ],
+        "expression": "bit rate"
+      }
+    ]
+  },
+  {
+    "answer": "BLANKDISC",
+    "senses": [
+      {
+        "meaning": "unused optical medium",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Unrecorded medium for a CD or DVD burner"
+        ],
+        "expression": "blank disc"
+      }
+    ]
+  },
+  {
+    "answer": "BLINDPASS",
+    "senses": [
+      {
+        "meaning": "pass without looking",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Ball delivery made without looking toward its recipient"
+        ],
+        "expression": "blind pass"
+      }
+    ]
+  },
+  {
+    "answer": "BLUELINE",
+    "senses": [
+      {
+        "meaning": "hockey zone boundary",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Hockey marking separating neutral ice from an end zone"
+        ],
+        "expression": "blue line"
+      }
+    ]
+  },
+  {
+    "answer": "BOARDMEETING",
+    "senses": [
+      {
+        "meaning": "directors' gathering",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Formal gathering of an organization's directors"
+        ],
+        "expression": "board meeting"
+      }
+    ]
+  },
+  {
+    "answer": "BODYCHECK",
+    "senses": [
+      {
+        "meaning": "physical hockey challenge",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Use of the torso to impede an opponent in hockey"
+        ],
+        "expression": "body check"
+      }
+    ]
+  },
+  {
+    "answer": "BOOKVALUE",
+    "senses": [
+      {
+        "meaning": "accounting carrying amount",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Amount at which an asset is recorded in the accounts"
+        ],
+        "expression": "book value"
+      }
+    ]
+  },
+  {
+    "answer": "BOOTDISK",
+    "senses": [
+      {
+        "meaning": "startup storage medium",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Storage medium used to start a computer"
+        ],
+        "expression": "boot disk"
+      }
+    ]
+  },
+  {
+    "answer": "BOOTLOADER",
+    "senses": [
+      {
+        "meaning": "startup program",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Program that loads an operating system at startup"
+        ],
+        "expression": "boot loader"
+      }
+    ]
+  },
+  {
+    "answer": "BOWLINGALLEY",
+    "senses": [
+      {
+        "meaning": "lane venue",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Place to rent shoes and try for a turkey"
+        ],
+        "expression": "bowling alley"
+      }
+    ]
+  },
+  {
+    "answer": "BOXINGRING",
+    "senses": [
+      {
+        "meaning": "fighting arena",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Square enclosure whose name suggests a circle"
+        ],
+        "expression": "boxing ring"
+      }
+    ]
+  },
+  {
+    "answer": "BREAKPOINT",
+    "senses": [
+      {
+        "meaning": "tennis return opportunity",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Chance for the receiver to win a service game"
+        ],
+        "expression": "break point"
+      }
+    ]
+  },
+  {
+    "answer": "BROADBAND",
+    "senses": [
+      {
+        "meaning": "high capacity internet access",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Internet service suited to streaming and large downloads"
+        ],
+        "expression": "broadband"
+      }
+    ]
+  },
+  {
+    "answer": "BROWSERTAB",
+    "senses": [
+      {
+        "meaning": "separate web view",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "One of several pages open in a single browser window"
+        ],
+        "expression": "browser tab"
+      }
+    ]
+  },
+  {
+    "answer": "BUDGETCUT",
+    "senses": [
+      {
+        "meaning": "reduction in spending allocation",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Decrease in the funds assigned to a program"
+        ],
+        "expression": "budget cut"
+      }
+    ]
+  },
+  {
+    "answer": "BUFFERSPACE",
+    "senses": [
+      {
+        "meaning": "temporary storage capacity",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Memory reserved for data waiting to be processed"
+        ],
+        "expression": "buffer space"
+      }
+    ]
+  },
+  {
+    "answer": "BUNTSINGLE",
+    "senses": [
+      {
+        "meaning": "hit from a bunt",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Base hit obtained by deadening a pitch instead of swinging"
+        ],
+        "expression": "bunt single"
+      }
+    ]
+  },
+  {
+    "answer": "BUSINESSCARD",
+    "senses": [
+      {
+        "meaning": "professional contact card",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Small printed item exchanged at networking events"
+        ],
+        "expression": "business card"
+      }
+    ]
+  },
+  {
+    "answer": "BUSINESSDAY",
+    "senses": [
+      {
+        "meaning": "ordinary working day",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Weekday on which commercial offices generally operate"
+        ],
+        "expression": "business day"
+      }
+    ]
+  },
+  {
+    "answer": "BUSINESSLOAN",
+    "senses": [
+      {
+        "meaning": "commercial borrowing",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Borrowed money intended to finance a company's operations"
+        ],
+        "expression": "business loan"
+      }
+    ]
+  },
+  {
+    "answer": "BUSINESSPLAN",
+    "senses": [
+      {
+        "meaning": "commercial venture outline",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Document describing a proposed company's strategy and finances"
+        ],
+        "expression": "business plan"
+      }
+    ]
+  },
+  {
+    "answer": "CABLEMODEM",
+    "senses": [
+      {
+        "meaning": "coaxial internet device",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Device connecting a home network to a cable internet service"
+        ],
+        "expression": "cable modem"
+      }
+    ]
+  },
+  {
+    "answer": "CACHEMEMORY",
+    "senses": [
+      {
+        "meaning": "fast temporary storage",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Fast storage for frequently accessed information"
+        ],
+        "expression": "cache memory"
+      }
+    ]
+  },
+  {
+    "answer": "CALLWAITING",
+    "senses": [
+      {
+        "meaning": "second call notification",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Phone feature alerting you to another incoming caller"
+        ],
+        "expression": "call waiting"
+      }
+    ]
+  },
+  {
+    "answer": "CAMERALENS",
+    "senses": [
+      {
+        "meaning": "image-focusing optics",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Optical assembly used to focus an image on a sensor"
+        ],
+        "expression": "camera lens"
+      }
+    ]
+  },
+  {
+    "answer": "CAPITALGAIN",
+    "senses": [
+      {
+        "meaning": "profit from asset appreciation",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Profit realized when an investment is sold above its adjusted cost"
+        ],
+        "expression": "capital gain"
+      }
+    ]
+  },
+  {
+    "answer": "CARDREADER",
+    "senses": [
+      {
+        "meaning": "card data device",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Peripheral that retrieves information from a memory card"
+        ],
+        "expression": "card reader"
+      }
+    ]
+  },
+  {
+    "answer": "CASEFAN",
+    "senses": [
+      {
+        "meaning": "computer cooling fan",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Cooling component mounted in a desktop computer's housing"
+        ],
+        "expression": "case fan"
+      }
+    ]
+  },
+  {
+    "answer": "CASHBOX",
+    "senses": [
+      {
+        "meaning": "money storage container",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Lockable container for coins and bills"
+        ],
+        "expression": "cash box"
+      }
+    ]
+  },
+  {
+    "answer": "CASHFLOW",
+    "senses": [
+      {
+        "meaning": "movement of money",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Money entering and leaving a business over time"
+        ],
+        "expression": "cash flow"
+      }
+    ]
+  },
+  {
+    "answer": "CASHREGISTER",
+    "senses": [
+      {
+        "meaning": "transaction recording till",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Checkout machine that records purchases and holds currency"
+        ],
+        "expression": "cash register"
+      }
+    ]
+  },
+  {
+    "answer": "CASHRESERVE",
+    "senses": [
+      {
+        "meaning": "liquid funds set aside",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Money kept available for unexpected expenses"
+        ],
+        "expression": "cash reserve"
+      }
+    ]
+  },
+  {
+    "answer": "CASHSALE",
+    "senses": [
+      {
+        "meaning": "sale paid immediately",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Transaction settled at the time of purchase rather than on credit"
+        ],
+        "expression": "cash sale"
+      }
+    ]
+  },
+  {
+    "answer": "CATCHERSMITT",
+    "senses": [
+      {
+        "meaning": "baseball receiving glove",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Padded glove used behind home plate"
+        ],
+        "expression": "catcher's mitt"
+      }
+    ]
+  },
+  {
+    "answer": "CELLTOWER",
+    "senses": [
+      {
+        "meaning": "mobile network structure",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Tall structure supporting equipment for mobile phone service"
+        ],
+        "expression": "cell tower"
+      }
+    ]
+  },
+  {
+    "answer": "CENTERFIELD",
+    "senses": [
+      {
+        "meaning": "middle outfield",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Part of the outfield directly beyond second base"
+        ],
+        "expression": "center field"
+      }
+    ]
+  },
+  {
+    "answer": "CHANGEUP",
+    "senses": [
+      {
+        "meaning": "slow deceptive pitch",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Pitch intended to look faster than it is"
+        ],
+        "expression": "changeup"
+      }
+    ]
+  },
+  {
+    "answer": "CHARGEPORT",
+    "senses": [
+      {
+        "meaning": "power input connector",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Socket where a phone's charging cable plugs in"
+        ],
+        "expression": "charge port"
+      }
+    ]
+  },
+  {
+    "answer": "CHESTPASS",
+    "senses": [
+      {
+        "meaning": "two-handed basketball throw",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Basketball delivery pushed forward from the torso"
+        ],
+        "expression": "chest pass"
+      }
+    ]
+  },
+  {
+    "answer": "CIRCUITBOARD",
+    "senses": [
+      {
+        "meaning": "electronic component substrate",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Flat support patterned with conductive tracks"
+        ],
+        "expression": "circuit board"
+      }
+    ]
+  },
+  {
+    "answer": "CLEANSHEET",
+    "senses": [
+      {
+        "meaning": "no goals conceded",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "What a soccer goalkeeper earns by allowing no goals"
+        ],
+        "expression": "clean sheet"
+      }
+    ]
+  },
+  {
+    "answer": "CLOSINGCOSTS",
+    "senses": [
+      {
+        "meaning": "transaction completion expenses",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Fees and other expenses incurred when finalizing a home purchase"
+        ],
+        "expression": "closing costs"
+      }
+    ]
+  },
+  {
+    "answer": "CLOUDBACKUP",
+    "senses": [
+      {
+        "meaning": "remote saved copy",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Off-site duplicate stored through an online service"
+        ],
+        "expression": "cloud backup"
+      }
+    ]
+  },
+  {
+    "answer": "CLUBHEAD",
+    "senses": [
+      {
+        "meaning": "striking end of golf club",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Part of a golf club that meets the ball"
+        ],
+        "expression": "club head"
+      }
+    ]
+  },
+  {
+    "answer": "COAXIALCABLE",
+    "senses": [
+      {
+        "meaning": "concentric conductor cable",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Cable with inner and outer conductors sharing an axis"
+        ],
+        "expression": "coaxial cable"
+      }
+    ]
+  },
+  {
+    "answer": "CODEEDITOR",
+    "senses": [
+      {
+        "meaning": "programming text tool",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Application designed for writing source files"
+        ],
+        "expression": "code editor"
+      }
+    ]
+  },
+  {
+    "answer": "COFFEEBREAK",
+    "senses": [
+      {
+        "meaning": "short work respite",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Brief workday pause traditionally taken with a hot drink"
+        ],
+        "expression": "coffee break"
+      }
+    ]
+  },
+  {
+    "answer": "COINTOSS",
+    "senses": [
+      {
+        "meaning": "random starting decision",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Flip that may determine which team kicks off"
+        ],
+        "expression": "coin toss"
+      }
+    ]
+  },
+  {
+    "answer": "COLORDEPTH",
+    "senses": [
+      {
+        "meaning": "bits per color representation",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Measure of how many color values a digital image can represent"
+        ],
+        "expression": "color depth"
+      }
+    ]
+  },
+  {
+    "answer": "COMMANDLINE",
+    "senses": [
+      {
+        "meaning": "text command interface",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Interface where instructions are typed rather than clicked"
+        ],
+        "expression": "command line"
+      }
+    ]
+  },
+  {
+    "answer": "COMPANYCAR",
+    "senses": [
+      {
+        "meaning": "employer-provided vehicle",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Vehicle furnished by an employer for business use"
+        ],
+        "expression": "company car"
+      }
+    ]
+  },
+  {
+    "answer": "COMPANYPOLICY",
+    "senses": [
+      {
+        "meaning": "organizational rule",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Guideline employees are expected to follow at work"
+        ],
+        "expression": "company policy"
+      }
+    ]
+  },
+  {
+    "answer": "COMPUTERCHIP",
+    "senses": [
+      {
+        "meaning": "integrated circuit",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Tiny piece of semiconductor bearing an electronic circuit"
+        ],
+        "expression": "computer chip"
+      }
+    ]
+  },
+  {
+    "answer": "CONFERENCECALL",
+    "senses": [
+      {
+        "meaning": "multi-participant telephone meeting",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Telephone conversation connecting several participants"
+        ],
+        "expression": "conference call"
+      }
+    ]
+  },
+  {
+    "answer": "CONFERENCEROOM",
+    "senses": [
+      {
+        "meaning": "meeting space",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Office space with a large table for group discussions"
+        ],
+        "expression": "conference room"
+      }
+    ]
+  },
+  {
+    "answer": "CONTROLKEY",
+    "senses": [
+      {
+        "meaning": "keyboard modifier",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Keyboard modifier commonly paired with C for copying on Windows"
+        ],
+        "expression": "control key"
+      }
+    ]
+  },
+  {
+    "answer": "COOLINGFAN",
+    "senses": [
+      {
+        "meaning": "heat dispersal device",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Spinning component that moves air away from hot electronics"
+        ],
+        "expression": "cooling fan"
+      }
+    ]
+  },
+  {
+    "answer": "COPYBUTTON",
+    "senses": [
+      {
+        "meaning": "clipboard action control",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Interface control for putting selected content on the clipboard"
+        ],
+        "expression": "copy button"
+      }
+    ]
+  },
+  {
+    "answer": "COREDUMP",
+    "senses": [
+      {
+        "meaning": "record of process memory",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Diagnostic snapshot of a program's memory after a crash"
+        ],
+        "expression": "core dump"
+      }
+    ]
+  },
+  {
+    "answer": "CORNERKICK",
+    "senses": [
+      {
+        "meaning": "soccer restart from corner",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Soccer restart taken near a corner flag"
+        ],
+        "expression": "corner kick"
+      }
+    ]
+  },
+  {
+    "answer": "COSTCENTER",
+    "senses": [
+      {
+        "meaning": "expense accounting unit",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Business unit tracked primarily for the expenses it incurs"
+        ],
+        "expression": "cost center"
+      }
+    ]
+  },
+  {
+    "answer": "COSTPRICE",
+    "senses": [
+      {
+        "meaning": "acquisition amount",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Amount paid to acquire goods before adding a markup"
+        ],
+        "expression": "cost price"
+      }
+    ]
+  },
+  {
+    "answer": "CREDITLIMIT",
+    "senses": [
+      {
+        "meaning": "maximum authorized borrowing",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Maximum balance a lender permits on an account"
+        ],
+        "expression": "credit limit"
+      }
+    ]
+  },
+  {
+    "answer": "CREDITSCORE",
+    "senses": [
+      {
+        "meaning": "measure of creditworthiness",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Number used by lenders to assess borrowing risk"
+        ],
+        "expression": "credit score"
+      }
+    ]
+  },
+  {
+    "answer": "CREDITUNION",
+    "senses": [
+      {
+        "meaning": "member-owned financial cooperative",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Member-owned institution offering deposits and loans"
+        ],
+        "expression": "credit union"
+      }
+    ]
+  },
+  {
+    "answer": "CROSSBAR",
+    "senses": [
+      {
+        "meaning": "horizontal goal member",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Horizontal part of a soccer goal's frame"
+        ],
+        "expression": "crossbar"
+      }
+    ]
+  },
+  {
+    "answer": "CROSSTRAINING",
+    "senses": [
+      {
+        "meaning": "learning another role",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Learning another employee's duties to increase flexibility"
+        ],
+        "expression": "cross training"
+      }
+    ]
+  },
+  {
+    "answer": "CURSORKEY",
+    "senses": [
+      {
+        "meaning": "keyboard navigation key",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Keyboard key used to move the insertion point"
+        ],
+        "expression": "cursor key"
+      }
+    ]
+  },
+  {
+    "answer": "CURVEBALL",
+    "senses": [
+      {
+        "meaning": "breaking pitch",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Pitch with pronounced bending movement"
+        ],
+        "expression": "curveball"
+      }
+    ]
+  },
+  {
+    "answer": "CUSTOMERBASE",
+    "senses": [
+      {
+        "meaning": "group of buyers",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Population of people or firms that regularly buy from a business"
+        ],
+        "expression": "customer base"
+      }
+    ]
+  },
+  {
+    "answer": "CUSTOMERSERVICE",
+    "senses": [
+      {
+        "meaning": "buyer assistance",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Department that handles purchaser questions and complaints"
+        ],
+        "expression": "customer service"
+      }
+    ]
+  },
+  {
+    "answer": "DATAANALYST",
+    "senses": [
+      {
+        "meaning": "data interpretation professional",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Worker who examines information for patterns and insights"
+        ],
+        "expression": "data analyst"
+      }
+    ]
+  },
+  {
+    "answer": "DATABREACH",
+    "senses": [
+      {
+        "meaning": "unauthorized information exposure",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Incident in which protected information is accessed without authorization"
+        ],
+        "expression": "data breach"
+      }
+    ]
+  },
+  {
+    "answer": "DATACENTER",
+    "senses": [
+      {
+        "meaning": "server facility",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Facility housing servers and networking equipment"
+        ],
+        "expression": "data center"
+      }
+    ]
+  },
+  {
+    "answer": "DATAENTRY",
+    "senses": [
+      {
+        "meaning": "record input work",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Work involving typing information into a computer system"
+        ],
+        "expression": "data entry"
+      }
+    ]
+  },
+  {
+    "answer": "DATAPACKET",
+    "senses": [
+      {
+        "meaning": "network transmission unit",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Formatted unit of information sent across a network"
+        ],
+        "expression": "data packet"
+      }
+    ]
+  },
+  {
+    "answer": "DATAPLAN",
+    "senses": [
+      {
+        "meaning": "mobile internet allowance",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Subscription arrangement covering mobile internet use"
+        ],
+        "expression": "data plan"
+      }
+    ]
+  },
+  {
+    "answer": "DATATYPE",
+    "senses": [
+      {
+        "meaning": "classification of values",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Classification such as integer or Boolean in programming"
+        ],
+        "expression": "data type"
+      }
+    ]
+  },
+  {
+    "answer": "DAYSHIFT",
+    "senses": [
+      {
+        "meaning": "daytime work period",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Work schedule that generally starts in the morning"
+        ],
+        "expression": "day shift"
+      }
+    ]
+  },
+  {
+    "answer": "DEADHEAT",
+    "senses": [
+      {
+        "meaning": "simultaneous finish",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Race result in which neither of two competitors finishes ahead"
+        ],
+        "expression": "dead heat"
+      }
+    ]
+  },
+  {
+    "answer": "DEBITCARD",
+    "senses": [
+      {
+        "meaning": "bank-account payment card",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Payment card drawing funds from a linked deposit account"
+        ],
+        "expression": "debit card"
+      }
+    ]
+  },
+  {
+    "answer": "DEBUGMODE",
+    "senses": [
+      {
+        "meaning": "diagnostic operating mode",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Setting that enables extra information for troubleshooting software"
+        ],
+        "expression": "debug mode"
+      }
+    ]
+  },
+  {
+    "answer": "DECATHLON",
+    "senses": [
+      {
+        "meaning": "ten-event competition",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Track-and-field contest with ten disciplines"
+        ],
+        "expression": "decathlon"
+      }
+    ]
+  },
+  {
+    "answer": "DEFENSIVEEND",
+    "senses": [
+      {
+        "meaning": "football line position",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Gridiron defender stationed near an edge of the line"
+        ],
+        "expression": "defensive end"
+      }
+    ]
+  },
+  {
+    "answer": "DELIVERYDATE",
+    "senses": [
+      {
+        "meaning": "scheduled arrival day",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Day an ordered item is expected to arrive"
+        ],
+        "expression": "delivery date"
+      }
+    ]
+  },
+  {
+    "answer": "DESKTOPAPP",
+    "senses": [
+      {
+        "meaning": "computer application",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Program intended to run on a personal computer rather than in a browser"
+        ],
+        "expression": "desktop app"
+      }
+    ]
+  },
+  {
+    "answer": "DEVICEDRIVER",
+    "senses": [
+      {
+        "meaning": "hardware interface software",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Software that lets an operating system communicate with a peripheral"
+        ],
+        "expression": "device driver"
+      }
+    ]
+  },
+  {
+    "answer": "DIALTONE",
+    "senses": [
+      {
+        "meaning": "telephone readiness sound",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Sound indicating a telephone line is ready for dialing"
+        ],
+        "expression": "dial tone"
+      }
+    ]
+  },
+  {
+    "answer": "DIGITALCLOCK",
+    "senses": [
+      {
+        "meaning": "numeric time display",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Timepiece showing digits rather than hands"
+        ],
+        "expression": "digital clock"
+      }
+    ]
+  },
+  {
+    "answer": "DISKDRIVE",
+    "senses": [
+      {
+        "meaning": "disk storage device",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Hardware that reads or writes a storage disk"
+        ],
+        "expression": "disk drive"
+      }
+    ]
+  },
+  {
+    "answer": "DISKSPACE",
+    "senses": [
+      {
+        "meaning": "storage capacity",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Room remaining for files on a storage volume"
+        ],
+        "expression": "disk space"
+      }
+    ]
+  },
+  {
+    "answer": "DOCKINGSTATION",
+    "senses": [
+      {
+        "meaning": "peripheral connection hub",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Accessory that connects a laptop to multiple peripherals at once"
+        ],
+        "expression": "docking station"
+      }
+    ]
+  },
+  {
+    "answer": "DOMAINNAME",
+    "senses": [
+      {
+        "meaning": "internet address name",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Human-readable name used to locate an internet host"
+        ],
+        "expression": "domain name"
+      }
+    ]
+  },
+  {
+    "answer": "DOTMATRIX",
+    "senses": [
+      {
+        "meaning": "grid of dots",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Arrangement of points used to form characters on certain printers"
+        ],
+        "expression": "dot matrix"
+      }
+    ]
+  },
+  {
+    "answer": "DOUBLECLICK",
+    "senses": [
+      {
+        "meaning": "two rapid mouse presses",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Mouse gesture often used to open a file"
+        ],
+        "expression": "double-click"
+      }
+    ]
+  },
+  {
+    "answer": "DOUBLEFAULT",
+    "senses": [
+      {
+        "meaning": "two failed serves",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Tennis error that loses a point on the second serve"
+        ],
+        "expression": "double fault"
+      }
+    ]
+  },
+  {
+    "answer": "DOUBLEPLAY",
+    "senses": [
+      {
+        "meaning": "two outs on one play",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Baseball feat that retires two runners or batters"
+        ],
+        "expression": "double play"
+      }
+    ]
+  },
+  {
+    "answer": "DOWNPAYMENT",
+    "senses": [
+      {
+        "meaning": "initial purchase contribution",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Upfront portion of a purchase price financed in part by a loan"
+        ],
+        "expression": "down payment"
+      }
+    ]
+  },
+  {
+    "answer": "DRAFTPICK",
+    "senses": [
+      {
+        "meaning": "selection of player",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Athlete selected in a league's recruitment process"
+        ],
+        "expression": "draft pick"
+      }
+    ]
+  },
+  {
+    "answer": "DRAGANDDROP",
+    "senses": [
+      {
+        "meaning": "pointer transfer gesture",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Moving an icon by holding it and releasing it elsewhere"
+        ],
+        "expression": "drag and drop"
+      }
+    ]
+  },
+  {
+    "answer": "DRESSCODE",
+    "senses": [
+      {
+        "meaning": "clothing requirements",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Rules governing acceptable attire at a workplace"
+        ],
+        "expression": "dress code"
+      }
+    ]
+  },
+  {
+    "answer": "DRONECAMERA",
+    "senses": [
+      {
+        "meaning": "airborne imaging device",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Camera carried by a remotely piloted aircraft"
+        ],
+        "expression": "drone camera"
+      }
+    ]
+  },
+  {
+    "answer": "DROPSHOT",
+    "senses": [
+      {
+        "meaning": "soft short shot",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Tennis stroke intended to die just over the net"
+        ],
+        "expression": "drop shot"
+      }
+    ]
+  },
+  {
+    "answer": "DUEDATE",
+    "senses": [
+      {
+        "meaning": "payment or delivery deadline",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Date by which a bill should be paid"
+        ],
+        "expression": "due date"
+      }
+    ]
+  },
+  {
+    "answer": "DUGOUT",
+    "senses": [
+      {
+        "meaning": "baseball team shelter",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Sheltered bench area beside a baseball field"
+        ],
+        "expression": "dugout"
+      }
+    ]
+  },
+  {
+    "answer": "EARBUDS",
+    "senses": [
+      {
+        "meaning": "in-ear audio devices",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Tiny speakers worn in or just inside the ears"
+        ],
+        "expression": "earbuds"
+      }
+    ]
+  },
+  {
+    "answer": "EARLYRETIREMENT",
+    "senses": [
+      {
+        "meaning": "leaving work ahead of usual age",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Ending one's working career before the customary age"
+        ],
+        "expression": "early retirement"
+      }
+    ]
+  },
+  {
+    "answer": "ECHOCHAMBER",
+    "senses": [
+      {
+        "meaning": "self-reinforcing opinion environment",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Environment where repeated similar views crowd out disagreement"
+        ],
+        "expression": "echo chamber"
+      }
+    ]
+  },
+  {
+    "answer": "EDGEDETECTION",
+    "senses": [
+      {
+        "meaning": "image boundary identification",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Image-processing operation that locates sharp changes in intensity"
+        ],
+        "expression": "edge detection"
+      }
+    ]
+  },
+  {
+    "answer": "EMAILADDRESS",
+    "senses": [
+      {
+        "meaning": "electronic mail destination",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Contact detail typically containing an at sign"
+        ],
+        "expression": "email address"
+      }
+    ]
+  },
+  {
+    "answer": "ENDLINE",
+    "senses": [
+      {
+        "meaning": "court boundary at end",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Boundary behind a basketball hoop"
+        ],
+        "expression": "end line"
+      }
+    ]
+  },
+  {
+    "answer": "ENDZONE",
+    "senses": [
+      {
+        "meaning": "football scoring area",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Place where a touchdown is scored"
+        ],
+        "expression": "end zone"
+      }
+    ]
+  },
+  {
+    "answer": "ERRORCODE",
+    "senses": [
+      {
+        "meaning": "failure identifier",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Number or string that identifies a particular malfunction"
+        ],
+        "expression": "error code"
+      }
+    ]
+  },
+  {
+    "answer": "ERRORLOG",
+    "senses": [
+      {
+        "meaning": "record of software failures",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Diagnostic file listing problems encountered by an application"
+        ],
+        "expression": "error log"
+      }
+    ]
+  },
+  {
+    "answer": "ESCAPEKEY",
+    "senses": [
+      {
+        "meaning": "cancel keyboard key",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Key commonly pressed to dismiss a dialog"
+        ],
+        "expression": "escape key"
+      }
+    ]
+  },
+  {
+    "answer": "ETHERNETCABLE",
+    "senses": [
+      {
+        "meaning": "wired network cable",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Cable used to link a computer to a wired local network"
+        ],
+        "expression": "ethernet cable"
+      }
+    ]
+  },
+  {
+    "answer": "EXPENSECLAIM",
+    "senses": [
+      {
+        "meaning": "request for reimbursement",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Request submitted to recover work-related spending"
+        ],
+        "expression": "expense claim"
+      }
+    ]
+  },
+  {
+    "answer": "EXPENSEREPORT",
+    "senses": [
+      {
+        "meaning": "record of reimbursable spending",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Document listing work-related purchases for reimbursement"
+        ],
+        "expression": "expense report"
+      }
+    ]
+  },
+  {
+    "answer": "EXTRAINNING",
+    "senses": [
+      {
+        "meaning": "additional baseball period",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Frame played after the regulation baseball game ends tied"
+        ],
+        "expression": "extra inning"
+      }
+    ]
+  },
+  {
+    "answer": "FACEVALUE",
+    "senses": [
+      {
+        "meaning": "stated value",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Amount printed on a bond or other financial instrument"
+        ],
+        "expression": "face value"
+      }
+    ]
+  },
+  {
+    "answer": "FACTORYRESET",
+    "senses": [
+      {
+        "meaning": "restoration to original settings",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Operation that returns a device to its initial configuration"
+        ],
+        "expression": "factory reset"
+      }
+    ]
+  },
+  {
+    "answer": "FALSESTART",
+    "senses": [
+      {
+        "meaning": "premature race departure",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Leaving the starting blocks before the signal"
+        ],
+        "expression": "false start"
+      }
+    ]
+  },
+  {
+    "answer": "FASTBREAK",
+    "senses": [
+      {
+        "meaning": "rapid transition attack",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Basketball attack before the defense can get organized"
+        ],
+        "expression": "fast break"
+      }
+    ]
+  },
+  {
+    "answer": "FIELDHOCKEY",
+    "senses": [
+      {
+        "meaning": "stick and ball sport",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Game with curved sticks usually played on turf"
+        ],
+        "expression": "field hockey"
+      }
+    ]
+  },
+  {
+    "answer": "FIGURESKATING",
+    "senses": [
+      {
+        "meaning": "ice performance sport",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Sport combining jumps spins and choreographed movement"
+        ],
+        "expression": "figure skating"
+      }
+    ]
+  },
+  {
+    "answer": "FILEFORMAT",
+    "senses": [
+      {
+        "meaning": "organization of stored data",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Convention determining how a file's information is encoded"
+        ],
+        "expression": "file format"
+      }
+    ]
+  },
+  {
+    "answer": "FILEMANAGER",
+    "senses": [
+      {
+        "meaning": "storage browsing application",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Application for organizing files and folders"
+        ],
+        "expression": "file manager"
+      }
+    ]
+  },
+  {
+    "answer": "FILENAME",
+    "senses": [
+      {
+        "meaning": "name of stored file",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Label identifying a document in a folder"
+        ],
+        "expression": "file name"
+      }
+    ]
+  },
+  {
+    "answer": "FILESERVER",
+    "senses": [
+      {
+        "meaning": "shared storage computer",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Network computer providing shared access to stored documents"
+        ],
+        "expression": "file server"
+      }
+    ]
+  },
+  {
+    "answer": "FILINGCABINET",
+    "senses": [
+      {
+        "meaning": "document storage furniture",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Drawer unit designed to hold folders of paperwork"
+        ],
+        "expression": "filing cabinet"
+      }
+    ]
+  },
+  {
+    "answer": "FINALNOTICE",
+    "senses": [
+      {
+        "meaning": "last formal warning",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Last written warning before further action is taken"
+        ],
+        "expression": "final notice"
+      }
+    ]
+  },
+  {
+    "answer": "FINGERPRINTREADER",
+    "senses": [
+      {
+        "meaning": "biometric scanning device",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Sensor used to authenticate a user by ridge patterns"
+        ],
+        "expression": "fingerprint reader"
+      }
+    ]
+  },
+  {
+    "answer": "FINISHLINE",
+    "senses": [
+      {
+        "meaning": "race endpoint",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Boundary runners lean across"
+        ],
+        "expression": "finish line"
+      }
+    ]
+  },
+  {
+    "answer": "FIRSTBASE",
+    "senses": [
+      {
+        "meaning": "initial base",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "A batter's destination after a clean single"
+        ],
+        "expression": "first base"
+      }
+    ]
+  },
+  {
+    "answer": "FIXEDRATE",
+    "senses": [
+      {
+        "meaning": "unchanging interest rate",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Loan interest percentage that stays the same during the specified period"
+        ],
+        "expression": "fixed rate"
+      }
+    ]
+  },
+  {
+    "answer": "FLAGSTICK",
+    "senses": [
+      {
+        "meaning": "golf hole marker",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Pole removed or left in place during a putt"
+        ],
+        "expression": "flagstick"
+      }
+    ]
+  },
+  {
+    "answer": "FLASHDRIVE",
+    "senses": [
+      {
+        "meaning": "portable solid-state storage",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Pocket-sized storage device often plugged into a USB socket"
+        ],
+        "expression": "flash drive"
+      }
+    ]
+  },
+  {
+    "answer": "FLATSCREEN",
+    "senses": [
+      {
+        "meaning": "thin television or monitor",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Display lacking the bulky tube of an old television"
+        ],
+        "expression": "flat screen"
+      }
+    ]
+  },
+  {
+    "answer": "FLEXTIME",
+    "senses": [
+      {
+        "meaning": "flexible working hours",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Arrangement allowing employees to vary their starting and finishing times"
+        ],
+        "expression": "flextime"
+      }
+    ]
+  },
+  {
+    "answer": "FLOORPLAN",
+    "senses": [
+      {
+        "meaning": "room layout drawing",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Drawing showing the arrangement of rooms from above"
+        ],
+        "expression": "floor plan"
+      }
+    ]
+  },
+  {
+    "answer": "FLYBALL",
+    "senses": [
+      {
+        "meaning": "airborne batted ball",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Hit that rises high into the outfield"
+        ],
+        "expression": "fly ball"
+      }
+    ]
+  },
+  {
+    "answer": "FONTSIZE",
+    "senses": [
+      {
+        "meaning": "text character scale",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Setting that determines how large letters appear"
+        ],
+        "expression": "font size"
+      }
+    ]
+  },
+  {
+    "answer": "FOULLINE",
+    "senses": [
+      {
+        "meaning": "playing boundary",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Baseball stripe extending through first or third base"
+        ],
+        "expression": "foul line"
+      }
+    ]
+  },
+  {
+    "answer": "FOULSHOT",
+    "senses": [
+      {
+        "meaning": "basketball free throw",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Unopposed basketball attempt awarded after certain infractions"
+        ],
+        "expression": "foul shot"
+      }
+    ]
+  },
+  {
+    "answer": "FRAMERATE",
+    "senses": [
+      {
+        "meaning": "images per second",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "How quickly successive video frames are displayed"
+        ],
+        "expression": "frame rate"
+      }
+    ]
+  },
+  {
+    "answer": "FREEAGENT",
+    "senses": [
+      {
+        "meaning": "uncontracted athlete",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Athlete available to negotiate with a new team"
+        ],
+        "expression": "free agent"
+      }
+    ]
+  },
+  {
+    "answer": "FREESTYLERELAY",
+    "senses": [
+      {
+        "meaning": "swimming team event",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Swimming race in which successive teammates may use their chosen stroke"
+        ],
+        "expression": "freestyle relay"
+      }
+    ]
+  },
+  {
+    "answer": "FREETHROW",
+    "senses": [
+      {
+        "meaning": "basketball penalty shot",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "One-point opportunity taken from a designated stripe"
+        ],
+        "expression": "free throw"
+      }
+    ]
+  },
+  {
+    "answer": "FRINGEBENEFIT",
+    "senses": [
+      {
+        "meaning": "additional employment perk",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Employment advantage provided beyond regular wages"
+        ],
+        "expression": "fringe benefit"
+      }
+    ]
+  },
+  {
+    "answer": "FRONTCAMERA",
+    "senses": [
+      {
+        "meaning": "user-facing camera",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Phone camera commonly used for selfies"
+        ],
+        "expression": "front camera"
+      }
+    ]
+  },
+  {
+    "answer": "FULLCOURT",
+    "senses": [
+      {
+        "meaning": "whole basketball surface",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "From one basketball baseline to the other"
+        ],
+        "expression": "full court"
+      }
+    ]
+  },
+  {
+    "answer": "FULLSCREEN",
+    "senses": [
+      {
+        "meaning": "display occupying all available area",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Viewing mode that hides most surrounding interface chrome"
+        ],
+        "expression": "full screen"
+      }
+    ]
+  },
+  {
+    "answer": "GAMECONSOLE",
+    "senses": [
+      {
+        "meaning": "dedicated gaming device",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Hardware designed primarily to play video games"
+        ],
+        "expression": "game console"
+      }
+    ]
+  },
+  {
+    "answer": "GAMECONTROLLER",
+    "senses": [
+      {
+        "meaning": "gaming input device",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Handheld device used to steer an on-screen character"
+        ],
+        "expression": "game controller"
+      }
+    ]
+  },
+  {
+    "answer": "GAMEPOINT",
+    "senses": [
+      {
+        "meaning": "point that can win game",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Tennis opportunity to finish a game on the next rally"
+        ],
+        "expression": "game point"
+      }
+    ]
+  },
+  {
+    "answer": "GIANTSLALOM",
+    "senses": [
+      {
+        "meaning": "ski gate event",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Alpine race with more widely spaced gates than regular slalom"
+        ],
+        "expression": "giant slalom"
+      }
+    ]
+  },
+  {
+    "answer": "GOALLINE",
+    "senses": [
+      {
+        "meaning": "scoring boundary",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Line the entire soccer ball must cross between the posts to score"
+        ],
+        "expression": "goal line"
+      }
+    ]
+  },
+  {
+    "answer": "GOALPOST",
+    "senses": [
+      {
+        "meaning": "vertical goal support",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "One upright of a soccer goal"
+        ],
+        "expression": "goalpost"
+      }
+    ]
+  },
+  {
+    "answer": "GOLDMEDAL",
+    "senses": [
+      {
+        "meaning": "first-place award",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Olympic award for a champion"
+        ],
+        "expression": "gold medal"
+      }
+    ]
+  },
+  {
+    "answer": "GOLFCART",
+    "senses": [
+      {
+        "meaning": "course vehicle",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Small vehicle for traveling between holes"
+        ],
+        "expression": "golf cart"
+      }
+    ]
+  },
+  {
+    "answer": "GOLFGLOVE",
+    "senses": [
+      {
+        "meaning": "grip accessory",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Handwear often worn on the leading hand during a golf swing"
+        ],
+        "expression": "golf glove"
+      }
+    ]
+  },
+  {
+    "answer": "GOLFSWING",
+    "senses": [
+      {
+        "meaning": "club striking motion",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Motion practiced at a driving range"
+        ],
+        "expression": "golf swing"
+      }
+    ]
+  },
+  {
+    "answer": "GRAPHICSCARD",
+    "senses": [
+      {
+        "meaning": "graphics processing board",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Expansion board that renders images for a monitor"
+        ],
+        "expression": "graphics card"
+      }
+    ]
+  },
+  {
+    "answer": "GREENSCREEN",
+    "senses": [
+      {
+        "meaning": "compositing backdrop",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Colored backdrop replaced by another image in postproduction"
+        ],
+        "expression": "green screen"
+      }
+    ]
+  },
+  {
+    "answer": "GROSSINCOME",
+    "senses": [
+      {
+        "meaning": "income before deductions",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Earnings before taxes and other deductions"
+        ],
+        "expression": "gross income"
+      }
+    ]
+  },
+  {
+    "answer": "GROUNDBALL",
+    "senses": [
+      {
+        "meaning": "rolling batted ball",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Hit that stays low and may be fielded by an infielder"
+        ],
+        "expression": "ground ball"
+      }
+    ]
+  },
+  {
+    "answer": "GROUPINTERVIEW",
+    "senses": [
+      {
+        "meaning": "multi-candidate interview",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Recruitment session involving several applicants at once"
+        ],
+        "expression": "group interview"
+      }
+    ]
+  },
+  {
+    "answer": "HALFCOURT",
+    "senses": [
+      {
+        "meaning": "one side of basketball court",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Playing area from the midline to one basket"
+        ],
+        "expression": "half court"
+      }
+    ]
+  },
+  {
+    "answer": "HALFMARATHON",
+    "senses": [
+      {
+        "meaning": "distance running race",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Road race of about thirteen miles"
+        ],
+        "expression": "half marathon"
+      }
+    ]
+  },
+  {
+    "answer": "HALFPIPE",
+    "senses": [
+      {
+        "meaning": "concave sporting ramp",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "U-shaped course for snowboard tricks"
+        ],
+        "expression": "halfpipe"
+      }
+    ]
+  },
+  {
+    "answer": "HALFTIME",
+    "senses": [
+      {
+        "meaning": "interval at midpoint",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Break for locker-room adjustments in a soccer match"
+        ],
+        "expression": "halftime"
+      }
+    ]
+  },
+  {
+    "answer": "HARDCOPY",
+    "senses": [
+      {
+        "meaning": "printed document",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Paper version of an electronic file"
+        ],
+        "expression": "hard copy"
+      }
+    ]
+  },
+  {
+    "answer": "HARDDISK",
+    "senses": [
+      {
+        "meaning": "magnetic storage device",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Storage medium containing rigid rotating magnetic platters"
+        ],
+        "expression": "hard disk"
+      }
+    ]
+  },
+  {
+    "answer": "HARDRESET",
+    "senses": [
+      {
+        "meaning": "forcible restart or reset",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Forced device reset when ordinary controls fail"
+        ],
+        "expression": "hard reset"
+      }
+    ]
+  },
+  {
+    "answer": "HASHTABLE",
+    "senses": [
+      {
+        "meaning": "key-indexed data structure",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Data structure that uses computed key values to locate entries"
+        ],
+        "expression": "hash table"
+      }
+    ]
+  },
+  {
+    "answer": "HATTRICK",
+    "senses": [
+      {
+        "meaning": "three goals by one player",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Three goals credited to one player in a match"
+        ],
+        "expression": "hat trick"
+      }
+    ]
+  },
+  {
+    "answer": "HEADCOACH",
+    "senses": [
+      {
+        "meaning": "lead team instructor",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Person in charge of a team's coaching staff"
+        ],
+        "expression": "head coach"
+      }
+    ]
+  },
+  {
+    "answer": "HEADCOUNT",
+    "senses": [
+      {
+        "meaning": "number of people",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Tally of employees in an organization"
+        ],
+        "expression": "headcount"
+      }
+    ]
+  },
+  {
+    "answer": "HEADOFFICE",
+    "senses": [
+      {
+        "meaning": "principal administrative location",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Main administrative location of a company"
+        ],
+        "expression": "head office"
+      }
+    ]
+  },
+  {
+    "answer": "HEADPHONEJACK",
+    "senses": [
+      {
+        "meaning": "headset audio socket",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Socket into which a wired pair of headphones connects"
+        ],
+        "expression": "headphone jack"
+      }
+    ]
+  },
+  {
+    "answer": "HEADWIND",
+    "senses": [
+      {
+        "meaning": "opposing wind",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "What makes cycling forward more strenuous"
+        ],
+        "expression": "headwind"
+      }
+    ]
+  },
+  {
+    "answer": "HEATSINK",
+    "senses": [
+      {
+        "meaning": "heat dissipation component",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Finned metal component that draws heat away from a processor"
+        ],
+        "expression": "heat sink"
+      }
+    ]
+  },
+  {
+    "answer": "HELPDESK",
+    "senses": [
+      {
+        "meaning": "technical support service",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Office function that assists users with computer problems"
+        ],
+        "expression": "help desk"
+      }
+    ]
+  },
+  {
+    "answer": "HIGHJUMP",
+    "senses": [
+      {
+        "meaning": "vertical track event",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Event in which an athlete clears a raised bar without a pole"
+        ],
+        "expression": "high jump"
+      }
+    ]
+  },
+  {
+    "answer": "HOMEFIELD",
+    "senses": [
+      {
+        "meaning": "team's own venue",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Venue where a team normally hosts its opponents"
+        ],
+        "expression": "home field"
+      }
+    ]
+  },
+  {
+    "answer": "HOMEOFFICE",
+    "senses": [
+      {
+        "meaning": "work space at home",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Room in a residence used for professional work"
+        ],
+        "expression": "home office"
+      }
+    ]
+  },
+  {
+    "answer": "HOMEPAGE",
+    "senses": [
+      {
+        "meaning": "site's primary page",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Main landing page of a website"
+        ],
+        "expression": "home page"
+      }
+    ]
+  },
+  {
+    "answer": "HOMEPLATE",
+    "senses": [
+      {
+        "meaning": "baseball scoring base",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Five-sided slab a runner must touch to score"
+        ],
+        "expression": "home plate"
+      }
+    ]
+  },
+  {
+    "answer": "HOMESCREEN",
+    "senses": [
+      {
+        "meaning": "primary device interface",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Phone view containing app icons and widgets"
+        ],
+        "expression": "home screen"
+      }
+    ]
+  },
+  {
+    "answer": "HOTSPOT",
+    "senses": [
+      {
+        "meaning": "wireless access area",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Location or device offering wireless internet access"
+        ],
+        "expression": "hotspot"
+      }
+    ]
+  },
+  {
+    "answer": "HOURLYRATE",
+    "senses": [
+      {
+        "meaning": "payment per hour",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Amount earned for each sixty minutes worked"
+        ],
+        "expression": "hourly rate"
+      }
+    ]
+  },
+  {
+    "answer": "HOVERTEXT",
+    "senses": [
+      {
+        "meaning": "pointer-triggered explanatory text",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Small message revealed when the pointer rests over an item"
+        ],
+        "expression": "hover text"
+      }
+    ]
+  },
+  {
+    "answer": "HURDLERACE",
+    "senses": [
+      {
+        "meaning": "obstacle track race",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Track event involving repeated barriers"
+        ],
+        "expression": "hurdle race"
+      }
+    ]
+  },
+  {
+    "answer": "ICEHOCKEY",
+    "senses": [
+      {
+        "meaning": "rink stick sport",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Game with a puck and skates"
+        ],
+        "expression": "ice hockey"
+      }
+    ]
+  },
+  {
+    "answer": "IMAGESENSOR",
+    "senses": [
+      {
+        "meaning": "light detecting imaging chip",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Camera component converting incoming light into electronic signals"
+        ],
+        "expression": "image sensor"
+      }
+    ]
+  },
+  {
+    "answer": "INCOMETAX",
+    "senses": [
+      {
+        "meaning": "levy on earnings",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Government charge calculated on taxable earnings"
+        ],
+        "expression": "income tax"
+      }
+    ]
+  },
+  {
+    "answer": "INHOUSE",
+    "senses": [
+      {
+        "meaning": "within the organization",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Done by an organization's own staff rather than an outside contractor"
+        ],
+        "expression": "in-house"
+      }
+    ]
+  },
+  {
+    "answer": "INKCARTRIDGE",
+    "senses": [
+      {
+        "meaning": "printer ink container",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Replaceable reservoir inside an inkjet printer"
+        ],
+        "expression": "ink cartridge"
+      }
+    ]
+  },
+  {
+    "answer": "INPUTDEVICE",
+    "senses": [
+      {
+        "meaning": "computer input hardware",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Peripheral such as a keyboard or mouse"
+        ],
+        "expression": "input device"
+      }
+    ]
+  },
+  {
+    "answer": "INSERTIONPOINT",
+    "senses": [
+      {
+        "meaning": "text entry position",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Blinking marker showing where typed characters will appear"
+        ],
+        "expression": "insertion point"
+      }
+    ]
+  },
+  {
+    "answer": "INSIDELANE",
+    "senses": [
+      {
+        "meaning": "inner track lane",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Shortest circuit on an oval track"
+        ],
+        "expression": "inside lane"
+      }
+    ]
+  },
+  {
+    "answer": "INSTANTREPLAY",
+    "senses": [
+      {
+        "meaning": "repeat of recorded action",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Video shown again to examine a close sports call"
+        ],
+        "expression": "instant replay"
+      }
+    ]
+  },
+  {
+    "answer": "INTERESTRATE",
+    "senses": [
+      {
+        "meaning": "cost of borrowing percentage",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Percentage charged on the principal of a loan"
+        ],
+        "expression": "interest rate"
+      }
+    ]
+  },
+  {
+    "answer": "INTERFACECARD",
+    "senses": [
+      {
+        "meaning": "hardware connection board",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Expansion board providing a computer with additional connection capabilities"
+        ],
+        "expression": "interface card"
+      }
+    ]
+  },
+  {
+    "answer": "INTERNETACCESS",
+    "senses": [
+      {
+        "meaning": "network connectivity",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Ability to reach online services"
+        ],
+        "expression": "internet access"
+      }
+    ]
+  },
+  {
+    "answer": "INVENTORYCOUNT",
+    "senses": [
+      {
+        "meaning": "stock quantity tally",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Tally of goods physically held for sale or production"
+        ],
+        "expression": "inventory count"
+      }
+    ]
+  },
+  {
+    "answer": "JOBBOARD",
+    "senses": [
+      {
+        "meaning": "employment listing site",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Site listing open positions for applicants"
+        ],
+        "expression": "job board"
+      }
+    ]
+  },
+  {
+    "answer": "JOBOFFER",
+    "senses": [
+      {
+        "meaning": "proposal of employment",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Proposal specifying a position and terms of employment"
+        ],
+        "expression": "job offer"
+      }
+    ]
+  },
+  {
+    "answer": "JOBTITLE",
+    "senses": [
+      {
+        "meaning": "position designation",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Name of a role such as accountant or supervisor"
+        ],
+        "expression": "job title"
+      }
+    ]
+  },
+  {
+    "answer": "JOINTACCOUNT",
+    "senses": [
+      {
+        "meaning": "shared financial account",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Bank account held in the names of two or more people"
+        ],
+        "expression": "joint account"
+      }
+    ]
+  },
+  {
+    "answer": "JUMPBALL",
+    "senses": [
+      {
+        "meaning": "basketball restart toss",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Toss between opposing players to start a basketball game"
+        ],
+        "expression": "jump ball"
+      }
+    ]
+  },
+  {
+    "answer": "JUMPROPE",
+    "senses": [
+      {
+        "meaning": "skipping equipment",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Cord used for a bouncing aerobic workout"
+        ],
+        "expression": "jump rope"
+      }
+    ]
+  },
+  {
+    "answer": "JUMPSHOT",
+    "senses": [
+      {
+        "meaning": "airborne basketball attempt",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Basketball attempt released while off the floor"
+        ],
+        "expression": "jump shot"
+      }
+    ]
+  },
+  {
+    "answer": "KEYACCOUNT",
+    "senses": [
+      {
+        "meaning": "important client",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Customer relationship of particular commercial importance"
+        ],
+        "expression": "key account"
+      }
+    ]
+  },
+  {
+    "answer": "KEYBINDING",
+    "senses": [
+      {
+        "meaning": "keyboard action mapping",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Association between a keystroke and a software command"
+        ],
+        "expression": "key binding"
+      }
+    ]
+  },
+  {
+    "answer": "KEYBOARDTRAY",
+    "senses": [
+      {
+        "meaning": "sliding desk platform",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Under-desk shelf for a typing device"
+        ],
+        "expression": "keyboard tray"
+      }
+    ]
+  },
+  {
+    "answer": "KEYFRAME",
+    "senses": [
+      {
+        "meaning": "animation reference frame",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Animation frame defining a significant state for interpolation"
+        ],
+        "expression": "key frame"
+      }
+    ]
+  },
+  {
+    "answer": "KEYPAD",
+    "senses": [
+      {
+        "meaning": "compact button array",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Array of buttons for entering numbers or commands"
+        ],
+        "expression": "keypad"
+      }
+    ]
+  },
+  {
+    "answer": "KICKRETURN",
+    "senses": [
+      {
+        "meaning": "football run after kick",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Advance made after receiving an opponent's kick"
+        ],
+        "expression": "kick return"
+      }
+    ]
+  },
+  {
+    "answer": "LABORCOST",
+    "senses": [
+      {
+        "meaning": "expense of workers",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Cost of wages and related employment expenses"
+        ],
+        "expression": "labor cost"
+      }
+    ]
+  },
+  {
+    "answer": "LAPTIME",
+    "senses": [
+      {
+        "meaning": "duration of one circuit",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Stopwatch reading for a single trip around a track"
+        ],
+        "expression": "lap time"
+      }
+    ]
+  },
+  {
+    "answer": "LASERPRINTER",
+    "senses": [
+      {
+        "meaning": "toner-based printer",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Printer that uses a light beam and powdered toner"
+        ],
+        "expression": "laser printer"
+      }
+    ]
+  },
+  {
+    "answer": "LASTNAME",
+    "senses": [
+      {
+        "meaning": "family name",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Name generally listed after a given name in US forms"
+        ],
+        "expression": "last name"
+      }
+    ]
+  },
+  {
+    "answer": "LATEFEE",
+    "senses": [
+      {
+        "meaning": "charge for missed deadline",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Extra charge for failing to pay on time"
+        ],
+        "expression": "late fee"
+      }
+    ]
+  },
+  {
+    "answer": "LAWNBOWLING",
+    "senses": [
+      {
+        "meaning": "grass target sport",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Game of rolling biased balls toward a small target on grass"
+        ],
+        "expression": "lawn bowling"
+      }
+    ]
+  },
+  {
+    "answer": "LAYOFFNOTICE",
+    "senses": [
+      {
+        "meaning": "employment termination notification",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Notice that a position is being eliminated"
+        ],
+        "expression": "layoff notice"
+      }
+    ]
+  },
+  {
+    "answer": "LEASEAGREEMENT",
+    "senses": [
+      {
+        "meaning": "rental contract",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Contract granting use of property for a specified period"
+        ],
+        "expression": "lease agreement"
+      }
+    ]
+  },
+  {
+    "answer": "LEFTFIELD",
+    "senses": [
+      {
+        "meaning": "outfield on third-base side",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Outfield section beyond third base"
+        ],
+        "expression": "left field"
+      }
+    ]
+  },
+  {
+    "answer": "LIGHTMETER",
+    "senses": [
+      {
+        "meaning": "illumination measuring device",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Photographer's instrument for estimating exposure"
+        ],
+        "expression": "light meter"
+      }
+    ]
+  },
+  {
+    "answer": "LINEBREAK",
+    "senses": [
+      {
+        "meaning": "end of text line",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Formatting instruction that moves following text to a new line"
+        ],
+        "expression": "line break"
+      }
+    ]
+  },
+  {
+    "answer": "LINEDRIVE",
+    "senses": [
+      {
+        "meaning": "low hard batted ball",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Hard baseball hit traveling on a relatively flat path"
+        ],
+        "expression": "line drive"
+      }
+    ]
+  },
+  {
+    "answer": "LINEITEM",
+    "senses": [
+      {
+        "meaning": "individual budget entry",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Single entry on an invoice or budget"
+        ],
+        "expression": "line item"
+      }
+    ]
+  },
+  {
+    "answer": "LINEJUDGE",
+    "senses": [
+      {
+        "meaning": "boundary official",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Official who watches whether a ball lands in or out"
+        ],
+        "expression": "line judge"
+      }
+    ]
+  },
+  {
+    "answer": "LINKROT",
+    "senses": [
+      {
+        "meaning": "decay of web references",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Problem of web addresses no longer leading to their original resources"
+        ],
+        "expression": "link rot"
+      }
+    ]
+  },
+  {
+    "answer": "LIQUIDCOOLING",
+    "senses": [
+      {
+        "meaning": "fluid heat removal",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Computer cooling method using circulating fluid"
+        ],
+        "expression": "liquid cooling"
+      }
+    ]
+  },
+  {
+    "answer": "LIVINGWAGE",
+    "senses": [
+      {
+        "meaning": "pay adequate for basic needs",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Pay intended to cover ordinary necessities of life"
+        ],
+        "expression": "living wage"
+      }
+    ]
+  },
+  {
+    "answer": "LOANTERM",
+    "senses": [
+      {
+        "meaning": "borrowing duration",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Period over which a loan is scheduled to be repaid"
+        ],
+        "expression": "loan term"
+      }
+    ]
+  },
+  {
+    "answer": "LOCALDISK",
+    "senses": [
+      {
+        "meaning": "directly attached storage",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Storage volume available on the computer itself"
+        ],
+        "expression": "local disk"
+      }
+    ]
+  },
+  {
+    "answer": "LOCALNETWORK",
+    "senses": [
+      {
+        "meaning": "nearby connected devices",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Connected computers within a home or office"
+        ],
+        "expression": "local network"
+      }
+    ]
+  },
+  {
+    "answer": "LOCKSCREEN",
+    "senses": [
+      {
+        "meaning": "restricted initial device display",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Phone display shown before authentication"
+        ],
+        "expression": "lock screen"
+      }
+    ]
+  },
+  {
+    "answer": "LOGICGATE",
+    "senses": [
+      {
+        "meaning": "Boolean electronic component",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Circuit performing an operation such as AND or OR"
+        ],
+        "expression": "logic gate"
+      }
+    ]
+  },
+  {
+    "answer": "LOGINPAGE",
+    "senses": [
+      {
+        "meaning": "authentication interface",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Web page requesting account credentials"
+        ],
+        "expression": "login page"
+      }
+    ]
+  },
+  {
+    "answer": "LONGJUMP",
+    "senses": [
+      {
+        "meaning": "horizontal track event",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Event involving a runway and a sand pit"
+        ],
+        "expression": "long jump"
+      }
+    ]
+  },
+  {
+    "answer": "LONGTERM",
+    "senses": [
+      {
+        "meaning": "extended time horizon",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Over a period of years rather than weeks"
+        ],
+        "expression": "long-term"
+      }
+    ]
+  },
+  {
+    "answer": "LOOSEBALL",
+    "senses": [
+      {
+        "meaning": "uncontrolled ball",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Ball not in either team's possession"
+        ],
+        "expression": "loose ball"
+      }
+    ]
+  },
+  {
+    "answer": "LOSSLEADER",
+    "senses": [
+      {
+        "meaning": "discounted customer attraction",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Product sold cheaply to draw shoppers who may buy other goods"
+        ],
+        "expression": "loss leader"
+      }
+    ]
+  },
+  {
+    "answer": "LUMPSUM",
+    "senses": [
+      {
+        "meaning": "single total payment",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Payment made all at once rather than in installments"
+        ],
+        "expression": "lump sum"
+      }
+    ]
+  },
+  {
+    "answer": "MACROLENS",
+    "senses": [
+      {
+        "meaning": "close-up camera lens",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Photographic optics designed for detailed images of tiny subjects"
+        ],
+        "expression": "macro lens"
+      }
+    ]
+  },
+  {
+    "answer": "MAILSERVER",
+    "senses": [
+      {
+        "meaning": "email handling computer",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Computer that accepts or delivers electronic correspondence"
+        ],
+        "expression": "mail server"
+      }
+    ]
+  },
+  {
+    "answer": "MAJORLEAGUE",
+    "senses": [
+      {
+        "meaning": "top professional league",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Highest tier of professional baseball in the US"
+        ],
+        "expression": "major league"
+      }
+    ]
+  },
+  {
+    "answer": "MANTOMAN",
+    "senses": [
+      {
+        "meaning": "individual defensive coverage",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Defensive scheme assigning each player an opponent"
+        ],
+        "expression": "man to man"
+      }
+    ]
+  },
+  {
+    "answer": "MARKETPRICE",
+    "senses": [
+      {
+        "meaning": "current trading value",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Amount for which an item can currently be bought or sold"
+        ],
+        "expression": "market price"
+      }
+    ]
+  },
+  {
+    "answer": "MARKETSHARE",
+    "senses": [
+      {
+        "meaning": "portion of market sales",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Proportion of a market's sales captured by one business"
+        ],
+        "expression": "market share"
+      }
+    ]
+  },
+  {
+    "answer": "MATCHPOINT",
+    "senses": [
+      {
+        "meaning": "chance to win match",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Tennis rally that could end the contest"
+        ],
+        "expression": "match point"
+      }
+    ]
+  },
+  {
+    "answer": "MEALBREAK",
+    "senses": [
+      {
+        "meaning": "work pause for eating",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Scheduled workday interval for eating"
+        ],
+        "expression": "meal break"
+      }
+    ]
+  },
+  {
+    "answer": "MEETINGROOM",
+    "senses": [
+      {
+        "meaning": "discussion space",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Room reserved for a group discussion"
+        ],
+        "expression": "meeting room"
+      }
+    ]
+  },
+  {
+    "answer": "MEMORYCARD",
+    "senses": [
+      {
+        "meaning": "removable storage card",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Tiny removable storage medium used in cameras"
+        ],
+        "expression": "memory card"
+      }
+    ]
+  },
+  {
+    "answer": "MEMORYLEAK",
+    "senses": [
+      {
+        "meaning": "unreleased memory accumulation",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Software fault in which unused allocated memory is not reclaimed"
+        ],
+        "expression": "memory leak"
+      }
+    ]
+  },
+  {
+    "answer": "MENUBAR",
+    "senses": [
+      {
+        "meaning": "row of application menus",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Strip often containing File and Edit"
+        ],
+        "expression": "menu bar"
+      }
+    ]
+  },
+  {
+    "answer": "MERITPAY",
+    "senses": [
+      {
+        "meaning": "performance-related compensation",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Pay increase or award based on assessed performance"
+        ],
+        "expression": "merit pay"
+      }
+    ]
+  },
+  {
+    "answer": "MESSAGETHREAD",
+    "senses": [
+      {
+        "meaning": "sequence of related messages",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Conversation grouped around successive replies"
+        ],
+        "expression": "message thread"
+      }
+    ]
+  },
+  {
+    "answer": "MICROPHONESTAND",
+    "senses": [
+      {
+        "meaning": "audio equipment support",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Adjustable support holding a mic at speaking height"
+        ],
+        "expression": "microphone stand"
+      }
+    ]
+  },
+  {
+    "answer": "MIDFIELD",
+    "senses": [
+      {
+        "meaning": "middle playing zone",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Area linking attack and defense in soccer"
+        ],
+        "expression": "midfield"
+      }
+    ]
+  },
+  {
+    "answer": "MINIMUMWAGE",
+    "senses": [
+      {
+        "meaning": "lowest legal pay rate",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Lowest hourly pay generally permitted by applicable law"
+        ],
+        "expression": "minimum wage"
+      }
+    ]
+  },
+  {
+    "answer": "MINORLEAGUE",
+    "senses": [
+      {
+        "meaning": "development league",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Professional baseball level below the majors"
+        ],
+        "expression": "minor league"
+      }
+    ]
+  },
+  {
+    "answer": "MIXEDDOUBLES",
+    "senses": [
+      {
+        "meaning": "paired tennis format",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Tennis event with a woman and a man on each team"
+        ],
+        "expression": "mixed doubles"
+      }
+    ]
+  },
+  {
+    "answer": "MONEYORDER",
+    "senses": [
+      {
+        "meaning": "prepaid payment instrument",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Prepaid document used to send a specified sum"
+        ],
+        "expression": "money order"
+      }
+    ]
+  },
+  {
+    "answer": "MONTHLYFEE",
+    "senses": [
+      {
+        "meaning": "recurring monthly charge",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Charge incurred once each month"
+        ],
+        "expression": "monthly fee"
+      }
+    ]
+  },
+  {
+    "answer": "MORTGAGERATE",
+    "senses": [
+      {
+        "meaning": "home loan interest percentage",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Interest percentage applied to a home loan"
+        ],
+        "expression": "mortgage rate"
+      }
+    ]
+  },
+  {
+    "answer": "MOTIONSENSOR",
+    "senses": [
+      {
+        "meaning": "movement detector",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Device that can switch on a porch light when someone approaches"
+        ],
+        "expression": "motion sensor"
+      }
+    ]
+  },
+  {
+    "answer": "MOUNTAINBIKE",
+    "senses": [
+      {
+        "meaning": "off-road bicycle",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Bicycle designed for rough trails"
+        ],
+        "expression": "mountain bike"
+      }
+    ]
+  },
+  {
+    "answer": "MOUSEPAD",
+    "senses": [
+      {
+        "meaning": "surface for computer mouse",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Desk accessory beneath a pointing device"
+        ],
+        "expression": "mouse pad"
+      }
+    ]
+  },
+  {
+    "answer": "MOUSEWHEEL",
+    "senses": [
+      {
+        "meaning": "rotating mouse control",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Small rotating control used to scroll a document"
+        ],
+        "expression": "mouse wheel"
+      }
+    ]
+  },
+  {
+    "answer": "NEARPOST",
+    "senses": [
+      {
+        "meaning": "closer goal upright",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Soccer goal upright closest to the ball"
+        ],
+        "expression": "near post"
+      }
+    ]
+  },
+  {
+    "answer": "NETCORD",
+    "senses": [
+      {
+        "meaning": "top edge of tennis net",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Part of a tennis barrier a serve may graze"
+        ],
+        "expression": "net cord"
+      }
+    ]
+  },
+  {
+    "answer": "NETINCOME",
+    "senses": [
+      {
+        "meaning": "earnings after expenses",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Amount remaining after all relevant expenses and deductions"
+        ],
+        "expression": "net income"
+      }
+    ]
+  },
+  {
+    "answer": "NETLOSS",
+    "senses": [
+      {
+        "meaning": "negative final earnings",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Result when total expenses exceed total revenues"
+        ],
+        "expression": "net loss"
+      }
+    ]
+  },
+  {
+    "answer": "NETPROFIT",
+    "senses": [
+      {
+        "meaning": "earnings after costs",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Earnings remaining after expenses and taxes"
+        ],
+        "expression": "net profit"
+      }
+    ]
+  },
+  {
+    "answer": "NETWORKCABLE",
+    "senses": [
+      {
+        "meaning": "wired networking lead",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Lead connecting a computer to a wired switch"
+        ],
+        "expression": "network cable"
+      }
+    ]
+  },
+  {
+    "answer": "NETWORKCARD",
+    "senses": [
+      {
+        "meaning": "network interface adapter",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Component connecting a computer to a communications network"
+        ],
+        "expression": "network card"
+      }
+    ]
+  },
+  {
+    "answer": "NETWORKDRIVE",
+    "senses": [
+      {
+        "meaning": "remote mounted storage",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Storage volume accessed through a network"
+        ],
+        "expression": "network drive"
+      }
+    ]
+  },
+  {
+    "answer": "NETWORTH",
+    "senses": [
+      {
+        "meaning": "assets minus liabilities",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Value of everything owned minus everything owed"
+        ],
+        "expression": "net worth"
+      }
+    ]
+  },
+  {
+    "answer": "NIGHTMODE",
+    "senses": [
+      {
+        "meaning": "dark or low-light setting",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Display setting intended for use in dim surroundings"
+        ],
+        "expression": "night mode"
+      }
+    ]
+  },
+  {
+    "answer": "NIGHTSHIFT",
+    "senses": [
+      {
+        "meaning": "overnight work period",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Work schedule covering much of the night"
+        ],
+        "expression": "night shift"
+      }
+    ]
+  },
+  {
+    "answer": "NOISEFILTER",
+    "senses": [
+      {
+        "meaning": "signal interference reducer",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Component or process that reduces unwanted signal fluctuations"
+        ],
+        "expression": "noise filter"
+      }
+    ]
+  },
+  {
+    "answer": "NOTIFICATIONBAR",
+    "senses": [
+      {
+        "meaning": "alert display strip",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Screen region showing incoming alerts or status icons"
+        ],
+        "expression": "notification bar"
+      }
+    ]
+  },
+  {
+    "answer": "OFFICECHAIR",
+    "senses": [
+      {
+        "meaning": "work desk seating",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Adjustable seat commonly used at a desk"
+        ],
+        "expression": "office chair"
+      }
+    ]
+  },
+  {
+    "answer": "OFFICEHOURS",
+    "senses": [
+      {
+        "meaning": "specified availability period",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Times an instructor sets aside to meet students"
+        ],
+        "expression": "office hours"
+      }
+    ]
+  },
+  {
+    "answer": "OFFICEMANAGER",
+    "senses": [
+      {
+        "meaning": "administrative supervisor",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Person overseeing a workplace's routine administration"
+        ],
+        "expression": "office manager"
+      }
+    ]
+  },
+  {
+    "answer": "OFFSEASON",
+    "senses": [
+      {
+        "meaning": "period between seasons",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Time when a league's regular competitions are not being played"
+        ],
+        "expression": "off-season"
+      }
+    ]
+  },
+  {
+    "answer": "OPENPLAN",
+    "senses": [
+      {
+        "meaning": "unpartitioned layout",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Like an office with few internal walls"
+        ],
+        "expression": "open-plan"
+      }
+    ]
+  },
+  {
+    "answer": "OPENWATER",
+    "senses": [
+      {
+        "meaning": "outdoor swimming expanse",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Lake or ocean setting for a distance swimming event"
+        ],
+        "expression": "open water"
+      }
+    ]
+  },
+  {
+    "answer": "OPTICALDRIVE",
+    "senses": [
+      {
+        "meaning": "disc-reading hardware",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Component for reading CDs or DVDs with a beam of light"
+        ],
+        "expression": "optical drive"
+      }
+    ]
+  },
+  {
+    "answer": "OPTICALMOUSE",
+    "senses": [
+      {
+        "meaning": "light-based pointing device",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Pointing device that tracks movement without a rolling ball"
+        ],
+        "expression": "optical mouse"
+      }
+    ]
+  },
+  {
+    "answer": "ORDERFORM",
+    "senses": [
+      {
+        "meaning": "purchase request document",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Form completed to specify goods to be purchased"
+        ],
+        "expression": "order form"
+      }
+    ]
+  },
+  {
+    "answer": "ORDERNUMBER",
+    "senses": [
+      {
+        "meaning": "purchase identifier",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Reference used to track a particular purchase"
+        ],
+        "expression": "order number"
+      }
+    ]
+  },
+  {
+    "answer": "OUTFIELD",
+    "senses": [
+      {
+        "meaning": "area beyond baseball infield",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Where a center fielder patrols"
+        ],
+        "expression": "outfield"
+      }
+    ]
+  },
+  {
+    "answer": "OUTOFOFFICE",
+    "senses": [
+      {
+        "meaning": "away from workplace",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Status often used in an automatic email reply"
+        ],
+        "expression": "out of office"
+      }
+    ]
+  },
+  {
+    "answer": "OUTPUTDEVICE",
+    "senses": [
+      {
+        "meaning": "computer output hardware",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Peripheral such as a monitor or printer"
+        ],
+        "expression": "output device"
+      }
+    ]
+  },
+  {
+    "answer": "OVERTIME",
+    "senses": [
+      {
+        "meaning": "additional game time",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Extra play used to try to settle a tied contest"
+        ],
+        "expression": "overtime"
+      }
+    ]
+  },
+  {
+    "answer": "PACESETTER",
+    "senses": [
+      {
+        "meaning": "leader establishing speed",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Runner who establishes the target speed for others"
+        ],
+        "expression": "pace setter"
+      }
+    ]
+  },
+  {
+    "answer": "PAGEBREAK",
+    "senses": [
+      {
+        "meaning": "start of new document page",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Formatting instruction forcing following content onto another page"
+        ],
+        "expression": "page break"
+      }
+    ]
+  },
+  {
+    "answer": "PAIDLEAVE",
+    "senses": [
+      {
+        "meaning": "compensated time away",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Authorized absence during which wages continue"
+        ],
+        "expression": "paid leave"
+      }
+    ]
+  },
+  {
+    "answer": "PAPERJAM",
+    "senses": [
+      {
+        "meaning": "printer feed obstruction",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Common printer problem involving a stuck sheet"
+        ],
+        "expression": "paper jam"
+      }
+    ]
+  },
+  {
+    "answer": "PAPERWORK",
+    "senses": [
+      {
+        "meaning": "administrative documents",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Forms and records that accompany an administrative process"
+        ],
+        "expression": "paperwork"
+      }
+    ]
+  },
+  {
+    "answer": "PASSINGLANE",
+    "senses": [
+      {
+        "meaning": "available path for pass",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Gap through which a player can deliver the ball to a teammate"
+        ],
+        "expression": "passing lane"
+      }
+    ]
+  },
+  {
+    "answer": "PASSWORDMANAGER",
+    "senses": [
+      {
+        "meaning": "credential storage software",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Application that securely stores credentials for multiple accounts"
+        ],
+        "expression": "password manager"
+      }
+    ]
+  },
+  {
+    "answer": "PATCHCABLE",
+    "senses": [
+      {
+        "meaning": "short connection cable",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Short lead linking neighboring network ports"
+        ],
+        "expression": "patch cable"
+      }
+    ]
+  },
+  {
+    "answer": "PATENTOFFICE",
+    "senses": [
+      {
+        "meaning": "invention registration authority",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Agency that processes applications for invention protection"
+        ],
+        "expression": "patent office"
+      }
+    ]
+  },
+  {
+    "answer": "PAYGRADE",
+    "senses": [
+      {
+        "meaning": "compensation classification",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Level in a structured salary schedule"
+        ],
+        "expression": "pay grade"
+      }
+    ]
+  },
+  {
+    "answer": "PAYPERIOD",
+    "senses": [
+      {
+        "meaning": "interval covered by wages",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Span of time represented by a paycheck"
+        ],
+        "expression": "pay period"
+      }
+    ]
+  },
+  {
+    "answer": "PAYRAISE",
+    "senses": [
+      {
+        "meaning": "increase in compensation",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Increase in regular wages"
+        ],
+        "expression": "pay raise"
+      }
+    ]
+  },
+  {
+    "answer": "PAYSCALE",
+    "senses": [
+      {
+        "meaning": "structured wage levels",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Table of compensation levels for different positions"
+        ],
+        "expression": "pay scale"
+      }
+    ]
+  },
+  {
+    "answer": "PAYSLIP",
+    "senses": [
+      {
+        "meaning": "wage statement",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "British term for a document detailing earnings and deductions"
+        ],
+        "expression": "pay slip"
+      }
+    ]
+  },
+  {
+    "answer": "PAYSTUB",
+    "senses": [
+      {
+        "meaning": "earnings and deductions statement",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Document accompanying wages that lists deductions"
+        ],
+        "expression": "pay stub"
+      }
+    ]
+  },
+  {
+    "answer": "PENALTYBOX",
+    "senses": [
+      {
+        "meaning": "hockey detention area",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Place to sit while serving a timed hockey infraction"
+        ],
+        "expression": "penalty box"
+      }
+    ]
+  },
+  {
+    "answer": "PENSIONFUND",
+    "senses": [
+      {
+        "meaning": "retirement asset pool",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Pool of invested money intended to finance retirement benefits"
+        ],
+        "expression": "pension fund"
+      }
+    ]
+  },
+  {
+    "answer": "PERSONALBEST",
+    "senses": [
+      {
+        "meaning": "individual record",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "An athlete's fastest time or greatest distance so far"
+        ],
+        "expression": "personal best"
+      }
+    ]
+  },
+  {
+    "answer": "PETTYCASH",
+    "senses": [
+      {
+        "meaning": "small expense fund",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Small amount of money kept for incidental office purchases"
+        ],
+        "expression": "petty cash"
+      }
+    ]
+  },
+  {
+    "answer": "PHONECASE",
+    "senses": [
+      {
+        "meaning": "protective phone enclosure",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Accessory that cushions a handset against knocks"
+        ],
+        "expression": "phone case"
+      }
+    ]
+  },
+  {
+    "answer": "PHOTOALBUM",
+    "senses": [
+      {
+        "meaning": "collection of pictures",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Organized collection of snapshots"
+        ],
+        "expression": "photo album"
+      }
+    ]
+  },
+  {
+    "answer": "PINCHHITTER",
+    "senses": [
+      {
+        "meaning": "substitute batter",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Player sent to the plate in place of another"
+        ],
+        "expression": "pinch hitter"
+      }
+    ]
+  },
+  {
+    "answer": "PITCHCOUNT",
+    "senses": [
+      {
+        "meaning": "number of pitches thrown",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Statistic monitored to limit a pitcher's workload"
+        ],
+        "expression": "pitch count"
+      }
+    ]
+  },
+  {
+    "answer": "PITCHERSMOUND",
+    "senses": [
+      {
+        "meaning": "raised pitching area",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Elevated patch from which a baseball pitcher works"
+        ],
+        "expression": "pitcher's mound"
+      }
+    ]
+  },
+  {
+    "answer": "PIXELDENSITY",
+    "senses": [
+      {
+        "meaning": "picture elements per unit length",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Measure often expressed in pixels per inch"
+        ],
+        "expression": "pixel density"
+      }
+    ]
+  },
+  {
+    "answer": "PLAYCLOCK",
+    "senses": [
+      {
+        "meaning": "football timing display",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Timer limiting the interval before a football snap"
+        ],
+        "expression": "play clock"
+      }
+    ]
+  },
+  {
+    "answer": "PLUGANDPLAY",
+    "senses": [
+      {
+        "meaning": "automatic device configuration",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Capability allowing a peripheral to work with little manual setup"
+        ],
+        "expression": "plug and play"
+      }
+    ]
+  },
+  {
+    "answer": "POLEVAULT",
+    "senses": [
+      {
+        "meaning": "pole-assisted jumping event",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Event in which a flexible implement helps clear a high bar"
+        ],
+        "expression": "pole vault"
+      }
+    ]
+  },
+  {
+    "answer": "POPUPMENU",
+    "senses": [
+      {
+        "meaning": "temporary menu",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "List of commands that appears over the existing interface"
+        ],
+        "expression": "pop-up menu"
+      }
+    ]
+  },
+  {
+    "answer": "POSTALCODE",
+    "senses": [
+      {
+        "meaning": "mail routing code",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Letters or digits used to help route mail"
+        ],
+        "expression": "postal code"
+      }
+    ]
+  },
+  {
+    "answer": "POWERBANK",
+    "senses": [
+      {
+        "meaning": "portable rechargeable battery",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Portable battery used to recharge a phone away from an outlet"
+        ],
+        "expression": "power bank"
+      }
+    ]
+  },
+  {
+    "answer": "POWERBUTTON",
+    "senses": [
+      {
+        "meaning": "on-off control",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Control pressed to turn a device on"
+        ],
+        "expression": "power button"
+      }
+    ]
+  },
+  {
+    "answer": "POWERCORD",
+    "senses": [
+      {
+        "meaning": "mains electricity lead",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Lead connecting an appliance to an electrical outlet"
+        ],
+        "expression": "power cord"
+      }
+    ]
+  },
+  {
+    "answer": "POWERSUPPLY",
+    "senses": [
+      {
+        "meaning": "electrical conversion unit",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Computer component that converts incoming electricity for internal components"
+        ],
+        "expression": "power supply"
+      }
+    ]
+  },
+  {
+    "answer": "PRESSBOX",
+    "senses": [
+      {
+        "meaning": "journalist seating area",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Stadium section reserved for reporters"
+        ],
+        "expression": "press box"
+      }
+    ]
+  },
+  {
+    "answer": "PRICECUT",
+    "senses": [
+      {
+        "meaning": "reduction in selling price",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Decrease in the amount a seller charges"
+        ],
+        "expression": "price cut"
+      }
+    ]
+  },
+  {
+    "answer": "PRICELIST",
+    "senses": [
+      {
+        "meaning": "catalog of prices",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Document showing charges for available products"
+        ],
+        "expression": "price list"
+      }
+    ]
+  },
+  {
+    "answer": "PRICETAG",
+    "senses": [
+      {
+        "meaning": "displayed sale price label",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Label telling a shopper what an item costs"
+        ],
+        "expression": "price tag"
+      }
+    ]
+  },
+  {
+    "answer": "PRINTERTRAY",
+    "senses": [
+      {
+        "meaning": "paper holding compartment",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Part of a printer that holds sheets awaiting use"
+        ],
+        "expression": "printer tray"
+      }
+    ]
+  },
+  {
+    "answer": "PRINTQUEUE",
+    "senses": [
+      {
+        "meaning": "pending print jobs",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "List of documents waiting to come out of a printer"
+        ],
+        "expression": "print queue"
+      }
+    ]
+  },
+  {
+    "answer": "PRIVATEKEY",
+    "senses": [
+      {
+        "meaning": "secret cryptographic key",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Nonpublic credential used to sign or decrypt in asymmetric cryptography"
+        ],
+        "expression": "private key"
+      }
+    ]
+  },
+  {
+    "answer": "PROFITMARGIN",
+    "senses": [
+      {
+        "meaning": "profit relative to revenue",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Percentage of sales remaining as profit"
+        ],
+        "expression": "profit margin"
+      }
+    ]
+  },
+  {
+    "answer": "PROJECTPLAN",
+    "senses": [
+      {
+        "meaning": "work schedule and scope",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Document outlining deliverables resources and timing"
+        ],
+        "expression": "project plan"
+      }
+    ]
+  },
+  {
+    "answer": "PROXYSERVER",
+    "senses": [
+      {
+        "meaning": "intermediary network server",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Computer that forwards requests on behalf of another client"
+        ],
+        "expression": "proxy server"
+      }
+    ]
+  },
+  {
+    "answer": "PUBLICKEY",
+    "senses": [
+      {
+        "meaning": "shareable cryptographic key",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Shareable credential used to verify a digital signature"
+        ],
+        "expression": "public key"
+      }
+    ]
+  },
+  {
+    "answer": "PULLDOWNMENU",
+    "senses": [
+      {
+        "meaning": "downward-opening menu",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Command list that unfolds from a menu heading"
+        ],
+        "expression": "pull-down menu"
+      }
+    ]
+  },
+  {
+    "answer": "PURCHASEORDER",
+    "senses": [
+      {
+        "meaning": "formal procurement request",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Document authorizing a supplier to provide specified goods"
+        ],
+        "expression": "purchase order"
+      }
+    ]
+  },
+  {
+    "answer": "PUSHNOTIFICATION",
+    "senses": [
+      {
+        "meaning": "server initiated alert",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Alert delivered to an app even without a manual refresh"
+        ],
+        "expression": "push notification"
+      }
+    ]
+  },
+  {
+    "answer": "QUALIFYINGROUND",
+    "senses": [
+      {
+        "meaning": "preliminary stage",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Competition stage used to determine who advances"
+        ],
+        "expression": "qualifying round"
+      }
+    ]
+  },
+  {
+    "answer": "QUARTERBACK",
+    "senses": [
+      {
+        "meaning": "football passing position",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Gridiron player who typically receives the snap and throws passes"
+        ],
+        "expression": "quarterback"
+      }
+    ]
+  },
+  {
+    "answer": "QUOTASYSTEM",
+    "senses": [
+      {
+        "meaning": "allocation by fixed limits",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Arrangement assigning specified limits or targets"
+        ],
+        "expression": "quota system"
+      }
+    ]
+  },
+  {
+    "answer": "RACETRACK",
+    "senses": [
+      {
+        "meaning": "racing circuit",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Venue with a course for speed contests"
+        ],
+        "expression": "race track"
+      }
+    ]
+  },
+  {
+    "answer": "RADIOBUTTON",
+    "senses": [
+      {
+        "meaning": "single choice input",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Circular form control for choosing one of several mutually exclusive options"
+        ],
+        "expression": "radio button"
+      }
+    ]
+  },
+  {
+    "answer": "RAINDELAY",
+    "senses": [
+      {
+        "meaning": "weather interruption",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Pause in a baseball game caused by precipitation"
+        ],
+        "expression": "rain delay"
+      }
+    ]
+  },
+  {
+    "answer": "RATECARD",
+    "senses": [
+      {
+        "meaning": "published fee schedule",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "List of standard charges for advertising or services"
+        ],
+        "expression": "rate card"
+      }
+    ]
+  },
+  {
+    "answer": "READRECEIPT",
+    "senses": [
+      {
+        "meaning": "message viewing acknowledgment",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Notification that a recipient has opened a message"
+        ],
+        "expression": "read receipt"
+      }
+    ]
+  },
+  {
+    "answer": "REALESTATE",
+    "senses": [
+      {
+        "meaning": "land and buildings",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Property consisting of land and structures attached to it"
+        ],
+        "expression": "real estate"
+      }
+    ]
+  },
+  {
+    "answer": "REARCAMERA",
+    "senses": [
+      {
+        "meaning": "outward-facing phone camera",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Phone camera pointed away from the screen"
+        ],
+        "expression": "rear camera"
+      }
+    ]
+  },
+  {
+    "answer": "RECEIPTBOOK",
+    "senses": [
+      {
+        "meaning": "collection of transaction acknowledgments",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Pad of forms used to acknowledge payments"
+        ],
+        "expression": "receipt book"
+      }
+    ]
+  },
+  {
+    "answer": "REDCARD",
+    "senses": [
+      {
+        "meaning": "soccer dismissal signal",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Referee's signal that a soccer player must leave the match"
+        ],
+        "expression": "red card"
+      }
+    ]
+  },
+  {
+    "answer": "REFERENCECHECK",
+    "senses": [
+      {
+        "meaning": "employment verification inquiry",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Inquiry made to a former employer about an applicant"
+        ],
+        "expression": "reference check"
+      }
+    ]
+  },
+  {
+    "answer": "REFRESHRATE",
+    "senses": [
+      {
+        "meaning": "screen updates per second",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Display specification often measured in hertz"
+        ],
+        "expression": "refresh rate"
+      }
+    ]
+  },
+  {
+    "answer": "REFUNDPOLICY",
+    "senses": [
+      {
+        "meaning": "purchase return terms",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Rules governing when a buyer can get money back"
+        ],
+        "expression": "refund policy"
+      }
+    ]
+  },
+  {
+    "answer": "RELAYRACE",
+    "senses": [
+      {
+        "meaning": "team running event",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Competition involving baton handoffs"
+        ],
+        "expression": "relay race"
+      }
+    ]
+  },
+  {
+    "answer": "RELIEFPITCHER",
+    "senses": [
+      {
+        "meaning": "substitute pitcher",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Player brought in to replace a pitcher during a game"
+        ],
+        "expression": "relief pitcher"
+      }
+    ]
+  },
+  {
+    "answer": "REMOTEACCESS",
+    "senses": [
+      {
+        "meaning": "control from another location",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Ability to operate a computer over a network from elsewhere"
+        ],
+        "expression": "remote access"
+      }
+    ]
+  },
+  {
+    "answer": "REMOTECONTROL",
+    "senses": [
+      {
+        "meaning": "distance-operated controller",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Handheld device used to change television channels from the couch"
+        ],
+        "expression": "remote control"
+      }
+    ]
+  },
+  {
+    "answer": "RENTALFEE",
+    "senses": [
+      {
+        "meaning": "charge for temporary use",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Amount charged for temporary use of equipment or property"
+        ],
+        "expression": "rental fee"
+      }
+    ]
+  },
+  {
+    "answer": "RENTCHECK",
+    "senses": [
+      {
+        "meaning": "payment for rented premises",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Check written to a landlord"
+        ],
+        "expression": "rent check"
+      }
+    ]
+  },
+  {
+    "answer": "RESETBUTTON",
+    "senses": [
+      {
+        "meaning": "restart control",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Small control that restores a device to an initial state"
+        ],
+        "expression": "reset button"
+      }
+    ]
+  },
+  {
+    "answer": "RESTOREPOINT",
+    "senses": [
+      {
+        "meaning": "saved system state",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Recorded system configuration used to undo certain computer changes"
+        ],
+        "expression": "restore point"
+      }
+    ]
+  },
+  {
+    "answer": "RETAILPRICE",
+    "senses": [
+      {
+        "meaning": "consumer selling price",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Amount a store charges its shoppers"
+        ],
+        "expression": "retail price"
+      }
+    ]
+  },
+  {
+    "answer": "RETURNADDRESS",
+    "senses": [
+      {
+        "meaning": "sender's mailing address",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Information on an envelope used if delivery fails"
+        ],
+        "expression": "return address"
+      }
+    ]
+  },
+  {
+    "answer": "RETURNPOLICY",
+    "senses": [
+      {
+        "meaning": "merchandise return conditions",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Rules specifying whether purchased goods can be brought back"
+        ],
+        "expression": "return policy"
+      }
+    ]
+  },
+  {
+    "answer": "RIGHTFIELD",
+    "senses": [
+      {
+        "meaning": "outfield on first-base side",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Outfield section beyond first base"
+        ],
+        "expression": "right field"
+      }
+    ]
+  },
+  {
+    "answer": "RISKPREMIUM",
+    "senses": [
+      {
+        "meaning": "extra return for risk",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Additional expected investment return compensating for uncertainty"
+        ],
+        "expression": "risk premium"
+      }
+    ]
+  },
+  {
+    "answer": "ROADGAME",
+    "senses": [
+      {
+        "meaning": "away fixture",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Match played at the opponent's venue"
+        ],
+        "expression": "road game"
+      }
+    ]
+  },
+  {
+    "answer": "ROADMAP",
+    "senses": [
+      {
+        "meaning": "strategic development plan",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Plan describing a product's intended future direction"
+        ],
+        "expression": "road map"
+      }
+    ]
+  },
+  {
+    "answer": "ROLLCALL",
+    "senses": [
+      {
+        "meaning": "attendance check by names",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Reading aloud names to establish who is present"
+        ],
+        "expression": "roll call"
+      }
+    ]
+  },
+  {
+    "answer": "ROOKIECARD",
+    "senses": [
+      {
+        "meaning": "early athlete collectible",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Collectible associated with a player's first year in a league"
+        ],
+        "expression": "rookie card"
+      }
+    ]
+  },
+  {
+    "answer": "ROOMRATE",
+    "senses": [
+      {
+        "meaning": "hotel accommodation price",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Amount charged for a night's hotel accommodation"
+        ],
+        "expression": "room rate"
+      }
+    ]
+  },
+  {
+    "answer": "ROUNDROBIN",
+    "senses": [
+      {
+        "meaning": "all-play-all format",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Tournament in which every contestant meets every other contestant"
+        ],
+        "expression": "round robin"
+      }
+    ]
+  },
+  {
+    "answer": "RUBBERSTAMP",
+    "senses": [
+      {
+        "meaning": "ink impression tool",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Office tool used to mark a form APPROVED"
+        ],
+        "expression": "rubber stamp"
+      }
+    ]
+  },
+  {
+    "answer": "RUNNINGBACK",
+    "senses": [
+      {
+        "meaning": "football rushing position",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Gridiron player often given the ball on a rushing play"
+        ],
+        "expression": "running back"
+      }
+    ]
+  },
+  {
+    "answer": "RUNNINGSHOE",
+    "senses": [
+      {
+        "meaning": "athletic footwear",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Footwear chosen for a jog or a marathon"
+        ],
+        "expression": "running shoe"
+      }
+    ]
+  },
+  {
+    "answer": "SAFETYNET",
+    "senses": [
+      {
+        "meaning": "protective net",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Mesh installed to catch a falling acrobat"
+        ],
+        "expression": "safety net"
+      }
+    ]
+  },
+  {
+    "answer": "SALESPITCH",
+    "senses": [
+      {
+        "meaning": "persuasive sales presentation",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Argument intended to persuade a prospective buyer"
+        ],
+        "expression": "sales pitch"
+      }
+    ]
+  },
+  {
+    "answer": "SALESTAX",
+    "senses": [
+      {
+        "meaning": "levy on purchases",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Tax commonly added to purchases at the register"
+        ],
+        "expression": "sales tax"
+      }
+    ]
+  },
+  {
+    "answer": "SAVEAS",
+    "senses": [
+      {
+        "meaning": "new file save command",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Menu command used to store a document under another name"
+        ],
+        "expression": "save as"
+      }
+    ]
+  },
+  {
+    "answer": "SAVINGSACCOUNT",
+    "senses": [
+      {
+        "meaning": "interest-bearing deposit account",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Deposit account commonly used to set aside funds"
+        ],
+        "expression": "savings account"
+      }
+    ]
+  },
+  {
+    "answer": "SCANLINE",
+    "senses": [
+      {
+        "meaning": "display scanning row",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Horizontal row traced by a scanning display system"
+        ],
+        "expression": "scan line"
+      }
+    ]
+  },
+  {
+    "answer": "SCOREBOARD",
+    "senses": [
+      {
+        "meaning": "score display",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Stadium display that may show the home team trailing"
+        ],
+        "expression": "scoreboard"
+      }
+    ]
+  },
+  {
+    "answer": "SCREENCAPTURE",
+    "senses": [
+      {
+        "meaning": "record of displayed content",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Saved image or recording of what a display shows"
+        ],
+        "expression": "screen capture"
+      }
+    ]
+  },
+  {
+    "answer": "SCREENSAVER",
+    "senses": [
+      {
+        "meaning": "idle display program",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Program that changes a display after inactivity"
+        ],
+        "expression": "screen saver"
+      }
+    ]
+  },
+  {
+    "answer": "SCROLLBAR",
+    "senses": [
+      {
+        "meaning": "document position control",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Interface track with a movable handle for navigating long content"
+        ],
+        "expression": "scroll bar"
+      }
+    ]
+  },
+  {
+    "answer": "SEARCHBAR",
+    "senses": [
+      {
+        "meaning": "query input field",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Field for typing terms to look up"
+        ],
+        "expression": "search bar"
+      }
+    ]
+  },
+  {
+    "answer": "SEARCHENGINE",
+    "senses": [
+      {
+        "meaning": "information retrieval service",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Online tool for finding pages by entering a query"
+        ],
+        "expression": "search engine"
+      }
+    ]
+  },
+  {
+    "answer": "SECURITYPATCH",
+    "senses": [
+      {
+        "meaning": "vulnerability repair update",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Software update intended to fix a weakness attackers could exploit"
+        ],
+        "expression": "security patch"
+      }
+    ]
+  },
+  {
+    "answer": "SERIALNUMBER",
+    "senses": [
+      {
+        "meaning": "unique product identifier",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Identifier printed on a device for warranty registration"
+        ],
+        "expression": "serial number"
+      }
+    ]
+  },
+  {
+    "answer": "SERVERRACK",
+    "senses": [
+      {
+        "meaning": "equipment mounting frame",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Frame with standardized slots for network computers"
+        ],
+        "expression": "server rack"
+      }
+    ]
+  },
+  {
+    "answer": "SERVICEPACK",
+    "senses": [
+      {
+        "meaning": "bundled software fixes",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Collection of updates distributed together for a program"
+        ],
+        "expression": "service pack"
+      }
+    ]
+  },
+  {
+    "answer": "SETPOINT",
+    "senses": [
+      {
+        "meaning": "chance to win a set",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Tennis rally that could settle a set"
+        ],
+        "expression": "set point"
+      }
+    ]
+  },
+  {
+    "answer": "SEVERANCEPAY",
+    "senses": [
+      {
+        "meaning": "termination compensation",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Money sometimes provided to workers when employment ends"
+        ],
+        "expression": "severance pay"
+      }
+    ]
+  },
+  {
+    "answer": "SHAREPRICE",
+    "senses": [
+      {
+        "meaning": "stock trading price",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Amount paid for one unit of a company's listed stock"
+        ],
+        "expression": "share price"
+      }
+    ]
+  },
+  {
+    "answer": "SHORTCUTKEY",
+    "senses": [
+      {
+        "meaning": "keystroke command",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Key or combination that invokes a command without a menu"
+        ],
+        "expression": "shortcut key"
+      }
+    ]
+  },
+  {
+    "answer": "SHOTCLOCK",
+    "senses": [
+      {
+        "meaning": "possession timer",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Basketball timer limiting how long an offense can hold the ball"
+        ],
+        "expression": "shot clock"
+      }
+    ]
+  },
+  {
+    "answer": "SHOTPUT",
+    "senses": [
+      {
+        "meaning": "weighted ball throwing event",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Field event using a heavy metal ball pushed from the shoulder"
+        ],
+        "expression": "shot put"
+      }
+    ]
+  },
+  {
+    "answer": "SICKLEAVE",
+    "senses": [
+      {
+        "meaning": "absence for illness",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Authorized time away from work because of illness"
+        ],
+        "expression": "sick leave"
+      }
+    ]
+  },
+  {
+    "answer": "SIGNALSTRENGTH",
+    "senses": [
+      {
+        "meaning": "received signal power",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "What the bars on a mobile phone approximately indicate"
+        ],
+        "expression": "signal strength"
+      }
+    ]
+  },
+  {
+    "answer": "SIGNATURELINE",
+    "senses": [
+      {
+        "meaning": "space for signing",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Place on a form where a person writes their name"
+        ],
+        "expression": "signature line"
+      }
+    ]
+  },
+  {
+    "answer": "SIGNOFF",
+    "senses": [
+      {
+        "meaning": "give final approval",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Give formal approval to completed work"
+        ],
+        "expression": "sign off"
+      }
+    ]
+  },
+  {
+    "answer": "SINGLESCULL",
+    "senses": [
+      {
+        "meaning": "one-person rowing boat",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Racing shell with one rower using two oars"
+        ],
+        "expression": "single scull"
+      }
+    ]
+  },
+  {
+    "answer": "SKATEPARK",
+    "senses": [
+      {
+        "meaning": "boarding facility",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Place with ramps and rails for practicing tricks"
+        ],
+        "expression": "skate park"
+      }
+    ]
+  },
+  {
+    "answer": "SKILLSET",
+    "senses": [
+      {
+        "meaning": "collection of abilities",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Range of abilities a worker brings to a job"
+        ],
+        "expression": "skill set"
+      }
+    ]
+  },
+  {
+    "answer": "SKIPOLE",
+    "senses": [
+      {
+        "meaning": "skiing implement",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Handheld aid for balance or propulsion on snow"
+        ],
+        "expression": "ski pole"
+      }
+    ]
+  },
+  {
+    "answer": "SLAPSHOT",
+    "senses": [
+      {
+        "meaning": "hard hockey shot",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Hockey strike made with a pronounced backswing"
+        ],
+        "expression": "slap shot"
+      }
+    ]
+  },
+  {
+    "answer": "SLEEPMODE",
+    "senses": [
+      {
+        "meaning": "low-power suspended state",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Device state that conserves power until activity resumes"
+        ],
+        "expression": "sleep mode"
+      }
+    ]
+  },
+  {
+    "answer": "SLIDETACKLE",
+    "senses": [
+      {
+        "meaning": "sliding soccer challenge",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Soccer attempt to win the ball while sliding along the ground"
+        ],
+        "expression": "slide tackle"
+      }
+    ]
+  },
+  {
+    "answer": "SMALLPRINT",
+    "senses": [
+      {
+        "meaning": "fine contract text",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Tiny contractual wording often containing exceptions"
+        ],
+        "expression": "small print"
+      }
+    ]
+  },
+  {
+    "answer": "SMARTCARD",
+    "senses": [
+      {
+        "meaning": "chip-bearing card",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Card with an embedded chip for identification or payment"
+        ],
+        "expression": "smart card"
+      }
+    ]
+  },
+  {
+    "answer": "SNOWBOARD",
+    "senses": [
+      {
+        "meaning": "single snow riding board",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Equipment ridden sideways down a snowy slope"
+        ],
+        "expression": "snowboard"
+      }
+    ]
+  },
+  {
+    "answer": "SOCCERBALL",
+    "senses": [
+      {
+        "meaning": "association football ball",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Object kicked toward a goal in the World Cup"
+        ],
+        "expression": "soccer ball"
+      }
+    ]
+  },
+  {
+    "answer": "SOFTCOPY",
+    "senses": [
+      {
+        "meaning": "electronic document version",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Digital version of a document rather than a printout"
+        ],
+        "expression": "soft copy"
+      }
+    ]
+  },
+  {
+    "answer": "SOLETRADER",
+    "senses": [
+      {
+        "meaning": "individual business owner",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "British term for a person operating an unincorporated business alone"
+        ],
+        "expression": "sole trader"
+      }
+    ]
+  },
+  {
+    "answer": "SOUNDCARD",
+    "senses": [
+      {
+        "meaning": "computer audio hardware",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Computer component that processes audio input and output"
+        ],
+        "expression": "sound card"
+      }
+    ]
+  },
+  {
+    "answer": "SOUNDWAVE",
+    "senses": [
+      {
+        "meaning": "propagating acoustic disturbance",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Pressure disturbance that can travel through air to the ear"
+        ],
+        "expression": "sound wave"
+      }
+    ]
+  },
+  {
+    "answer": "SOURCECODE",
+    "senses": [
+      {
+        "meaning": "human-readable program instructions",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Program text written before compilation or interpretation"
+        ],
+        "expression": "source code"
+      }
+    ]
+  },
+  {
+    "answer": "SPAMFILTER",
+    "senses": [
+      {
+        "meaning": "unwanted email screening",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Software that diverts junk messages from the inbox"
+        ],
+        "expression": "spam filter"
+      }
+    ]
+  },
+  {
+    "answer": "SPEEDSKATING",
+    "senses": [
+      {
+        "meaning": "timed ice racing",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Ice sport in which finishing times determine placings"
+        ],
+        "expression": "speed skating"
+      }
+    ]
+  },
+  {
+    "answer": "SPLITSCREEN",
+    "senses": [
+      {
+        "meaning": "divided display",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Viewing arrangement showing two applications or images at once"
+        ],
+        "expression": "split screen"
+      }
+    ]
+  },
+  {
+    "answer": "STAFFMEETING",
+    "senses": [
+      {
+        "meaning": "employee discussion session",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Gathering of employees to discuss workplace matters"
+        ],
+        "expression": "staff meeting"
+      }
+    ]
+  },
+  {
+    "answer": "STAFFROOM",
+    "senses": [
+      {
+        "meaning": "employee common room",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Space where employees can rest during breaks"
+        ],
+        "expression": "staff room"
+      }
+    ]
+  },
+  {
+    "answer": "STARTINGBLOCK",
+    "senses": [
+      {
+        "meaning": "sprint foot brace",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Foot support a sprinter pushes against at the gun"
+        ],
+        "expression": "starting block"
+      }
+    ]
+  },
+  {
+    "answer": "STARTINGLINE",
+    "senses": [
+      {
+        "meaning": "race beginning",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Stripe runners stand behind before the gun"
+        ],
+        "expression": "starting line"
+      }
+    ]
+  },
+  {
+    "answer": "STARTINGPITCHER",
+    "senses": [
+      {
+        "meaning": "initial baseball pitcher",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Player who throws a team's first pitch of a game"
+        ],
+        "expression": "starting pitcher"
+      }
+    ]
+  },
+  {
+    "answer": "STARTMENU",
+    "senses": [
+      {
+        "meaning": "application launcher",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Windows menu traditionally used to launch programs"
+        ],
+        "expression": "Start menu"
+      }
+    ]
+  },
+  {
+    "answer": "STATUSBAR",
+    "senses": [
+      {
+        "meaning": "information display strip",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Interface strip showing details such as connection status"
+        ],
+        "expression": "status bar"
+      }
+    ]
+  },
+  {
+    "answer": "STEEPLECHASE",
+    "senses": [
+      {
+        "meaning": "obstacle distance race",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Track race including barriers and a water jump"
+        ],
+        "expression": "steeplechase"
+      }
+    ]
+  },
+  {
+    "answer": "STEPPERMOTOR",
+    "senses": [
+      {
+        "meaning": "incremental rotary motor",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Motor that turns in discrete angular increments"
+        ],
+        "expression": "stepper motor"
+      }
+    ]
+  },
+  {
+    "answer": "STORAGECARD",
+    "senses": [
+      {
+        "meaning": "removable data medium",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Small removable medium for saving photos or files"
+        ],
+        "expression": "storage card"
+      }
+    ]
+  },
+  {
+    "answer": "STREAMINGAUDIO",
+    "senses": [
+      {
+        "meaning": "continuous online sound delivery",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Listening to sound as it arrives over a network"
+        ],
+        "expression": "streaming audio"
+      }
+    ]
+  },
+  {
+    "answer": "STRIKEZONE",
+    "senses": [
+      {
+        "meaning": "legal pitch area",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Imaginary region above home plate used to call strikes"
+        ],
+        "expression": "strike zone"
+      }
+    ]
+  },
+  {
+    "answer": "STROKEPLAY",
+    "senses": [
+      {
+        "meaning": "golf scoring format",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Golf competition decided by total strokes"
+        ],
+        "expression": "stroke play"
+      }
+    ]
+  },
+  {
+    "answer": "SUBSTITUTEPLAYER",
+    "senses": [
+      {
+        "meaning": "replacement athlete",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Athlete sent in to relieve a teammate"
+        ],
+        "expression": "substitute player"
+      }
+    ]
+  },
+  {
+    "answer": "SUBWOOFER",
+    "senses": [
+      {
+        "meaning": "low frequency loudspeaker",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Speaker dedicated to deep bass"
+        ],
+        "expression": "subwoofer"
+      }
+    ]
+  },
+  {
+    "answer": "SUPPLYCHAIN",
+    "senses": [
+      {
+        "meaning": "network of production and delivery",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Network linking suppliers manufacturers and distributors"
+        ],
+        "expression": "supply chain"
+      }
+    ]
+  },
+  {
+    "answer": "SWIMCAP",
+    "senses": [
+      {
+        "meaning": "swimming headwear",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Close-fitting headwear used in a pool"
+        ],
+        "expression": "swim cap"
+      }
+    ]
+  },
+  {
+    "answer": "SWIMLANE",
+    "senses": [
+      {
+        "meaning": "marked pool course",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Strip of pool separated by floating ropes"
+        ],
+        "expression": "swim lane"
+      }
+    ]
+  },
+  {
+    "answer": "SYSTEMTRAY",
+    "senses": [
+      {
+        "meaning": "notification area",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Windows taskbar area containing background application icons"
+        ],
+        "expression": "system tray"
+      }
+    ]
+  },
+  {
+    "answer": "TABLETENNIS",
+    "senses": [
+      {
+        "meaning": "paddle and small ball game",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Indoor game with a tiny ball and a low net"
+        ],
+        "expression": "table tennis"
+      }
+    ]
+  },
+  {
+    "answer": "TACKLEBOX",
+    "senses": [
+      {
+        "meaning": "fishing gear container",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Container with compartments for hooks and lures"
+        ],
+        "expression": "tackle box"
+      }
+    ]
+  },
+  {
+    "answer": "TAILWIND",
+    "senses": [
+      {
+        "meaning": "following wind",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Breeze that helps a cyclist along"
+        ],
+        "expression": "tailwind"
+      }
+    ]
+  },
+  {
+    "answer": "TAKEOFFBOARD",
+    "senses": [
+      {
+        "meaning": "jumping launch marker",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Board from which a long jumper must launch"
+        ],
+        "expression": "takeoff board"
+      }
+    ]
+  },
+  {
+    "answer": "TASKBAR",
+    "senses": [
+      {
+        "meaning": "application management strip",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Windows strip containing buttons for running programs"
+        ],
+        "expression": "taskbar"
+      }
+    ]
+  },
+  {
+    "answer": "TAXBRACKET",
+    "senses": [
+      {
+        "meaning": "income range for tax rate",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Range of taxable income subject to a particular marginal rate"
+        ],
+        "expression": "tax bracket"
+      }
+    ]
+  },
+  {
+    "answer": "TAXCREDIT",
+    "senses": [
+      {
+        "meaning": "reduction of tax liability",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Amount subtracted directly from tax owed"
+        ],
+        "expression": "tax credit"
+      }
+    ]
+  },
+  {
+    "answer": "TAXFORM",
+    "senses": [
+      {
+        "meaning": "tax reporting document",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Document used to report information to a revenue authority"
+        ],
+        "expression": "tax form"
+      }
+    ]
+  },
+  {
+    "answer": "TAXRETURN",
+    "senses": [
+      {
+        "meaning": "tax declaration",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Annual declaration of income and other tax-related information"
+        ],
+        "expression": "tax return"
+      }
+    ]
+  },
+  {
+    "answer": "TEAMLEADER",
+    "senses": [
+      {
+        "meaning": "group supervisor",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Person responsible for guiding a working group"
+        ],
+        "expression": "team leader"
+      }
+    ]
+  },
+  {
+    "answer": "TEETIME",
+    "senses": [
+      {
+        "meaning": "golf starting appointment",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Reserved slot to begin a round on a golf course"
+        ],
+        "expression": "tee time"
+      }
+    ]
+  },
+  {
+    "answer": "TENNISELBOW",
+    "senses": [
+      {
+        "meaning": "overuse elbow condition",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Nickname for a painful overuse injury on the outer elbow"
+        ],
+        "expression": "tennis elbow"
+      }
+    ]
+  },
+  {
+    "answer": "TEXTBOX",
+    "senses": [
+      {
+        "meaning": "text input or display region",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Rectangular interface field that accepts typed characters"
+        ],
+        "expression": "text box"
+      }
+    ]
+  },
+  {
+    "answer": "TEXTEDITOR",
+    "senses": [
+      {
+        "meaning": "plain text editing application",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Program for editing unformatted written files"
+        ],
+        "expression": "text editor"
+      }
+    ]
+  },
+  {
+    "answer": "TEXTMESSAGE",
+    "senses": [
+      {
+        "meaning": "short electronic message",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Written message delivered to a mobile handset"
+        ],
+        "expression": "text message"
+      }
+    ]
+  },
+  {
+    "answer": "THERMALPASTE",
+    "senses": [
+      {
+        "meaning": "heat transfer compound",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Compound applied between a CPU and its cooler"
+        ],
+        "expression": "thermal paste"
+      }
+    ]
+  },
+  {
+    "answer": "THREEPOINTER",
+    "senses": [
+      {
+        "meaning": "long-range basketball basket",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Basket made from beyond the arc"
+        ],
+        "expression": "three-pointer"
+      }
+    ]
+  },
+  {
+    "answer": "THROWIN",
+    "senses": [
+      {
+        "meaning": "soccer restart from touchline",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Two-handed overhead restart after a soccer ball leaves the side boundary"
+        ],
+        "expression": "throw in"
+      }
+    ]
+  },
+  {
+    "answer": "THUMBDRIVE",
+    "senses": [
+      {
+        "meaning": "portable flash storage",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Small USB storage device named for its approximate size"
+        ],
+        "expression": "thumb drive"
+      }
+    ]
+  },
+  {
+    "answer": "TIEBREAK",
+    "senses": [
+      {
+        "meaning": "decisive scoring procedure",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Special tennis game used to settle many six-all sets"
+        ],
+        "expression": "tie-break"
+      }
+    ]
+  },
+  {
+    "answer": "TIMESTAMP",
+    "senses": [
+      {
+        "meaning": "recorded date and time",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Recorded date and clock reading attached to an event"
+        ],
+        "expression": "timestamp"
+      }
+    ]
+  },
+  {
+    "answer": "TIMETRIAL",
+    "senses": [
+      {
+        "meaning": "race against the clock",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Contest in which individual finishing times determine the winner"
+        ],
+        "expression": "time trial"
+      }
+    ]
+  },
+  {
+    "answer": "TOGGLESWITCH",
+    "senses": [
+      {
+        "meaning": "two-position control",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Control moved between two stable settings"
+        ],
+        "expression": "toggle switch"
+      }
+    ]
+  },
+  {
+    "answer": "TOPSEED",
+    "senses": [
+      {
+        "meaning": "highest ranked entrant",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Tournament favorite placed first in the draw"
+        ],
+        "expression": "top seed"
+      }
+    ]
+  },
+  {
+    "answer": "TOUCHPAD",
+    "senses": [
+      {
+        "meaning": "touch pointing surface",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Laptop surface for moving the pointer with a finger"
+        ],
+        "expression": "touchpad"
+      }
+    ]
+  },
+  {
+    "answer": "TOUCHSCREEN",
+    "senses": [
+      {
+        "meaning": "touch-sensitive display",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Display operated directly by tapping it"
+        ],
+        "expression": "touchscreen"
+      }
+    ]
+  },
+  {
+    "answer": "TRACKBALL",
+    "senses": [
+      {
+        "meaning": "ball pointing device",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Pointing device whose ball is rotated by the user's fingers"
+        ],
+        "expression": "trackball"
+      }
+    ]
+  },
+  {
+    "answer": "TRACKMEET",
+    "senses": [
+      {
+        "meaning": "track and field competition",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Gathering featuring running jumping and throwing events"
+        ],
+        "expression": "track meet"
+      }
+    ]
+  },
+  {
+    "answer": "TRADEFAIR",
+    "senses": [
+      {
+        "meaning": "commercial exhibition",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Event where suppliers display products to industry visitors"
+        ],
+        "expression": "trade fair"
+      }
+    ]
+  },
+  {
+    "answer": "TRADEUNION",
+    "senses": [
+      {
+        "meaning": "worker representative organization",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Organization representing employees in collective bargaining"
+        ],
+        "expression": "trade union"
+      }
+    ]
+  },
+  {
+    "answer": "TRAFFICLIGHT",
+    "senses": [
+      {
+        "meaning": "road signal",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Roadside signal changing between red amber and green"
+        ],
+        "expression": "traffic light"
+      }
+    ]
+  },
+  {
+    "answer": "TRIALPERIOD",
+    "senses": [
+      {
+        "meaning": "temporary evaluation interval",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Initial period used to evaluate a service or arrangement"
+        ],
+        "expression": "trial period"
+      }
+    ]
+  },
+  {
+    "answer": "TRIPLEJUMP",
+    "senses": [
+      {
+        "meaning": "hop step jump event",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Field event combining a hop a step and a leap"
+        ],
+        "expression": "triple jump"
+      }
+    ]
+  },
+  {
+    "answer": "TRIPLEPLAY",
+    "senses": [
+      {
+        "meaning": "three outs on one play",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Rare baseball sequence retiring three players before the action stops"
+        ],
+        "expression": "triple play"
+      }
+    ]
+  },
+  {
+    "answer": "TUITIONFEE",
+    "senses": [
+      {
+        "meaning": "instruction charge",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Amount charged by an institution for teaching"
+        ],
+        "expression": "tuition fee"
+      }
+    ]
+  },
+  {
+    "answer": "TURNOVER",
+    "senses": [
+      {
+        "meaning": "loss of possession",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Basketball mistake that gives the other team the ball"
+        ],
+        "expression": "turnover"
+      }
+    ]
+  },
+  {
+    "answer": "UNEVENBARS",
+    "senses": [
+      {
+        "meaning": "gymnastics apparatus",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Gymnastics equipment with parallel rails at different heights"
+        ],
+        "expression": "uneven bars"
+      }
+    ]
+  },
+  {
+    "answer": "UNINSTALL",
+    "senses": [
+      {
+        "meaning": "remove installed software",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Remove a program from a computer"
+        ],
+        "expression": "uninstall"
+      }
+    ]
+  },
+  {
+    "answer": "UNITCOST",
+    "senses": [
+      {
+        "meaning": "cost per item",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Average cost of producing or purchasing one item"
+        ],
+        "expression": "unit cost"
+      }
+    ]
+  },
+  {
+    "answer": "UNPAIDLEAVE",
+    "senses": [
+      {
+        "meaning": "uncompensated absence",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Authorized time away from work without wages"
+        ],
+        "expression": "unpaid leave"
+      }
+    ]
+  },
+  {
+    "answer": "UPLOADSPEED",
+    "senses": [
+      {
+        "meaning": "outgoing transfer rate",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Rate at which data can be sent to the internet"
+        ],
+        "expression": "upload speed"
+      }
+    ]
+  },
+  {
+    "answer": "USERACCOUNT",
+    "senses": [
+      {
+        "meaning": "personal system identity",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Registered identity with its own login and settings"
+        ],
+        "expression": "user account"
+      }
+    ]
+  },
+  {
+    "answer": "USERFEE",
+    "senses": [
+      {
+        "meaning": "charge for service use",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Charge imposed on a person using a particular service"
+        ],
+        "expression": "user fee"
+      }
+    ]
+  },
+  {
+    "answer": "USERNAME",
+    "senses": [
+      {
+        "meaning": "account identifier",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Account identifier often entered before a password"
+        ],
+        "expression": "username"
+      }
+    ]
+  },
+  {
+    "answer": "VALUEADDED",
+    "senses": [
+      {
+        "meaning": "additional economic value",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Increase in worth created by processing or improving a product"
+        ],
+        "expression": "value added"
+      }
+    ]
+  },
+  {
+    "answer": "VICTORYLAP",
+    "senses": [
+      {
+        "meaning": "celebratory circuit",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Extra circuit taken to acknowledge cheering spectators"
+        ],
+        "expression": "victory lap"
+      }
+    ]
+  },
+  {
+    "answer": "VIDEOCALL",
+    "senses": [
+      {
+        "meaning": "live audiovisual conversation",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Conversation in which remote participants can see each other"
+        ],
+        "expression": "video call"
+      }
+    ]
+  },
+  {
+    "answer": "VIDEOCARD",
+    "senses": [
+      {
+        "meaning": "graphics adapter",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Computer board that produces output for a display"
+        ],
+        "expression": "video card"
+      }
+    ]
+  },
+  {
+    "answer": "VIDEOCLIP",
+    "senses": [
+      {
+        "meaning": "short moving image excerpt",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Brief excerpt of recorded moving pictures"
+        ],
+        "expression": "video clip"
+      }
+    ]
+  },
+  {
+    "answer": "VIDEOGAME",
+    "senses": [
+      {
+        "meaning": "interactive electronic game",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Entertainment controlled with a keyboard or gamepad"
+        ],
+        "expression": "video game"
+      }
+    ]
+  },
+  {
+    "answer": "VOICEMAIL",
+    "senses": [
+      {
+        "meaning": "recorded telephone message service",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Service that records messages when calls go unanswered"
+        ],
+        "expression": "voice mail"
+      }
+    ]
+  },
+  {
+    "answer": "VOLUMECONTROL",
+    "senses": [
+      {
+        "meaning": "sound level adjustment",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Knob or slider used to make audio louder"
+        ],
+        "expression": "volume control"
+      }
+    ]
+  },
+  {
+    "answer": "WAGEFREEZE",
+    "senses": [
+      {
+        "meaning": "halt to pay increases",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Policy keeping regular pay rates unchanged"
+        ],
+        "expression": "wage freeze"
+      }
+    ]
+  },
+  {
+    "answer": "WAITINGLIST",
+    "senses": [
+      {
+        "meaning": "queue of prospective recipients",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "List of people awaiting a scarce appointment or place"
+        ],
+        "expression": "waiting list"
+      }
+    ]
+  },
+  {
+    "answer": "WALLCHARGER",
+    "senses": [
+      {
+        "meaning": "outlet-powered charging device",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Adapter plugged into a mains socket to recharge a device"
+        ],
+        "expression": "wall charger"
+      }
+    ]
+  },
+  {
+    "answer": "WAREHOUSECLUB",
+    "senses": [
+      {
+        "meaning": "membership-based bulk retailer",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Membership retailer specializing in large packages"
+        ],
+        "expression": "warehouse club"
+      }
+    ]
+  },
+  {
+    "answer": "WARMUP",
+    "senses": [
+      {
+        "meaning": "preparation exercise",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Light activity before more strenuous exertion"
+        ],
+        "expression": "warm up"
+      }
+    ]
+  },
+  {
+    "answer": "WATERCOOLER",
+    "senses": [
+      {
+        "meaning": "office water dispenser",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Office appliance traditionally associated with informal chats"
+        ],
+        "expression": "water cooler"
+      }
+    ]
+  },
+  {
+    "answer": "WATERPOLO",
+    "senses": [
+      {
+        "meaning": "pool team sport",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Pool game in which teams throw a ball toward a goal"
+        ],
+        "expression": "water polo"
+      }
+    ]
+  },
+  {
+    "answer": "WEBADDRESS",
+    "senses": [
+      {
+        "meaning": "internet resource locator",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "What is typed into a browser's address field"
+        ],
+        "expression": "web address"
+      }
+    ]
+  },
+  {
+    "answer": "WEBBROWSER",
+    "senses": [
+      {
+        "meaning": "web viewing application",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Program used to navigate between websites"
+        ],
+        "expression": "web browser"
+      }
+    ]
+  },
+  {
+    "answer": "WEBDESIGN",
+    "senses": [
+      {
+        "meaning": "website visual planning",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Work involving the layout and appearance of online pages"
+        ],
+        "expression": "web design"
+      }
+    ]
+  },
+  {
+    "answer": "WEBSERVER",
+    "senses": [
+      {
+        "meaning": "website content host",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Computer that delivers web pages in response to requests"
+        ],
+        "expression": "web server"
+      }
+    ]
+  },
+  {
+    "answer": "WEEKLYWAGE",
+    "senses": [
+      {
+        "meaning": "pay for one week",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Earnings received for a week's work"
+        ],
+        "expression": "weekly wage"
+      }
+    ]
+  },
+  {
+    "answer": "WEIGHTCLASS",
+    "senses": [
+      {
+        "meaning": "division by body mass",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Category determining which boxers may compete against each other"
+        ],
+        "expression": "weight class"
+      }
+    ]
+  },
+  {
+    "answer": "WHEELCHAIRRACING",
+    "senses": [
+      {
+        "meaning": "adaptive track competition",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Track sport using specialized seated racing equipment"
+        ],
+        "expression": "wheelchair racing"
+      }
+    ]
+  },
+  {
+    "answer": "WILDPITCH",
+    "senses": [
+      {
+        "meaning": "uncontrolled baseball pitch",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Delivery too difficult for a catcher to handle with ordinary effort"
+        ],
+        "expression": "wild pitch"
+      }
+    ]
+  },
+  {
+    "answer": "WINSTREAK",
+    "senses": [
+      {
+        "meaning": "consecutive victories",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Uninterrupted string of successful games"
+        ],
+        "expression": "win streak"
+      }
+    ]
+  },
+  {
+    "answer": "WIRELESSMOUSE",
+    "senses": [
+      {
+        "meaning": "cordless pointing device",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Pointing device that needs no cable to the computer"
+        ],
+        "expression": "wireless mouse"
+      }
+    ]
+  },
+  {
+    "answer": "WORKINGCAPITAL",
+    "senses": [
+      {
+        "meaning": "current assets less current liabilities",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Financial measure of resources available for short-term operations"
+        ],
+        "expression": "working capital"
+      }
+    ]
+  },
+  {
+    "answer": "WORLDRECORD",
+    "senses": [
+      {
+        "meaning": "best recognized global performance",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Achievement exceeding every other recognized performance in an event"
+        ],
+        "expression": "world record"
+      }
+    ]
+  }
+]
