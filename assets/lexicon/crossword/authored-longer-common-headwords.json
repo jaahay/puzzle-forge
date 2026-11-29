@@ -71,6 +71,16 @@
           "Concerned with ideas rather than physical objects"
         ],
         "expression": "abstract"
+      },
+      {
+        "meaning": "summary of research",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Brief synopsis at the beginning of a scholarly article"
+        ],
+        "expression": "abstract"
       }
     ]
   },
@@ -288,12 +298,12 @@
     "answer": "ACTIVELY",
     "senses": [
       {
-        "meaning": "energetically",
+        "meaning": "taking an active part",
         "topics": [
           "language"
         ],
         "clues": [
-          "By taking an active part rather than merely observing"
+          "By participating rather than standing aside"
         ],
         "expression": "actively"
       }
@@ -473,7 +483,7 @@
           "language"
         ],
         "clues": [
-          "Process by which a child legally becomes part of a new family"
+          "Legal process of becoming a child's parent"
         ],
         "expression": "adoption"
       }
@@ -948,12 +958,12 @@
     "answer": "ANALOGUE",
     "senses": [
       {
-        "meaning": "continuous signal form",
+        "meaning": "continuous rather than digital",
         "topics": [
           "science"
         ],
         "clues": [
-          "Like a signal represented by continuously varying voltage, in British spelling"
+          "Like a clock with hands rather than a digital display, in British spelling"
         ],
         "expression": "analogue"
       }
@@ -1383,12 +1393,22 @@
     "answer": "ATTACHMENT",
     "senses": [
       {
-        "meaning": "connection or affection",
+        "meaning": "file accompanying a message",
         "topics": [
           "language"
         ],
         "clues": [
-          "Additional file sent with an email"
+          "File included with an email"
+        ],
+        "expression": "attachment"
+      },
+      {
+        "meaning": "emotional bond",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Emotional bond with a person or place"
         ],
         "expression": "attachment"
       }
@@ -1538,7 +1558,8 @@
           "science"
         ],
         "clues": [
-          "Key that usually removes the character just before the cursor"
+          "Key that usually removes the character just before the cursor",
+          "Key for taking back a typed character"
         ],
         "expression": "backspace"
       }
@@ -1583,7 +1604,7 @@
           "science"
         ],
         "clues": [
-          "One organism belonging to the domain Bacteria"
+          "One microscopic organism of the kind targeted by antibiotics"
         ],
         "expression": "bacterium"
       }
@@ -1598,7 +1619,8 @@
           "culture"
         ],
         "clues": [
-          "What someone joins to follow a popular trend"
+          "What someone joins to follow a popular trend",
+          "Vehicle for a sudden convert to a popular cause, figuratively"
         ],
         "expression": "bandwagon"
       }
@@ -1808,7 +1830,8 @@
           "culture"
         ],
         "clues": [
-          "Occasion marked by candles on a cake"
+          "Occasion marked by candles on a cake",
+          "Reason for another candle this year"
         ],
         "expression": "birthday"
       }
@@ -1823,7 +1846,8 @@
           "home"
         ],
         "clues": [
-          "Classroom surface traditionally written on in chalk"
+          "Classroom surface traditionally written on in chalk",
+          "Surface that might need a chalk eraser"
         ],
         "expression": "blackboard"
       }
@@ -1883,7 +1907,8 @@
           "culture"
         ],
         "clues": [
-          "Place selling novels and other reading material, in American usage"
+          "Place selling novels and other reading material, in American usage",
+          "Shop where customers may browse the fiction section"
         ],
         "expression": "bookstore"
       }
@@ -1943,7 +1968,8 @@
           "home"
         ],
         "clues": [
-          "Meal that ends the overnight fast"
+          "Meal that ends the overnight fast",
+          "Meal that might include eggs and toast"
         ],
         "expression": "breakfast"
       }
@@ -2048,7 +2074,8 @@
           "home"
         ],
         "clues": [
-          "What one consults to see which weekday a date falls on"
+          "What one consults to see which weekday a date falls on",
+          "Something to mark the date on"
         ],
         "expression": "calendar"
       }
@@ -2103,12 +2130,22 @@
     "answer": "CAPITALIST",
     "senses": [
       {
-        "meaning": "supporter or investor",
+        "meaning": "private investor",
         "topics": [
           "culture"
         ],
         "clues": [
           "Person who invests privately owned capital"
+        ],
+        "expression": "capitalist"
+      },
+      {
+        "meaning": "supporter of capitalism",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Advocate of private ownership of productive assets"
         ],
         "expression": "capitalist"
       }
@@ -2303,7 +2340,7 @@
           "home"
         ],
         "clues": [
-          "Sparkling wine from a particular French region"
+          "Sparkling wine from the French region around Reims"
         ],
         "expression": "champagne"
       }
@@ -2468,7 +2505,8 @@
           "home"
         ],
         "clues": [
-          "Treat made from cocoa, often with sugar"
+          "Treat made from cocoa, often with sugar",
+          "Brown treat often found inside a heart-shaped box"
         ],
         "expression": "chocolate"
       }
@@ -2558,7 +2596,7 @@
           "language"
         ],
         "clues": [
-          "Teach manners regarded as socially acceptable"
+          "Bring into conformity with what is considered polite society"
         ],
         "expression": "civilize"
       }
@@ -3083,7 +3121,7 @@
           "science"
         ],
         "clues": [
-          "Program translating source code into another executable or intermediate form"
+          "Software translating source code into a target language"
         ],
         "expression": "compiler"
       }
@@ -3308,7 +3346,8 @@
           "language"
         ],
         "clues": [
-          "Agreement in which both sides give something up"
+          "Agreement in which both sides give something up",
+          "Meeting in the middle, figuratively"
         ],
         "expression": "compromise"
       }
@@ -3488,7 +3527,8 @@
           "language"
         ],
         "clues": [
-          "Trust in one's ability to accomplish something"
+          "Trust in one's ability to accomplish something",
+          "Self-___: belief in one's own abilities"
         ],
         "expression": "confidence"
       }
@@ -3593,7 +3633,7 @@
           "language"
         ],
         "clues": [
-          "Tentative explanation not yet proved"
+          "Tentative proposition not yet proved"
         ],
         "expression": "conjecture"
       }
@@ -4428,7 +4468,7 @@
     "answer": "CRITICISM",
     "senses": [
       {
-        "meaning": "evaluation",
+        "meaning": "expression of disapproval",
         "topics": [
           "language"
         ],
@@ -4478,7 +4518,8 @@
           "culture"
         ],
         "clues": [
-          "Puzzle with numbered across and down clues"
+          "Puzzle with numbered across and down clues",
+          "Puzzle whose answers cross one another"
         ],
         "expression": "crossword"
       }
@@ -4688,7 +4729,8 @@
           "home"
         ],
         "clues": [
-          "Time by which an assignment must be submitted"
+          "Time by which an assignment must be submitted",
+          "What a procrastinating writer may be racing against"
         ],
         "expression": "deadline"
       }
@@ -5408,7 +5450,7 @@
           "language"
         ],
         "clues": [
-          "Not convinced that something is true"
+          "Not regarded as certain to happen"
         ],
         "expression": "doubtful"
       }
@@ -5783,7 +5825,8 @@
           "language"
         ],
         "clues": [
-          "In all directions and at all locations"
+          "In all directions and at all locations",
+          "Here, there and all around"
         ],
         "expression": "everywhere"
       }
@@ -6308,7 +6351,8 @@
           "language"
         ],
         "clues": [
-          "Feeling thankful for someone's assistance"
+          "Feeling thankful for someone's assistance",
+          "Like someone who receives much-needed help"
         ],
         "expression": "grateful"
       }
@@ -6353,7 +6397,8 @@
           "everyday"
         ],
         "clues": [
-          "Physical components of a computer"
+          "Physical components of a computer",
+          "The parts of a computer you can touch"
         ],
         "expression": "hardware"
       }
@@ -6413,7 +6458,8 @@
           "everyday"
         ],
         "clues": [
-          "Place with wards for patients"
+          "Place with wards for patients",
+          "Place with wards and operating rooms"
         ],
         "expression": "hospital"
       }
@@ -6738,12 +6784,12 @@
     "answer": "INFINITE",
     "senses": [
       {
-        "meaning": "unbounded",
+        "meaning": "without finite limit",
         "topics": [
           "language"
         ],
         "clues": [
-          "Having no upper limit"
+          "Having no finite extent or quantity"
         ],
         "expression": "infinite"
       }
@@ -6963,12 +7009,12 @@
     "answer": "INVISIBLE",
     "senses": [
       {
-        "meaning": "not visible",
+        "meaning": "not able to be seen",
         "topics": [
           "language"
         ],
         "clues": [
-          "Impossible to see with the unaided eye"
+          "Unable to be seen"
         ],
         "expression": "invisible"
       }
@@ -7028,7 +7074,8 @@
           "everyday"
         ],
         "clues": [
-          "What a typist uses to enter letters"
+          "What a typist uses to enter letters",
+          "What has a space bar but serves no drinks?"
         ],
         "expression": "keyboard"
       }
@@ -7313,7 +7360,8 @@
           "everyday"
         ],
         "clues": [
-          "Time when a new calendar day begins"
+          "Time when a new calendar day begins",
+          "When the calendar turns over"
         ],
         "expression": "midnight"
       }
@@ -7808,7 +7856,8 @@
           "language"
         ],
         "clues": [
-          "Win someone over to a proposed course of action"
+          "Win someone over to a proposed course of action",
+          "Win over with a convincing argument"
         ],
         "expression": "persuade"
       }
@@ -8108,7 +8157,8 @@
           "everyday"
         ],
         "clues": [
-          "Person elected to head a club, perhaps"
+          "Person elected to head a club, perhaps",
+          "Leader elected by members of some clubs"
         ],
         "expression": "president"
       }
@@ -8198,7 +8248,8 @@
           "everyday"
         ],
         "clues": [
-          "Sheet produced by a computer's printer"
+          "Sheet produced by a computer's printer",
+          "What comes out of a printer, often"
         ],
         "expression": "printout"
       }
@@ -8423,7 +8474,8 @@
           "everyday"
         ],
         "clues": [
-          "Small hole that lets air escape from a tire"
+          "Small hole that lets air escape from a tire",
+          "Reason for a suddenly flat bicycle tire"
         ],
         "expression": "puncture"
       }
@@ -8561,6 +8613,16 @@
           "Gathering held to welcome honored guests"
         ],
         "expression": "reception"
+      },
+      {
+        "meaning": "signal reception quality",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "What a radio may have trouble getting in a tunnel"
+        ],
+        "expression": "reception"
       }
     ]
   },
@@ -8634,6 +8696,16 @@
         ],
         "clues": [
           "Official list of people or items"
+        ],
+        "expression": "register"
+      },
+      {
+        "meaning": "voice range",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Range in which a singer produces a particular kind of tone"
         ],
         "expression": "register"
       }
@@ -8768,7 +8840,8 @@
           "language"
         ],
         "clues": [
-          "Hesitant to agree to a proposal"
+          "Hesitant to agree to a proposal",
+          "Dragging one's feet about agreeing"
         ],
         "expression": "reluctant"
       }
@@ -9068,7 +9141,18 @@
           "language"
         ],
         "clues": [
-          "Group of words expressing a complete thought"
+          "Group of words expressing a complete thought",
+          "What may end with a full stop"
+        ],
+        "expression": "sentence"
+      },
+      {
+        "meaning": "judicial punishment",
+        "topics": [
+          "law"
+        ],
+        "clues": [
+          "Penalty handed down by a judge"
         ],
         "expression": "sentence"
       }
@@ -9143,7 +9227,7 @@
           "language"
         ],
         "clues": [
-          "Taking up the least length"
+          "Having less length than every other member of a group"
         ],
         "expression": "shortest"
       }
@@ -9293,7 +9377,7 @@
           "language"
         ],
         "clues": [
-          "At an unspecified future time"
+          "At a time not specified"
         ],
         "expression": "sometime"
       }
@@ -9393,12 +9477,13 @@
     "answer": "STATISTIC",
     "senses": [
       {
-        "meaning": "numerical measure",
+        "meaning": "numerical summary",
         "topics": [
           "everyday"
         ],
         "clues": [
-          "Numerical summary of a set of observations"
+          "Number summarizing a sample, such as its median",
+          "A numerical finding from a survey, perhaps"
         ],
         "expression": "statistic"
       }
@@ -9728,7 +9813,8 @@
           "everyday"
         ],
         "clues": [
-          "Device once commonly fitted with a rotary dial"
+          "Device once commonly fitted with a rotary dial",
+          "Device that once had a dial instead of buttons"
         ],
         "expression": "telephone"
       }
@@ -9743,7 +9829,8 @@
           "everyday"
         ],
         "clues": [
-          "Medium on which sitcoms and documentaries are shown"
+          "Medium on which sitcoms and documentaries are shown",
+          "Where viewers may channel-surf"
         ],
         "expression": "television"
       }
@@ -9863,7 +9950,8 @@
           "language"
         ],
         "clues": [
-          "Day after this one"
+          "Day after this one",
+          "When a procrastinator plans to start"
         ],
         "expression": "tomorrow"
       }
@@ -10298,7 +10386,8 @@
           "language"
         ],
         "clues": [
-          "Day before this one"
+          "Day before this one",
+          "When today's memories may have been made"
         ],
         "expression": "yesterday"
       }
