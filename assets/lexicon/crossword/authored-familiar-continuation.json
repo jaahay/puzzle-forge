@@ -263,7 +263,7 @@
           "food"
         ],
         "clues": [
-          "Curved fruit sold in bunches"
+          "Curved yellow fruits sold in bunches"
         ],
         "expression": "bananas"
       }
@@ -543,7 +543,7 @@
     "answer": "BISCUIT",
     "senses": [
       {
-        "meaning": "small baked bread or cookie",
+        "meaning": "small baked US quick bread",
         "topics": [
           "food"
         ],
@@ -558,7 +558,7 @@
     "answer": "BISCUITS",
     "senses": [
       {
-        "meaning": "small baked breads or cookies",
+        "meaning": "British sweet or savory baked snacks",
         "topics": [
           "food"
         ],
@@ -1313,7 +1313,7 @@
           "technology"
         ],
         "clues": [
-          "Rendered unusable, as a damaged data file"
+          "Left with invalid data, as a file after a failed write"
         ],
         "expression": "corrupted"
       }
@@ -1778,7 +1778,7 @@
           "everyday"
         ],
         "clues": [
-          "Judged to be suitable"
+          "Judged or considered, in a formal assessment"
         ],
         "expression": "deemed"
       }
@@ -2538,12 +2538,12 @@
     "answer": "DIGITS",
     "senses": [
       {
-        "meaning": "numerical symbols",
+        "meaning": "single symbols in a numeral",
         "topics": [
           "mathematics"
         ],
         "clues": [
-          "Symbols from zero through nine"
+          "Individual symbols of a telephone number"
         ],
         "expression": "digits"
       }
