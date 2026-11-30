@@ -23,7 +23,7 @@
           "sports"
         ],
         "clues": [
-          "Basketball attempt that misses even the rim"
+          "Basketball attempt that touches neither rim nor backboard"
         ],
         "expression": "airball"
       }
@@ -783,12 +783,12 @@
     "answer": "INFIELDFLY",
     "senses": [
       {
-        "meaning": "baseball rule regarding a pop-up",
+        "meaning": "fair pop-up subject to the infield fly rule",
         "topics": [
           "sports"
         ],
         "clues": [
-          "Baseball rule that prevents an easy pop-up from becoming an opportunistic double play"
+          "Fair pop-up that may result in an automatic out to protect baserunners"
         ],
         "expression": "infield fly"
       }
@@ -1313,7 +1313,7 @@
           "sports"
         ],
         "clues": [
-          "What the I stands for in RBI, together with the R and B"
+          "Unit of credit a batter may earn by driving home a teammate"
         ],
         "expression": "run batted in"
       }
@@ -1358,7 +1358,7 @@
           "sports"
         ],
         "clues": [
-          "Bag between shortstop and the player wearing the number four position in a scorebook"
+          "Bag a baseball runner reaches after rounding first"
         ],
         "expression": "second base"
       }
