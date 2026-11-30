@@ -1,0 +1,2957 @@
+[
+  {
+    "answer": "ABILITIES",
+    "senses": [
+      {
+        "meaning": "skills or capabilities",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Things a person is capable of doing"
+        ],
+        "expression": "abilities"
+      }
+    ]
+  },
+  {
+    "answer": "ACCEPTING",
+    "senses": [
+      {
+        "meaning": "agreeing to receive something",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Taking what is offered rather than declining it"
+        ],
+        "expression": "accepting"
+      }
+    ]
+  },
+  {
+    "answer": "ACCEPTS",
+    "senses": [
+      {
+        "meaning": "agrees to receive",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Takes an offered gift"
+        ],
+        "expression": "accepts"
+      }
+    ]
+  },
+  {
+    "answer": "ACCORDED",
+    "senses": [
+      {
+        "meaning": "granted or bestowed",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Granted a particular honor or privilege"
+        ],
+        "expression": "accorded"
+      }
+    ]
+  },
+  {
+    "answer": "ACCORDING",
+    "senses": [
+      {
+        "meaning": "in agreement with a source",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "___ to the report"
+        ],
+        "expression": "according"
+      }
+    ]
+  },
+  {
+    "answer": "ACCORDS",
+    "senses": [
+      {
+        "meaning": "formal agreements",
+        "topics": [
+          "politics"
+        ],
+        "clues": [
+          "Formal agreements between parties"
+        ],
+        "expression": "accords"
+      }
+    ]
+  },
+  {
+    "answer": "ACCOUNTS",
+    "senses": [
+      {
+        "meaning": "records of financial transactions",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Ledgers kept by a bookkeeper"
+        ],
+        "expression": "accounts"
+      }
+    ]
+  },
+  {
+    "answer": "ACHIEVED",
+    "senses": [
+      {
+        "meaning": "successfully attained",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Managed to accomplish"
+        ],
+        "expression": "achieved"
+      }
+    ]
+  },
+  {
+    "answer": "ACHIEVES",
+    "senses": [
+      {
+        "meaning": "successfully attains",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Reaches a desired goal"
+        ],
+        "expression": "achieves"
+      }
+    ]
+  },
+  {
+    "answer": "ACHIEVING",
+    "senses": [
+      {
+        "meaning": "successfully attaining",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Making a goal a reality"
+        ],
+        "expression": "achieving"
+      }
+    ]
+  },
+  {
+    "answer": "ACQUIRED",
+    "senses": [
+      {
+        "meaning": "obtained",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Came into possession of"
+        ],
+        "expression": "acquired"
+      }
+    ]
+  },
+  {
+    "answer": "ACQUIRES",
+    "senses": [
+      {
+        "meaning": "obtains",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Comes to own"
+        ],
+        "expression": "acquires"
+      }
+    ]
+  },
+  {
+    "answer": "ACQUIRING",
+    "senses": [
+      {
+        "meaning": "obtaining",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Obtaining new items for a collection"
+        ],
+        "expression": "acquiring"
+      }
+    ]
+  },
+  {
+    "answer": "ACTIONS",
+    "senses": [
+      {
+        "meaning": "things done",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "What speaks louder than words, proverbially"
+        ],
+        "expression": "actions"
+      }
+    ]
+  },
+  {
+    "answer": "ACTIVITIES",
+    "senses": [
+      {
+        "meaning": "things undertaken",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Things on a summer camp's daily schedule"
+        ],
+        "expression": "activities"
+      }
+    ]
+  },
+  {
+    "answer": "ADDING",
+    "senses": [
+      {
+        "meaning": "combining quantities by addition",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Finding the total of two numbers"
+        ],
+        "expression": "adding"
+      }
+    ]
+  },
+  {
+    "answer": "ADDRESSED",
+    "senses": [
+      {
+        "meaning": "directed written correspondence",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Wrote the recipient's details on an envelope"
+        ],
+        "expression": "addressed"
+      }
+    ]
+  },
+  {
+    "answer": "ADDRESSES",
+    "senses": [
+      {
+        "meaning": "locations for delivery",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Details needed by a mail carrier"
+        ],
+        "expression": "addresses"
+      }
+    ]
+  },
+  {
+    "answer": "ADDRESSING",
+    "senses": [
+      {
+        "meaning": "speaking directly to an audience",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Speaking to an assembled crowd"
+        ],
+        "expression": "addressing"
+      }
+    ]
+  },
+  {
+    "answer": "ADMINISTRATION",
+    "senses": [
+      {
+        "meaning": "management of an institution",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "People or processes responsible for running an institution"
+        ],
+        "expression": "administration"
+      }
+    ]
+  },
+  {
+    "answer": "ADMITS",
+    "senses": [
+      {
+        "meaning": "acknowledges as true",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Owns up to an error"
+        ],
+        "expression": "admits"
+      }
+    ]
+  },
+  {
+    "answer": "ADMITTED",
+    "senses": [
+      {
+        "meaning": "acknowledged as true",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Confessed to doing something"
+        ],
+        "expression": "admitted"
+      }
+    ]
+  },
+  {
+    "answer": "ADMITTING",
+    "senses": [
+      {
+        "meaning": "acknowledging as true",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Owning up to a mistake"
+        ],
+        "expression": "admitting"
+      }
+    ]
+  },
+  {
+    "answer": "ADOPTING",
+    "senses": [
+      {
+        "meaning": "taking up a practice",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Beginning to follow a new custom"
+        ],
+        "expression": "adopting"
+      }
+    ]
+  },
+  {
+    "answer": "ADOPTS",
+    "senses": [
+      {
+        "meaning": "takes up a practice",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Takes on a new approach"
+        ],
+        "expression": "adopts"
+      }
+    ]
+  },
+  {
+    "answer": "ADVANCED",
+    "senses": [
+      {
+        "meaning": "moved forward",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Made headway"
+        ],
+        "expression": "advanced"
+      }
+    ]
+  },
+  {
+    "answer": "ADVANCES",
+    "senses": [
+      {
+        "meaning": "moves forward",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Makes progress toward a destination"
+        ],
+        "expression": "advances"
+      }
+    ]
+  },
+  {
+    "answer": "ADVANCING",
+    "senses": [
+      {
+        "meaning": "moving forward",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Making headway toward an objective"
+        ],
+        "expression": "advancing"
+      }
+    ]
+  },
+  {
+    "answer": "ADVANTAGES",
+    "senses": [
+      {
+        "meaning": "favorable circumstances",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Benefits that give someone an edge"
+        ],
+        "expression": "advantages"
+      }
+    ]
+  },
+  {
+    "answer": "ADVERTISED",
+    "senses": [
+      {
+        "meaning": "promoted to prospective buyers",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Publicized a product to attract customers"
+        ],
+        "expression": "advertised"
+      }
+    ]
+  },
+  {
+    "answer": "ADVERTISES",
+    "senses": [
+      {
+        "meaning": "promotes to prospective buyers",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Runs commercials for"
+        ],
+        "expression": "advertises"
+      }
+    ]
+  },
+  {
+    "answer": "ADVERTISING",
+    "senses": [
+      {
+        "meaning": "promotion of products or services",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Business of attracting customers through promotional messages"
+        ],
+        "expression": "advertising"
+      }
+    ]
+  },
+  {
+    "answer": "ADVISES",
+    "senses": [
+      {
+        "meaning": "offers guidance",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Makes recommendations to"
+        ],
+        "expression": "advises"
+      }
+    ]
+  },
+  {
+    "answer": "ADVISING",
+    "senses": [
+      {
+        "meaning": "offering guidance",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Counseling someone about a decision"
+        ],
+        "expression": "advising"
+      }
+    ]
+  },
+  {
+    "answer": "AFFECTED",
+    "senses": [
+      {
+        "meaning": "influenced",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Had an impact on"
+        ],
+        "expression": "affected"
+      }
+    ]
+  },
+  {
+    "answer": "AFFECTING",
+    "senses": [
+      {
+        "meaning": "influencing",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Having an impact on"
+        ],
+        "expression": "affecting"
+      }
+    ]
+  },
+  {
+    "answer": "AGREEING",
+    "senses": [
+      {
+        "meaning": "expressing concurrence",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Saying yes to a proposal"
+        ],
+        "expression": "agreeing"
+      }
+    ]
+  },
+  {
+    "answer": "AGREES",
+    "senses": [
+      {
+        "meaning": "expresses concurrence",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Shares another person's opinion"
+        ],
+        "expression": "agrees"
+      }
+    ]
+  },
+  {
+    "answer": "AIMING",
+    "senses": [
+      {
+        "meaning": "directing toward a target",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Pointing an arrow toward the bull's-eye"
+        ],
+        "expression": "aiming"
+      }
+    ]
+  },
+  {
+    "answer": "ALGORITHMS",
+    "senses": [
+      {
+        "meaning": "systematic computational procedures",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Step-by-step procedures a computer can follow"
+        ],
+        "expression": "algorithms"
+      }
+    ]
+  },
+  {
+    "answer": "ALLOWING",
+    "senses": [
+      {
+        "meaning": "permitting",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Giving someone permission to proceed"
+        ],
+        "expression": "allowing"
+      }
+    ]
+  },
+  {
+    "answer": "ALLOWS",
+    "senses": [
+      {
+        "meaning": "permits",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Gives permission for"
+        ],
+        "expression": "allows"
+      }
+    ]
+  },
+  {
+    "answer": "ALTERING",
+    "senses": [
+      {
+        "meaning": "making changes",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Changing the fit of a garment, perhaps"
+        ],
+        "expression": "altering"
+      }
+    ]
+  },
+  {
+    "answer": "ALTERNATIVELY",
+    "senses": [
+      {
+        "meaning": "as another possibility",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "As another option"
+        ],
+        "expression": "alternatively"
+      }
+    ]
+  },
+  {
+    "answer": "ALTERNATIVES",
+    "senses": [
+      {
+        "meaning": "other available choices",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Options available instead of the first choice"
+        ],
+        "expression": "alternatives"
+      }
+    ]
+  },
+  {
+    "answer": "ALTERS",
+    "senses": [
+      {
+        "meaning": "modifies",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Makes changes to"
+        ],
+        "expression": "alters"
+      }
+    ]
+  },
+  {
+    "answer": "AMUSES",
+    "senses": [
+      {
+        "meaning": "entertains",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Gets a laugh from"
+        ],
+        "expression": "amuses"
+      }
+    ]
+  },
+  {
+    "answer": "ANALOG",
+    "senses": [
+      {
+        "meaning": "continuous rather than digital",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Like a traditional clock with hands"
+        ],
+        "expression": "analog"
+      }
+    ]
+  },
+  {
+    "answer": "ANNOYED",
+    "senses": [
+      {
+        "meaning": "irritated",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Bothered by a repeated interruption"
+        ],
+        "expression": "annoyed"
+      }
+    ]
+  },
+  {
+    "answer": "ANSWERED",
+    "senses": [
+      {
+        "meaning": "responded to",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Replied to a question"
+        ],
+        "expression": "answered"
+      }
+    ]
+  },
+  {
+    "answer": "ANSWERING",
+    "senses": [
+      {
+        "meaning": "responding to",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Picking up a ringing telephone, perhaps"
+        ],
+        "expression": "answering"
+      }
+    ]
+  },
+  {
+    "answer": "APOLOGIES",
+    "senses": [
+      {
+        "meaning": "expressions of regret",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Words offered after causing offense"
+        ],
+        "expression": "apologies"
+      }
+    ]
+  },
+  {
+    "answer": "APPEARED",
+    "senses": [
+      {
+        "meaning": "came into view",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Became visible"
+        ],
+        "expression": "appeared"
+      }
+    ]
+  },
+  {
+    "answer": "APPEARING",
+    "senses": [
+      {
+        "meaning": "coming into view",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Emerging from behind a curtain"
+        ],
+        "expression": "appearing"
+      }
+    ]
+  },
+  {
+    "answer": "APPLICATIONS",
+    "senses": [
+      {
+        "meaning": "formal requests",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Forms submitted by prospective employees"
+        ],
+        "expression": "applications"
+      }
+    ]
+  },
+  {
+    "answer": "APPLYING",
+    "senses": [
+      {
+        "meaning": "submitting a request",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Seeking a job by submitting a resume"
+        ],
+        "expression": "applying"
+      }
+    ]
+  },
+  {
+    "answer": "APPRECIATED",
+    "senses": [
+      {
+        "meaning": "recognized the value of",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Recognized the worth of"
+        ],
+        "expression": "appreciated"
+      }
+    ]
+  },
+  {
+    "answer": "APPRECIATES",
+    "senses": [
+      {
+        "meaning": "recognizes the value of",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Is grateful for"
+        ],
+        "expression": "appreciates"
+      }
+    ]
+  },
+  {
+    "answer": "APPRECIATING",
+    "senses": [
+      {
+        "meaning": "increasing in value",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Going up in market value"
+        ],
+        "expression": "appreciating"
+      }
+    ]
+  },
+  {
+    "answer": "APPROVED",
+    "senses": [
+      {
+        "meaning": "gave permission for",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Gave the go-ahead to"
+        ],
+        "expression": "approved"
+      }
+    ]
+  },
+  {
+    "answer": "APPROVES",
+    "senses": [
+      {
+        "meaning": "gives permission for",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Gives the green light to"
+        ],
+        "expression": "approves"
+      }
+    ]
+  },
+  {
+    "answer": "APPROVING",
+    "senses": [
+      {
+        "meaning": "giving permission",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Signing off on a proposal"
+        ],
+        "expression": "approving"
+      }
+    ]
+  },
+  {
+    "answer": "ARGUED",
+    "senses": [
+      {
+        "meaning": "engaged in a disagreement",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Exchanged opposing views heatedly"
+        ],
+        "expression": "argued"
+      }
+    ]
+  },
+  {
+    "answer": "ARGUES",
+    "senses": [
+      {
+        "meaning": "presents a case",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Makes a case for a position"
+        ],
+        "expression": "argues"
+      }
+    ]
+  },
+  {
+    "answer": "ARGUING",
+    "senses": [
+      {
+        "meaning": "engaging in a disagreement",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Exchanging heated opposing views"
+        ],
+        "expression": "arguing"
+      }
+    ]
+  },
+  {
+    "answer": "ARGUMENTS",
+    "senses": [
+      {
+        "meaning": "reasoned cases",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Cases put forward in a debate"
+        ],
+        "expression": "arguments"
+      }
+    ]
+  },
+  {
+    "answer": "ARISES",
+    "senses": [
+      {
+        "meaning": "comes into existence",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Crops up"
+        ],
+        "expression": "arises"
+      }
+    ]
+  },
+  {
+    "answer": "ARRANGED",
+    "senses": [
+      {
+        "meaning": "put into order",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Placed in a particular sequence"
+        ],
+        "expression": "arranged"
+      }
+    ]
+  },
+  {
+    "answer": "ARRANGEMENTS",
+    "senses": [
+      {
+        "meaning": "plans or preparations",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Preparations made ahead of an event"
+        ],
+        "expression": "arrangements"
+      }
+    ]
+  },
+  {
+    "answer": "ARRANGES",
+    "senses": [
+      {
+        "meaning": "puts into order",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Sets out in a particular order"
+        ],
+        "expression": "arranges"
+      }
+    ]
+  },
+  {
+    "answer": "ARRANGING",
+    "senses": [
+      {
+        "meaning": "putting into order",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Setting flowers in a vase"
+        ],
+        "expression": "arranging"
+      }
+    ]
+  },
+  {
+    "answer": "ARRIVING",
+    "senses": [
+      {
+        "meaning": "reaching a destination",
+        "topics": [
+          "travel"
+        ],
+        "clues": [
+          "Getting to one's destination"
+        ],
+        "expression": "arriving"
+      }
+    ]
+  },
+  {
+    "answer": "ARTICLES",
+    "senses": [
+      {
+        "meaning": "written compositions",
+        "topics": [
+          "media"
+        ],
+        "clues": [
+          "Pieces published in a magazine"
+        ],
+        "expression": "articles"
+      }
+    ]
+  },
+  {
+    "answer": "ASKING",
+    "senses": [
+      {
+        "meaning": "requesting information",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Posing a question"
+        ],
+        "expression": "asking"
+      }
+    ]
+  },
+  {
+    "answer": "ASSOCIATED",
+    "senses": [
+      {
+        "meaning": "connected in thought",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Linked in someone's mind"
+        ],
+        "expression": "associated"
+      }
+    ]
+  },
+  {
+    "answer": "ASSOCIATES",
+    "senses": [
+      {
+        "meaning": "colleagues",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Professional colleagues"
+        ],
+        "expression": "associates"
+      }
+    ]
+  },
+  {
+    "answer": "ASSOCIATING",
+    "senses": [
+      {
+        "meaning": "connecting in thought",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Linking two ideas in one's mind"
+        ],
+        "expression": "associating"
+      }
+    ]
+  },
+  {
+    "answer": "ASSUMES",
+    "senses": [
+      {
+        "meaning": "takes for granted",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Supposes without proof"
+        ],
+        "expression": "assumes"
+      }
+    ]
+  },
+  {
+    "answer": "ASSUMING",
+    "senses": [
+      {
+        "meaning": "taking for granted",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Taking something to be true without proof"
+        ],
+        "expression": "assuming"
+      }
+    ]
+  },
+  {
+    "answer": "ASSURED",
+    "senses": [
+      {
+        "meaning": "confident",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Self-confident"
+        ],
+        "expression": "assured"
+      }
+    ]
+  },
+  {
+    "answer": "ASSURING",
+    "senses": [
+      {
+        "meaning": "giving reassurance",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Putting someone's worries at rest"
+        ],
+        "expression": "assuring"
+      }
+    ]
+  },
+  {
+    "answer": "ATTACHED",
+    "senses": [
+      {
+        "meaning": "fastened to something",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Secured to another object"
+        ],
+        "expression": "attached"
+      }
+    ]
+  },
+  {
+    "answer": "ATTACHING",
+    "senses": [
+      {
+        "meaning": "fastening to something",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Fastening a label to a parcel"
+        ],
+        "expression": "attaching"
+      }
+    ]
+  },
+  {
+    "answer": "ATTACK",
+    "senses": [
+      {
+        "meaning": "offensive action",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Offensive move against an opposing team"
+        ],
+        "expression": "attack"
+      }
+    ]
+  },
+  {
+    "answer": "ATTEMPTED",
+    "senses": [
+      {
+        "meaning": "tried",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Made an effort to do"
+        ],
+        "expression": "attempted"
+      }
+    ]
+  },
+  {
+    "answer": "ATTEMPTING",
+    "senses": [
+      {
+        "meaning": "trying",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Making an effort to succeed"
+        ],
+        "expression": "attempting"
+      }
+    ]
+  },
+  {
+    "answer": "ATTEMPTS",
+    "senses": [
+      {
+        "meaning": "efforts to accomplish something",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Tries at a difficult task"
+        ],
+        "expression": "attempts"
+      }
+    ]
+  },
+  {
+    "answer": "ATTENDED",
+    "senses": [
+      {
+        "meaning": "was present at",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Went to a meeting"
+        ],
+        "expression": "attended"
+      }
+    ]
+  },
+  {
+    "answer": "ATTENDING",
+    "senses": [
+      {
+        "meaning": "being present at",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Taking one's seat at a scheduled lecture"
+        ],
+        "expression": "attending"
+      }
+    ]
+  },
+  {
+    "answer": "AUTHORITIES",
+    "senses": [
+      {
+        "meaning": "official bodies with power",
+        "topics": [
+          "politics"
+        ],
+        "clues": [
+          "Officials responsible for enforcing regulations"
+        ],
+        "expression": "authorities"
+      }
+    ]
+  },
+  {
+    "answer": "AUTOMATICALLY",
+    "senses": [
+      {
+        "meaning": "without manual intervention",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Without requiring a person to initiate each step"
+        ],
+        "expression": "automatically"
+      }
+    ]
+  },
+  {
+    "answer": "AVOIDING",
+    "senses": [
+      {
+        "meaning": "keeping away from",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Steering clear of"
+        ],
+        "expression": "avoiding"
+      }
+    ]
+  },
+  {
+    "answer": "AVOIDS",
+    "senses": [
+      {
+        "meaning": "keeps away from",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Steers clear of"
+        ],
+        "expression": "avoids"
+      }
+    ]
+  },
+  {
+    "answer": "BACKED",
+    "senses": [
+      {
+        "meaning": "supported",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Lent one's support to"
+        ],
+        "expression": "backed"
+      }
+    ]
+  },
+  {
+    "answer": "BASING",
+    "senses": [
+      {
+        "meaning": "founding on a particular premise",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Grounding a conclusion on evidence"
+        ],
+        "expression": "basing"
+      }
+    ]
+  },
+  {
+    "answer": "BECOMING",
+    "senses": [
+      {
+        "meaning": "flattering in appearance",
+        "topics": [
+          "fashion"
+        ],
+        "clues": [
+          "Flattering, as a garment"
+        ],
+        "expression": "becoming"
+      }
+    ]
+  },
+  {
+    "answer": "BEGINS",
+    "senses": [
+      {
+        "meaning": "starts",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Gets under way"
+        ],
+        "expression": "begins"
+      }
+    ]
+  },
+  {
+    "answer": "BELIEVED",
+    "senses": [
+      {
+        "meaning": "accepted as true",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Took at face value"
+        ],
+        "expression": "believed"
+      }
+    ]
+  },
+  {
+    "answer": "BELIEVES",
+    "senses": [
+      {
+        "meaning": "accepts as true",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Holds to be true"
+        ],
+        "expression": "believes"
+      }
+    ]
+  },
+  {
+    "answer": "BELIEVING",
+    "senses": [
+      {
+        "meaning": "accepting as true",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Taking a claim on faith"
+        ],
+        "expression": "believing"
+      }
+    ]
+  },
+  {
+    "answer": "BENEFITS",
+    "senses": [
+      {
+        "meaning": "advantages",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Positive effects of a change"
+        ],
+        "expression": "benefits"
+      }
+    ]
+  },
+  {
+    "answer": "BETTING",
+    "senses": [
+      {
+        "meaning": "placing wagers",
+        "topics": [
+          "games"
+        ],
+        "clues": [
+          "Putting money on an uncertain outcome"
+        ],
+        "expression": "betting"
+      }
+    ]
+  },
+  {
+    "answer": "BIDDING",
+    "senses": [
+      {
+        "meaning": "making offers at an auction",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Offering progressively higher prices at an auction"
+        ],
+        "expression": "bidding"
+      }
+    ]
+  },
+  {
+    "answer": "BITING",
+    "senses": [
+      {
+        "meaning": "cutting with the teeth",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Sinking one's teeth into"
+        ],
+        "expression": "biting"
+      }
+    ]
+  },
+  {
+    "answer": "BORROWED",
+    "senses": [
+      {
+        "meaning": "took for temporary use",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Took a library book home with the intention of returning it"
+        ],
+        "expression": "borrowed"
+      }
+    ]
+  },
+  {
+    "answer": "BORROWING",
+    "senses": [
+      {
+        "meaning": "taking for temporary use",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Taking out a book from a lending library"
+        ],
+        "expression": "borrowing"
+      }
+    ]
+  },
+  {
+    "answer": "BOTHERED",
+    "senses": [
+      {
+        "meaning": "troubled or annoyed",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Was troubled by"
+        ],
+        "expression": "bothered"
+      }
+    ]
+  },
+  {
+    "answer": "BOTHERING",
+    "senses": [
+      {
+        "meaning": "causing annoyance",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Causing irritation"
+        ],
+        "expression": "bothering"
+      }
+    ]
+  },
+  {
+    "answer": "BRACKETS",
+    "senses": [
+      {
+        "meaning": "paired punctuation marks",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Square punctuation marks used around an editorial insertion"
+        ],
+        "expression": "brackets"
+      }
+    ]
+  },
+  {
+    "answer": "BRANCHES",
+    "senses": [
+      {
+        "meaning": "limbs of a tree",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "What a bird may perch on in a tree"
+        ],
+        "expression": "branches"
+      }
+    ]
+  },
+  {
+    "answer": "BREAKING",
+    "senses": [
+      {
+        "meaning": "causing to fracture",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Snapping a twig in two"
+        ],
+        "expression": "breaking"
+      }
+    ]
+  },
+  {
+    "answer": "BREAKS",
+    "senses": [
+      {
+        "meaning": "interruptions or intervals",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Intervals for rest between periods of work"
+        ],
+        "expression": "breaks"
+      }
+    ]
+  },
+  {
+    "answer": "BRINGING",
+    "senses": [
+      {
+        "meaning": "carrying toward a destination",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Carrying an item along to a party"
+        ],
+        "expression": "bringing"
+      }
+    ]
+  },
+  {
+    "answer": "BRINGS",
+    "senses": [
+      {
+        "meaning": "carries toward a destination",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Arrives with"
+        ],
+        "expression": "brings"
+      }
+    ]
+  },
+  {
+    "answer": "BROADCASTING",
+    "senses": [
+      {
+        "meaning": "transmitting programs to an audience",
+        "topics": [
+          "media"
+        ],
+        "clues": [
+          "Sending programs out over the airwaves"
+        ],
+        "expression": "broadcasting"
+      }
+    ]
+  },
+  {
+    "answer": "BROADCASTS",
+    "senses": [
+      {
+        "meaning": "transmitted programs",
+        "topics": [
+          "media"
+        ],
+        "clues": [
+          "Programs sent over radio or television"
+        ],
+        "expression": "broadcasts"
+      }
+    ]
+  },
+  {
+    "answer": "BUILDINGS",
+    "senses": [
+      {
+        "meaning": "constructed structures",
+        "topics": [
+          "architecture"
+        ],
+        "clues": [
+          "Structures that may house offices or shops"
+        ],
+        "expression": "buildings"
+      }
+    ]
+  },
+  {
+    "answer": "BUILDS",
+    "senses": [
+      {
+        "meaning": "constructs",
+        "topics": [
+          "architecture"
+        ],
+        "clues": [
+          "Puts together a structure"
+        ],
+        "expression": "builds"
+      }
+    ]
+  },
+  {
+    "answer": "BURIES",
+    "senses": [
+      {
+        "meaning": "places underground",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Covers with earth"
+        ],
+        "expression": "buries"
+      }
+    ]
+  },
+  {
+    "answer": "BURYING",
+    "senses": [
+      {
+        "meaning": "placing underground",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Putting something beneath the soil"
+        ],
+        "expression": "burying"
+      }
+    ]
+  },
+  {
+    "answer": "BUYING",
+    "senses": [
+      {
+        "meaning": "purchasing",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Paying money to acquire something"
+        ],
+        "expression": "buying"
+      }
+    ]
+  },
+  {
+    "answer": "CALCULATIONS",
+    "senses": [
+      {
+        "meaning": "mathematical computations",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Work done to obtain numerical results"
+        ],
+        "expression": "calculations"
+      }
+    ]
+  },
+  {
+    "answer": "CALLING",
+    "senses": [
+      {
+        "meaning": "making a telephone call",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Dialing someone's telephone number"
+        ],
+        "expression": "calling"
+      }
+    ]
+  },
+  {
+    "answer": "CARRYING",
+    "senses": [
+      {
+        "meaning": "supporting while transporting",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Holding a load while moving it"
+        ],
+        "expression": "carrying"
+      }
+    ]
+  },
+  {
+    "answer": "CATCHING",
+    "senses": [
+      {
+        "meaning": "intercepting a moving object",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Grabbing a thrown ball before it lands"
+        ],
+        "expression": "catching"
+      }
+    ]
+  },
+  {
+    "answer": "CATEGORIES",
+    "senses": [
+      {
+        "meaning": "classes of things",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Groups into which items are sorted"
+        ],
+        "expression": "categories"
+      }
+    ]
+  },
+  {
+    "answer": "CAUSES",
+    "senses": [
+      {
+        "meaning": "things that produce effects",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Reasons why things happen"
+        ],
+        "expression": "causes"
+      }
+    ]
+  },
+  {
+    "answer": "CHANGING",
+    "senses": [
+      {
+        "meaning": "making or becoming different",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Making something different from before"
+        ],
+        "expression": "changing"
+      }
+    ]
+  },
+  {
+    "answer": "CHANNELS",
+    "senses": [
+      {
+        "meaning": "television station frequencies or streams",
+        "topics": [
+          "media"
+        ],
+        "clues": [
+          "Choices available on a television remote"
+        ],
+        "expression": "channels"
+      }
+    ]
+  },
+  {
+    "answer": "CHARACTERS",
+    "senses": [
+      {
+        "meaning": "fictional persons",
+        "topics": [
+          "literature"
+        ],
+        "clues": [
+          "People portrayed in a novel"
+        ],
+        "expression": "characters"
+      }
+    ]
+  },
+  {
+    "answer": "CHARGED",
+    "senses": [
+      {
+        "meaning": "demanded a price",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Asked for payment of a stated amount"
+        ],
+        "expression": "charged"
+      }
+    ]
+  },
+  {
+    "answer": "CHARGES",
+    "senses": [
+      {
+        "meaning": "fees",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Amounts billed for services"
+        ],
+        "expression": "charges"
+      }
+    ]
+  },
+  {
+    "answer": "CHARGING",
+    "senses": [
+      {
+        "meaning": "replenishing electrical energy",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Replenishing a phone battery"
+        ],
+        "expression": "charging"
+      }
+    ]
+  },
+  {
+    "answer": "CHECKING",
+    "senses": [
+      {
+        "meaning": "examining for accuracy",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Examining a calculation for errors"
+        ],
+        "expression": "checking"
+      }
+    ]
+  },
+  {
+    "answer": "CHECKS",
+    "senses": [
+      {
+        "meaning": "bank payment orders",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Written orders directing a bank to pay money"
+        ],
+        "expression": "checks"
+      }
+    ]
+  },
+  {
+    "answer": "CHOOSING",
+    "senses": [
+      {
+        "meaning": "selecting",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Picking one of several options"
+        ],
+        "expression": "choosing"
+      }
+    ]
+  },
+  {
+    "answer": "CIRCUMSTANCES",
+    "senses": [
+      {
+        "meaning": "surrounding conditions",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Conditions surrounding an event"
+        ],
+        "expression": "circumstances"
+      }
+    ]
+  },
+  {
+    "answer": "CLAIMING",
+    "senses": [
+      {
+        "meaning": "asserting ownership",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Asserting one's right to something"
+        ],
+        "expression": "claiming"
+      }
+    ]
+  },
+  {
+    "answer": "CLAIMS",
+    "senses": [
+      {
+        "meaning": "assertions",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Statements presented as true"
+        ],
+        "expression": "claims"
+      }
+    ]
+  },
+  {
+    "answer": "CLASSES",
+    "senses": [
+      {
+        "meaning": "groups of students",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Groups of pupils taught together"
+        ],
+        "expression": "classes"
+      }
+    ]
+  },
+  {
+    "answer": "CLEARING",
+    "senses": [
+      {
+        "meaning": "removing obstacles",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Removing debris from a path"
+        ],
+        "expression": "clearing"
+      }
+    ]
+  },
+  {
+    "answer": "CLEARS",
+    "senses": [
+      {
+        "meaning": "removes obstructions from",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Removes obstacles from a route"
+        ],
+        "expression": "clears"
+      }
+    ]
+  },
+  {
+    "answer": "CLOSES",
+    "senses": [
+      {
+        "meaning": "shuts",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Brings a door to its shut position"
+        ],
+        "expression": "closes"
+      }
+    ]
+  },
+  {
+    "answer": "CODING",
+    "senses": [
+      {
+        "meaning": "writing computer programs",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Writing instructions in a programming language"
+        ],
+        "expression": "coding"
+      }
+    ]
+  },
+  {
+    "answer": "COLLECTING",
+    "senses": [
+      {
+        "meaning": "gathering items",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Gathering stamps for a hobby"
+        ],
+        "expression": "collecting"
+      }
+    ]
+  },
+  {
+    "answer": "COLLECTS",
+    "senses": [
+      {
+        "meaning": "gathers",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Accumulates items as a hobby"
+        ],
+        "expression": "collects"
+      }
+    ]
+  },
+  {
+    "answer": "COLLEGES",
+    "senses": [
+      {
+        "meaning": "institutions of higher learning",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Institutions awarding undergraduate degrees"
+        ],
+        "expression": "colleges"
+      }
+    ]
+  },
+  {
+    "answer": "COMBINATION",
+    "senses": [
+      {
+        "meaning": "group of joined elements",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "A set of things brought together"
+        ],
+        "expression": "combination"
+      }
+    ]
+  },
+  {
+    "answer": "COMBINATIONS",
+    "senses": [
+      {
+        "meaning": "groups of joined elements",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Sets of ingredients used together"
+        ],
+        "expression": "combinations"
+      }
+    ]
+  },
+  {
+    "answer": "COMBINED",
+    "senses": [
+      {
+        "meaning": "joined together",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Brought together into one group"
+        ],
+        "expression": "combined"
+      }
+    ]
+  },
+  {
+    "answer": "COMBINES",
+    "senses": [
+      {
+        "meaning": "joins together",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Brings separate ingredients together"
+        ],
+        "expression": "combines"
+      }
+    ]
+  },
+  {
+    "answer": "COMBINING",
+    "senses": [
+      {
+        "meaning": "joining together",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Mixing several ingredients into one"
+        ],
+        "expression": "combining"
+      }
+    ]
+  },
+  {
+    "answer": "COMMANDS",
+    "senses": [
+      {
+        "meaning": "orders or instructions",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Instructions typed at a terminal"
+        ],
+        "expression": "commands"
+      }
+    ]
+  },
+  {
+    "answer": "COMMENTED",
+    "senses": [
+      {
+        "meaning": "expressed an observation",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Offered an observation about something"
+        ],
+        "expression": "commented"
+      }
+    ]
+  },
+  {
+    "answer": "COMMENTING",
+    "senses": [
+      {
+        "meaning": "expressing observations",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Adding one's remarks to a discussion"
+        ],
+        "expression": "commenting"
+      }
+    ]
+  },
+  {
+    "answer": "COMMENTS",
+    "senses": [
+      {
+        "meaning": "remarks",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Remarks posted beneath an article"
+        ],
+        "expression": "comments"
+      }
+    ]
+  },
+  {
+    "answer": "COMMUNICATE",
+    "senses": [
+      {
+        "meaning": "exchange information",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Convey information to someone else"
+        ],
+        "expression": "communicate"
+      }
+    ]
+  },
+  {
+    "answer": "COMMUNICATION",
+    "senses": [
+      {
+        "meaning": "exchange of information",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Exchange of messages between people"
+        ],
+        "expression": "communication"
+      }
+    ]
+  },
+  {
+    "answer": "COMMUNICATIONS",
+    "senses": [
+      {
+        "meaning": "messages or correspondence",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Messages exchanged between offices"
+        ],
+        "expression": "communications"
+      }
+    ]
+  },
+  {
+    "answer": "COMPARED",
+    "senses": [
+      {
+        "meaning": "examined for likeness or difference",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Examined two things side by side"
+        ],
+        "expression": "compared"
+      }
+    ]
+  },
+  {
+    "answer": "COMPARES",
+    "senses": [
+      {
+        "meaning": "examines for likeness or difference",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Looks for similarities and differences between things"
+        ],
+        "expression": "compares"
+      }
+    ]
+  },
+  {
+    "answer": "COMPARING",
+    "senses": [
+      {
+        "meaning": "examining for likeness or difference",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Looking at two items to see how they differ"
+        ],
+        "expression": "comparing"
+      }
+    ]
+  },
+  {
+    "answer": "COMPATIBILITY",
+    "senses": [
+      {
+        "meaning": "ability to work together",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Ability of two devices to work together"
+        ],
+        "expression": "compatibility"
+      }
+    ]
+  },
+  {
+    "answer": "COMPETITION",
+    "senses": [
+      {
+        "meaning": "contest among rivals",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Event in which entrants vie for a prize"
+        ],
+        "expression": "competition"
+      }
+    ]
+  },
+  {
+    "answer": "COMPLAINED",
+    "senses": [
+      {
+        "meaning": "expressed dissatisfaction",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Voiced a grievance"
+        ],
+        "expression": "complained"
+      }
+    ]
+  },
+  {
+    "answer": "COMPLAINING",
+    "senses": [
+      {
+        "meaning": "expressing dissatisfaction",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Voicing displeasure about something"
+        ],
+        "expression": "complaining"
+      }
+    ]
+  },
+  {
+    "answer": "COMPLAINS",
+    "senses": [
+      {
+        "meaning": "expresses dissatisfaction",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Voices a grievance"
+        ],
+        "expression": "complains"
+      }
+    ]
+  },
+  {
+    "answer": "COMPLAINTS",
+    "senses": [
+      {
+        "meaning": "expressions of dissatisfaction",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Grievances submitted to customer service"
+        ],
+        "expression": "complaints"
+      }
+    ]
+  },
+  {
+    "answer": "COMPLETED",
+    "senses": [
+      {
+        "meaning": "finished",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Brought a task to an end"
+        ],
+        "expression": "completed"
+      }
+    ]
+  },
+  {
+    "answer": "COMPLETES",
+    "senses": [
+      {
+        "meaning": "finishes",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Brings a task to its conclusion"
+        ],
+        "expression": "completes"
+      }
+    ]
+  },
+  {
+    "answer": "COMPLETING",
+    "senses": [
+      {
+        "meaning": "finishing",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Bringing a task to its conclusion"
+        ],
+        "expression": "completing"
+      }
+    ]
+  },
+  {
+    "answer": "COMPLICATED",
+    "senses": [
+      {
+        "meaning": "complex",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Involving many interconnected details"
+        ],
+        "expression": "complicated"
+      }
+    ]
+  },
+  {
+    "answer": "COMPLICATES",
+    "senses": [
+      {
+        "meaning": "makes more complex",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Makes a situation harder to untangle"
+        ],
+        "expression": "complicates"
+      }
+    ]
+  },
+  {
+    "answer": "COMPLICATING",
+    "senses": [
+      {
+        "meaning": "making more complex",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Adding difficulties to an already tricky situation"
+        ],
+        "expression": "complicating"
+      }
+    ]
+  },
+  {
+    "answer": "COMPONENTS",
+    "senses": [
+      {
+        "meaning": "constituent parts",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Individual parts that make up a device"
+        ],
+        "expression": "components"
+      }
+    ]
+  },
+  {
+    "answer": "COMPOSED",
+    "senses": [
+      {
+        "meaning": "created music or writing",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Wrote a piece of music"
+        ],
+        "expression": "composed"
+      }
+    ]
+  },
+  {
+    "answer": "COMPOSES",
+    "senses": [
+      {
+        "meaning": "creates music or writing",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Writes music"
+        ],
+        "expression": "composes"
+      }
+    ]
+  },
+  {
+    "answer": "COMPOSING",
+    "senses": [
+      {
+        "meaning": "creating music or writing",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Writing a new melody"
+        ],
+        "expression": "composing"
+      }
+    ]
+  },
+  {
+    "answer": "COMPOSITION",
+    "senses": [
+      {
+        "meaning": "musical work",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Musical work written for performance"
+        ],
+        "expression": "composition"
+      }
+    ]
+  },
+  {
+    "answer": "COMPREHENSIVE",
+    "senses": [
+      {
+        "meaning": "covering all relevant aspects",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Covering all or nearly all relevant aspects"
+        ],
+        "expression": "comprehensive"
+      }
+    ]
+  },
+  {
+    "answer": "COMPUTED",
+    "senses": [
+      {
+        "meaning": "calculated",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Worked out mathematically"
+        ],
+        "expression": "computed"
+      }
+    ]
+  },
+  {
+    "answer": "COMPUTERS",
+    "senses": [
+      {
+        "meaning": "electronic data processing machines",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Machines that execute software"
+        ],
+        "expression": "computers"
+      }
+    ]
+  },
+  {
+    "answer": "COMPUTES",
+    "senses": [
+      {
+        "meaning": "calculates",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Works out a numerical result"
+        ],
+        "expression": "computes"
+      }
+    ]
+  },
+  {
+    "answer": "COMPUTING",
+    "senses": [
+      {
+        "meaning": "use of computers",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Field concerned with the use of digital processing machines"
+        ],
+        "expression": "computing"
+      }
+    ]
+  },
+  {
+    "answer": "CONCERNED",
+    "senses": [
+      {
+        "meaning": "worried",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Feeling worried about a situation"
+        ],
+        "expression": "concerned"
+      }
+    ]
+  },
+  {
+    "answer": "CONCERNING",
+    "senses": [
+      {
+        "meaning": "relating to",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Regarding a particular subject"
+        ],
+        "expression": "concerning"
+      }
+    ]
+  },
+  {
+    "answer": "CONCERNS",
+    "senses": [
+      {
+        "meaning": "worries",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Sources of unease"
+        ],
+        "expression": "concerns"
+      }
+    ]
+  },
+  {
+    "answer": "CONDITIONS",
+    "senses": [
+      {
+        "meaning": "states or circumstances",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Circumstances under which something occurs"
+        ],
+        "expression": "conditions"
+      }
+    ]
+  },
+  {
+    "answer": "CONFIRMED",
+    "senses": [
+      {
+        "meaning": "verified as true",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Established as correct"
+        ],
+        "expression": "confirmed"
+      }
+    ]
+  },
+  {
+    "answer": "CONFIRMING",
+    "senses": [
+      {
+        "meaning": "verifying as true",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Establishing that a report is accurate"
+        ],
+        "expression": "confirming"
+      }
+    ]
+  },
+  {
+    "answer": "CONFIRMS",
+    "senses": [
+      {
+        "meaning": "verifies as true",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Establishes the accuracy of a claim"
+        ],
+        "expression": "confirms"
+      }
+    ]
+  },
+  {
+    "answer": "CONFUSES",
+    "senses": [
+      {
+        "meaning": "bewilders",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Leaves someone puzzled"
+        ],
+        "expression": "confuses"
+      }
+    ]
+  },
+  {
+    "answer": "CONFUSING",
+    "senses": [
+      {
+        "meaning": "difficult to understand",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Hard to make sense of"
+        ],
+        "expression": "confusing"
+      }
+    ]
+  },
+  {
+    "answer": "CONNECTED",
+    "senses": [
+      {
+        "meaning": "linked",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Joined by a link"
+        ],
+        "expression": "connected"
+      }
+    ]
+  },
+  {
+    "answer": "CONNECTING",
+    "senses": [
+      {
+        "meaning": "linking",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Joining two points together"
+        ],
+        "expression": "connecting"
+      }
+    ]
+  },
+  {
+    "answer": "CONNECTIONS",
+    "senses": [
+      {
+        "meaning": "links",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Links between parts of a network"
+        ],
+        "expression": "connections"
+      }
+    ]
+  },
+  {
+    "answer": "CONNECTS",
+    "senses": [
+      {
+        "meaning": "links",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Joins two things together"
+        ],
+        "expression": "connects"
+      }
+    ]
+  }
+]
