@@ -41,7 +41,7 @@ This model currently applies to Sudoku and should be reused by numeric grid puzz
 Alphabetic puzzles should share the Word Guess-style input model when answers are constrained by puzzle structure:
 
 - the game owns the active row, slot, or answer target;
-- a custom letter keyboard writes letters;
+- the shared alphabetic keypad provides QWERTY presentation, roving focus, arrow navigation, responsive visibility and optional key feedback; puzzle owners supply letter, deletion and optional leading-action semantics;
 - physical keyboard events dispatch the same semantic input actions;
 - Enter submits when submission is part of the puzzle loop;
 - Backspace removes the previous editable letter;

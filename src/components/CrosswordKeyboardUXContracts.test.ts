@@ -2,6 +2,7 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 
 const source = readFileSync(new URL("./CrosswordBoard.tsx", import.meta.url), "utf8");
+const styles = readFileSync(new URL("../site/crossword.css", import.meta.url), "utf8");
 
 describe("Crossword keyboard workspace ownership", () => {
   it("hands off only the committed Crossword catalog focus to a non-editable board", () => {
@@ -16,6 +17,15 @@ describe("Crossword keyboard workspace ownership", () => {
     expect(handoff).toContain("[disabled, identity]");
     expect(source).toContain('class="crossword-grid" ref={grid} tabIndex={-1} role="group"');
     expect(handoff).not.toContain("querySelector");
+  });
+
+  it("uses non-text cells and the shared alphabetic keypad", () => {
+    expect(source).not.toContain("<input");
+    expect(source).toContain('<button type="button" data-crossword-cell={cell}');
+    expect(source).toContain("<AlphabeticKeypad");
+    expect(source).toContain("applyKey(key, !retainFocus, selection, false)");
+    expect(source).toContain('!solved || completionPhase !== "completed"');
+    expect(styles).toContain("(max-height: 48rem) and (any-pointer: coarse)");
   });
 
   it("accepts letters before cell focus through the same transition as focused input", () => {

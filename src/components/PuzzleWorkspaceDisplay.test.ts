@@ -105,8 +105,10 @@ describe("universal workspace display composition", () => {
     expect(crossword).toContain("@container (min-width: 36rem)");
     const crosswordBoard = read("./CrosswordBoard.tsx");
     expect(crosswordBoard.indexOf('class="crossword-grid"')).toBeLessThan(crosswordBoard.indexOf('class="crossword-active-clue"'));
-    expect(wordGuess).toContain("@media (any-pointer: coarse)");
-    expect(wordGuess).toContain(".word-guess-keyboard { display: grid; }");
+    const keypad = read("../site/alphabetic-keypad.css");
+    expect(keypad).toContain("@media (any-pointer: coarse)");
+    expect(keypad).toContain(".alphabetic-keypad { display: grid; }");
+    expect(wordGuess).toContain("--word-guess-input-reserve: 16rem;");
     expect(read("./WordGuessGame.tsx")).toContain('"--word-guess-rows": puzzle.height');
     expect(read("../site/numeric-grid.css")).toContain(".futoshiki-workspace .numeric-grid-digit-pad");
   });

@@ -1,0 +1,68 @@
+.alphabetic-keypad {
+  box-sizing: border-box;
+  display: grid;
+  gap: 0.35rem;
+  width: min(100%, 42rem);
+  margin-inline: auto;
+}
+
+.alphabetic-keypad-row {
+  display: flex;
+  width: 100%;
+  gap: clamp(0.15rem, 0.8vw, 0.3rem);
+  justify-content: center;
+}
+
+.alphabetic-key {
+  box-sizing: border-box;
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: 2.75rem;
+  min-height: 2.8rem;
+  border: 1px solid #334155;
+  border-radius: 0.65rem;
+  padding: 0.35rem 0.1rem;
+  color: #e5e7eb;
+  background: #1e293b;
+  font-size: 0.9rem;
+  font-weight: 750;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.alphabetic-key.wide {
+  flex-grow: 1.8;
+  max-width: 5.5rem;
+  font-size: 0.75rem;
+}
+
+.alphabetic-key.correct {
+  border-color: #a7f3d0;
+  color: #0f172a;
+  background: #a7f3d0;
+}
+
+.alphabetic-key.present {
+  border-color: #facc15;
+  color: #0f172a;
+  background: #facc15;
+}
+
+.alphabetic-key.absent {
+  color: #e5e7eb;
+  background: #334155;
+}
+
+.alphabetic-key:active:not(:disabled) { transform: translateY(1px); }
+.alphabetic-key:focus-visible {
+  outline: 2px solid #93c5fd;
+  outline-offset: 1px;
+}
+.alphabetic-key:disabled { opacity: 0.68; cursor: default; }
+
+@media (min-width: 701px) and (pointer: fine) and (hover: hover) {
+  .alphabetic-keypad { display: none; }
+}
+@media (any-pointer: coarse) {
+  .alphabetic-keypad { display: grid; }
+}

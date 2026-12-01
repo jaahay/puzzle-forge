@@ -8,6 +8,8 @@ import {
 import { getCrosswordIncorrectCells, isCrosswordComplete, type CrosswordHistoryAction, type CrosswordProgress } from "../games/crossword/progress";
 import { isPuzzleModalOpen, shouldHandlePuzzleShortcut } from "../interactions/keyboardOwnership";
 import { getPuzzleHistoryShortcutAction } from "./PuzzleHistoryActions";
+import { AlphabeticKeypad } from "./AlphabeticKeypad";
+import type { CompletionPresentationPhase } from "./usePuzzleCompletionPresentation";
 import "../site/crossword.css";
 
 type Props = {
@@ -19,6 +21,7 @@ type Props = {
   resetVersion?: number;
   checked?: boolean;
   controls?: ComponentChildren;
+  completionPhase: CompletionPresentationPhase;
 };
 
 const directions: readonly CrosswordDirection[] = ["across", "down"];
@@ -26,7 +29,7 @@ const directionLabel = (direction: CrosswordDirection) => direction === "across"
 
 // The parent owns the resource and progress. Only selection and focus live
 // here; no private persistence, generation, or completion state.
-export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, disabled = false, controls, resetVersion = 0, checked = false }: Props) => {
+export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, disabled = false, controls, completionPhase, resetVersion = 0, checked = false }: Props) => {
   // Reset only transient selection, not the surrounding controls or their focus.
   const identity = JSON.stringify([board.seed, board.checksum, resetVersion]);
   const [stored, setStored] = useState(() => ({ identity, selection: initialCrosswordSelection(board) }));
@@ -35,6 +38,8 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
     setStored(current => current.identity === identity ? current : { identity, selection: initialCrosswordSelection(board) });
   }, [identity, board]);
   const grid = useRef<HTMLDivElement>(null);
+  const [announcement, setAnnouncement] = useState("");
+  useEffect(() => setAnnouncement(""), [identity]);
 
   // A committed catalog choice can leave its select focused while generation
   // finishes. Hand off only that focus, never a later focused control or input.
@@ -59,17 +64,17 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
   const incorrect = new Set(checked ? getCrosswordIncorrectCells(board, progress) : []);
   const select = (next: CrosswordSelection, focus = true, scroll = false) => {
     setStored({ identity, selection: next });
-    const target = grid.current?.querySelector<HTMLInputElement>(`[data-crossword-cell="${next.cell}"]`);
-    if (focus && target) { target.focus({ preventScroll: true }); target.select(); }
+    const target = grid.current?.querySelector<HTMLButtonElement>(`[data-crossword-cell="${next.cell}"]`);
+    if (focus && target) target.focus({ preventScroll: true });
     if (scroll) target?.scrollIntoView({ block: "nearest", inline: "nearest" });
   };
-  const applyKey = (key: string, focus = true, from = selection) => {
+  const applyKey = (key: string, focus = true, from = selection, scroll = true) => {
     if (disabled || isPuzzleModalOpen()) return false;
     const action = applyCrosswordKey(board, progress, from, key);
     if (!action) return false;
     if (action.progress !== progress) onProgressChange(action.progress);
-    select(action.selection, focus || isCrosswordComplete(board, action.progress), true);
-    return true;
+    select(action.selection, focus || isCrosswordComplete(board, action.progress), scroll);
+    return action;
   };
   // Like Word Guess, the selected cell is ready even before DOM focus enters
   // the board. Claim only ordinary letters from an otherwise unowned page;
@@ -86,7 +91,7 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
     return () => document.removeEventListener("keydown", onPageKeyDown);
   });
 
-  const onCellKeyDown = (event: JSX.TargetedKeyboardEvent<HTMLInputElement>, cell: number) => {
+  const onCellKeyDown = (event: JSX.TargetedKeyboardEvent<HTMLButtonElement>, cell: number) => {
     if (event.defaultPrevented || event.isComposing || isPuzzleModalOpen()) return;
     const history = getPuzzleHistoryShortcutAction(event);
     if (history) {
@@ -108,21 +113,19 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
     }
   };
 
-  const onCellInput = (event: JSX.TargetedEvent<HTMLInputElement, Event>, cell: number) => {
-    const input = event.currentTarget;
-    if ("isComposing" in event && event.isComposing) return;
-    const value = input.value;
-    const letter = value.match(/[A-Za-z]/g)?.at(-1);
-    // Native keyboards may emit input rather than keydown. Restore the
-    // controlled value until the parent accepts the common transition.
-    input.value = progress.letters[cell] === "." ? "" : progress.letters[cell];
-    // Native editing menus may send history input events without a keydown.
-    if ("inputType" in event && (event.inputType === "historyUndo" || event.inputType === "historyRedo")) {
-      if (!disabled && !solved && !isPuzzleModalOpen()) onHistory(event.inputType === "historyUndo" ? "undo" : "redo");
-      return;
+  const onScreenKey = (key: string, retainFocus: boolean) => {
+    if (disabled || solved || isPuzzleModalOpen()) return;
+    const action = applyKey(key, !retainFocus, selection, false);
+    if (!action) return;
+    if (retainFocus) {
+      const next = action.selection;
+      const nextEntry = activeCrosswordEntry(board, next);
+      const letter = action.progress.letters[next.cell];
+      const editedCell = key === "Backspace" ? next.cell : selection.cell;
+      const position = (cell: number) => `row ${Math.floor(cell / board.width) + 1}, column ${cell % board.width + 1}`;
+      const edit = key === "Backspace" && action.progress !== progress ? `Cleared ${position(editedCell)}. ` : /^[A-Z]$/.test(key) ? `${key} at ${position(editedCell)}. ` : "";
+      setAnnouncement(`${edit}${nextEntry ? nextEntry.number + " " + directionLabel(nextEntry.direction) + ". " + (key === "Enter" ? nextEntry.clue + ". " : "") : ""}${position(next.cell)}, ${letter === "." ? "empty" : letter}.`);
     }
-    if (value === "") applyKey("Backspace", true, { ...selection, cell });
-    else if (letter) applyKey(letter, true, { ...selection, cell });
   };
 
   return (
@@ -130,7 +133,7 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
       <div class="crossword-play">
       <div class="crossword-board-column">
         <div class="crossword-grid" ref={grid} tabIndex={-1} role="group" aria-label="Crossword letter cells"
-          aria-describedby={helpId} style={{ "--crossword-columns": board.width } as JSX.CSSProperties}>
+          aria-describedby={helpId} data-workspace-play-focus style={{ "--crossword-columns": board.width } as JSX.CSSProperties}>
           {board.blocks.map((block, cell) => {
             if (block) return <div key={cell} class="crossword-block" aria-hidden="true" />;
             const letter = progress.letters[cell] === "." ? "" : progress.letters[cell];
@@ -138,29 +141,36 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
             const selected = cell === selection.cell;
             return <div key={cell} class={`crossword-cell${selected ? ` selected direction-${selection.direction}` : ""}${incorrect.has(cell) ? " incorrect" : ""}`}>
               {number !== null && <span class="crossword-cell-number" aria-hidden="true">{number}</span>}
-              <input type="text" inputMode="text" autoComplete="off" autoCapitalize="characters" autoCorrect="off" spellcheck={false}
-                value={letter} readOnly={solved} data-crossword-cell={cell} disabled={disabled} tabIndex={selected ? 0 : -1}
-                aria-label={`Row ${Math.floor(cell / board.width) + 1}, column ${cell % board.width + 1}${number !== null ? ", number " + number : ""}${incorrect.has(cell) ? ", incorrect" : ""}`}
+              <button type="button" data-crossword-cell={cell} disabled={disabled} tabIndex={selected ? 0 : -1}
+                aria-label={`Row ${Math.floor(cell / board.width) + 1}, column ${cell % board.width + 1}${number !== null ? ", number " + number : ""}, ${letter || "empty"}${incorrect.has(cell) ? ", incorrect" : ""}`}
                 aria-current={selected ? "true" : undefined} aria-describedby={selected ? describedBy : undefined}
-                onFocus={event => {
-                  const target = event.currentTarget;
+                onFocus={() => {
                   setStored(current => {
                     const previous = current.identity === identity ? current.selection : initialCrosswordSelection(board);
                     return { identity, selection: selectCrosswordCell(board, previous, cell) };
                   });
-                  target.select();
                 }}
-                onClick={event => event.currentTarget.select()}
-                onKeyDown={event => onCellKeyDown(event, cell)}
-                onInput={event => onCellInput(event, cell)} />
+                onClick={() => { if (!isPuzzleModalOpen()) select(selectCrosswordCell(board, selection, cell)); }}
+                onKeyDown={event => onCellKeyDown(event, cell)}>{letter}</button>
               {incorrect.has(cell) && <span class="crossword-error-mark" aria-hidden="true">×</span>}
             </div>;
           })}
         </div>
-        {entry ? <p class="crossword-active-clue" aria-hidden="true">
+        <p id={helpId} class="sr-only">Type letters or use the on-screen keyboard to fill the active clue, even before selecting a cell. Filling an empty cell skips existing letters; replacing a letter moves one cell forward. Arrow keys move between cells and set direction. Enter or Space changes direction without moving. Backspace clears a letter. Choose a clue to change the active entry. Tab moves to the next control.</p>
+      </div>
+      <div class="crossword-action-column">
+        {entry ? <p class="crossword-active-clue" key={entryId(entry)} aria-hidden="true">
           <strong>{entry.number} {directionLabel(entry.direction)}</strong> · {entry.clue}
         </p> : null}
-        <p id={helpId} class="sr-only">Type letters to fill the active clue, even before selecting a cell. Filling an empty cell skips existing letters; replacing a letter moves one cell forward. Arrow keys move between cells and set direction. Enter or Space changes direction without moving. Backspace clears a letter. Choose a clue to change the active entry. Tab moves to the next control.</p>
+        <div class="sr-only" role="status">{announcement}</div>
+        {!solved || completionPhase !== "completed" ? <AlphabeticKeypad label="Crossword on-screen keyboard"
+          disabled={disabled || solved} onKey={onScreenKey}
+          leadingAction={{ key: "Enter", label: selection.direction === "across" ? "Down" : "Across",
+            ariaLabel: `Switch to ${selection.direction === "across" ? "Down" : "Across"}` }} /> : null}
+        <div class="crossword-feedback" role="status">{checked && !solved
+          ? incorrect.size ? `${incorrect.size} ${incorrect.size === 1 ? "letter" : "letters"} to review.` : "All entered letters are correct."
+          : filled && !solved ? "Grid filled — review your answers." : ""}</div>
+        {controls}
       </div>
       <aside class="crossword-clue-list" aria-label="Clues">
         {directions.map(direction => <section key={direction} aria-label={directionLabel(direction)}>
@@ -181,12 +191,6 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
           </ul>
         </section>)}
       </aside>
-      <div class="crossword-action-column">
-        <div class="crossword-feedback" role="status">{checked && !solved
-          ? incorrect.size ? `${incorrect.size} ${incorrect.size === 1 ? "letter" : "letters"} to review.` : "All entered letters are correct."
-          : filled && !solved ? "Grid filled — review your answers." : ""}</div>
-        {controls}
-      </div>
 
       </div>
     </section>

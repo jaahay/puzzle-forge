@@ -63,7 +63,7 @@ export const CrosswordWorkspace = ({
     status={!isGenerating && statusMessage ? <p class="status-line" aria-live="polite">{statusMessage}</p> : null}
     pendingReplacement={isGenerating && Boolean(board && progress)}
     board={board && progress ? <section class={`puzzle-panel crossword-panel${isArriving ? " puzzle-arrival" : ""}`} aria-label="Generated Crossword puzzle" inert={isGenerating}>
-      <CrosswordBoard board={board} progress={progress} disabled={disabled} resetVersion={resetVersion} checked={checked} controls={controls} onHistory={moveHistory}
+      <CrosswordBoard board={board} progress={progress} disabled={disabled} resetVersion={resetVersion} checked={checked} controls={controls} completionPhase={completion.phase} onHistory={moveHistory}
         onProgressChange={next => { if (onCrosswordProgressChange?.(board.id, next)) { setCheckedProgress(null); completion.recordCausativeInput(); } }} />
     </section> : isGenerating ? <section class="puzzle-panel puzzle-loading-panel" aria-label="Crossword is generating" aria-live="polite">
       <div class="puzzle-loading-copy"><strong>Generating Crossword</strong></div>

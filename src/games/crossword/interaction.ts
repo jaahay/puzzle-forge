@@ -56,7 +56,7 @@ const moveSpatially = (board: CrosswordBoard, selection: CrosswordSelection, key
   return selection;
 };
 
-// Hardware and native text input share the same transition. Navigation is
+// Hardware and puzzle-owned keys share the same transition. Navigation is
 // transient; only a changed progress value becomes a session action.
 export const applyCrosswordKey = (
   board: CrosswordBoard, progress: CrosswordProgress, selection: CrosswordSelection, key: string,
