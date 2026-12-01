@@ -125,8 +125,9 @@ export const generateMiniCrossword = (seed: string, bank: unknown): CrosswordBoa
     const { width, height, blocks, numbers, entries } = topology;
     const { solution } = candidate;
     const filledEntries = entries.map((entry, index) => ({ ...entry, clue: selectClue(candidate.answers[index], normalizedSeed) }));
-    // Exact baseline includes the displayed clue, geometry and solution.
-    const checksum = JSON.stringify(["mini", width, height, solution, filledEntries.map(entry => [entry.number, entry.direction, entry.cells, entry.clue])]);
+    // Progress depends on the fill and geometry, not on the displayed clues.
+    // The row-major solution includes blocks; entry geometry derives from them.
+    const checksum = JSON.stringify(["mini", width, height, solution]);
     return { format: "mini", seed: normalizedSeed, width, height, blocks, numbers, entries: filledEntries, solution, checksum };
   }
   throw new Error("Could not construct a valid Mini Crossword from the approved clue bank.");
