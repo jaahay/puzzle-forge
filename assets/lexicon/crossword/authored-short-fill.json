@@ -266,6 +266,16 @@
           "Limbs that go through a shirt's sleeves"
         ],
         "expression": "arms"
+      },
+      {
+        "meaning": "weapons",
+        "topics": [
+          "history"
+        ],
+        "clues": [
+          "Weapons covered by a military embargo"
+        ],
+        "expression": "arms"
       }
     ]
   },
@@ -401,6 +411,16 @@
           "Tools for chopping firewood"
         ],
         "expression": "axes"
+      },
+      {
+        "meaning": "reference lines in a coordinate system",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "The horizontal and vertical lines on a coordinate plane"
+        ],
+        "expression": "axes"
       }
     ]
   },
@@ -414,6 +434,16 @@
         ],
         "clues": [
           "Supports a proposed plan"
+        ],
+        "expression": "backs"
+      },
+      {
+        "meaning": "rear surfaces",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Sides of playing cards that conceal their values"
         ],
         "expression": "backs"
       }
@@ -491,6 +521,16 @@
           "Groups of musicians performing together"
         ],
         "expression": "bands"
+      },
+      {
+        "meaning": "strips or rings of material",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Loops of elastic used to hold bundles together"
+        ],
+        "expression": "bands"
       }
     ]
   },
@@ -506,6 +546,16 @@
           "Institutions where people deposit money"
         ],
         "expression": "banks"
+      },
+      {
+        "meaning": "land alongside rivers",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Where anglers may stand beside a river"
+        ],
+        "expression": "banks"
       }
     ]
   },
@@ -519,6 +569,16 @@
         ],
         "clues": [
           "Makes the characteristic sound of a dog"
+        ],
+        "expression": "barks"
+      },
+      {
+        "meaning": "outer layers of trees",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Outer coverings of different kinds of trees"
         ],
         "expression": "barks"
       }
@@ -576,6 +636,16 @@
           "Endures a heavy burden"
         ],
         "expression": "bears"
+      },
+      {
+        "meaning": "large mammals",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Grizzlies and pandas, for example"
+        ],
+        "expression": "bears"
       }
     ]
   },
@@ -591,6 +661,16 @@
           "Regular pulses in a musical passage"
         ],
         "expression": "beats"
+      },
+      {
+        "meaning": "defeats in a contest",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Comes out ahead of an opponent"
+        ],
+        "expression": "beats"
       }
     ]
   },
@@ -604,6 +684,16 @@
         ],
         "clues": [
           "Pieces of furniture with mattresses"
+        ],
+        "expression": "beds"
+      },
+      {
+        "meaning": "prepared areas for growing plants",
+        "topics": [
+          "garden"
+        ],
+        "clues": [
+          "Places for rows of tulips"
         ],
         "expression": "beds"
       }
@@ -771,6 +861,16 @@
           "Requests for payment arriving in the mail"
         ],
         "expression": "bills"
+      },
+      {
+        "meaning": "proposed laws",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Measures awaiting a legislative vote"
+        ],
+        "expression": "bills"
       }
     ]
   },
@@ -856,6 +956,16 @@
           "Sudden powerful rush of air"
         ],
         "expression": "blast"
+      },
+      {
+        "meaning": "very enjoyable experience informal",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "A terrific time, colloquially"
+        ],
+        "expression": "blast"
       }
     ]
   },
@@ -884,6 +994,16 @@
         ],
         "clues": [
           "Adjustable covering used to block sunlight"
+        ],
+        "expression": "blind"
+      },
+      {
+        "meaning": "unable to see",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Without sight"
         ],
         "expression": "blind"
       }
@@ -1051,6 +1171,16 @@
           "Volumes arranged on a library shelf"
         ],
         "expression": "books"
+      },
+      {
+        "meaning": "reserves in advance",
+        "topics": [
+          "travel"
+        ],
+        "clues": [
+          "Reserves a hotel room"
+        ],
+        "expression": "books"
       }
     ]
   },
@@ -1064,6 +1194,16 @@
         ],
         "clues": [
           "Having nothing interesting to do"
+        ],
+        "expression": "bored"
+      },
+      {
+        "meaning": "made a hole by drilling",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Drilled a hole through a plank"
         ],
         "expression": "bored"
       }
@@ -1186,6 +1326,16 @@
           "Gets on someone's nerves"
         ],
         "expression": "bugs"
+      },
+      {
+        "meaning": "concealed listening devices",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Hidden microphones in a spy story"
+        ],
+        "expression": "bugs"
       }
     ]
   },
@@ -1199,6 +1349,16 @@
         ],
         "clues": [
           "What tulips grow from"
+        ],
+        "expression": "bulbs"
+      },
+      {
+        "meaning": "electric light sources",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Replaceable sources of light in lamps"
         ],
         "expression": "bulbs"
       }
@@ -1382,6 +1542,16 @@
           "Hats with peaks, perhaps"
         ],
         "expression": "caps"
+      },
+      {
+        "meaning": "upper limits",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Maximum amounts allowed"
+        ],
+        "expression": "caps"
       }
     ]
   },
@@ -1457,6 +1627,16 @@
           "Matters heard in court"
         ],
         "expression": "cases"
+      },
+      {
+        "meaning": "containers or protective coverings",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Protective shells for phones"
+        ],
+        "expression": "cases"
       }
     ]
   },
@@ -1502,6 +1682,16 @@
           "Basic structural units of living organisms"
         ],
         "expression": "cells"
+      },
+      {
+        "meaning": "small rooms for prisoners",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Rooms behind prison bars"
+        ],
+        "expression": "cells"
       }
     ]
   },
@@ -1530,6 +1720,16 @@
         ],
         "clues": [
           "Appealing quality that makes someone likable"
+        ],
+        "expression": "charm"
+      },
+      {
+        "meaning": "small ornament",
+        "topics": [
+          "fashion"
+        ],
+        "clues": [
+          "Small ornament dangling from a bracelet"
         ],
         "expression": "charm"
       }
@@ -1652,6 +1852,16 @@
           "Cuts wood with an axe"
         ],
         "expression": "chops"
+      },
+      {
+        "meaning": "cuts of meat",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Cuts of lamb served with mint sauce"
+        ],
+        "expression": "chops"
       }
     ]
   },
@@ -1770,6 +1980,16 @@
         ],
         "clues": [
           "Little fasteners used to hold sheets together"
+        ],
+        "expression": "clips"
+      },
+      {
+        "meaning": "short video excerpts",
+        "topics": [
+          "media"
+        ],
+        "clues": [
+          "Brief excerpts from a movie"
         ],
         "expression": "clips"
       }
@@ -1900,6 +2120,16 @@
         ],
         "clues": [
           "Punctuation mark often used to introduce a list"
+        ],
+        "expression": "colon"
+      },
+      {
+        "meaning": "part of the large intestine",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Main section of the large intestine"
         ],
         "expression": "colon"
       }
@@ -2112,6 +2342,16 @@
           "Jeweled headwear worn by a monarch"
         ],
         "expression": "crown"
+      },
+      {
+        "meaning": "top of the head",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Highest part of one's head"
+        ],
+        "expression": "crown"
       }
     ]
   },
@@ -2155,6 +2395,16 @@
         ],
         "clues": [
           "Press something until it breaks or flattens"
+        ],
+        "expression": "crush"
+      },
+      {
+        "meaning": "infatuation",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Infatuation with someone one might be shy around"
         ],
         "expression": "crush"
       }
@@ -2337,6 +2587,16 @@
           "Actions, especially ones of moral significance"
         ],
         "expression": "deeds"
+      },
+      {
+        "meaning": "documents establishing ownership",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Documents that convey title to property"
+        ],
+        "expression": "deeds"
       }
     ]
   },
@@ -2412,6 +2672,16 @@
           "Comes to the end of its life"
         ],
         "expression": "dies"
+      },
+      {
+        "meaning": "tools for shaping or cutting material",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Tools used to stamp shapes out of sheet metal"
+        ],
+        "expression": "dies"
       }
     ]
   },
@@ -2425,6 +2695,16 @@
         ],
         "clues": [
           "Makes holes using a shovel"
+        ],
+        "expression": "digs"
+      },
+      {
+        "meaning": "lodgings informal",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Temporary lodgings, informally"
         ],
         "expression": "digs"
       }
@@ -2652,6 +2932,16 @@
           "Makes pictures using a pencil"
         ],
         "expression": "draws"
+      },
+      {
+        "meaning": "ends in ties",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Finishes with neither side winning"
+        ],
+        "expression": "draws"
       }
     ]
   },
@@ -2742,6 +3032,16 @@
           "Little beads of liquid falling from a pipette"
         ],
         "expression": "drops"
+      },
+      {
+        "meaning": "lets fall",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Lets something slip from one's grasp"
+        ],
+        "expression": "drops"
       }
     ]
   },
@@ -2800,6 +3100,16 @@
         ],
         "clues": [
           "Water birds that often paddle across ponds"
+        ],
+        "expression": "ducks"
+      },
+      {
+        "meaning": "lowers the head to avoid something",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Bends down quickly to avoid a low branch"
         ],
         "expression": "ducks"
       }
@@ -2875,6 +3185,16 @@
         ],
         "clues": [
           "Parts of the head covered by earmuffs"
+        ],
+        "expression": "ears"
+      },
+      {
+        "meaning": "heads of grain",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Parts of corn plants husked before cooking"
         ],
         "expression": "ears"
       }
@@ -3072,6 +3392,16 @@
           "Surfaces of a cube"
         ],
         "expression": "faces"
+      },
+      {
+        "meaning": "sides of a solid",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Six squares on a cube"
+        ],
+        "expression": "faces"
       }
     ]
   },
@@ -3117,6 +3447,16 @@
           "Briefly lose consciousness"
         ],
         "expression": "faint"
+      },
+      {
+        "meaning": "barely perceptible",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Hardly audible, as a distant whisper"
+        ],
+        "expression": "faint"
       }
     ]
   },
@@ -3130,6 +3470,16 @@
         ],
         "clues": [
           "Moves downward under gravity"
+        ],
+        "expression": "falls"
+      },
+      {
+        "meaning": "waterfalls",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Cascades such as Niagara"
         ],
         "expression": "falls"
       }
@@ -3185,6 +3535,16 @@
         ],
         "clues": [
           "Gives a pet its dinner"
+        ],
+        "expression": "feeds"
+      },
+      {
+        "meaning": "streams of published content",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Streams of posts on social media"
         ],
         "expression": "feeds"
       }
@@ -3260,6 +3620,16 @@
         ],
         "clues": [
           "Ordinal position between fourth and sixth"
+        ],
+        "expression": "fifth"
+      },
+      {
+        "meaning": "musical interval of five scale degrees",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Interval from C up to G"
         ],
         "expression": "fifth"
       }
@@ -3527,6 +3897,16 @@
           "Insects attracted to a picnic lunch"
         ],
         "expression": "flies"
+      },
+      {
+        "meaning": "travels through the air",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Travels by plane"
+        ],
+        "expression": "flies"
       }
     ]
   },
@@ -3587,6 +3967,16 @@
           "Even with the adjacent surface"
         ],
         "expression": "flush"
+      },
+      {
+        "meaning": "reddening of the skin",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Rosy coloring brought on by embarrassment"
+        ],
+        "expression": "flush"
       }
     ]
   },
@@ -3600,6 +3990,16 @@
         ],
         "clues": [
           "Creases left when paper is bent over"
+        ],
+        "expression": "folds"
+      },
+      {
+        "meaning": "enclosures for sheep",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Enclosures for flocks"
         ],
         "expression": "folds"
       }
@@ -3630,6 +4030,16 @@
         ],
         "clues": [
           "Lettering styles selectable in a word processor"
+        ],
+        "expression": "fonts"
+      },
+      {
+        "meaning": "basins for baptism",
+        "topics": [
+          "religion"
+        ],
+        "clues": [
+          "Basins holding water for baptisms"
         ],
         "expression": "fonts"
       }
@@ -3677,6 +4087,16 @@
           "Documents with boxes to fill in"
         ],
         "expression": "forms"
+      },
+      {
+        "meaning": "takes shape",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Comes into a recognizable shape"
+        ],
+        "expression": "forms"
       }
     ]
   },
@@ -3705,6 +4125,16 @@
         ],
         "clues": [
           "Openly expressing one's true opinion"
+        ],
+        "expression": "frank"
+      },
+      {
+        "meaning": "hot dog informal",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Sausage often served in a bun, informally"
         ],
         "expression": "frank"
       }
@@ -4037,6 +4467,16 @@
           "Objectives one works toward"
         ],
         "expression": "goals"
+      },
+      {
+        "meaning": "scores in certain sports",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Scores made by sending the ball into a soccer net"
+        ],
+        "expression": "goals"
       }
     ]
   },
@@ -4112,6 +4552,16 @@
           "Elegance of a dancer's movements"
         ],
         "expression": "grace"
+      },
+      {
+        "meaning": "prayer before a meal",
+        "topics": [
+          "religion"
+        ],
+        "clues": [
+          "Prayer said before dinner"
+        ],
+        "expression": "grace"
       }
     ]
   },
@@ -4125,6 +4575,16 @@
         ],
         "clues": [
           "Mark received on a school assignment"
+        ],
+        "expression": "grade"
+      },
+      {
+        "meaning": "slope of a road",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Incline of a road"
         ],
         "expression": "grade"
       }
@@ -4277,6 +4737,16 @@
           "Chops with rough blows"
         ],
         "expression": "hacks"
+      },
+      {
+        "meaning": "clever practical shortcuts",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Clever little tricks that save effort"
+        ],
+        "expression": "hacks"
       }
     ]
   },
@@ -4350,6 +4820,16 @@
         ],
         "clues": [
           "What gloves are made to cover"
+        ],
+        "expression": "hands"
+      },
+      {
+        "meaning": "clock pointers",
+        "topics": [
+          "time"
+        ],
+        "clues": [
+          "Pointers on an analog clock"
         ],
         "expression": "hands"
       }
@@ -4512,6 +4992,16 @@
           "Makes something warmer"
         ],
         "expression": "heats"
+      },
+      {
+        "meaning": "preliminary races",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Preliminary races that determine the finalists"
+        ],
+        "expression": "heats"
       }
     ]
   },
@@ -4570,6 +5060,16 @@
         ],
         "clues": [
           "Puts something out of sight"
+        ],
+        "expression": "hides"
+      },
+      {
+        "meaning": "animal skins",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Animal skins tanned to make leather"
         ],
         "expression": "hides"
       }
@@ -4631,6 +5131,16 @@
         ],
         "clues": [
           "Makes forceful contact with"
+        ],
+        "expression": "hits"
+      },
+      {
+        "meaning": "popular successes",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Songs that climb the charts"
         ],
         "expression": "hits"
       }
@@ -4708,6 +5218,16 @@
           "Curved fasteners on a coat rack"
         ],
         "expression": "hooks"
+      },
+      {
+        "meaning": "catchy musical passages",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Catchy parts of songs that stick in your head"
+        ],
+        "expression": "hooks"
       }
     ]
   },
@@ -4751,6 +5271,16 @@
         ],
         "clues": [
           "People who invite guests to a gathering"
+        ],
+        "expression": "hosts"
+      },
+      {
+        "meaning": "organisms harboring parasites",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Organisms in which parasites live"
         ],
         "expression": "hosts"
       }
@@ -4826,6 +5356,16 @@
         ],
         "clues": [
           "Small clickable symbols on a desktop"
+        ],
+        "expression": "icons"
+      },
+      {
+        "meaning": "venerated religious images",
+        "topics": [
+          "religion"
+        ],
+        "clues": [
+          "Sacred images in Orthodox churches"
         ],
         "expression": "icons"
       }
@@ -4931,6 +5471,16 @@
         ],
         "clues": [
           "Sweet fruit preserves spread on bread"
+        ],
+        "expression": "jams"
+      },
+      {
+        "meaning": "traffic blockages",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Traffic snarl-ups"
         ],
         "expression": "jams"
       }
@@ -5067,6 +5617,16 @@
         ],
         "clues": [
           "Youngsters, informally"
+        ],
+        "expression": "kids"
+      },
+      {
+        "meaning": "young goats",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Baby goats"
         ],
         "expression": "kids"
       }
@@ -5249,6 +5809,16 @@
           "Shows others the way"
         ],
         "expression": "leads"
+      },
+      {
+        "meaning": "pieces of information for an investigation",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Promising tips for a detective"
+        ],
+        "expression": "leads"
       }
     ]
   },
@@ -5354,6 +5924,16 @@
           "Statements intended to deceive"
         ],
         "expression": "lies"
+      },
+      {
+        "meaning": "rests in a horizontal position",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Reclines on a couch"
+        ],
+        "expression": "lies"
       }
     ]
   },
@@ -5367,6 +5947,16 @@
         ],
         "clues": [
           "Raises to a higher position"
+        ],
+        "expression": "lifts"
+      },
+      {
+        "meaning": "elevators British",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Elevators, in Britain"
         ],
         "expression": "lifts"
       }
@@ -5444,6 +6034,16 @@
           "Queues at ticket counters"
         ],
         "expression": "lines"
+      },
+      {
+        "meaning": "words spoken by an actor",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Words an actor rehearses"
+        ],
+        "expression": "lines"
       }
     ]
   },
@@ -5457,6 +6057,16 @@
         ],
         "clues": [
           "Connections between web pages, for example"
+        ],
+        "expression": "links"
+      },
+      {
+        "meaning": "golf course on coastal terrain",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Seaside golf course"
         ],
         "expression": "links"
       }
@@ -5547,6 +6157,16 @@
         ],
         "clues": [
           "Mechanisms opened with keys"
+        ],
+        "expression": "locks"
+      },
+      {
+        "meaning": "tresses of hair",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Tresses"
         ],
         "expression": "locks"
       }
@@ -5834,6 +6454,16 @@
           "Grades awarded for schoolwork"
         ],
         "expression": "marks"
+      },
+      {
+        "meaning": "visible traces",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Traces left by muddy shoes"
+        ],
+        "expression": "marks"
       }
     ]
   },
@@ -5984,6 +6614,16 @@
           "Sites where minerals are extracted"
         ],
         "expression": "mines"
+      },
+      {
+        "meaning": "explosive devices",
+        "topics": [
+          "history"
+        ],
+        "clues": [
+          "Explosive hazards that may be buried underground"
+        ],
+        "expression": "mines"
       }
     ]
   },
@@ -6059,6 +6699,16 @@
           "Get onto a horse"
         ],
         "expression": "mount"
+      },
+      {
+        "meaning": "support for an object",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Backing on which a photograph is displayed"
+        ],
+        "expression": "mount"
       }
     ]
   },
@@ -6104,6 +6754,16 @@
           "Handled vessels for hot drinks"
         ],
         "expression": "mugs"
+      },
+      {
+        "meaning": "attacks and robs",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Attacks someone to steal their belongings"
+        ],
+        "expression": "mugs"
       }
     ]
   },
@@ -6117,6 +6777,16 @@
         ],
         "clues": [
           "Body preserved by ancient Egyptian embalming"
+        ],
+        "expression": "mummy"
+      },
+      {
+        "meaning": "mother British informal",
+        "topics": [
+          "family"
+        ],
+        "clues": [
+          "Mum, affectionately in Britain"
         ],
         "expression": "mummy"
       }
@@ -6147,6 +6817,16 @@
         ],
         "clues": [
           "Fasteners driven into wood with a hammer"
+        ],
+        "expression": "nails"
+      },
+      {
+        "meaning": "hard coverings of fingers or toes",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "What a manicurist may file"
         ],
         "expression": "nails"
       }
@@ -6237,6 +6917,16 @@
         ],
         "clues": [
           "Mesh devices for catching fish"
+        ],
+        "expression": "nets"
+      },
+      {
+        "meaning": "earns after deductions",
+        "topics": [
+          "money"
+        ],
+        "clues": [
+          "Takes home after expenses"
         ],
         "expression": "nets"
       }
@@ -6342,6 +7032,16 @@
         ],
         "clues": [
           "Brief written records made during a lecture"
+        ],
+        "expression": "notes"
+      },
+      {
+        "meaning": "musical tones",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Sounds represented by marks on a staff"
         ],
         "expression": "notes"
       }
@@ -6554,6 +7254,16 @@
           "Blocks of paper for taking notes"
         ],
         "expression": "pads"
+      },
+      {
+        "meaning": "cushioning materials",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Cushions worn by a hockey player"
+        ],
+        "expression": "pads"
       }
     ]
   },
@@ -6719,6 +7429,16 @@
           "People of comparable age or status"
         ],
         "expression": "peers"
+      },
+      {
+        "meaning": "looks intently",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Looks closely through a keyhole"
+        ],
+        "expression": "peers"
       }
     ]
   },
@@ -6747,6 +7467,16 @@
         ],
         "clues": [
           "Chooses one of several options"
+        ],
+        "expression": "picks"
+      },
+      {
+        "meaning": "small tools for playing strings",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Small implements for strumming guitars"
         ],
         "expression": "picks"
       }
@@ -6807,6 +7537,16 @@
         ],
         "clues": [
           "Squeeze between thumb and forefinger"
+        ],
+        "expression": "pinch"
+      },
+      {
+        "meaning": "small amount of an ingredient",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Tiny amount of salt between two fingers"
         ],
         "expression": "pinch"
       }
@@ -6879,6 +7619,16 @@
           "Works performed by actors onstage"
         ],
         "expression": "plays"
+      },
+      {
+        "meaning": "performs music",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Performs a tune on an instrument"
+        ],
+        "expression": "plays"
       }
     ]
   },
@@ -6892,6 +7642,16 @@
         ],
         "clues": [
           "Sequences of events in works of fiction"
+        ],
+        "expression": "plots"
+      },
+      {
+        "meaning": "small pieces of land",
+        "topics": [
+          "garden"
+        ],
+        "clues": [
+          "Parcels of land in a community garden"
         ],
         "expression": "plots"
       }
@@ -6970,6 +7730,16 @@
           "Harbors where ships load cargo"
         ],
         "expression": "ports"
+      },
+      {
+        "meaning": "computer connection points",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Sockets into which USB cables may fit"
+        ],
+        "expression": "ports"
       }
     ]
   },
@@ -7013,6 +7783,16 @@
         ],
         "clues": [
           "Upright supports for a fence"
+        ],
+        "expression": "posts"
+      },
+      {
+        "meaning": "messages published online",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Messages on a discussion board"
         ],
         "expression": "posts"
       }
@@ -7060,6 +7840,16 @@
           "Satisfaction in one's achievements"
         ],
         "expression": "pride"
+      },
+      {
+        "meaning": "group of lions",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "A group of lions"
+        ],
+        "expression": "pride"
       }
     ]
   },
@@ -7105,6 +7895,16 @@
           "Devices that move liquid through pipes"
         ],
         "expression": "pumps"
+      },
+      {
+        "meaning": "low-cut shoes",
+        "topics": [
+          "fashion"
+        ],
+        "clues": [
+          "Dress shoes that may have high heels"
+        ],
+        "expression": "pumps"
       }
     ]
   },
@@ -7133,6 +7933,16 @@
         ],
         "clues": [
           "Kicks a dropped football before it hits the ground"
+        ],
+        "expression": "punts"
+      },
+      {
+        "meaning": "flat-bottomed boats",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Flat-bottomed boats propelled with poles"
         ],
         "expression": "punts"
       }
@@ -7316,6 +8126,16 @@
           "Positions in an ordered hierarchy"
         ],
         "expression": "ranks"
+      },
+      {
+        "meaning": "orders by relative position",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Places in order of merit"
+        ],
+        "expression": "ranks"
       }
     ]
   },
@@ -7434,6 +8254,16 @@
         ],
         "clues": [
           "Pass a message along to another person"
+        ],
+        "expression": "relay"
+      },
+      {
+        "meaning": "race with successive team members",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Race in which a baton changes hands"
         ],
         "expression": "relay"
       }
@@ -7641,6 +8471,16 @@
           "Hard natural masses of mineral material"
         ],
         "expression": "rocks"
+      },
+      {
+        "meaning": "moves gently back and forth",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Sways a cradle gently"
+        ],
+        "expression": "rocks"
       }
     ]
   },
@@ -7669,6 +8509,16 @@
         ],
         "clues": [
           "Small round portions of bread"
+        ],
+        "expression": "rolls"
+      },
+      {
+        "meaning": "turns over repeatedly",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Moves along by turning over and over"
         ],
         "expression": "rolls"
       }
@@ -7701,6 +8551,16 @@
           "Parts of plants that absorb water underground"
         ],
         "expression": "roots"
+      },
+      {
+        "meaning": "solutions to an equation",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Values of x that satisfy a polynomial equation"
+        ],
+        "expression": "roots"
       }
     ]
   },
@@ -7714,6 +8574,16 @@
         ],
         "clues": [
           "Lines of seats in a theater"
+        ],
+        "expression": "rows"
+      },
+      {
+        "meaning": "noisy quarrels British",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Heated quarrels, in Britain"
         ],
         "expression": "rows"
       }
@@ -7836,6 +8706,16 @@
           "Large bags used to carry potatoes"
         ],
         "expression": "sacks"
+      },
+      {
+        "meaning": "dismisses from employment British informal",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Fires from a job, in British usage"
+        ],
+        "expression": "sacks"
       }
     ]
   },
@@ -7954,6 +8834,16 @@
         ],
         "clues": [
           "Marine mammals with flippers that may rest on beaches"
+        ],
+        "expression": "seals"
+      },
+      {
+        "meaning": "closes securely",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Closes an envelope with adhesive"
         ],
         "expression": "seals"
       }
@@ -8076,6 +8966,16 @@
           "Places an object in a particular position"
         ],
         "expression": "sets"
+      },
+      {
+        "meaning": "collections of related objects",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Collections of matching dishes"
+        ],
+        "expression": "sets"
       }
     ]
   },
@@ -8106,6 +9006,16 @@
           "Move rapidly back and forth"
         ],
         "expression": "shake"
+      },
+      {
+        "meaning": "thick milk-based drink",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Thick drink from a diner blender"
+        ],
+        "expression": "shake"
       }
     ]
   },
@@ -8134,6 +9044,16 @@
         ],
         "clues": [
           "Like a fabric thin enough to see through"
+        ],
+        "expression": "sheer"
+      },
+      {
+        "meaning": "complete or absolute",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Utter, as in ___ coincidence"
         ],
         "expression": "sheer"
       }
@@ -8179,6 +9099,16 @@
         ],
         "clues": [
           "Sudden distress caused by unexpected news"
+        ],
+        "expression": "shock"
+      },
+      {
+        "meaning": "sudden jolt of electricity",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Jolt from contact with a live wire"
         ],
         "expression": "shock"
       }
@@ -8239,6 +9169,16 @@
         ],
         "clues": [
           "Images captured by a camera"
+        ],
+        "expression": "shots"
+      },
+      {
+        "meaning": "small servings of liquor",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Small servings of spirits poured into tiny glasses"
         ],
         "expression": "shots"
       }
@@ -8331,6 +9271,16 @@
           "Notices mounted beside roads"
         ],
         "expression": "signs"
+      },
+      {
+        "meaning": "writes a signature",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Adds one's signature to a document"
+        ],
+        "expression": "signs"
       }
     ]
   },
@@ -8344,6 +9294,16 @@
         ],
         "clues": [
           "Basins for washing dishes"
+        ],
+        "expression": "sinks"
+      },
+      {
+        "meaning": "descends below a liquid surface",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Goes beneath the water's surface"
         ],
         "expression": "sinks"
       }
@@ -8526,6 +9486,16 @@
           "Loses one's footing on ice"
         ],
         "expression": "slips"
+      },
+      {
+        "meaning": "small pieces of paper",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Little pieces of paper bearing notes"
+        ],
+        "expression": "slips"
       }
     ]
   },
@@ -8584,6 +9554,16 @@
         ],
         "clues": [
           "Quick at understanding a problem"
+        ],
+        "expression": "smart"
+      },
+      {
+        "meaning": "sting or hurt",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Sting, as a scraped knee might"
         ],
         "expression": "smart"
       }
@@ -8704,6 +9684,16 @@
         ],
         "clues": [
           "Parts of shoes in contact with the ground"
+        ],
+        "expression": "soles"
+      },
+      {
+        "meaning": "flatfish",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Flatfish often served with lemon and butter"
         ],
         "expression": "soles"
       }
@@ -8886,6 +9876,16 @@
           "Something of value that may be lost or gained"
         ],
         "expression": "stake"
+      },
+      {
+        "meaning": "pointed post",
+        "topics": [
+          "garden"
+        ],
+        "clues": [
+          "Post driven into the ground to support a plant"
+        ],
+        "expression": "stake"
       }
     ]
   },
@@ -8931,6 +9931,16 @@
           "Points of light visible in the night sky"
         ],
         "expression": "stars"
+      },
+      {
+        "meaning": "celebrated performers",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Headliners on a movie poster"
+        ],
+        "expression": "stars"
       }
     ]
   },
@@ -8959,6 +9969,16 @@
         ],
         "clues": [
           "Like a hill difficult to climb"
+        ],
+        "expression": "steep"
+      },
+      {
+        "meaning": "soak to extract flavor",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Soak tea leaves in hot water"
         ],
         "expression": "steep"
       }
@@ -8991,6 +10011,16 @@
           "Individual treads of a staircase"
         ],
         "expression": "steps"
+      },
+      {
+        "meaning": "stages in a process",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Stages of a recipe"
+        ],
+        "expression": "steps"
       }
     ]
   },
@@ -9004,6 +10034,16 @@
         ],
         "clues": [
           "Not easily bent"
+        ],
+        "expression": "stiff"
+      },
+      {
+        "meaning": "formal or reserved in manner",
+        "topics": [
+          "personality"
+        ],
+        "clues": [
+          "Uncomfortably formal in social situations"
         ],
         "expression": "stiff"
       }
@@ -9034,6 +10074,16 @@
         ],
         "clues": [
           "Took another person's property dishonestly"
+        ],
+        "expression": "stole"
+      },
+      {
+        "meaning": "long narrow garment worn around the shoulders",
+        "topics": [
+          "fashion"
+        ],
+        "clues": [
+          "Long scarf worn over the shoulders"
         ],
         "expression": "stole"
       }
@@ -9141,6 +10191,16 @@
           "Connected set of rooms in a hotel"
         ],
         "expression": "suite"
+      },
+      {
+        "meaning": "set of musical pieces",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Collection of related instrumental pieces"
+        ],
+        "expression": "suite"
       }
     ]
   },
@@ -9214,6 +10274,16 @@
         ],
         "clues": [
           "Promise to tell the truth in court"
+        ],
+        "expression": "swear"
+      },
+      {
+        "meaning": "use profane language",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Utter profanity"
         ],
         "expression": "swear"
       }
@@ -9337,6 +10407,16 @@
           "What may hold a notice to a corkboard"
         ],
         "expression": "tacks"
+      },
+      {
+        "meaning": "changes direction while sailing",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Changes course to sail into the wind"
+        ],
+        "expression": "tacks"
       }
     ]
   },
@@ -9350,6 +10430,16 @@
         ],
         "clues": [
           "Appendages dogs may wag"
+        ],
+        "expression": "tails"
+      },
+      {
+        "meaning": "side of a coin opposite heads",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "The other possible call in a coin toss"
         ],
         "expression": "tails"
       }
@@ -9582,6 +10672,16 @@
           "Unable to relax, as before an interview"
         ],
         "expression": "tense"
+      },
+      {
+        "meaning": "grammatical category of time",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Past, present or future, in grammar"
+        ],
+        "expression": "tense"
       }
     ]
   },
@@ -9610,6 +10710,16 @@
         ],
         "clues": [
           "Conditions specified in a contract"
+        ],
+        "expression": "terms"
+      },
+      {
+        "meaning": "periods of instruction",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Periods of the academic year"
         ],
         "expression": "terms"
       }
@@ -9777,6 +10887,16 @@
           "Extra payments left for restaurant servers"
         ],
         "expression": "tips"
+      },
+      {
+        "meaning": "points or ends",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Ends of sharpened pencils"
+        ],
+        "expression": "tips"
       }
     ]
   },
@@ -9805,6 +10925,16 @@
         ],
         "clues": [
           "Rubber coverings on a car's wheels, in American spelling"
+        ],
+        "expression": "tires"
+      },
+      {
+        "meaning": "becomes weary",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Grows weary after exertion"
         ],
         "expression": "tires"
       }
@@ -9910,6 +11040,16 @@
         ],
         "clues": [
           "Tall structure that may house a bell"
+        ],
+        "expression": "tower"
+      },
+      {
+        "meaning": "rise high above",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Loom above neighboring buildings"
         ],
         "expression": "tower"
       }
@@ -10077,6 +11217,16 @@
           "Journeys away from home"
         ],
         "expression": "trips"
+      },
+      {
+        "meaning": "stumbles",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Catches a foot on something and stumbles"
+        ],
+        "expression": "trips"
       }
     ]
   },
@@ -10135,6 +11285,16 @@
         ],
         "clues": [
           "Rotates a dial"
+        ],
+        "expression": "turns"
+      },
+      {
+        "meaning": "opportunities to play in succession",
+        "topics": [
+          "games"
+        ],
+        "clues": [
+          "Chances to roll the dice in a board game"
         ],
         "expression": "turns"
       }
@@ -10255,6 +11415,16 @@
         ],
         "clues": [
           "Joining of separate parts into a whole"
+        ],
+        "expression": "union"
+      },
+      {
+        "meaning": "organization of workers",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Organization that bargains on behalf of workers"
         ],
         "expression": "union"
       }
@@ -10406,6 +11576,16 @@
         ],
         "clues": [
           "Express aloud"
+        ],
+        "expression": "utter"
+      },
+      {
+        "meaning": "complete or absolute",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Absolute, as in ___ nonsense"
         ],
         "expression": "utter"
       }
@@ -10648,6 +11828,16 @@
           "Comes out of sleep"
         ],
         "expression": "wakes"
+      },
+      {
+        "meaning": "trails of disturbed water",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Trails left behind moving boats"
+        ],
+        "expression": "wakes"
       }
     ]
   },
@@ -10798,6 +11988,16 @@
           "Disturbances that travel across the water's surface"
         ],
         "expression": "waves"
+      },
+      {
+        "meaning": "gestures of greeting or farewell",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Gestures made with raised hands at a farewell"
+        ],
+        "expression": "waves"
       }
     ]
   },
@@ -10888,6 +12088,16 @@
           "Currents of air that move across land"
         ],
         "expression": "winds"
+      },
+      {
+        "meaning": "turns a mechanism by twisting",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Turns the key of a mechanical clock"
+        ],
+        "expression": "winds"
       }
     ]
   },
@@ -10916,6 +12126,16 @@
         ],
         "clues": [
           "Parts of a bird used to fly"
+        ],
+        "expression": "wings"
+      },
+      {
+        "meaning": "parts of a building extending from the main section",
+        "topics": [
+          "architecture"
+        ],
+        "clues": [
+          "Side sections of a large building"
         ],
         "expression": "wings"
       }
@@ -11121,6 +12341,16 @@
         ],
         "clues": [
           "Units each equal to three feet"
+        ],
+        "expression": "yards"
+      },
+      {
+        "meaning": "outdoor spaces adjoining buildings",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Spaces behind suburban houses"
         ],
         "expression": "yards"
       }
