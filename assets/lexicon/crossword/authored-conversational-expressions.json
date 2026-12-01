@@ -1,0 +1,4292 @@
+[
+  {
+    "answer": "ALLKIDDINGASIDE",
+    "senses": [
+      {
+        "meaning": "seriously after joking",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Seriously, putting the humor to one side"
+        ],
+        "expression": "all kidding aside"
+      }
+    ]
+  },
+  {
+    "answer": "ANDANOTHERTHING",
+    "senses": [
+      {
+        "meaning": "introducing a further point",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words that signal a speaker isn't quite done complaining"
+        ],
+        "expression": "and another thing"
+      }
+    ]
+  },
+  {
+    "answer": "ANYDAYNOW",
+    "senses": [
+      {
+        "meaning": "expected very soon",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "When a long-awaited package should arrive, hopefully"
+        ],
+        "expression": "any day now"
+      }
+    ]
+  },
+  {
+    "answer": "ANYMINUTENOW",
+    "senses": [
+      {
+        "meaning": "expected imminently",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "When an overdue guest might appear"
+        ],
+        "expression": "any minute now"
+      }
+    ]
+  },
+  {
+    "answer": "ANYTIMESOON",
+    "senses": [
+      {
+        "meaning": "in the near future",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "In the foreseeable future, informally"
+        ],
+        "expression": "any time soon"
+      }
+    ]
+  },
+  {
+    "answer": "AREWETHEREYET",
+    "senses": [
+      {
+        "meaning": "impatient question about arrival",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Classic question from the back seat on a long drive"
+        ],
+        "expression": "are we there yet"
+      }
+    ]
+  },
+  {
+    "answer": "ASAMATTEROFFACT",
+    "senses": [
+      {
+        "meaning": "in actuality",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Phrase introducing a clarification or correction"
+        ],
+        "expression": "as a matter of fact"
+      }
+    ]
+  },
+  {
+    "answer": "ASFARASIKNOW",
+    "senses": [
+      {
+        "meaning": "to the best of my knowledge",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Disclaimer before stating something one believes to be true"
+        ],
+        "expression": "as far as I know"
+      }
+    ]
+  },
+  {
+    "answer": "ASFORME",
+    "senses": [
+      {
+        "meaning": "speaking personally",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Phrase introducing one's own position"
+        ],
+        "expression": "as for me"
+      }
+    ]
+  },
+  {
+    "answer": "ASITHAPPENS",
+    "senses": [
+      {
+        "meaning": "by coincidence",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Turns out, by chance"
+        ],
+        "expression": "as it happens"
+      }
+    ]
+  },
+  {
+    "answer": "ASIWASSAYING",
+    "senses": [
+      {
+        "meaning": "resumption of interrupted speech",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words after an interruption has ended"
+        ],
+        "expression": "as I was saying"
+      }
+    ]
+  },
+  {
+    "answer": "ASMUCHASICAN",
+    "senses": [
+      {
+        "meaning": "to the greatest extent possible",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "To the fullest extent within my power"
+        ],
+        "expression": "as much as I can"
+      }
+    ]
+  },
+  {
+    "answer": "ASPERUSUAL",
+    "senses": [
+      {
+        "meaning": "in the customary way",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "In the habitual manner, informally"
+        ],
+        "expression": "as per usual"
+      }
+    ]
+  },
+  {
+    "answer": "ASWESPEAK",
+    "senses": [
+      {
+        "meaning": "at this very moment",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Right now, even during this conversation"
+        ],
+        "expression": "as we speak"
+      }
+    ]
+  },
+  {
+    "answer": "ATAGUESS",
+    "senses": [
+      {
+        "meaning": "without precise knowledge",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "By rough estimation"
+        ],
+        "expression": "at a guess"
+      }
+    ]
+  },
+  {
+    "answer": "ATFIRSTGLANCE",
+    "senses": [
+      {
+        "meaning": "on initial inspection",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Before taking a closer look"
+        ],
+        "expression": "at first glance"
+      }
+    ]
+  },
+  {
+    "answer": "ATTHEREADY",
+    "senses": [
+      {
+        "meaning": "prepared for immediate use",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Prepared to spring into action"
+        ],
+        "expression": "at the ready"
+      }
+    ]
+  },
+  {
+    "answer": "BACKINAFLASH",
+    "senses": [
+      {
+        "meaning": "returning very shortly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Promise from someone briefly stepping away"
+        ],
+        "expression": "back in a flash"
+      }
+    ]
+  },
+  {
+    "answer": "BACKTOYOU",
+    "senses": [
+      {
+        "meaning": "returning the conversation to another",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words handing the broadcast over to a colleague"
+        ],
+        "expression": "back to you"
+      }
+    ]
+  },
+  {
+    "answer": "BEARWITHME",
+    "senses": [
+      {
+        "meaning": "request for patience",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Please be patient while I sort this out"
+        ],
+        "expression": "bear with me"
+      }
+    ]
+  },
+  {
+    "answer": "BEATSME",
+    "senses": [
+      {
+        "meaning": "informal expression of ignorance",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "I haven't the foggiest, colloquially"
+        ],
+        "expression": "beats me"
+      }
+    ]
+  },
+  {
+    "answer": "BEENTHEREDONETHAT",
+    "senses": [
+      {
+        "meaning": "expression of prior experience",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Dismissive response to an already familiar experience"
+        ],
+        "expression": "been there done that"
+      }
+    ]
+  },
+  {
+    "answer": "BELIEVEITORNOT",
+    "senses": [
+      {
+        "meaning": "introducing a surprising assertion",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Preface to an unlikely but true account"
+        ],
+        "expression": "believe it or not"
+      }
+    ]
+  },
+  {
+    "answer": "BEMYGUEST",
+    "senses": [
+      {
+        "meaning": "permission to proceed",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Go right ahead!"
+        ],
+        "expression": "be my guest"
+      }
+    ]
+  },
+  {
+    "answer": "BETTERLATETHANNEVER",
+    "senses": [
+      {
+        "meaning": "late action preferable to none",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Proverb offered to a tardy arrival"
+        ],
+        "expression": "better late than never"
+      }
+    ]
+  },
+  {
+    "answer": "BETTERLUCKNEXTTIME",
+    "senses": [
+      {
+        "meaning": "consolation after failure",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Encouraging words after a losing raffle ticket"
+        ],
+        "expression": "better luck next time"
+      }
+    ]
+  },
+  {
+    "answer": "BIGIFTRUE",
+    "senses": [
+      {
+        "meaning": "reaction to consequential unconfirmed news",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Online response to a potentially important rumor"
+        ],
+        "expression": "big if true"
+      }
+    ]
+  },
+  {
+    "answer": "BIGWHOOP",
+    "senses": [
+      {
+        "meaning": "sarcastic dismissal",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Sarcastic expression of unimpressed enthusiasm"
+        ],
+        "expression": "big whoop"
+      }
+    ]
+  },
+  {
+    "answer": "BLESSYOURHEART",
+    "senses": [
+      {
+        "meaning": "expression of affection or condescension",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Southern expression that can be sweet or pointed"
+        ],
+        "expression": "bless your heart"
+      }
+    ]
+  },
+  {
+    "answer": "BYTHELOOKSOFIT",
+    "senses": [
+      {
+        "meaning": "judging by appearances",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Based on what seems apparent"
+        ],
+        "expression": "by the looks of it"
+      }
+    ]
+  },
+  {
+    "answer": "CALLITEVEN",
+    "senses": [
+      {
+        "meaning": "agree that nothing is owed",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Agree that neither party owes the other anything"
+        ],
+        "expression": "call it even"
+      }
+    ]
+  },
+  {
+    "answer": "CANTCOMPLAIN",
+    "senses": [
+      {
+        "meaning": "response indicating satisfaction",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Not too bad, when asked how life is going"
+        ],
+        "expression": "can't complain"
+      }
+    ]
+  },
+  {
+    "answer": "CANTHELPIT",
+    "senses": [
+      {
+        "meaning": "unable to control a behavior",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words excusing an involuntary reaction"
+        ],
+        "expression": "can't help it"
+      }
+    ]
+  },
+  {
+    "answer": "CANTSAYIDO",
+    "senses": [
+      {
+        "meaning": "polite negative reply",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Hesitant way of admitting a lack of recognition"
+        ],
+        "expression": "can't say I do"
+      }
+    ]
+  },
+  {
+    "answer": "CARRYON",
+    "senses": [
+      {
+        "meaning": "continue an activity",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Instruction to resume what one was doing"
+        ],
+        "expression": "carry on"
+      }
+    ]
+  },
+  {
+    "answer": "CATCHYOULATER",
+    "senses": [
+      {
+        "meaning": "informal farewell",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "See you around, colloquially"
+        ],
+        "expression": "catch you later"
+      }
+    ]
+  },
+  {
+    "answer": "COMEAGAIN",
+    "senses": [
+      {
+        "meaning": "request to repeat something",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Pardon, what was that?"
+        ],
+        "expression": "come again"
+      }
+    ]
+  },
+  {
+    "answer": "COMEOFFIT",
+    "senses": [
+      {
+        "meaning": "dismissal of an implausible claim",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Oh, stop pretending!"
+        ],
+        "expression": "come off it"
+      }
+    ]
+  },
+  {
+    "answer": "COMETOTHINKOFIT",
+    "senses": [
+      {
+        "meaning": "introducing a newly remembered thought",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words accompanying a sudden recollection"
+        ],
+        "expression": "come to think of it"
+      }
+    ]
+  },
+  {
+    "answer": "COMINGRIGHTUP",
+    "senses": [
+      {
+        "meaning": "assurance of prompt service",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Waiter's promise after taking an order"
+        ],
+        "expression": "coming right up"
+      }
+    ]
+  },
+  {
+    "answer": "COULDBEWORSE",
+    "senses": [
+      {
+        "meaning": "recognition of an imperfect but tolerable situation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Stoical reaction to a minor setback"
+        ],
+        "expression": "could be worse"
+      }
+    ]
+  },
+  {
+    "answer": "COULDNTAGREEMORE",
+    "senses": [
+      {
+        "meaning": "complete agreement",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "I share your opinion entirely"
+        ],
+        "expression": "couldn't agree more"
+      }
+    ]
+  },
+  {
+    "answer": "COULDNTCARELESS",
+    "senses": [
+      {
+        "meaning": "complete indifference",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Expression of utter lack of concern"
+        ],
+        "expression": "couldn't care less"
+      }
+    ]
+  },
+  {
+    "answer": "COUNTMEOUT",
+    "senses": [
+      {
+        "meaning": "refusal to participate",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "I'll sit this one out"
+        ],
+        "expression": "count me out"
+      }
+    ]
+  },
+  {
+    "answer": "CUTITOUT",
+    "senses": [
+      {
+        "meaning": "instruction to stop annoying behavior",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Stop that, already!"
+        ],
+        "expression": "cut it out"
+      }
+    ]
+  },
+  {
+    "answer": "DEALMEIN",
+    "senses": [
+      {
+        "meaning": "request to join a card game",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words from someone wanting a hand at the table"
+        ],
+        "expression": "deal me in"
+      }
+    ]
+  },
+  {
+    "answer": "DOIKNOWYOU",
+    "senses": [
+      {
+        "meaning": "question about recognition",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Query from someone trying to place a familiar face"
+        ],
+        "expression": "do I know you"
+      }
+    ]
+  },
+  {
+    "answer": "DONTASK",
+    "senses": [
+      {
+        "meaning": "refusal to discuss an unpleasant or complicated matter",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Response when the story is too painful to recount"
+        ],
+        "expression": "don't ask"
+      }
+    ]
+  },
+  {
+    "answer": "DONTBEASTRANGER",
+    "senses": [
+      {
+        "meaning": "invitation to stay in touch",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Parting request to visit again"
+        ],
+        "expression": "don't be a stranger"
+      }
+    ]
+  },
+  {
+    "answer": "DONTGETMEWRONG",
+    "senses": [
+      {
+        "meaning": "request not to misunderstand",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Preface to a possibly misinterpreted criticism"
+        ],
+        "expression": "don't get me wrong"
+      }
+    ]
+  },
+  {
+    "answer": "DONTHOLDYOURBREATH",
+    "senses": [
+      {
+        "meaning": "warning not to expect prompt success",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Don't count on it happening anytime soon"
+        ],
+        "expression": "don't hold your breath"
+      }
+    ]
+  },
+  {
+    "answer": "DONTMINDME",
+    "senses": [
+      {
+        "meaning": "request to disregard one's presence",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Go about your business as though I'm not here"
+        ],
+        "expression": "don't mind me"
+      }
+    ]
+  },
+  {
+    "answer": "DONTPUSHIT",
+    "senses": [
+      {
+        "meaning": "warning against asking for too much",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Caution to someone pressing their luck"
+        ],
+        "expression": "don't push it"
+      }
+    ]
+  },
+  {
+    "answer": "DONTREMINDME",
+    "senses": [
+      {
+        "meaning": "request not to revisit an unpleasant memory",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Response to an unwelcome recollection"
+        ],
+        "expression": "don't remind me"
+      }
+    ]
+  },
+  {
+    "answer": "DONTSWEATIT",
+    "senses": [
+      {
+        "meaning": "reassurance not to worry",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "No need to get worked up, informally"
+        ],
+        "expression": "don't sweat it"
+      }
+    ]
+  },
+  {
+    "answer": "DOTELL",
+    "senses": [
+      {
+        "meaning": "invitation to elaborate",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Go on, I'm listening"
+        ],
+        "expression": "do tell"
+      }
+    ]
+  },
+  {
+    "answer": "EASYCOMEEASYGO",
+    "senses": [
+      {
+        "meaning": "acceptance of quickly acquired and lost things",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Proverb about gains that disappear as readily as they arrive"
+        ],
+        "expression": "easy come easy go"
+      }
+    ]
+  },
+  {
+    "answer": "EATYOURHEARTOUT",
+    "senses": [
+      {
+        "meaning": "taunting invitation to envy",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Look at what you're missing!"
+        ],
+        "expression": "eat your heart out"
+      }
+    ]
+  },
+  {
+    "answer": "ENOUGHALREADY",
+    "senses": [
+      {
+        "meaning": "impatient demand to stop",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Expression of exasperation at a prolonged nuisance"
+        ],
+        "expression": "enough already"
+      }
+    ]
+  },
+  {
+    "answer": "EXCUSEME",
+    "senses": [
+      {
+        "meaning": "request for attention or pardon",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Polite words when squeezing past someone"
+        ],
+        "expression": "excuse me"
+      }
+    ]
+  },
+  {
+    "answer": "FAIRWARNING",
+    "senses": [
+      {
+        "meaning": "advance notice of a risk",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Notice given so no one can say they weren't told"
+        ],
+        "expression": "fair warning"
+      }
+    ]
+  },
+  {
+    "answer": "FATCHANCE",
+    "senses": [
+      {
+        "meaning": "sarcastic expression of unlikelihood",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Not in a million years, sarcastically"
+        ],
+        "expression": "fat chance"
+      }
+    ]
+  },
+  {
+    "answer": "FEELFREE",
+    "senses": [
+      {
+        "meaning": "permission without obligation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "You're welcome to do so"
+        ],
+        "expression": "feel free"
+      }
+    ]
+  },
+  {
+    "answer": "FINEBYME",
+    "senses": [
+      {
+        "meaning": "personal acceptance",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "That arrangement suits me"
+        ],
+        "expression": "fine by me"
+      }
+    ]
+  },
+  {
+    "answer": "FIRSTTHINGSFIRST",
+    "senses": [
+      {
+        "meaning": "prioritizing essentials",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Reminder to attend to the essentials before anything else"
+        ],
+        "expression": "first things first"
+      }
+    ]
+  },
+  {
+    "answer": "FORALLICARE",
+    "senses": [
+      {
+        "meaning": "expression of indifference",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words conceding that another's choice makes no difference to oneself"
+        ],
+        "expression": "for all I care"
+      }
+    ]
+  },
+  {
+    "answer": "FORCRYINGOUTLOUD",
+    "senses": [
+      {
+        "meaning": "expression of exasperation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Mild exclamation of frustration"
+        ],
+        "expression": "for crying out loud"
+      }
+    ]
+  },
+  {
+    "answer": "FORGETABOUTIT",
+    "senses": [
+      {
+        "meaning": "dismissal or reassurance",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Let the matter drop"
+        ],
+        "expression": "forget about it"
+      }
+    ]
+  },
+  {
+    "answer": "FORGOODMEASURE",
+    "senses": [
+      {
+        "meaning": "as a little extra",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Why a cook might throw in another pinch of spice"
+        ],
+        "expression": "for good measure"
+      }
+    ]
+  },
+  {
+    "answer": "FORHEAVENSSAKE",
+    "senses": [
+      {
+        "meaning": "expression of exasperation or pleading",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Mild exclamation after repeated frustration"
+        ],
+        "expression": "for heaven's sake"
+      }
+    ]
+  },
+  {
+    "answer": "FOROLDTIMESSAKE",
+    "senses": [
+      {
+        "meaning": "in remembrance of shared history",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Why former classmates might revisit their old hangout"
+        ],
+        "expression": "for old times' sake"
+      }
+    ]
+  },
+  {
+    "answer": "FORONCE",
+    "senses": [
+      {
+        "meaning": "on this exceptional occasion",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Just this time, unlike usual"
+        ],
+        "expression": "for once"
+      }
+    ]
+  },
+  {
+    "answer": "FORREAL",
+    "senses": [
+      {
+        "meaning": "genuinely or seriously",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Not as a joke, colloquially"
+        ],
+        "expression": "for real"
+      }
+    ]
+  },
+  {
+    "answer": "FORWHATITSWORTH",
+    "senses": [
+      {
+        "meaning": "preface to a possibly unhelpful opinion",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Modest preface to unsolicited advice"
+        ],
+        "expression": "for what it's worth"
+      }
+    ]
+  },
+  {
+    "answer": "FROMTHELOOKSOFIT",
+    "senses": [
+      {
+        "meaning": "judging by outward signs",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Judging from appearances"
+        ],
+        "expression": "from the looks of it"
+      }
+    ]
+  },
+  {
+    "answer": "FUNNYYOUSHOULDASK",
+    "senses": [
+      {
+        "meaning": "response to a timely question",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words when a question touches on something you were just thinking about"
+        ],
+        "expression": "funny you should ask"
+      }
+    ]
+  },
+  {
+    "answer": "GETALIFE",
+    "senses": [
+      {
+        "meaning": "dismissive advice to find better pursuits",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Rude advice to someone obsessing over trivia"
+        ],
+        "expression": "get a life"
+      }
+    ]
+  },
+  {
+    "answer": "GETINLINE",
+    "senses": [
+      {
+        "meaning": "instruction to wait one's turn",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words to someone trying to jump the queue"
+        ],
+        "expression": "get in line"
+      }
+    ]
+  },
+  {
+    "answer": "GETREAL",
+    "senses": [
+      {
+        "meaning": "request to be realistic",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Stop kidding yourself!"
+        ],
+        "expression": "get real"
+      }
+    ]
+  },
+  {
+    "answer": "GETTHIS",
+    "senses": [
+      {
+        "meaning": "invitation to hear something surprising",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Attention-getter before a startling anecdote"
+        ],
+        "expression": "get this"
+      }
+    ]
+  },
+  {
+    "answer": "GIVEMEABREAK",
+    "senses": [
+      {
+        "meaning": "expression of disbelief or annoyance",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Oh, spare me that excuse!"
+        ],
+        "expression": "give me a break"
+      }
+    ]
+  },
+  {
+    "answer": "GOFIGURE",
+    "senses": [
+      {
+        "meaning": "expression of puzzlement at an odd outcome",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Strange, isn't it?"
+        ],
+        "expression": "go figure"
+      }
+    ]
+  },
+  {
+    "answer": "GOFORBROKE",
+    "senses": [
+      {
+        "meaning": "risk everything for success",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Stake everything on winning"
+        ],
+        "expression": "go for broke"
+      }
+    ]
+  },
+  {
+    "answer": "GOODCALL",
+    "senses": [
+      {
+        "meaning": "approval of a decision",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Smart choice!"
+        ],
+        "expression": "good call"
+      }
+    ]
+  },
+  {
+    "answer": "GOODGRIEF",
+    "senses": [
+      {
+        "meaning": "mild exclamation of distress",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Exclamation of comic dismay"
+        ],
+        "expression": "good grief"
+      }
+    ]
+  },
+  {
+    "answer": "GOODTOGO",
+    "senses": [
+      {
+        "meaning": "ready to proceed",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "All set for departure"
+        ],
+        "expression": "good to go"
+      }
+    ]
+  },
+  {
+    "answer": "GORIGHTAHEAD",
+    "senses": [
+      {
+        "meaning": "granting permission",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Don't let me stop you"
+        ],
+        "expression": "go right ahead"
+      }
+    ]
+  },
+  {
+    "answer": "GOTAMINUTE",
+    "senses": [
+      {
+        "meaning": "request for a brief conversation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Question before a quick chat"
+        ],
+        "expression": "got a minute"
+      }
+    ]
+  },
+  {
+    "answer": "GOTITMADE",
+    "senses": [
+      {
+        "meaning": "in a very favorable situation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Has it easy now, colloquially"
+        ],
+        "expression": "got it made"
+      }
+    ]
+  },
+  {
+    "answer": "GOTYOURBACK",
+    "senses": [
+      {
+        "meaning": "promise of support",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "I'm here to defend you, informally"
+        ],
+        "expression": "got your back"
+      }
+    ]
+  },
+  {
+    "answer": "GUESSAGAIN",
+    "senses": [
+      {
+        "meaning": "request for another attempt",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Nope, try a different answer"
+        ],
+        "expression": "guess again"
+      }
+    ]
+  },
+  {
+    "answer": "HADENOUGH",
+    "senses": [
+      {
+        "meaning": "reached the limit of tolerance",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Reached the end of one's patience"
+        ],
+        "expression": "had enough"
+      }
+    ]
+  },
+  {
+    "answer": "HANGONAMINUTE",
+    "senses": [
+      {
+        "meaning": "request to wait briefly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Hold your horses for a moment"
+        ],
+        "expression": "hang on a minute"
+      }
+    ]
+  },
+  {
+    "answer": "HANGTIGHT",
+    "senses": [
+      {
+        "meaning": "request to wait patiently",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Stay put for a bit, informally"
+        ],
+        "expression": "hang tight"
+      }
+    ]
+  },
+  {
+    "answer": "HAPPYTOHELP",
+    "senses": [
+      {
+        "meaning": "expression of willingness to assist",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Cheerful reply to a request for assistance"
+        ],
+        "expression": "happy to help"
+      }
+    ]
+  },
+  {
+    "answer": "HARDPASS",
+    "senses": [
+      {
+        "meaning": "emphatic refusal",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Absolutely not interested, colloquially"
+        ],
+        "expression": "hard pass"
+      }
+    ]
+  },
+  {
+    "answer": "HAVEABALL",
+    "senses": [
+      {
+        "meaning": "enjoy oneself greatly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Have a wonderful time"
+        ],
+        "expression": "have a ball"
+      }
+    ]
+  },
+  {
+    "answer": "HAVEATIT",
+    "senses": [
+      {
+        "meaning": "encouragement to begin freely",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Go to town on that task!"
+        ],
+        "expression": "have at it"
+      }
+    ]
+  },
+  {
+    "answer": "HAVEITYOURWAY",
+    "senses": [
+      {
+        "meaning": "reluctant concession",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Do as you please, then"
+        ],
+        "expression": "have it your way"
+      }
+    ]
+  },
+  {
+    "answer": "HEADSUP",
+    "senses": [
+      {
+        "meaning": "advance warning",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Alert before something unexpected occurs"
+        ],
+        "expression": "heads up"
+      }
+    ]
+  },
+  {
+    "answer": "HEARMEOUT",
+    "senses": [
+      {
+        "meaning": "request to listen before judging",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Let me finish making my case"
+        ],
+        "expression": "hear me out"
+      }
+    ]
+  },
+  {
+    "answer": "HEREANDTHERE",
+    "senses": [
+      {
+        "meaning": "in scattered places",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "In assorted locations"
+        ],
+        "expression": "here and there"
+      }
+    ]
+  },
+  {
+    "answer": "HEREGOESNOTHING",
+    "senses": [
+      {
+        "meaning": "expression before an uncertain attempt",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words just before trying something that may fail"
+        ],
+        "expression": "here goes nothing"
+      }
+    ]
+  },
+  {
+    "answer": "HERESTHETHING",
+    "senses": [
+      {
+        "meaning": "introduction to the essential point",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Conversational lead-in to the crux of the matter"
+        ],
+        "expression": "here's the thing"
+      }
+    ]
+  },
+  {
+    "answer": "HEREWEGOAGAIN",
+    "senses": [
+      {
+        "meaning": "recognition of a recurring annoyance",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Exasperated reaction to a familiar problem returning"
+        ],
+        "expression": "here we go again"
+      }
+    ]
+  },
+  {
+    "answer": "HOLDTHATTHOUGHT",
+    "senses": [
+      {
+        "meaning": "request to pause a line of conversation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Remember what you're about to say while I take this call"
+        ],
+        "expression": "hold that thought"
+      }
+    ]
+  },
+  {
+    "answer": "HOWABOUTTHAT",
+    "senses": [
+      {
+        "meaning": "expression of surprise or satisfaction",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Well, isn't that something!"
+        ],
+        "expression": "how about that"
+      }
+    ]
+  },
+  {
+    "answer": "HOWCOME",
+    "senses": [
+      {
+        "meaning": "asking why",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Informal way to ask for a reason"
+        ],
+        "expression": "how come"
+      }
+    ]
+  },
+  {
+    "answer": "HOWSITGOING",
+    "senses": [
+      {
+        "meaning": "informal greeting asking about well-being",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Casual question on meeting a friend"
+        ],
+        "expression": "how's it going"
+      }
+    ]
+  },
+  {
+    "answer": "IBEGTODIFFER",
+    "senses": [
+      {
+        "meaning": "polite disagreement",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Courteous way to express a contrary view"
+        ],
+        "expression": "I beg to differ"
+      }
+    ]
+  },
+  {
+    "answer": "ICANRELATE",
+    "senses": [
+      {
+        "meaning": "expression of shared experience",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "I've felt much the same way"
+        ],
+        "expression": "I can relate"
+      }
+    ]
+  },
+  {
+    "answer": "IDARESAY",
+    "senses": [
+      {
+        "meaning": "tentative assertion",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "I venture to suggest"
+        ],
+        "expression": "I dare say"
+      }
+    ]
+  },
+  {
+    "answer": "IDONTBUYIT",
+    "senses": [
+      {
+        "meaning": "expression of skepticism",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "That explanation doesn't convince me"
+        ],
+        "expression": "I don't buy it"
+      }
+    ]
+  },
+  {
+    "answer": "IDONTFOLLOW",
+    "senses": [
+      {
+        "meaning": "failure to understand",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "I'm not tracking your reasoning"
+        ],
+        "expression": "I don't follow"
+      }
+    ]
+  },
+  {
+    "answer": "IDONTMIND",
+    "senses": [
+      {
+        "meaning": "expression of lack of objection",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Either option is acceptable to me"
+        ],
+        "expression": "I don't mind"
+      }
+    ]
+  },
+  {
+    "answer": "IKIDYOUNOT",
+    "senses": [
+      {
+        "meaning": "insistence that an assertion is true",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Seriously, I'm not making this up"
+        ],
+        "expression": "I kid you not"
+      }
+    ]
+  },
+  {
+    "answer": "ILLBEDARNED",
+    "senses": [
+      {
+        "meaning": "mild expression of surprise",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Well, fancy that!"
+        ],
+        "expression": "I'll be darned"
+      }
+    ]
+  },
+  {
+    "answer": "ILLGETBACKTOYOU",
+    "senses": [
+      {
+        "meaning": "promise to respond later",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words postponing an answer until more information is available"
+        ],
+        "expression": "I'll get back to you"
+      }
+    ]
+  },
+  {
+    "answer": "ILLLETYOUKNOW",
+    "senses": [
+      {
+        "meaning": "promise of later notification",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Reply when a decision hasn't yet been made"
+        ],
+        "expression": "I'll let you know"
+      }
+    ]
+  },
+  {
+    "answer": "ILLPASS",
+    "senses": [
+      {
+        "meaning": "polite refusal",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Response declining an offered second helping"
+        ],
+        "expression": "I'll pass"
+      }
+    ]
+  },
+  {
+    "answer": "IMALLEARS",
+    "senses": [
+      {
+        "meaning": "readiness to listen",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "You have my undivided attention"
+        ],
+        "expression": "I'm all ears"
+      }
+    ]
+  },
+  {
+    "answer": "IMGAME",
+    "senses": [
+      {
+        "meaning": "willingness to participate",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Sure, I'm up for it"
+        ],
+        "expression": "I'm game"
+      }
+    ]
+  },
+  {
+    "answer": "IMWITHYOU",
+    "senses": [
+      {
+        "meaning": "expression of support or understanding",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "I agree with your position"
+        ],
+        "expression": "I'm with you"
+      }
+    ]
+  },
+  {
+    "answer": "INANYCASE",
+    "senses": [
+      {
+        "meaning": "regardless of other circumstances",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Whatever the situation may be"
+        ],
+        "expression": "in any case"
+      }
+    ]
+  },
+  {
+    "answer": "INAPINCH",
+    "senses": [
+      {
+        "meaning": "in an emergency or difficult situation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "If necessity demands it"
+        ],
+        "expression": "in a pinch"
+      }
+    ]
+  },
+  {
+    "answer": "INDUECOURSE",
+    "senses": [
+      {
+        "meaning": "at the appropriate future time",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "When the proper time comes"
+        ],
+        "expression": "in due course"
+      }
+    ]
+  },
+  {
+    "answer": "INMYBOOK",
+    "senses": [
+      {
+        "meaning": "according to my judgment",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "As far as I'm personally concerned"
+        ],
+        "expression": "in my book"
+      }
+    ]
+  },
+  {
+    "answer": "INOTHERWORDS",
+    "senses": [
+      {
+        "meaning": "introducing a restatement",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Phrase preceding a clearer paraphrase"
+        ],
+        "expression": "in other words"
+      }
+    ]
+  },
+  {
+    "answer": "INPASSING",
+    "senses": [
+      {
+        "meaning": "incidentally",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Without dwelling on the subject"
+        ],
+        "expression": "in passing"
+      }
+    ]
+  },
+  {
+    "answer": "INSOMANYWORDS",
+    "senses": [
+      {
+        "meaning": "expressly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Explicitly, rather than by implication"
+        ],
+        "expression": "in so many words"
+      }
+    ]
+  },
+  {
+    "answer": "INTHEMEANTIME",
+    "senses": [
+      {
+        "meaning": "during the intervening period",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "While waiting for something else to happen"
+        ],
+        "expression": "in the meantime"
+      }
+    ]
+  },
+  {
+    "answer": "INYOURDREAMS",
+    "senses": [
+      {
+        "meaning": "dismissal of an unrealistic hope",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Only in your imagination!"
+        ],
+        "expression": "in your dreams"
+      }
+    ]
+  },
+  {
+    "answer": "IOWEYOUONE",
+    "senses": [
+      {
+        "meaning": "promise to return a favor",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Grateful words acknowledging a favor received"
+        ],
+        "expression": "I owe you one"
+      }
+    ]
+  },
+  {
+    "answer": "ISTANDCORRECTED",
+    "senses": [
+      {
+        "meaning": "acknowledgment of error",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Admission that someone else's correction was right"
+        ],
+        "expression": "I stand corrected"
+      }
+    ]
+  },
+  {
+    "answer": "ISTHATSO",
+    "senses": [
+      {
+        "meaning": "expression of surprise or skepticism",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Really, you say?"
+        ],
+        "expression": "is that so"
+      }
+    ]
+  },
+  {
+    "answer": "ISUPPOSESO",
+    "senses": [
+      {
+        "meaning": "tentative agreement",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Reluctant or uncertain yes"
+        ],
+        "expression": "I suppose so"
+      }
+    ]
+  },
+  {
+    "answer": "ITAKEITBACK",
+    "senses": [
+      {
+        "meaning": "retraction of a statement",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words withdrawing an earlier remark"
+        ],
+        "expression": "I take it back"
+      }
+    ]
+  },
+  {
+    "answer": "ITBEATSME",
+    "senses": [
+      {
+        "meaning": "expression of ignorance",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "I have absolutely no idea, colloquially"
+        ],
+        "expression": "it beats me"
+      }
+    ]
+  },
+  {
+    "answer": "ITDEPENDS",
+    "senses": [
+      {
+        "meaning": "qualified response",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Answer that varies with the circumstances"
+        ],
+        "expression": "it depends"
+      }
+    ]
+  },
+  {
+    "answer": "ITFIGURES",
+    "senses": [
+      {
+        "meaning": "recognition of a predictable outcome",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Response to an unsurprising turn of events"
+        ],
+        "expression": "it figures"
+      }
+    ]
+  },
+  {
+    "answer": "ITHAPPENS",
+    "senses": [
+      {
+        "meaning": "acceptance of a mishap",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Such things occur, don't worry"
+        ],
+        "expression": "it happens"
+      }
+    ]
+  },
+  {
+    "answer": "ITSABOUTTIME",
+    "senses": [
+      {
+        "meaning": "relief at a delayed event",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Reaction to something finally happening"
+        ],
+        "expression": "it's about time"
+      }
+    ]
+  },
+  {
+    "answer": "ITSADEAL",
+    "senses": [
+      {
+        "meaning": "acceptance of an agreement",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words sealing an informal bargain"
+        ],
+        "expression": "it's a deal"
+      }
+    ]
+  },
+  {
+    "answer": "ITSALLGOOD",
+    "senses": [
+      {
+        "meaning": "informal reassurance",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "No problems here, colloquially"
+        ],
+        "expression": "it's all good"
+      }
+    ]
+  },
+  {
+    "answer": "ITSHIGHTIME",
+    "senses": [
+      {
+        "meaning": "indication that action is overdue",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Phrase introducing something that should already have happened"
+        ],
+        "expression": "it's high time"
+      }
+    ]
+  },
+  {
+    "answer": "ITSNOTMYCALL",
+    "senses": [
+      {
+        "meaning": "lack of decision-making authority",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Someone else has to make that decision"
+        ],
+        "expression": "it's not my call"
+      }
+    ]
+  },
+  {
+    "answer": "ITSUPTOYOU",
+    "senses": [
+      {
+        "meaning": "leaving the decision to another",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "The choice is yours"
+        ],
+        "expression": "it's up to you"
+      }
+    ]
+  },
+  {
+    "answer": "ITTAKESTWO",
+    "senses": [
+      {
+        "meaning": "shared responsibility for an interaction",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Reminder that a partnership requires both participants"
+        ],
+        "expression": "it takes two"
+      }
+    ]
+  },
+  {
+    "answer": "JUSTASEC",
+    "senses": [
+      {
+        "meaning": "request to wait very briefly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Give me a moment, informally"
+        ],
+        "expression": "just a sec"
+      }
+    ]
+  },
+  {
+    "answer": "JUSTCHECKING",
+    "senses": [
+      {
+        "meaning": "explanation of a confirming question",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Why one might ask whether the door is locked"
+        ],
+        "expression": "just checking"
+      }
+    ]
+  },
+  {
+    "answer": "JUSTMYLUCK",
+    "senses": [
+      {
+        "meaning": "ironic reaction to misfortune",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Typical complaint when the bus leaves just as one arrives"
+        ],
+        "expression": "just my luck"
+      }
+    ]
+  },
+  {
+    "answer": "JUSTSAYING",
+    "senses": [
+      {
+        "meaning": "qualifier after offering an opinion",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Conversational afterthought intended to soften a remark"
+        ],
+        "expression": "just saying"
+      }
+    ]
+  },
+  {
+    "answer": "KEEPITDOWN",
+    "senses": [
+      {
+        "meaning": "request for quiet",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Lower the volume, please"
+        ],
+        "expression": "keep it down"
+      }
+    ]
+  },
+  {
+    "answer": "KEEPMEPOSTED",
+    "senses": [
+      {
+        "meaning": "request for updates",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Please tell me as developments occur"
+        ],
+        "expression": "keep me posted"
+      }
+    ]
+  },
+  {
+    "answer": "KNOWWHATIMEAN",
+    "senses": [
+      {
+        "meaning": "request for understanding or agreement",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Conversational question seeking shared recognition"
+        ],
+        "expression": "know what I mean"
+      }
+    ]
+  },
+  {
+    "answer": "LEAVEITTOME",
+    "senses": [
+      {
+        "meaning": "offer to take responsibility",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "I'll take care of that"
+        ],
+        "expression": "leave it to me"
+      }
+    ]
+  },
+  {
+    "answer": "LETMEGUESS",
+    "senses": [
+      {
+        "meaning": "announcement of an anticipated inference",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words before trying to predict someone's news"
+        ],
+        "expression": "let me guess"
+      }
+    ]
+  },
+  {
+    "answer": "LETMESEE",
+    "senses": [
+      {
+        "meaning": "request for a moment to examine or think",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words while considering a problem"
+        ],
+        "expression": "let me see"
+      }
+    ]
+  },
+  {
+    "answer": "LETSCALLITADAY",
+    "senses": [
+      {
+        "meaning": "proposal to stop working",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "We've done enough work for now"
+        ],
+        "expression": "let's call it a day"
+      }
+    ]
+  },
+  {
+    "answer": "LETSFACEIT",
+    "senses": [
+      {
+        "meaning": "invitation to acknowledge reality",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "We might as well admit the truth"
+        ],
+        "expression": "let's face it"
+      }
+    ]
+  },
+  {
+    "answer": "LETSGETCRACKING",
+    "senses": [
+      {
+        "meaning": "encouragement to start promptly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Time to get moving!"
+        ],
+        "expression": "let's get cracking"
+      }
+    ]
+  },
+  {
+    "answer": "LITTLEDIDIKNOW",
+    "senses": [
+      {
+        "meaning": "retrospective admission of ignorance",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Narrator's preface to an unexpected development"
+        ],
+        "expression": "little did I know"
+      }
+    ]
+  },
+  {
+    "answer": "LIVEANDLEARN",
+    "senses": [
+      {
+        "meaning": "acceptance of lessons from experience",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Philosophical response to a mistake"
+        ],
+        "expression": "live and learn"
+      }
+    ]
+  },
+  {
+    "answer": "LOOKALIVE",
+    "senses": [
+      {
+        "meaning": "instruction to become alert or active",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Snap to attention!"
+        ],
+        "expression": "look alive"
+      }
+    ]
+  },
+  {
+    "answer": "LOOKOUT",
+    "senses": [
+      {
+        "meaning": "warning of imminent danger",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Watch out for danger!"
+        ],
+        "expression": "look out"
+      }
+    ]
+  },
+  {
+    "answer": "LOOKWHOSTALKING",
+    "senses": [
+      {
+        "meaning": "accusation of hypocrisy",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Response to criticism from someone guilty of the same fault"
+        ],
+        "expression": "look who's talking"
+      }
+    ]
+  },
+  {
+    "answer": "LOSENOSLEEP",
+    "senses": [
+      {
+        "meaning": "not worry about something",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Remain untroubled, figuratively"
+        ],
+        "expression": "lose no sleep"
+      }
+    ]
+  },
+  {
+    "answer": "MAKEMYDAY",
+    "senses": [
+      {
+        "meaning": "challenge or welcome opportunity",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Go ahead and give me something to smile about"
+        ],
+        "expression": "make my day"
+      }
+    ]
+  },
+  {
+    "answer": "MAKENOMISTAKE",
+    "senses": [
+      {
+        "meaning": "emphatic warning to understand correctly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Phrase stressing that the following assertion is certain"
+        ],
+        "expression": "make no mistake"
+      }
+    ]
+  },
+  {
+    "answer": "MAKEYOURSELFATHOME",
+    "senses": [
+      {
+        "meaning": "invitation to feel comfortable",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Host's invitation to relax as if in one's own house"
+        ],
+        "expression": "make yourself at home"
+      }
+    ]
+  },
+  {
+    "answer": "MARKMYWORDS",
+    "senses": [
+      {
+        "meaning": "emphatic prediction",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Remember this prediction for later"
+        ],
+        "expression": "mark my words"
+      }
+    ]
+  },
+  {
+    "answer": "MINDYOU",
+    "senses": [
+      {
+        "meaning": "introducing a qualification",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Parenthetical reminder of a relevant caveat"
+        ],
+        "expression": "mind you"
+      }
+    ]
+  },
+  {
+    "answer": "MYGOODNESS",
+    "senses": [
+      {
+        "meaning": "mild expression of surprise",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Polite exclamation of astonishment"
+        ],
+        "expression": "my goodness"
+      }
+    ]
+  },
+  {
+    "answer": "MYLIPSARESEALED",
+    "senses": [
+      {
+        "meaning": "promise to keep a secret",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "I won't tell a soul"
+        ],
+        "expression": "my lips are sealed"
+      }
+    ]
+  },
+  {
+    "answer": "MYPOINTEXACTLY",
+    "senses": [
+      {
+        "meaning": "emphatic agreement with an illustration",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "You've just demonstrated what I meant"
+        ],
+        "expression": "my point exactly"
+      }
+    ]
+  },
+  {
+    "answer": "NICETRY",
+    "senses": [
+      {
+        "meaning": "recognition of an unsuccessful effort",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Compliment for an attempt that didn't quite work"
+        ],
+        "expression": "nice try"
+      }
+    ]
+  },
+  {
+    "answer": "NOCANDO",
+    "senses": [
+      {
+        "meaning": "informal inability or refusal",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Sorry, that's not possible"
+        ],
+        "expression": "no can do"
+      }
+    ]
+  },
+  {
+    "answer": "NOCOMMENT",
+    "senses": [
+      {
+        "meaning": "refusal to answer a question",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Tight-lipped response to a reporter's question"
+        ],
+        "expression": "no comment"
+      }
+    ]
+  },
+  {
+    "answer": "NOHARDFEELINGS",
+    "senses": [
+      {
+        "meaning": "expression of absence of resentment",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Let's not bear a grudge"
+        ],
+        "expression": "no hard feelings"
+      }
+    ]
+  },
+  {
+    "answer": "NOKIDDING",
+    "senses": [
+      {
+        "meaning": "expression of surprise or confirmation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Really? Informally"
+        ],
+        "expression": "no kidding"
+      }
+    ]
+  },
+  {
+    "answer": "NOOFFENSE",
+    "senses": [
+      {
+        "meaning": "disclaimer before a potentially insulting remark",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Preface to an unwelcome criticism"
+        ],
+        "expression": "no offense"
+      }
+    ]
+  },
+  {
+    "answer": "NOPRESSURE",
+    "senses": [
+      {
+        "meaning": "reassurance about lack of obligation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words meant to ease a difficult choice"
+        ],
+        "expression": "no pressure"
+      }
+    ]
+  },
+  {
+    "answer": "NORUSH",
+    "senses": [
+      {
+        "meaning": "reassurance that there is no urgency",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Take your time"
+        ],
+        "expression": "no rush"
+      }
+    ]
+  },
+  {
+    "answer": "NOSWEAT",
+    "senses": [
+      {
+        "meaning": "informal assurance of ease",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Not a problem, colloquially"
+        ],
+        "expression": "no sweat"
+      }
+    ]
+  },
+  {
+    "answer": "NOTACHANCE",
+    "senses": [
+      {
+        "meaning": "emphatic refusal or impossibility",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Absolutely no possibility"
+        ],
+        "expression": "not a chance"
+      }
+    ]
+  },
+  {
+    "answer": "NOTATALL",
+    "senses": [
+      {
+        "meaning": "emphatic negative or polite response to thanks",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Polite alternative to you're welcome"
+        ],
+        "expression": "not at all"
+      }
+    ]
+  },
+  {
+    "answer": "NOTBYALONGSHOT",
+    "senses": [
+      {
+        "meaning": "far from being the case",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Nowhere near, emphatically"
+        ],
+        "expression": "not by a long shot"
+      }
+    ]
+  },
+  {
+    "answer": "NOTEVENCLOSE",
+    "senses": [
+      {
+        "meaning": "far from correct or sufficient",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Way off the mark"
+        ],
+        "expression": "not even close"
+      }
+    ]
+  },
+  {
+    "answer": "NOTFORME",
+    "senses": [
+      {
+        "meaning": "personal rejection of an option",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "That doesn't suit my tastes"
+        ],
+        "expression": "not for me"
+      }
+    ]
+  },
+  {
+    "answer": "NOTHINGDOING",
+    "senses": [
+      {
+        "meaning": "emphatic refusal",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "No deal, informally"
+        ],
+        "expression": "nothing doing"
+      }
+    ]
+  },
+  {
+    "answer": "NOTINTHELEAST",
+    "senses": [
+      {
+        "meaning": "not to any degree",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Not even slightly"
+        ],
+        "expression": "not in the least"
+      }
+    ]
+  },
+  {
+    "answer": "NOTONYOURLIFE",
+    "senses": [
+      {
+        "meaning": "emphatic refusal",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Under no circumstances!"
+        ],
+        "expression": "not on your life"
+      }
+    ]
+  },
+  {
+    "answer": "NOTSOFAST",
+    "senses": [
+      {
+        "meaning": "instruction to delay or reconsider",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Wait before jumping to that conclusion"
+        ],
+        "expression": "not so fast"
+      }
+    ]
+  },
+  {
+    "answer": "OFALLTHINGS",
+    "senses": [
+      {
+        "meaning": "expression of surprise at a particular choice",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Phrase emphasizing a particularly unexpected example"
+        ],
+        "expression": "of all things"
+      }
+    ]
+  },
+  {
+    "answer": "OFFTHETOPOFMYHEAD",
+    "senses": [
+      {
+        "meaning": "without preparation or research",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "From immediate recollection alone"
+        ],
+        "expression": "off the top of my head"
+      }
+    ]
+  },
+  {
+    "answer": "OHBROTHER",
+    "senses": [
+      {
+        "meaning": "exclamation of exasperation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Mild groan at a corny joke"
+        ],
+        "expression": "oh brother"
+      }
+    ]
+  },
+  {
+    "answer": "OHCOMEON",
+    "senses": [
+      {
+        "meaning": "expression of disbelief or impatience",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Exasperated protest at an implausible excuse"
+        ],
+        "expression": "oh come on"
+      }
+    ]
+  },
+  {
+    "answer": "OHDEAR",
+    "senses": [
+      {
+        "meaning": "mild expression of dismay",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Gentle reaction to a small disaster"
+        ],
+        "expression": "oh dear"
+      }
+    ]
+  },
+  {
+    "answer": "OHWELL",
+    "senses": [
+      {
+        "meaning": "acceptance of disappointment",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Resigned reaction to a minor setback"
+        ],
+        "expression": "oh well"
+      }
+    ]
+  },
+  {
+    "answer": "ONEOFTHESEDAYS",
+    "senses": [
+      {
+        "meaning": "at some unspecified future time",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Someday, though not necessarily soon"
+        ],
+        "expression": "one of these days"
+      }
+    ]
+  },
+  {
+    "answer": "ONTHEBRIGHTSIDE",
+    "senses": [
+      {
+        "meaning": "considering the favorable aspect",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Lead-in to a silver lining"
+        ],
+        "expression": "on the bright side"
+      }
+    ]
+  },
+  {
+    "answer": "ONTHEOFFCHANCE",
+    "senses": [
+      {
+        "meaning": "in case of an unlikely possibility",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Just in case something improbable occurs"
+        ],
+        "expression": "on the off chance"
+      }
+    ]
+  },
+  {
+    "answer": "OUTOFTHEQUESTION",
+    "senses": [
+      {
+        "meaning": "not possible or permissible",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Absolutely unacceptable as an option"
+        ],
+        "expression": "out of the question"
+      }
+    ]
+  },
+  {
+    "answer": "OVERMYDEADBODY",
+    "senses": [
+      {
+        "meaning": "emphatic opposition",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Not while I have anything to say about it!"
+        ],
+        "expression": "over my dead body"
+      }
+    ]
+  },
+  {
+    "answer": "PARDONMYFRENCH",
+    "senses": [
+      {
+        "meaning": "apology for swearing",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Facetious apology for colorful language"
+        ],
+        "expression": "pardon my French"
+      }
+    ]
+  },
+  {
+    "answer": "PAYNOMIND",
+    "senses": [
+      {
+        "meaning": "disregard",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Don't give it a second thought"
+        ],
+        "expression": "pay no mind"
+      }
+    ]
+  },
+  {
+    "answer": "POINTTAKEN",
+    "senses": [
+      {
+        "meaning": "acknowledgment of a valid argument",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "I recognize the merits of that objection"
+        ],
+        "expression": "point taken"
+      }
+    ]
+  },
+  {
+    "answer": "PRETTYPLEASE",
+    "senses": [
+      {
+        "meaning": "emphatic playful request",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Extra-sweet version of a polite request"
+        ],
+        "expression": "pretty please"
+      }
+    ]
+  },
+  {
+    "answer": "QUITERIGHT",
+    "senses": [
+      {
+        "meaning": "expression of agreement",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Absolutely correct"
+        ],
+        "expression": "quite right"
+      }
+    ]
+  },
+  {
+    "answer": "READMYLIPS",
+    "senses": [
+      {
+        "meaning": "emphatic demand to listen",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Pay very close attention to what I'm saying"
+        ],
+        "expression": "read my lips"
+      }
+    ]
+  },
+  {
+    "answer": "RESTASSURED",
+    "senses": [
+      {
+        "meaning": "reassurance that something is certain",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "You can be confident that this is so"
+        ],
+        "expression": "rest assured"
+      }
+    ]
+  },
+  {
+    "answer": "RIGHTOFFTHEBAT",
+    "senses": [
+      {
+        "meaning": "immediately at the beginning",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Straightaway, figuratively"
+        ],
+        "expression": "right off the bat"
+      }
+    ]
+  },
+  {
+    "answer": "RIGHTONTHEMONEY",
+    "senses": [
+      {
+        "meaning": "exactly correct",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Accurate down to the last detail"
+        ],
+        "expression": "right on the money"
+      }
+    ]
+  },
+  {
+    "answer": "RINGABELL",
+    "senses": [
+      {
+        "meaning": "seem familiar",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Prompt a vague recollection"
+        ],
+        "expression": "ring a bell"
+      }
+    ]
+  },
+  {
+    "answer": "SAYNOMORE",
+    "senses": [
+      {
+        "meaning": "assurance that further explanation is unnecessary",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "I've heard enough to understand"
+        ],
+        "expression": "say no more"
+      }
+    ]
+  },
+  {
+    "answer": "SAYWHAT",
+    "senses": [
+      {
+        "meaning": "expression of incredulity",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Colloquial request to repeat something astonishing"
+        ],
+        "expression": "say what"
+      }
+    ]
+  },
+  {
+    "answer": "SEEFORYOURSELF",
+    "senses": [
+      {
+        "meaning": "invitation to verify directly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Take a look rather than relying on my word"
+        ],
+        "expression": "see for yourself"
+      }
+    ]
+  },
+  {
+    "answer": "SEEWHATIMEAN",
+    "senses": [
+      {
+        "meaning": "question confirming a point",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words after a demonstration proves one's argument"
+        ],
+        "expression": "see what I mean"
+      }
+    ]
+  },
+  {
+    "answer": "SERVESYOURIGHT",
+    "senses": [
+      {
+        "meaning": "expression of deserved misfortune",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Reaction when someone gets their comeuppance"
+        ],
+        "expression": "serves you right"
+      }
+    ]
+  },
+  {
+    "answer": "SHAMEONYOU",
+    "senses": [
+      {
+        "meaning": "expression of reproach",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words condemning someone's bad behavior"
+        ],
+        "expression": "shame on you"
+      }
+    ]
+  },
+  {
+    "answer": "SHUTTHEFRONTDOOR",
+    "senses": [
+      {
+        "meaning": "euphemistic expression of disbelief",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Playful exclamation of astonishment"
+        ],
+        "expression": "shut the front door"
+      }
+    ]
+  },
+  {
+    "answer": "SILLYME",
+    "senses": [
+      {
+        "meaning": "mild admission of one's mistake",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Self-deprecating words after an obvious blunder"
+        ],
+        "expression": "silly me"
+      }
+    ]
+  },
+  {
+    "answer": "SINCEWHEN",
+    "senses": [
+      {
+        "meaning": "question challenging the start of a supposed practice",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "From what point in time, skeptically?"
+        ],
+        "expression": "since when"
+      }
+    ]
+  },
+  {
+    "answer": "SOMUCHFORTHAT",
+    "senses": [
+      {
+        "meaning": "recognition of a failed plan",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Reaction when a plan has just fallen through"
+        ],
+        "expression": "so much for that"
+      }
+    ]
+  },
+  {
+    "answer": "SOTHERE",
+    "senses": [
+      {
+        "meaning": "triumphant assertion or conclusion",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Defiant words after making one's point"
+        ],
+        "expression": "so there"
+      }
+    ]
+  },
+  {
+    "answer": "SOWHAT",
+    "senses": [
+      {
+        "meaning": "dismissal of significance",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Why should that matter?"
+        ],
+        "expression": "so what"
+      }
+    ]
+  },
+  {
+    "answer": "SUITYOURSELF",
+    "senses": [
+      {
+        "meaning": "permission to do as one wishes",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Have things your own way"
+        ],
+        "expression": "suit yourself"
+      }
+    ]
+  },
+  {
+    "answer": "SURETHING",
+    "senses": [
+      {
+        "meaning": "readily given agreement",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Absolutely, happy to oblige"
+        ],
+        "expression": "sure thing"
+      }
+    ]
+  },
+  {
+    "answer": "TAKEMYWORDFORIT",
+    "senses": [
+      {
+        "meaning": "request for trust without proof",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Believe me without needing to check"
+        ],
+        "expression": "take my word for it"
+      }
+    ]
+  },
+  {
+    "answer": "TAKETHEHINT",
+    "senses": [
+      {
+        "meaning": "understand an indirect suggestion",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Recognize what someone is trying to imply"
+        ],
+        "expression": "take the hint"
+      }
+    ]
+  },
+  {
+    "answer": "TAKEYOURPICK",
+    "senses": [
+      {
+        "meaning": "invitation to choose",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Choose whichever appeals to you"
+        ],
+        "expression": "take your pick"
+      }
+    ]
+  },
+  {
+    "answer": "TAKEYOURTIME",
+    "senses": [
+      {
+        "meaning": "reassurance against rushing",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "There's no need to hurry"
+        ],
+        "expression": "take your time"
+      }
+    ]
+  },
+  {
+    "answer": "TALKISCHEAP",
+    "senses": [
+      {
+        "meaning": "words less valuable than action",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Proverb favoring deeds over promises"
+        ],
+        "expression": "talk is cheap"
+      }
+    ]
+  },
+  {
+    "answer": "TELLMEABOUTIT",
+    "senses": [
+      {
+        "meaning": "expression of emphatic shared experience",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Sympathetic response to a familiar complaint"
+        ],
+        "expression": "tell me about it"
+      }
+    ]
+  },
+  {
+    "answer": "THANKSAMILLION",
+    "senses": [
+      {
+        "meaning": "expression of great gratitude",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Over-the-top way to show appreciation"
+        ],
+        "expression": "thanks a million"
+      }
+    ]
+  },
+  {
+    "answer": "THATSARELIEF",
+    "senses": [
+      {
+        "meaning": "reaction to favorable resolution",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words after a worry turns out to be unfounded"
+        ],
+        "expression": "that's a relief"
+      }
+    ]
+  },
+  {
+    "answer": "THATSBESIDETHEPOINT",
+    "senses": [
+      {
+        "meaning": "dismissal of an irrelevant observation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "That doesn't address the issue at hand"
+        ],
+        "expression": "that's beside the point"
+      }
+    ]
+  },
+  {
+    "answer": "THATSRICH",
+    "senses": [
+      {
+        "meaning": "sarcastic response to hypocrisy",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Sarcastic reaction to a hypocritical accusation"
+        ],
+        "expression": "that's rich"
+      }
+    ]
+  },
+  {
+    "answer": "THATSTHESPIRIT",
+    "senses": [
+      {
+        "meaning": "encouragement of a positive attitude",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words praising someone's renewed enthusiasm"
+        ],
+        "expression": "that's the spirit"
+      }
+    ]
+  },
+  {
+    "answer": "THATSWHATITHOUGHT",
+    "senses": [
+      {
+        "meaning": "confirmation of a prior suspicion",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words acknowledging that a suspicion was correct"
+        ],
+        "expression": "that's what I thought"
+      }
+    ]
+  },
+  {
+    "answer": "THEMORETHEMERRIER",
+    "senses": [
+      {
+        "meaning": "welcome for additional participants",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Proverb welcoming extra guests"
+        ],
+        "expression": "the more the merrier"
+      }
+    ]
+  },
+  {
+    "answer": "THESOONERTHEBETTER",
+    "senses": [
+      {
+        "meaning": "preference for prompt action",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Ideally as quickly as possible"
+        ],
+        "expression": "the sooner the better"
+      }
+    ]
+  },
+  {
+    "answer": "THINKAGAIN",
+    "senses": [
+      {
+        "meaning": "request to reconsider",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Don't be so sure of that"
+        ],
+        "expression": "think again"
+      }
+    ]
+  },
+  {
+    "answer": "TIMEWILLTELL",
+    "senses": [
+      {
+        "meaning": "outcome can only be known later",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Proverb suggesting patience before drawing conclusions"
+        ],
+        "expression": "time will tell"
+      }
+    ]
+  },
+  {
+    "answer": "TOEACHHISOWN",
+    "senses": [
+      {
+        "meaning": "acceptance of different personal tastes",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Traditional saying that allows for differing preferences"
+        ],
+        "expression": "to each his own"
+      }
+    ]
+  },
+  {
+    "answer": "TOMAKEMATTERSWORSE",
+    "senses": [
+      {
+        "meaning": "introducing an aggravating circumstance",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Phrase before adding another unfortunate detail"
+        ],
+        "expression": "to make matters worse"
+      }
+    ]
+  },
+  {
+    "answer": "TOOBAD",
+    "senses": [
+      {
+        "meaning": "expression of regret or disappointment",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "What a pity, informally"
+        ],
+        "expression": "too bad"
+      }
+    ]
+  },
+  {
+    "answer": "TRUEENOUGH",
+    "senses": [
+      {
+        "meaning": "concession that a statement is valid",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Granted, that's accurate"
+        ],
+        "expression": "true enough"
+      }
+    ]
+  },
+  {
+    "answer": "UPTOAPOINT",
+    "senses": [
+      {
+        "meaning": "to a limited extent",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Only within certain limits"
+        ],
+        "expression": "up to a point"
+      }
+    ]
+  },
+  {
+    "answer": "WAITANDSEE",
+    "senses": [
+      {
+        "meaning": "defer judgment until events unfold",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Be patient until the outcome becomes clear"
+        ],
+        "expression": "wait and see"
+      }
+    ]
+  },
+  {
+    "answer": "WAITASECOND",
+    "senses": [
+      {
+        "meaning": "request for a brief pause",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words when something suddenly doesn't add up"
+        ],
+        "expression": "wait a second"
+      }
+    ]
+  },
+  {
+    "answer": "WALKITOFF",
+    "senses": [
+      {
+        "meaning": "recover by walking after a minor injury",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Recover from a minor knock by moving around, as a sports expression"
+        ],
+        "expression": "walk it off"
+      }
+    ]
+  },
+  {
+    "answer": "WASTENOTWANTNOT",
+    "senses": [
+      {
+        "meaning": "proverb encouraging thrift",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Saying linking careful use of resources to avoiding shortages"
+        ],
+        "expression": "waste not want not"
+      }
+    ]
+  },
+  {
+    "answer": "WATCHIT",
+    "senses": [
+      {
+        "meaning": "warning to be careful",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Caution to someone behaving recklessly"
+        ],
+        "expression": "watch it"
+      }
+    ]
+  },
+  {
+    "answer": "WAYTOGO",
+    "senses": [
+      {
+        "meaning": "expression of congratulations",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Good job!"
+        ],
+        "expression": "way to go"
+      }
+    ]
+  },
+  {
+    "answer": "WELLILLBE",
+    "senses": [
+      {
+        "meaning": "expression of surprise",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Old-fashioned exclamation of astonishment"
+        ],
+        "expression": "well I'll be"
+      }
+    ]
+  },
+  {
+    "answer": "WELLSEE",
+    "senses": [
+      {
+        "meaning": "noncommittal response",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Answer that leaves the decision open"
+        ],
+        "expression": "we'll see"
+      }
+    ]
+  },
+  {
+    "answer": "WHATADRAG",
+    "senses": [
+      {
+        "meaning": "expression of annoyance at a tedious situation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Reaction to a disappointing cancellation, informally"
+        ],
+        "expression": "what a drag"
+      }
+    ]
+  },
+  {
+    "answer": "WHATASHAME",
+    "senses": [
+      {
+        "meaning": "expression of regret",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Sympathetic reaction to unfortunate news"
+        ],
+        "expression": "what a shame"
+      }
+    ]
+  },
+  {
+    "answer": "WHATDOYOUKNOW",
+    "senses": [
+      {
+        "meaning": "expression of unexpected discovery",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Well, that's a surprise!"
+        ],
+        "expression": "what do you know"
+      }
+    ]
+  },
+  {
+    "answer": "WHATGIVES",
+    "senses": [
+      {
+        "meaning": "request for an explanation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "What's going on here, colloquially?"
+        ],
+        "expression": "what gives"
+      }
+    ]
+  },
+  {
+    "answer": "WHATIF",
+    "senses": [
+      {
+        "meaning": "introduction to a hypothetical",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words introducing a possible alternative scenario"
+        ],
+        "expression": "what if"
+      }
+    ]
+  },
+  {
+    "answer": "WHATNOW",
+    "senses": [
+      {
+        "meaning": "question about the next step",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Question after another obstacle appears"
+        ],
+        "expression": "what now"
+      }
+    ]
+  },
+  {
+    "answer": "WHATOFIT",
+    "senses": [
+      {
+        "meaning": "dismissal of an implication",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "And why does that matter?"
+        ],
+        "expression": "what of it"
+      }
+    ]
+  },
+  {
+    "answer": "WHATSDONEISDONE",
+    "senses": [
+      {
+        "meaning": "acceptance that the past cannot change",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Proverb counseling against dwelling on the irreversible"
+        ],
+        "expression": "what's done is done"
+      }
+    ]
+  },
+  {
+    "answer": "WHATSTHECATCH",
+    "senses": [
+      {
+        "meaning": "question about hidden drawbacks",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Question about a seemingly too-good offer"
+        ],
+        "expression": "what's the catch"
+      }
+    ]
+  },
+  {
+    "answer": "WHATSTHEPOINT",
+    "senses": [
+      {
+        "meaning": "question about purpose or value",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Why bother?"
+        ],
+        "expression": "what's the point"
+      }
+    ]
+  },
+  {
+    "answer": "WHENINROME",
+    "senses": [
+      {
+        "meaning": "adapt to local customs",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Start of an adage encouraging adaptation to local ways"
+        ],
+        "expression": "when in Rome"
+      }
+    ]
+  },
+  {
+    "answer": "WHEREWEREWE",
+    "senses": [
+      {
+        "meaning": "request to resume a conversation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words after a distracting interruption"
+        ],
+        "expression": "where were we"
+      }
+    ]
+  },
+  {
+    "answer": "WHOKNEW",
+    "senses": [
+      {
+        "meaning": "expression of surprise at a fact",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Well, that was unexpected!"
+        ],
+        "expression": "who knew"
+      }
+    ]
+  },
+  {
+    "answer": "WHOKNOWS",
+    "senses": [
+      {
+        "meaning": "expression of uncertainty",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Nobody can say for certain"
+        ],
+        "expression": "who knows"
+      }
+    ]
+  },
+  {
+    "answer": "WHOSCOUNTING",
+    "senses": [
+      {
+        "meaning": "dismissal of the need for exact totals",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Rhetorical question after a rough tally"
+        ],
+        "expression": "who's counting"
+      }
+    ]
+  },
+  {
+    "answer": "WHYNOT",
+    "senses": [
+      {
+        "meaning": "expression of willingness",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Response accepting a spontaneous suggestion"
+        ],
+        "expression": "why not"
+      }
+    ]
+  },
+  {
+    "answer": "WISHMELUCK",
+    "senses": [
+      {
+        "meaning": "request for good wishes",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words just before a big audition"
+        ],
+        "expression": "wish me luck"
+      }
+    ]
+  },
+  {
+    "answer": "WITHALLDUERESPECT",
+    "senses": [
+      {
+        "meaning": "polite preface to disagreement",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Formal disclaimer before challenging someone's opinion"
+        ],
+        "expression": "with all due respect"
+      }
+    ]
+  },
+  {
+    "answer": "WITHOUTADOUBT",
+    "senses": [
+      {
+        "meaning": "with certainty",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Unquestionably"
+        ],
+        "expression": "without a doubt"
+      }
+    ]
+  },
+  {
+    "answer": "WOULDNTYOUKNOWIT",
+    "senses": [
+      {
+        "meaning": "expression of ironic surprise",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Reaction to a predictably inconvenient coincidence"
+        ],
+        "expression": "wouldn't you know it"
+      }
+    ]
+  },
+  {
+    "answer": "YOUBET",
+    "senses": [
+      {
+        "meaning": "emphatic agreement",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Certainly, colloquially"
+        ],
+        "expression": "you bet"
+      }
+    ]
+  },
+  {
+    "answer": "YOUDONTSAY",
+    "senses": [
+      {
+        "meaning": "expression of surprise or sarcasm",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Really? Sometimes sarcastically"
+        ],
+        "expression": "you don't say"
+      }
+    ]
+  },
+  {
+    "answer": "YOUHADMEWORRIED",
+    "senses": [
+      {
+        "meaning": "relief after concern about another",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words on discovering a missing friend is safe"
+        ],
+        "expression": "you had me worried"
+      }
+    ]
+  },
+  {
+    "answer": "YOUMADEMYDAY",
+    "senses": [
+      {
+        "meaning": "gratitude for a pleasing act",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words of thanks for a particularly cheering surprise"
+        ],
+        "expression": "you made my day"
+      }
+    ]
+  },
+  {
+    "answer": "YOUNAMEIT",
+    "senses": [
+      {
+        "meaning": "indicating all manner of examples",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Phrase suggesting a list could go on indefinitely"
+        ],
+        "expression": "you name it"
+      }
+    ]
+  },
+  {
+    "answer": "YOUNEVERKNOW",
+    "senses": [
+      {
+        "meaning": "recognition of uncertainty",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Reminder that the unexpected is possible"
+        ],
+        "expression": "you never know"
+      }
+    ]
+  },
+  {
+    "answer": "YOURETELLINGME",
+    "senses": [
+      {
+        "meaning": "expression of strong agreement based on experience",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "I know all too well!"
+        ],
+        "expression": "you're telling me"
+      }
+    ]
+  },
+  {
+    "answer": "YOURMOVE",
+    "senses": [
+      {
+        "meaning": "turn passed to another participant",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words after completing one's turn at chess"
+        ],
+        "expression": "your move"
+      }
+    ]
+  },
+  {
+    "answer": "YOURSECRETSSAFEWITHME",
+    "senses": [
+      {
+        "meaning": "promise of confidentiality",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Assurance after a private disclosure"
+        ],
+        "expression": "your secret's safe with me"
+      }
+    ]
+  }
+]
