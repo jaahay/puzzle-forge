@@ -2,6 +2,7 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 
 const source = readFileSync(new URL("./CrosswordBoard.tsx", import.meta.url), "utf8");
+const styles = readFileSync(new URL("../site/crossword.css", import.meta.url), "utf8");
 
 describe("Crossword keyboard workspace ownership", () => {
   it("hands off only the committed Crossword catalog focus to a non-editable board", () => {
@@ -16,6 +17,20 @@ describe("Crossword keyboard workspace ownership", () => {
     expect(handoff).toContain("[disabled, identity]");
     expect(source).toContain('class="crossword-grid" ref={grid} tabIndex={-1} role="group"');
     expect(handoff).not.toContain("querySelector");
+  });
+
+  it("uses non-text cell controls and a touch-capable keyboard with common transitions", () => {
+    expect(source).not.toContain("<input");
+    expect(source).not.toContain("inputMode=");
+    expect(source).toContain('<button type="button" data-crossword-cell={cell}');
+    expect(source).toContain('["QWERTYUIOP", "ASDFGHJKL", "ZXCVBNM"]');
+    expect(source).toContain("applyKey(key, event.detail > 0, selection, false)");
+    expect(source).toContain('onScreenKey(event, "Backspace")');
+    expect(source).toContain('onScreenKey(event, "Enter")');
+    expect(source).toContain("disabled={disabled || solved}");
+    expect(styles).toContain("@media (min-width: 701px) and (pointer: fine) and (hover: hover)");
+    expect(styles).toContain("@media (any-pointer: coarse)");
+    expect(styles).toContain(".crossword-keyboard { display: grid; }");
   });
 
   it("accepts letters before cell focus through the same transition as focused input", () => {
