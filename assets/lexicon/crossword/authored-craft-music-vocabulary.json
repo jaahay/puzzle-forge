@@ -1,0 +1,3572 @@
+[
+  {
+    "answer": "AIRBRUSH",
+    "senses": [
+      {
+        "meaning": "small pneumatic paint sprayer",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Artist's tool for spraying a fine mist of pigment"
+        ],
+        "expression": "airbrush"
+      }
+    ]
+  },
+  {
+    "answer": "ANVILS",
+    "senses": [
+      {
+        "meaning": "heavy metalworking supports",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Heavy blocks on which smiths hammer hot metal"
+        ],
+        "expression": "anvils"
+      }
+    ]
+  },
+  {
+    "answer": "BACKSTITCH",
+    "senses": [
+      {
+        "meaning": "sewing stitch made backward",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Hand stitch made by returning the needle to the end of the previous stitch"
+        ],
+        "expression": "backstitch"
+      }
+    ]
+  },
+  {
+    "answer": "BACKSTROKE",
+    "senses": [
+      {
+        "meaning": "swimming stroke performed on one's back",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Swimming stroke performed while facing the ceiling of an indoor pool"
+        ],
+        "expression": "backstroke"
+      }
+    ]
+  },
+  {
+    "answer": "BAGATELLE",
+    "senses": [
+      {
+        "meaning": "short light musical composition",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Brief, light piece of music"
+        ],
+        "expression": "bagatelle"
+      }
+    ]
+  },
+  {
+    "answer": "BAGPIPER",
+    "senses": [
+      {
+        "meaning": "player of a wind instrument with an air bag",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Musician who squeezes an air reservoir beneath one arm"
+        ],
+        "expression": "bagpiper"
+      }
+    ]
+  },
+  {
+    "answer": "BANJOIST",
+    "senses": [
+      {
+        "meaning": "banjo player",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Picker of a stringed instrument with a drumlike body"
+        ],
+        "expression": "banjoist"
+      }
+    ]
+  },
+  {
+    "answer": "BARITONES",
+    "senses": [
+      {
+        "meaning": "male singers with intermediate low voices",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Male singers between tenors and basses"
+        ],
+        "expression": "baritones"
+      }
+    ]
+  },
+  {
+    "answer": "BASSLINE",
+    "senses": [
+      {
+        "meaning": "lowest melodic part of music",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Low-pitched melodic part supporting the harmony"
+        ],
+        "expression": "bass line"
+      }
+    ]
+  },
+  {
+    "answer": "BASSOONIST",
+    "senses": [
+      {
+        "meaning": "player of a low double-reed woodwind",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Orchestra member who plays a long folded double-reed instrument"
+        ],
+        "expression": "bassoonist"
+      }
+    ]
+  },
+  {
+    "answer": "BEATBOXING",
+    "senses": [
+      {
+        "meaning": "vocal imitation of percussion",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Producing drum-machine rhythms with one's mouth"
+        ],
+        "expression": "beatboxing"
+      }
+    ]
+  },
+  {
+    "answer": "BELLRINGER",
+    "senses": [
+      {
+        "meaning": "person who rings bells",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Person pulling a rope in a church tower, perhaps"
+        ],
+        "expression": "bell ringer"
+      }
+    ]
+  },
+  {
+    "answer": "BIRDCALL",
+    "senses": [
+      {
+        "meaning": "sound made by a bird or its imitation",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Sound an observer might imitate to attract a feathered creature"
+        ],
+        "expression": "birdcall"
+      }
+    ]
+  },
+  {
+    "answer": "BIRDFEEDER",
+    "senses": [
+      {
+        "meaning": "device supplying food to wild birds",
+        "topics": [
+          "garden"
+        ],
+        "clues": [
+          "Garden container filled with seeds for visiting finches"
+        ],
+        "expression": "bird feeder"
+      }
+    ]
+  },
+  {
+    "answer": "BIRDSONG",
+    "senses": [
+      {
+        "meaning": "melodic vocalization of birds",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Dawn chorus heard outside a bedroom window"
+        ],
+        "expression": "birdsong"
+      }
+    ]
+  },
+  {
+    "answer": "BLACKSMITH",
+    "senses": [
+      {
+        "meaning": "worker shaping iron or steel",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Tradesperson who shapes heated iron on an anvil"
+        ],
+        "expression": "blacksmith"
+      }
+    ]
+  },
+  {
+    "answer": "BLOWTORCH",
+    "senses": [
+      {
+        "meaning": "portable flame-producing tool",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Handheld source of intense heat for soldering pipes"
+        ],
+        "expression": "blowtorch"
+      }
+    ]
+  },
+  {
+    "answer": "BOBBINCASE",
+    "senses": [
+      {
+        "meaning": "holder for a sewing machine bobbin",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Sewing machine part that holds the lower thread spool"
+        ],
+        "expression": "bobbin case"
+      }
+    ]
+  },
+  {
+    "answer": "BOOKBINDER",
+    "senses": [
+      {
+        "meaning": "maker or repairer of book bindings",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Craftsperson who attaches covers to assembled pages"
+        ],
+        "expression": "bookbinder"
+      }
+    ]
+  },
+  {
+    "answer": "BOWSTRING",
+    "senses": [
+      {
+        "meaning": "string connecting ends of a bow",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "What an archer draws back before releasing an arrow"
+        ],
+        "expression": "bowstring"
+      }
+    ]
+  },
+  {
+    "answer": "BRAIDING",
+    "senses": [
+      {
+        "meaning": "interweaving strands",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Interlacing three strands of hair, for instance"
+        ],
+        "expression": "braiding"
+      }
+    ]
+  },
+  {
+    "answer": "BRASSWARE",
+    "senses": [
+      {
+        "meaning": "objects made of brass",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Household articles made of a yellow copper-zinc alloy"
+        ],
+        "expression": "brassware"
+      }
+    ]
+  },
+  {
+    "answer": "BRICKLAYER",
+    "senses": [
+      {
+        "meaning": "worker laying bricks in mortar",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Builder who checks successive courses of masonry for level"
+        ],
+        "expression": "bricklayer"
+      }
+    ]
+  },
+  {
+    "answer": "BRUSHSTROKE",
+    "senses": [
+      {
+        "meaning": "mark made by a paintbrush",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Single sweep of paint across a canvas"
+        ],
+        "expression": "brushstroke"
+      }
+    ]
+  },
+  {
+    "answer": "CABINETMAKER",
+    "senses": [
+      {
+        "meaning": "maker of fine wooden furniture",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Furniture artisan specializing in fitted storage pieces"
+        ],
+        "expression": "cabinetmaker"
+      }
+    ]
+  },
+  {
+    "answer": "CALLIGRAPHER",
+    "senses": [
+      {
+        "meaning": "practitioner of decorative handwriting",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Artist hired to hand-letter wedding invitations, perhaps"
+        ],
+        "expression": "calligrapher"
+      }
+    ]
+  },
+  {
+    "answer": "CAMSHAFT",
+    "senses": [
+      {
+        "meaning": "rotating shaft carrying cams",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Engine shaft whose lobes operate valves"
+        ],
+        "expression": "camshaft"
+      }
+    ]
+  },
+  {
+    "answer": "CARABINER",
+    "senses": [
+      {
+        "meaning": "metal loop with spring-loaded gate",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Climber's metal connector with a sprung gate"
+        ],
+        "expression": "carabiner"
+      }
+    ]
+  },
+  {
+    "answer": "CARDSTOCK",
+    "senses": [
+      {
+        "meaning": "stiff heavyweight paper",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Thick paper suitable for homemade greeting cards"
+        ],
+        "expression": "cardstock"
+      }
+    ]
+  },
+  {
+    "answer": "CARPENTRY",
+    "senses": [
+      {
+        "meaning": "trade of shaping and fitting wood",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Trade requiring skill with saws, chisels and planes"
+        ],
+        "expression": "carpentry"
+      }
+    ]
+  },
+  {
+    "answer": "CASTERWHEEL",
+    "senses": [
+      {
+        "meaning": "small swiveling support wheel",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Small rolling support beneath an office chair"
+        ],
+        "expression": "caster wheel"
+      }
+    ]
+  },
+  {
+    "answer": "CHAINSTITCH",
+    "senses": [
+      {
+        "meaning": "stitch forming linked loops",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Embroidery stitch forming a series of interlocking loops"
+        ],
+        "expression": "chain stitch"
+      }
+    ]
+  },
+  {
+    "answer": "CHAMFER",
+    "senses": [
+      {
+        "meaning": "beveled edge",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Sloping face replacing a sharp corner"
+        ],
+        "expression": "chamfer"
+      }
+    ]
+  },
+  {
+    "answer": "CHISELED",
+    "senses": [
+      {
+        "meaning": "sculpted with a chisel",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Shaped by blows from a sculptor's cutting tool"
+        ],
+        "expression": "chiseled"
+      }
+    ]
+  },
+  {
+    "answer": "CHISELING",
+    "senses": [
+      {
+        "meaning": "cutting with a chisel",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Removing small chips with a mallet and a cutting blade"
+        ],
+        "expression": "chiseling"
+      }
+    ]
+  },
+  {
+    "answer": "CLARINETIST",
+    "senses": [
+      {
+        "meaning": "player of a single-reed woodwind",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Woodwind player whose instrument has a cylindrical bore and single reed"
+        ],
+        "expression": "clarinetist"
+      }
+    ]
+  },
+  {
+    "answer": "CLOCKMAKER",
+    "senses": [
+      {
+        "meaning": "maker of clocks",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Craftsperson who assembles timepieces with gears and escapements"
+        ],
+        "expression": "clockmaker"
+      }
+    ]
+  },
+  {
+    "answer": "COATSTAND",
+    "senses": [
+      {
+        "meaning": "freestanding rack for outerwear",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Hallway fixture with hooks near its top"
+        ],
+        "expression": "coat stand"
+      }
+    ]
+  },
+  {
+    "answer": "COBBLER",
+    "senses": [
+      {
+        "meaning": "shoe repairer",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Tradesperson who replaces worn-out soles"
+        ],
+        "expression": "cobbler"
+      }
+    ]
+  },
+  {
+    "answer": "CONCERTINA",
+    "senses": [
+      {
+        "meaning": "small bellows-operated free-reed instrument",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Small squeezebox with buttons at both ends"
+        ],
+        "expression": "concertina"
+      }
+    ]
+  },
+  {
+    "answer": "CONCERTMASTER",
+    "senses": [
+      {
+        "meaning": "principal first violinist",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Orchestra's leading first violin player"
+        ],
+        "expression": "concertmaster"
+      }
+    ]
+  },
+  {
+    "answer": "COOKWARE",
+    "senses": [
+      {
+        "meaning": "vessels for preparing food",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Pots and pans collectively"
+        ],
+        "expression": "cookware"
+      }
+    ]
+  },
+  {
+    "answer": "CORKBOARD",
+    "senses": [
+      {
+        "meaning": "board made of cork for pinning notices",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Surface on which to pin reminders with thumbtacks"
+        ],
+        "expression": "corkboard"
+      }
+    ]
+  },
+  {
+    "answer": "CORNETIST",
+    "senses": [
+      {
+        "meaning": "cornet player",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Player of a compact trumpetlike brass instrument"
+        ],
+        "expression": "cornetist"
+      }
+    ]
+  },
+  {
+    "answer": "COTTONREEL",
+    "senses": [
+      {
+        "meaning": "spool of cotton thread",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Spool in a sewing basket wound with thread"
+        ],
+        "expression": "cotton reel"
+      }
+    ]
+  },
+  {
+    "answer": "COUNTERSINK",
+    "senses": [
+      {
+        "meaning": "enlarge a hole to seat a screw head",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Bevel the mouth of a drilled hole so a screw can sit flush"
+        ],
+        "expression": "countersink"
+      }
+    ]
+  },
+  {
+    "answer": "CUTLERY",
+    "senses": [
+      {
+        "meaning": "knives forks and spoons",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Utensils placed around a dinner plate"
+        ],
+        "expression": "cutlery"
+      }
+    ]
+  },
+  {
+    "answer": "DASHBOARD",
+    "senses": [
+      {
+        "meaning": "vehicle instrument panel",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Panel displaying a driver's speed and fuel level"
+        ],
+        "expression": "dashboard"
+      }
+    ]
+  },
+  {
+    "answer": "DATAPOINT",
+    "senses": [
+      {
+        "meaning": "individual observation or measurement",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Single observation represented by a dot on a scatter plot"
+        ],
+        "expression": "data point"
+      }
+    ]
+  },
+  {
+    "answer": "DECKCHAIR",
+    "senses": [
+      {
+        "meaning": "folding reclining chair",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Folding seat for lounging beside a swimming pool"
+        ],
+        "expression": "deck chair"
+      }
+    ]
+  },
+  {
+    "answer": "DEEPFRYER",
+    "senses": [
+      {
+        "meaning": "appliance for cooking in hot oil",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Kitchen appliance with a basket that lowers into hot oil"
+        ],
+        "expression": "deep fryer"
+      }
+    ]
+  },
+  {
+    "answer": "DOORKNOB",
+    "senses": [
+      {
+        "meaning": "knob used to open a door",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Round fitting one turns before entering a room"
+        ],
+        "expression": "doorknob"
+      }
+    ]
+  },
+  {
+    "answer": "DOORSTOP",
+    "senses": [
+      {
+        "meaning": "object preventing a door from moving",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Wedge placed beneath a swinging entrance"
+        ],
+        "expression": "doorstop"
+      }
+    ]
+  },
+  {
+    "answer": "DOVETAIL",
+    "senses": [
+      {
+        "meaning": "interlocking flared woodworking joint",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Flared woodworking joint often seen at drawer corners"
+        ],
+        "expression": "dovetail"
+      }
+    ]
+  },
+  {
+    "answer": "DRAUGHTSMAN",
+    "senses": [
+      {
+        "meaning": "technical drawing specialist",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Producer of technical drawings, in British spelling"
+        ],
+        "expression": "draughtsman"
+      }
+    ]
+  },
+  {
+    "answer": "DRUMBEAT",
+    "senses": [
+      {
+        "meaning": "rhythmic sound of a drum",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Pulse from a percussionist's instrument"
+        ],
+        "expression": "drumbeat"
+      }
+    ]
+  },
+  {
+    "answer": "DRUMROLL",
+    "senses": [
+      {
+        "meaning": "rapid succession of drum strokes",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Percussive flourish before a winner is announced"
+        ],
+        "expression": "drumroll"
+      }
+    ]
+  },
+  {
+    "answer": "DRUMSTICK",
+    "senses": [
+      {
+        "meaning": "stick for striking a drum",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "One of a pair held by a snare player"
+        ],
+        "expression": "drumstick"
+      }
+    ]
+  },
+  {
+    "answer": "DULCIMER",
+    "senses": [
+      {
+        "meaning": "stringed instrument struck or plucked",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Stringed instrument with a hammered or Appalachian variety"
+        ],
+        "expression": "dulcimer"
+      }
+    ]
+  },
+  {
+    "answer": "EARPLUGS",
+    "senses": [
+      {
+        "meaning": "devices inserted to reduce noise exposure",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Small inserts that help protect hearing at a loud concert"
+        ],
+        "expression": "earplugs"
+      }
+    ]
+  },
+  {
+    "answer": "EGGWHISK",
+    "senses": [
+      {
+        "meaning": "wire utensil for beating eggs",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Wire-loop utensil for whipping up an omelet mixture"
+        ],
+        "expression": "egg whisk"
+      }
+    ]
+  },
+  {
+    "answer": "EMBOSSING",
+    "senses": [
+      {
+        "meaning": "producing a raised design",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Pressing a raised pattern into paper or leather"
+        ],
+        "expression": "embossing"
+      }
+    ]
+  },
+  {
+    "answer": "ENAMELWARE",
+    "senses": [
+      {
+        "meaning": "objects coated with vitreous enamel",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Metal kitchen utensils with a glasslike protective coating"
+        ],
+        "expression": "enamelware"
+      }
+    ]
+  },
+  {
+    "answer": "ENGRAVER",
+    "senses": [
+      {
+        "meaning": "person who cuts designs into surfaces",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Artisan who incises lettering into a metal plate"
+        ],
+        "expression": "engraver"
+      }
+    ]
+  },
+  {
+    "answer": "FACEPLATE",
+    "senses": [
+      {
+        "meaning": "plate covering front of equipment",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Removable front panel on a device"
+        ],
+        "expression": "faceplate"
+      }
+    ]
+  },
+  {
+    "answer": "FANBELT",
+    "senses": [
+      {
+        "meaning": "belt driving an engine fan",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Loop that drives the cooling fan in some older engines"
+        ],
+        "expression": "fan belt"
+      }
+    ]
+  },
+  {
+    "answer": "FENCINGMASK",
+    "senses": [
+      {
+        "meaning": "protective face covering for fencing",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Wire-mesh head protection worn during a foil bout"
+        ],
+        "expression": "fencing mask"
+      }
+    ]
+  },
+  {
+    "answer": "FINGERPICKING",
+    "senses": [
+      {
+        "meaning": "plucking individual strings with fingers",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Guitar technique using individual digits instead of a strummed pick"
+        ],
+        "expression": "fingerpicking"
+      }
+    ]
+  },
+  {
+    "answer": "FIREBRICK",
+    "senses": [
+      {
+        "meaning": "refractory masonry unit",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Heat-resistant block lining a furnace"
+        ],
+        "expression": "firebrick"
+      }
+    ]
+  },
+  {
+    "answer": "FIREGUARD",
+    "senses": [
+      {
+        "meaning": "screen guarding an open fire",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Protective screen placed in front of a hearth"
+        ],
+        "expression": "fireguard"
+      }
+    ]
+  },
+  {
+    "answer": "FISHHOOK",
+    "senses": [
+      {
+        "meaning": "barbed hook for catching fish",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Curved metal item at the business end of an angler's line"
+        ],
+        "expression": "fishhook"
+      }
+    ]
+  },
+  {
+    "answer": "FLAGPOLE",
+    "senses": [
+      {
+        "meaning": "upright pole supporting a flag",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Tall post on which a banner is raised"
+        ],
+        "expression": "flagpole"
+      }
+    ]
+  },
+  {
+    "answer": "FLOORBOARD",
+    "senses": [
+      {
+        "meaning": "plank forming part of a floor",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Wooden plank that might creak beneath one's feet"
+        ],
+        "expression": "floorboard"
+      }
+    ]
+  },
+  {
+    "answer": "FLUGELHORN",
+    "senses": [
+      {
+        "meaning": "valved brass instrument with broad conical bore",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Mellow-toned brass instrument resembling a trumpet"
+        ],
+        "expression": "flugelhorn"
+      }
+    ]
+  },
+  {
+    "answer": "FLUTIST",
+    "senses": [
+      {
+        "meaning": "flute player",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Orchestral musician who blows across an opening near the end of a tube"
+        ],
+        "expression": "flutist"
+      }
+    ]
+  },
+  {
+    "answer": "FOLDINGCHAIR",
+    "senses": [
+      {
+        "meaning": "chair that collapses for storage",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Extra guest seat that can be collapsed and put away"
+        ],
+        "expression": "folding chair"
+      }
+    ]
+  },
+  {
+    "answer": "FOOTPEDAL",
+    "senses": [
+      {
+        "meaning": "control operated by a foot",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Control pressed with a shoe rather than a hand"
+        ],
+        "expression": "foot pedal"
+      }
+    ]
+  },
+  {
+    "answer": "FOOTSTOOL",
+    "senses": [
+      {
+        "meaning": "low support for resting feet",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Low piece of furniture in front of an armchair"
+        ],
+        "expression": "footstool"
+      }
+    ]
+  },
+  {
+    "answer": "FRETBOARD",
+    "senses": [
+      {
+        "meaning": "fretted fingerboard",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Guitar surface where raised strips mark stopping positions"
+        ],
+        "expression": "fretboard"
+      }
+    ]
+  },
+  {
+    "answer": "FRETWORK",
+    "senses": [
+      {
+        "meaning": "decorative pierced or interlaced work",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Delicate ornamental pattern cut through a thin wooden panel"
+        ],
+        "expression": "fretwork"
+      }
+    ]
+  },
+  {
+    "answer": "FRYPAN",
+    "senses": [
+      {
+        "meaning": "shallow frying vessel",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Skillet, by another name"
+        ],
+        "expression": "frypan"
+      }
+    ]
+  },
+  {
+    "answer": "GEARTRAIN",
+    "senses": [
+      {
+        "meaning": "series of meshing gears",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Series of toothed wheels transmitting rotary motion"
+        ],
+        "expression": "gear train"
+      }
+    ]
+  },
+  {
+    "answer": "GLASSBLOWER",
+    "senses": [
+      {
+        "meaning": "maker of blown glass",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Artisan shaping a molten bubble through a hollow pipe"
+        ],
+        "expression": "glassblower"
+      }
+    ]
+  },
+  {
+    "answer": "GLASSWARE",
+    "senses": [
+      {
+        "meaning": "vessels made of glass",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Drinking vessels and decanters collectively"
+        ],
+        "expression": "glassware"
+      }
+    ]
+  },
+  {
+    "answer": "GOLDSMITH",
+    "senses": [
+      {
+        "meaning": "worker making objects from gold",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Artisan fashioning precious yellow metal into jewelry"
+        ],
+        "expression": "goldsmith"
+      }
+    ]
+  },
+  {
+    "answer": "GRAMOPHONE",
+    "senses": [
+      {
+        "meaning": "early sound-reproducing record player",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Early music machine often pictured with a large acoustic horn"
+        ],
+        "expression": "gramophone"
+      }
+    ]
+  },
+  {
+    "answer": "GRAPPLINGHOOK",
+    "senses": [
+      {
+        "meaning": "multi-pronged hook for catching onto objects",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Pronged device thrown to catch onto a ledge"
+        ],
+        "expression": "grappling hook"
+      }
+    ]
+  },
+  {
+    "answer": "GRINDSTONE",
+    "senses": [
+      {
+        "meaning": "abrasive stone for sharpening",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Rotating abrasive wheel used to hone blades"
+        ],
+        "expression": "grindstone"
+      }
+    ]
+  },
+  {
+    "answer": "GROMMET",
+    "senses": [
+      {
+        "meaning": "reinforcing ring in an opening",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Ring reinforcing a hole through fabric or sheet material"
+        ],
+        "expression": "grommet"
+      }
+    ]
+  },
+  {
+    "answer": "GUITARIST",
+    "senses": [
+      {
+        "meaning": "guitar player",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Musician strumming a six-string instrument"
+        ],
+        "expression": "guitarist"
+      }
+    ]
+  },
+  {
+    "answer": "GUNWALE",
+    "senses": [
+      {
+        "meaning": "upper edge of a boat's side",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Upper edge of a canoe's side"
+        ],
+        "expression": "gunwale"
+      }
+    ]
+  },
+  {
+    "answer": "HAIRCLIP",
+    "senses": [
+      {
+        "meaning": "fastener for holding hair",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Small clasp keeping loose strands away from one's face"
+        ],
+        "expression": "hair clip"
+      }
+    ]
+  },
+  {
+    "answer": "HANDAXE",
+    "senses": [
+      {
+        "meaning": "small axe for one-handed use",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Small chopping tool that can be wielded with one arm"
+        ],
+        "expression": "hand axe"
+      }
+    ]
+  },
+  {
+    "answer": "HANDBELL",
+    "senses": [
+      {
+        "meaning": "small bell held in the hand",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Small tuned metal instrument swung by a member of a ringing ensemble"
+        ],
+        "expression": "handbell"
+      }
+    ]
+  },
+  {
+    "answer": "HANDCRAFT",
+    "senses": [
+      {
+        "meaning": "make by hand",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Fashion an object without relying on mass production"
+        ],
+        "expression": "handcraft"
+      }
+    ]
+  },
+  {
+    "answer": "HANDDRILL",
+    "senses": [
+      {
+        "meaning": "manually held or powered drilling tool",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Portable boring tool guided by its user's grip"
+        ],
+        "expression": "hand drill"
+      }
+    ]
+  },
+  {
+    "answer": "HANDLOOM",
+    "senses": [
+      {
+        "meaning": "manually operated loom",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Manually operated frame for weaving cloth"
+        ],
+        "expression": "handloom"
+      }
+    ]
+  },
+  {
+    "answer": "HANDPLANE",
+    "senses": [
+      {
+        "meaning": "manual woodworking plane",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Woodworker's tool that peels thin shavings from a board"
+        ],
+        "expression": "hand plane"
+      }
+    ]
+  },
+  {
+    "answer": "HANDRAIL",
+    "senses": [
+      {
+        "meaning": "rail for grasping along steps",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Support grasped while climbing a staircase"
+        ],
+        "expression": "handrail"
+      }
+    ]
+  },
+  {
+    "answer": "HANDSAW",
+    "senses": [
+      {
+        "meaning": "manual saw",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Toothed cutting tool operated by arm power"
+        ],
+        "expression": "handsaw"
+      }
+    ]
+  },
+  {
+    "answer": "HEADBOARD",
+    "senses": [
+      {
+        "meaning": "panel at the head of a bed",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Panel behind the pillows on a bed"
+        ],
+        "expression": "headboard"
+      }
+    ]
+  },
+  {
+    "answer": "HEADSTOCK",
+    "senses": [
+      {
+        "meaning": "part of a stringed instrument carrying tuning mechanisms",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Guitar part beyond the nut that houses the tuning machines"
+        ],
+        "expression": "headstock"
+      }
+    ]
+  },
+  {
+    "answer": "HEDGECLIPPER",
+    "senses": [
+      {
+        "meaning": "tool for trimming hedges",
+        "topics": [
+          "garden"
+        ],
+        "clues": [
+          "Tool for shaping a row of ornamental shrubs"
+        ],
+        "expression": "hedge clipper"
+      }
+    ]
+  },
+  {
+    "answer": "HINGEPIN",
+    "senses": [
+      {
+        "meaning": "pin forming the axis of a hinge",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Removable rod around which two leaves of a joint turn"
+        ],
+        "expression": "hinge pin"
+      }
+    ]
+  },
+  {
+    "answer": "HOBNAIL",
+    "senses": [
+      {
+        "meaning": "short sturdy nail used in a boot sole",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Short metal stud traditionally driven into a boot sole"
+        ],
+        "expression": "hobnail"
+      }
+    ]
+  },
+  {
+    "answer": "HOOKANDLOOP",
+    "senses": [
+      {
+        "meaning": "fastening system with hooks and loops",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Fastening system with two fabric surfaces that grip when pressed together"
+        ],
+        "expression": "hook-and-loop"
+      }
+    ]
+  },
+  {
+    "answer": "HORSESHOE",
+    "senses": [
+      {
+        "meaning": "curved protective plate on a hoof",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "U-shaped piece of metal fitted by a farrier"
+        ],
+        "expression": "horseshoe"
+      }
+    ]
+  },
+  {
+    "answer": "HOURGLASS",
+    "senses": [
+      {
+        "meaning": "sand-filled timekeeping device",
+        "topics": [
+          "time"
+        ],
+        "clues": [
+          "Timekeeper whose sand passes through a narrow neck"
+        ],
+        "expression": "hourglass"
+      }
+    ]
+  },
+  {
+    "answer": "INKPOT",
+    "senses": [
+      {
+        "meaning": "small container for ink",
+        "topics": [
+          "writing"
+        ],
+        "clues": [
+          "Small vessel beside a writer's quill"
+        ],
+        "expression": "inkpot"
+      }
+    ]
+  },
+  {
+    "answer": "INKWELL",
+    "senses": [
+      {
+        "meaning": "receptacle for writing ink",
+        "topics": [
+          "writing"
+        ],
+        "clues": [
+          "Recess in an old school desk for a pen's liquid supply"
+        ],
+        "expression": "inkwell"
+      }
+    ]
+  },
+  {
+    "answer": "JACKPLUG",
+    "senses": [
+      {
+        "meaning": "plug connecting audio equipment",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Connector at the end of a traditional wired headphone lead"
+        ],
+        "expression": "jack plug"
+      }
+    ]
+  },
+  {
+    "answer": "JIGSAWBLADE",
+    "senses": [
+      {
+        "meaning": "cutting blade for a powered jigsaw",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Narrow reciprocating cutter used for curved cuts in plywood"
+        ],
+        "expression": "jigsaw blade"
+      }
+    ]
+  },
+  {
+    "answer": "KEYRING",
+    "senses": [
+      {
+        "meaning": "ring carrying keys",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Metal loop holding several door openers"
+        ],
+        "expression": "key ring"
+      }
+    ]
+  },
+  {
+    "answer": "KEYSTONE",
+    "senses": [
+      {
+        "meaning": "central locking stone of an arch",
+        "topics": [
+          "architecture"
+        ],
+        "clues": [
+          "Wedge-shaped stone at the crown of an arch"
+        ],
+        "expression": "keystone"
+      }
+    ]
+  },
+  {
+    "answer": "KNIFEEDGE",
+    "senses": [
+      {
+        "meaning": "very narrow bearing edge",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Sharp narrow bearing supporting a sensitive balance"
+        ],
+        "expression": "knife edge"
+      }
+    ]
+  },
+  {
+    "answer": "KNITTINGNEEDLE",
+    "senses": [
+      {
+        "meaning": "rod used to form knitted fabric",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "One of the slender rods used to make a wool scarf"
+        ],
+        "expression": "knitting needle"
+      }
+    ]
+  },
+  {
+    "answer": "LACEMAKER",
+    "senses": [
+      {
+        "meaning": "maker of decorative openwork fabric",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Artisan producing delicate openwork fabric"
+        ],
+        "expression": "lacemaker"
+      }
+    ]
+  },
+  {
+    "answer": "LACEWORK",
+    "senses": [
+      {
+        "meaning": "decorative openwork",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Ornamental textile with intricate open spaces"
+        ],
+        "expression": "lacework"
+      }
+    ]
+  },
+  {
+    "answer": "LADLEFUL",
+    "senses": [
+      {
+        "meaning": "amount held in a ladle",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Serving of soup from one dip of a deep spoon"
+        ],
+        "expression": "ladleful"
+      }
+    ]
+  },
+  {
+    "answer": "LEATHERWORK",
+    "senses": [
+      {
+        "meaning": "craft using leather",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Craft involving cutting and stitching cured animal hides"
+        ],
+        "expression": "leatherwork"
+      }
+    ]
+  },
+  {
+    "answer": "LETTEROPENER",
+    "senses": [
+      {
+        "meaning": "tool for opening envelopes",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Desk implement slipped beneath an envelope flap"
+        ],
+        "expression": "letter opener"
+      }
+    ]
+  },
+  {
+    "answer": "LINOLEUM",
+    "senses": [
+      {
+        "meaning": "resilient floor covering",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Flooring traditionally made with oxidized linseed oil"
+        ],
+        "expression": "linoleum"
+      }
+    ]
+  },
+  {
+    "answer": "LITHOGRAPH",
+    "senses": [
+      {
+        "meaning": "print made by lithography",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Print produced from a flat prepared printing surface"
+        ],
+        "expression": "lithograph"
+      }
+    ]
+  },
+  {
+    "answer": "LOCKNUT",
+    "senses": [
+      {
+        "meaning": "nut secured against loosening",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Threaded fastener designed to resist coming loose"
+        ],
+        "expression": "locknut"
+      }
+    ]
+  },
+  {
+    "answer": "LUGNUT",
+    "senses": [
+      {
+        "meaning": "nut securing a vehicle wheel",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Fastener loosened before removing a car wheel"
+        ],
+        "expression": "lug nut"
+      }
+    ]
+  },
+  {
+    "answer": "MANDOLINIST",
+    "senses": [
+      {
+        "meaning": "player of a mandolin",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Musician plucking an instrument often strung with four paired courses"
+        ],
+        "expression": "mandolinist"
+      }
+    ]
+  },
+  {
+    "answer": "MARQUETRY",
+    "senses": [
+      {
+        "meaning": "decoration using veneer pieces",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Decorative pictures made from fitted pieces of wood veneer"
+        ],
+        "expression": "marquetry"
+      }
+    ]
+  },
+  {
+    "answer": "MASONRY",
+    "senses": [
+      {
+        "meaning": "construction using stone or brick",
+        "topics": [
+          "architecture"
+        ],
+        "clues": [
+          "Building work involving blocks and mortar"
+        ],
+        "expression": "masonry"
+      }
+    ]
+  },
+  {
+    "answer": "MATCHBOX",
+    "senses": [
+      {
+        "meaning": "small container for matches",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Little sliding container with a striking surface"
+        ],
+        "expression": "matchbox"
+      }
+    ]
+  },
+  {
+    "answer": "METALWORK",
+    "senses": [
+      {
+        "meaning": "craft of forming metal",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Craft involving shaping sheets, rods or bars of metallic material"
+        ],
+        "expression": "metalwork"
+      }
+    ]
+  },
+  {
+    "answer": "MICSTAND",
+    "senses": [
+      {
+        "meaning": "support for a microphone",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Adjustable support placed in front of a vocalist, informally"
+        ],
+        "expression": "mic stand"
+      }
+    ]
+  },
+  {
+    "answer": "MUSICSTAND",
+    "senses": [
+      {
+        "meaning": "support for musical notation",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Adjustable rack holding a performer's score"
+        ],
+        "expression": "music stand"
+      }
+    ]
+  },
+  {
+    "answer": "NAILFILE",
+    "senses": [
+      {
+        "meaning": "abrasive grooming implement",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Manicure tool for smoothing rough tips"
+        ],
+        "expression": "nail file"
+      }
+    ]
+  },
+  {
+    "answer": "NEEDLECASE",
+    "senses": [
+      {
+        "meaning": "container for sewing needles",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Small protective holder for sewing sharps"
+        ],
+        "expression": "needlecase"
+      }
+    ]
+  },
+  {
+    "answer": "NEEDLEWORK",
+    "senses": [
+      {
+        "meaning": "decorative sewing",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Embroidery and similar sewing crafts"
+        ],
+        "expression": "needlework"
+      }
+    ]
+  },
+  {
+    "answer": "OBOIST",
+    "senses": [
+      {
+        "meaning": "oboe player",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Musician who plays a high double-reed woodwind"
+        ],
+        "expression": "oboist"
+      }
+    ]
+  },
+  {
+    "answer": "OILCAN",
+    "senses": [
+      {
+        "meaning": "container for dispensing lubricating oil",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Spouted container used to lubricate machinery"
+        ],
+        "expression": "oilcan"
+      }
+    ]
+  },
+  {
+    "answer": "OILSTONE",
+    "senses": [
+      {
+        "meaning": "sharpening stone lubricated with oil",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Honing block used with a film of lubricant"
+        ],
+        "expression": "oilstone"
+      }
+    ]
+  },
+  {
+    "answer": "ORGANIST",
+    "senses": [
+      {
+        "meaning": "organ player",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Musician operating several manuals and a pedalboard, perhaps"
+        ],
+        "expression": "organist"
+      }
+    ]
+  },
+  {
+    "answer": "PAINTBOX",
+    "senses": [
+      {
+        "meaning": "box containing paints",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Artist's portable box of colored pigments"
+        ],
+        "expression": "paintbox"
+      }
+    ]
+  },
+  {
+    "answer": "PAINTROLLER",
+    "senses": [
+      {
+        "meaning": "cylindrical paint applicator",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Tool that applies a broad strip of color to a wall"
+        ],
+        "expression": "paint roller"
+      }
+    ]
+  },
+  {
+    "answer": "PAPERWEIGHT",
+    "senses": [
+      {
+        "meaning": "object holding loose papers down",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Desk ornament that keeps documents from blowing away"
+        ],
+        "expression": "paperweight"
+      }
+    ]
+  },
+  {
+    "answer": "PEDALBOARD",
+    "senses": [
+      {
+        "meaning": "array of musical foot controls",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Guitarist's platform holding several effects units"
+        ],
+        "expression": "pedalboard"
+      }
+    ]
+  },
+  {
+    "answer": "PENCILCASE",
+    "senses": [
+      {
+        "meaning": "container for writing implements",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Schoolchild's pouch for writing implements"
+        ],
+        "expression": "pencil case"
+      }
+    ]
+  },
+  {
+    "answer": "PENDULUM",
+    "senses": [
+      {
+        "meaning": "suspended oscillating body",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Suspended weight that swings to and fro"
+        ],
+        "expression": "pendulum"
+      }
+    ]
+  },
+  {
+    "answer": "PERCUSSIONIST",
+    "senses": [
+      {
+        "meaning": "player of percussion instruments",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Orchestra member assigned to cymbals and drums, among other instruments"
+        ],
+        "expression": "percussionist"
+      }
+    ]
+  },
+  {
+    "answer": "PICCOLOIST",
+    "senses": [
+      {
+        "meaning": "piccolo player",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Woodwind musician whose small flute sounds an octave above a standard concert flute"
+        ],
+        "expression": "piccoloist"
+      }
+    ]
+  },
+  {
+    "answer": "PICKGUARD",
+    "senses": [
+      {
+        "meaning": "protective plate on a stringed instrument",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Guitar plate protecting its finish from a plectrum"
+        ],
+        "expression": "pickguard"
+      }
+    ]
+  },
+  {
+    "answer": "PINCUSHION",
+    "senses": [
+      {
+        "meaning": "pad for holding pins",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Small padded object on a dressmaker's table"
+        ],
+        "expression": "pincushion"
+      }
+    ]
+  },
+  {
+    "answer": "PIPEORGAN",
+    "senses": [
+      {
+        "meaning": "keyboard instrument sounding air through pipes",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Keyboard instrument with ranks of sounding tubes"
+        ],
+        "expression": "pipe organ"
+      }
+    ]
+  },
+  {
+    "answer": "PITCHPIPE",
+    "senses": [
+      {
+        "meaning": "device sounding reference pitches",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Small blown device used to establish a choir's starting note"
+        ],
+        "expression": "pitch pipe"
+      }
+    ]
+  },
+  {
+    "answer": "PLASTERWORK",
+    "senses": [
+      {
+        "meaning": "decorative or functional plaster surfaces",
+        "topics": [
+          "architecture"
+        ],
+        "clues": [
+          "Ornamental molded ceilings and cornices, for example"
+        ],
+        "expression": "plasterwork"
+      }
+    ]
+  },
+  {
+    "answer": "PLECTRUM",
+    "senses": [
+      {
+        "meaning": "small implement for plucking strings",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Guitar player's pick"
+        ],
+        "expression": "plectrum"
+      }
+    ]
+  },
+  {
+    "answer": "PLUMBBOB",
+    "senses": [
+      {
+        "meaning": "weight suspended to establish vertical direction",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Pointed weight suspended from a builder's line"
+        ],
+        "expression": "plumb bob"
+      }
+    ]
+  },
+  {
+    "answer": "POCKETKNIFE",
+    "senses": [
+      {
+        "meaning": "folding knife carried in a pocket",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Small folding blade carried for everyday tasks"
+        ],
+        "expression": "pocketknife"
+      }
+    ]
+  },
+  {
+    "answer": "POTTERSWHEEL",
+    "senses": [
+      {
+        "meaning": "rotating platform for shaping clay",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Rotating work surface on which a ceramic bowl is formed"
+        ],
+        "expression": "potter's wheel"
+      }
+    ]
+  },
+  {
+    "answer": "PRINTMAKER",
+    "senses": [
+      {
+        "meaning": "artist producing prints",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Artist working with techniques such as etching or screen printing"
+        ],
+        "expression": "printmaker"
+      }
+    ]
+  },
+  {
+    "answer": "PULLEYS",
+    "senses": [
+      {
+        "meaning": "wheels carrying ropes or belts",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Grooved wheels used to redirect ropes"
+        ],
+        "expression": "pulleys"
+      }
+    ]
+  },
+  {
+    "answer": "RAGDOLL",
+    "senses": [
+      {
+        "meaning": "soft doll made of fabric",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Soft toy stuffed with fabric or other filling"
+        ],
+        "expression": "rag doll"
+      }
+    ]
+  },
+  {
+    "answer": "RASPING",
+    "senses": [
+      {
+        "meaning": "filing with a coarse file",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Shaping wood with a coarse-toothed file"
+        ],
+        "expression": "rasping"
+      }
+    ]
+  },
+  {
+    "answer": "RECORDPLAYER",
+    "senses": [
+      {
+        "meaning": "device playing phonograph records",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Device with a tonearm and stylus for playing vinyl discs"
+        ],
+        "expression": "record player"
+      }
+    ]
+  },
+  {
+    "answer": "REEDPIPE",
+    "senses": [
+      {
+        "meaning": "organ pipe sounding by reed vibration",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Organ tube whose tone originates in a vibrating tongue"
+        ],
+        "expression": "reed pipe"
+      }
+    ]
+  },
+  {
+    "answer": "RIVETGUN",
+    "senses": [
+      {
+        "meaning": "tool for setting rivets",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Tool used to fasten overlapping metal sheets with permanent pins"
+        ],
+        "expression": "rivet gun"
+      }
+    ]
+  },
+  {
+    "answer": "ROCKINGCHAIR",
+    "senses": [
+      {
+        "meaning": "chair on curved supports",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Seat that sways back and forth on curved runners"
+        ],
+        "expression": "rocking chair"
+      }
+    ]
+  },
+  {
+    "answer": "ROLLERBLIND",
+    "senses": [
+      {
+        "meaning": "window covering rolled around a tube",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Window shade wound around a horizontal cylinder"
+        ],
+        "expression": "roller blind"
+      }
+    ]
+  },
+  {
+    "answer": "ROPEMAKER",
+    "senses": [
+      {
+        "meaning": "person who makes ropes",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Craftsperson twisting fibers into long strong cords"
+        ],
+        "expression": "ropemaker"
+      }
+    ]
+  },
+  {
+    "answer": "ROSEWOOD",
+    "senses": [
+      {
+        "meaning": "hardwood from certain tropical trees",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Fragrant hardwood traditionally prized for musical instruments"
+        ],
+        "expression": "rosewood"
+      }
+    ]
+  },
+  {
+    "answer": "SADDLEBAG",
+    "senses": [
+      {
+        "meaning": "bag attached to a saddle",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Pouch hanging beside a bicycle seat or horse saddle"
+        ],
+        "expression": "saddlebag"
+      }
+    ]
+  },
+  {
+    "answer": "SASHCORD",
+    "senses": [
+      {
+        "meaning": "cord supporting a sliding window sash",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Cord linking a sliding window frame to a counterweight"
+        ],
+        "expression": "sash cord"
+      }
+    ]
+  },
+  {
+    "answer": "SAWHORSE",
+    "senses": [
+      {
+        "meaning": "trestle for supporting work",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Portable support on which a board can rest during cutting"
+        ],
+        "expression": "sawhorse"
+      }
+    ]
+  },
+  {
+    "answer": "SAXOPHONIST",
+    "senses": [
+      {
+        "meaning": "saxophone player",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Jazz musician playing a curved single-reed metal wind instrument"
+        ],
+        "expression": "saxophonist"
+      }
+    ]
+  },
+  {
+    "answer": "SCORECARD",
+    "senses": [
+      {
+        "meaning": "card recording scores",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Card on which a golfer tallies strokes"
+        ],
+        "expression": "scorecard"
+      }
+    ]
+  },
+  {
+    "answer": "SEAMRIPPER",
+    "senses": [
+      {
+        "meaning": "tool removing stitches",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Forked little blade for undoing unwanted sewing stitches"
+        ],
+        "expression": "seam ripper"
+      }
+    ]
+  },
+  {
+    "answer": "SEWINGKIT",
+    "senses": [
+      {
+        "meaning": "collection of sewing supplies",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Traveler's emergency collection of needles and thread"
+        ],
+        "expression": "sewing kit"
+      }
+    ]
+  },
+  {
+    "answer": "SHANKBUTTON",
+    "senses": [
+      {
+        "meaning": "button with a projecting loop",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Garment fastener sewn through a loop on its underside"
+        ],
+        "expression": "shank button"
+      }
+    ]
+  },
+  {
+    "answer": "SHEETMUSIC",
+    "senses": [
+      {
+        "meaning": "printed musical notation",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Printed pages placed before an instrumentalist"
+        ],
+        "expression": "sheet music"
+      }
+    ]
+  },
+  {
+    "answer": "SHOEHORN",
+    "senses": [
+      {
+        "meaning": "tool assisting insertion of foot into shoe",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Curved implement that guides a heel into footwear"
+        ],
+        "expression": "shoehorn"
+      }
+    ]
+  },
+  {
+    "answer": "SHOELACE",
+    "senses": [
+      {
+        "meaning": "cord fastening a shoe",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Cord tied into a bow over a sneaker"
+        ],
+        "expression": "shoelace"
+      }
+    ]
+  },
+  {
+    "answer": "SILVERSMITH",
+    "senses": [
+      {
+        "meaning": "worker shaping silver",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Artisan who makes objects from a precious white metal"
+        ],
+        "expression": "silversmith"
+      }
+    ]
+  },
+  {
+    "answer": "SINGINGBOWL",
+    "senses": [
+      {
+        "meaning": "resonant vessel sounded by striking or rubbing",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Resonant vessel sounded by moving a mallet around its rim"
+        ],
+        "expression": "singing bowl"
+      }
+    ]
+  },
+  {
+    "answer": "SKIFFLE",
+    "senses": [
+      {
+        "meaning": "popular music style using folk and jazz influences",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Music style famously associated with washboard accompaniment"
+        ],
+        "expression": "skiffle"
+      }
+    ]
+  },
+  {
+    "answer": "SLIPJOINT",
+    "senses": [
+      {
+        "meaning": "joint permitting relative sliding",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Mechanical connection that permits one part to slide relative to another"
+        ],
+        "expression": "slip joint"
+      }
+    ]
+  },
+  {
+    "answer": "SNAREDRUM",
+    "senses": [
+      {
+        "meaning": "drum with rattling wires or cords",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Percussion instrument with wires stretched against its lower head"
+        ],
+        "expression": "snare drum"
+      }
+    ]
+  },
+  {
+    "answer": "SOLDERINGIRON",
+    "senses": [
+      {
+        "meaning": "heated tool for applying solder",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Heated hand tool used to join electronic components with molten alloy"
+        ],
+        "expression": "soldering iron"
+      }
+    ]
+  },
+  {
+    "answer": "SOUNDHOLE",
+    "senses": [
+      {
+        "meaning": "opening in a resonant instrument body",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Opening in an acoustic guitar's top"
+        ],
+        "expression": "soundhole"
+      }
+    ]
+  },
+  {
+    "answer": "SOUNDPOST",
+    "senses": [
+      {
+        "meaning": "internal violin support transmitting vibrations",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Small wooden dowel inside a violin linking its top and back"
+        ],
+        "expression": "soundpost"
+      }
+    ]
+  },
+  {
+    "answer": "SPINNINGWHEEL",
+    "senses": [
+      {
+        "meaning": "machine for spinning fibers into yarn",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Foot-operated device that twists fibers into yarn"
+        ],
+        "expression": "spinning wheel"
+      }
+    ]
+  },
+  {
+    "answer": "SPLITPIN",
+    "senses": [
+      {
+        "meaning": "metal fastener with bendable prongs",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Fastener whose two legs are bent apart after insertion"
+        ],
+        "expression": "split pin"
+      }
+    ]
+  },
+  {
+    "answer": "SPOKESHAVE",
+    "senses": [
+      {
+        "meaning": "hand tool for shaping curved wooden surfaces",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Small woodworking plane held by handles on both sides"
+        ],
+        "expression": "spokeshave"
+      }
+    ]
+  },
+  {
+    "answer": "SPRAYGUN",
+    "senses": [
+      {
+        "meaning": "tool spraying liquids",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Painter's tool for applying liquid through a nozzle"
+        ],
+        "expression": "spray gun"
+      }
+    ]
+  },
+  {
+    "answer": "STAINEDGLASS",
+    "senses": [
+      {
+        "meaning": "colored glass used decoratively",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Colored window material often arranged into pictures"
+        ],
+        "expression": "stained glass"
+      }
+    ]
+  },
+  {
+    "answer": "STAIRRAIL",
+    "senses": [
+      {
+        "meaning": "rail beside a staircase",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Support running beside a flight of steps"
+        ],
+        "expression": "stair rail"
+      }
+    ]
+  },
+  {
+    "answer": "STITCHMARKER",
+    "senses": [
+      {
+        "meaning": "marker indicating a position in knitting",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Little ring placed between loops to mark a point in knitting"
+        ],
+        "expression": "stitch marker"
+      }
+    ]
+  },
+  {
+    "answer": "STOCKINETTE",
+    "senses": [
+      {
+        "meaning": "knitted fabric with smooth and purl faces",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Knitting pattern with V-shaped loops on one face and bumps on the other"
+        ],
+        "expression": "stockinette"
+      }
+    ]
+  },
+  {
+    "answer": "STONECUTTER",
+    "senses": [
+      {
+        "meaning": "worker cutting and shaping stone",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Tradesperson shaping rock for monuments or buildings"
+        ],
+        "expression": "stonecutter"
+      }
+    ]
+  },
+  {
+    "answer": "STRINGBASS",
+    "senses": [
+      {
+        "meaning": "large low-pitched bowed string instrument",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Largest standard bowed instrument in an orchestral string section"
+        ],
+        "expression": "string bass"
+      }
+    ]
+  },
+  {
+    "answer": "STRUMMING",
+    "senses": [
+      {
+        "meaning": "sweeping across instrument strings",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Brushing a pick across several guitar strings in succession"
+        ],
+        "expression": "strumming"
+      }
+    ]
+  },
+  {
+    "answer": "SUNDIAL",
+    "senses": [
+      {
+        "meaning": "device indicating time by sunlight and shadow",
+        "topics": [
+          "time"
+        ],
+        "clues": [
+          "Timekeeper requiring sunshine rather than batteries"
+        ],
+        "expression": "sundial"
+      }
+    ]
+  },
+  {
+    "answer": "TACKHAMMER",
+    "senses": [
+      {
+        "meaning": "small hammer for driving tacks",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Upholsterer's small striking tool"
+        ],
+        "expression": "tack hammer"
+      }
+    ]
+  },
+  {
+    "answer": "TAILPIECE",
+    "senses": [
+      {
+        "meaning": "instrument part anchoring strings",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Fitting that anchors a violin's strings below the bridge"
+        ],
+        "expression": "tailpiece"
+      }
+    ]
+  },
+  {
+    "answer": "TAPSHOE",
+    "senses": [
+      {
+        "meaning": "shoe with metal plates for tap dancing",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Dancer's footwear with a metal plate at the toe"
+        ],
+        "expression": "tap shoe"
+      }
+    ]
+  },
+  {
+    "answer": "TATTING",
+    "senses": [
+      {
+        "meaning": "lace-making technique with knotted loops",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Lace-making craft involving a small shuttle and knotted thread"
+        ],
+        "expression": "tatting"
+      }
+    ]
+  },
+  {
+    "answer": "TENORHORN",
+    "senses": [
+      {
+        "meaning": "alto-range valved brass instrument",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Valved brass-band instrument often pitched in E-flat"
+        ],
+        "expression": "tenor horn"
+      }
+    ]
+  },
+  {
+    "answer": "TENSIONROD",
+    "senses": [
+      {
+        "meaning": "adjustable rod held by outward pressure",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Adjustable pole that can support a curtain without screw holes"
+        ],
+        "expression": "tension rod"
+      }
+    ]
+  },
+  {
+    "answer": "THIMBLES",
+    "senses": [
+      {
+        "meaning": "protective fingertip caps for sewing",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Little protective caps for pushing a sewing needle"
+        ],
+        "expression": "thimbles"
+      }
+    ]
+  },
+  {
+    "answer": "THREADSPOOL",
+    "senses": [
+      {
+        "meaning": "reel carrying sewing thread",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Small reel from which a sewing machine draws its upper supply"
+        ],
+        "expression": "thread spool"
+      }
+    ]
+  },
+  {
+    "answer": "THUMBSCREW",
+    "senses": [
+      {
+        "meaning": "screw turned by hand",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Threaded fastener with a head designed to be turned by fingers"
+        ],
+        "expression": "thumbscrew"
+      }
+    ]
+  },
+  {
+    "answer": "TINSMITH",
+    "senses": [
+      {
+        "meaning": "worker making articles of tinplate",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Artisan making objects from tin-coated sheet metal"
+        ],
+        "expression": "tinsmith"
+      }
+    ]
+  },
+  {
+    "answer": "TINWHISTLE",
+    "senses": [
+      {
+        "meaning": "small fipple flute",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Small six-holed wind instrument popular in Irish traditional music"
+        ],
+        "expression": "tin whistle"
+      }
+    ]
+  },
+  {
+    "answer": "TONGUEANDGROOVE",
+    "senses": [
+      {
+        "meaning": "joint with a projection fitting a channel",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Floorboard joint using a ridge that fits a matching recess"
+        ],
+        "expression": "tongue and groove"
+      }
+    ]
+  },
+  {
+    "answer": "TOOLBELT",
+    "senses": [
+      {
+        "meaning": "belt holding tools",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Waist-worn equipment carrier for a carpenter"
+        ],
+        "expression": "tool belt"
+      }
+    ]
+  },
+  {
+    "answer": "TOOLCHEST",
+    "senses": [
+      {
+        "meaning": "container for tools",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Container with drawers for wrenches and other implements"
+        ],
+        "expression": "tool chest"
+      }
+    ]
+  },
+  {
+    "answer": "TOOLMAKER",
+    "senses": [
+      {
+        "meaning": "maker of tools and precision equipment",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Machinist who produces dies and precision implements"
+        ],
+        "expression": "toolmaker"
+      }
+    ]
+  },
+  {
+    "answer": "TRESTLE",
+    "senses": [
+      {
+        "meaning": "framed support for a surface",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "A-frame support beneath a temporary worktable"
+        ],
+        "expression": "trestle"
+      }
+    ]
+  },
+  {
+    "answer": "TRIPOD",
+    "senses": [
+      {
+        "meaning": "three-legged support",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Three-legged support that keeps a camera steady"
+        ],
+        "expression": "tripod"
+      }
+    ]
+  },
+  {
+    "answer": "TROMBONIST",
+    "senses": [
+      {
+        "meaning": "trombone player",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Brass musician adjusting pitch with a long slide"
+        ],
+        "expression": "trombonist"
+      }
+    ]
+  },
+  {
+    "answer": "TUNINGPEG",
+    "senses": [
+      {
+        "meaning": "peg used to adjust string tension",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Fitting turned to bring a violin string to the correct pitch"
+        ],
+        "expression": "tuning peg"
+      }
+    ]
+  },
+  {
+    "answer": "UPHOLSTERER",
+    "senses": [
+      {
+        "meaning": "worker fitting furniture coverings",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Tradesperson who replaces the fabric and padding on a sofa"
+        ],
+        "expression": "upholsterer"
+      }
+    ]
+  },
+  {
+    "answer": "VENEER",
+    "senses": [
+      {
+        "meaning": "thin layer of decorative wood",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Thin sheet of decorative wood applied over a cheaper substrate"
+        ],
+        "expression": "veneer"
+      }
+    ]
+  },
+  {
+    "answer": "VIOLINIST",
+    "senses": [
+      {
+        "meaning": "violin player",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Musician bowing a four-string instrument held beneath the chin"
+        ],
+        "expression": "violinist"
+      }
+    ]
+  },
+  {
+    "answer": "VOICECOIL",
+    "senses": [
+      {
+        "meaning": "electromagnetic coil driving a loudspeaker",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Electromagnetic winding that moves a loudspeaker cone"
+        ],
+        "expression": "voice coil"
+      }
+    ]
+  },
+  {
+    "answer": "WASHBOARD",
+    "senses": [
+      {
+        "meaning": "ridged board for scrubbing clothes",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Old laundry implement sometimes used as a percussion instrument"
+        ],
+        "expression": "washboard"
+      }
+    ]
+  },
+  {
+    "answer": "WASHERS",
+    "senses": [
+      {
+        "meaning": "flat rings placed beneath fasteners",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Flat rings spreading the force beneath bolt heads"
+        ],
+        "expression": "washers"
+      }
+    ]
+  },
+  {
+    "answer": "WATERWHEEL",
+    "senses": [
+      {
+        "meaning": "wheel driven by flowing water",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Rotating mechanism powered by a millstream"
+        ],
+        "expression": "waterwheel"
+      }
+    ]
+  },
+  {
+    "answer": "WELDINGROD",
+    "senses": [
+      {
+        "meaning": "rod supplying material during welding",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Metal filler supplied to a heated joint during fabrication"
+        ],
+        "expression": "welding rod"
+      }
+    ]
+  },
+  {
+    "answer": "WHETSTONE",
+    "senses": [
+      {
+        "meaning": "stone for sharpening blades",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Block used to put a sharp edge on a dull kitchen blade"
+        ],
+        "expression": "whetstone"
+      }
+    ]
+  },
+  {
+    "answer": "WICKERWORK",
+    "senses": [
+      {
+        "meaning": "articles made from woven pliable branches",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Basketry made from interwoven willow or similar material"
+        ],
+        "expression": "wickerwork"
+      }
+    ]
+  },
+  {
+    "answer": "WINDCHIME",
+    "senses": [
+      {
+        "meaning": "hanging assembly sounding in wind",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Hanging tubes that make a gentle tinkling sound in a breeze"
+        ],
+        "expression": "wind chime"
+      }
+    ]
+  },
+  {
+    "answer": "WIRECUTTERS",
+    "senses": [
+      {
+        "meaning": "tool for cutting wire",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Hand tool for snipping electrical conductors"
+        ],
+        "expression": "wire cutters"
+      }
+    ]
+  },
+  {
+    "answer": "WOODBLOCK",
+    "senses": [
+      {
+        "meaning": "block carved for printing",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Carved wooden printing surface"
+        ],
+        "expression": "woodblock"
+      }
+    ]
+  },
+  {
+    "answer": "WOODCARVER",
+    "senses": [
+      {
+        "meaning": "worker carving wood",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Artisan using gouges to form figures from timber"
+        ],
+        "expression": "woodcarver"
+      }
+    ]
+  },
+  {
+    "answer": "WOODGLUE",
+    "senses": [
+      {
+        "meaning": "adhesive used for joining wood",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Adhesive spread between boards before clamping"
+        ],
+        "expression": "wood glue"
+      }
+    ]
+  },
+  {
+    "answer": "WOODLATHE",
+    "senses": [
+      {
+        "meaning": "machine turning wood during shaping",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Machine spinning a wooden blank against a cutting tool"
+        ],
+        "expression": "wood lathe"
+      }
+    ]
+  },
+  {
+    "answer": "WOODSCREW",
+    "senses": [
+      {
+        "meaning": "threaded fastener for wood",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Pointed fastener with threads designed to bite into timber"
+        ],
+        "expression": "wood screw"
+      }
+    ]
+  },
+  {
+    "answer": "WOODTURNER",
+    "senses": [
+      {
+        "meaning": "worker shaping wood on a lathe",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Craftsperson making bowls from rotating timber blanks"
+        ],
+        "expression": "woodturner"
+      }
+    ]
+  },
+  {
+    "answer": "WOODWORK",
+    "senses": [
+      {
+        "meaning": "craft or product of working wood",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Making objects from timber with hand or power tools"
+        ],
+        "expression": "woodwork"
+      }
+    ]
+  },
+  {
+    "answer": "WRENCHES",
+    "senses": [
+      {
+        "meaning": "tools for turning nuts and bolts",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Hand implements for tightening hexagonal fasteners"
+        ],
+        "expression": "wrenches"
+      }
+    ]
+  },
+  {
+    "answer": "XYLOPHONIST",
+    "senses": [
+      {
+        "meaning": "xylophone player",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Musician striking tuned wooden bars with mallets"
+        ],
+        "expression": "xylophonist"
+      }
+    ]
+  }
+]
