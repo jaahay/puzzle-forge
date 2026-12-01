@@ -56,6 +56,16 @@
           "Not in attendance"
         ],
         "expression": "absent"
+      },
+      {
+        "meaning": "remove oneself",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "___ oneself from a meeting"
+        ],
+        "expression": "absent"
       }
     ]
   },
@@ -69,6 +79,16 @@
         ],
         "clues": [
           "Take in liquid like a sponge"
+        ],
+        "expression": "absorb"
+      },
+      {
+        "meaning": "occupy someone's attention completely",
+        "topics": [
+          "psychology"
+        ],
+        "clues": [
+          "Hold someone's attention to the exclusion of distractions"
         ],
         "expression": "absorb"
       }
@@ -129,6 +149,26 @@
         ],
         "clues": [
           "Distinctive manner of pronouncing words"
+        ],
+        "expression": "accent"
+      },
+      {
+        "meaning": "emphasis on a syllable",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Stress placed on part of a word"
+        ],
+        "expression": "accent"
+      },
+      {
+        "meaning": "decorative contrasting feature",
+        "topics": [
+          "design"
+        ],
+        "clues": [
+          "Contrasting cushion in an otherwise neutral room, perhaps"
         ],
         "expression": "accent"
       }
@@ -806,6 +846,16 @@
           "Covered passage lined with shops, perhaps"
         ],
         "expression": "arcade"
+      },
+      {
+        "meaning": "venue for coin-operated games",
+        "topics": [
+          "games"
+        ],
+        "clues": [
+          "Place to play pinball and cabinet games"
+        ],
+        "expression": "arcade"
       }
     ]
   },
@@ -1196,6 +1246,16 @@
           "Long cloth sign carried in a parade"
         ],
         "expression": "banner"
+      },
+      {
+        "meaning": "web-page advertisement",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Horizontal ad at the top of a web page, perhaps"
+        ],
+        "expression": "banner"
       }
     ]
   },
@@ -1226,6 +1286,26 @@
           "Cylindrical container traditionally made from wooden staves"
         ],
         "expression": "barrel"
+      },
+      {
+        "meaning": "tube of a pen",
+        "topics": [
+          "writing"
+        ],
+        "clues": [
+          "Part of a fountain pen that encloses the ink reservoir"
+        ],
+        "expression": "barrel"
+      },
+      {
+        "meaning": "move at great speed",
+        "topics": [
+          "actions"
+        ],
+        "clues": [
+          "Rush headlong down a hallway, say"
+        ],
+        "expression": "barrel"
       }
     ]
   },
@@ -1239,6 +1319,16 @@
         ],
         "clues": [
           "Woven container carried on a picnic"
+        ],
+        "expression": "basket"
+      },
+      {
+        "meaning": "successful basketball shot",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Successful shot that sends the ball through the hoop"
         ],
         "expression": "basket"
       }
@@ -2021,6 +2111,26 @@
           "Upright pillar supporting a roof"
         ],
         "expression": "column"
+      },
+      {
+        "meaning": "regular newspaper feature",
+        "topics": [
+          "writing"
+        ],
+        "clues": [
+          "Recurring feature written by an advice giver, perhaps"
+        ],
+        "expression": "column"
+      },
+      {
+        "meaning": "vertical series in a table",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Vertical counterpart of a row"
+        ],
+        "expression": "column"
       }
     ]
   },
@@ -2034,6 +2144,16 @@
         ],
         "clues": [
           "Bring two ingredients together"
+        ],
+        "expression": "combine"
+      },
+      {
+        "meaning": "harvesting machine",
+        "topics": [
+          "agriculture"
+        ],
+        "clues": [
+          "Machine that reaps and threshes grain in one operation"
         ],
         "expression": "combine"
       }
@@ -2276,6 +2396,26 @@
           "Person one can get in touch with for information"
         ],
         "expression": "contact"
+      },
+      {
+        "meaning": "physical touch",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "What two surfaces make when they meet"
+        ],
+        "expression": "contact"
+      },
+      {
+        "meaning": "electrical connecting point",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Conducting point that closes a circuit when two parts meet"
+        ],
+        "expression": "contact"
       }
     ]
   },
@@ -2306,6 +2446,16 @@
           "Satisfied with one's circumstances"
         ],
         "expression": "content"
+      },
+      {
+        "meaning": "material communicated through a medium",
+        "topics": [
+          "media"
+        ],
+        "clues": [
+          "Material published on a website"
+        ],
+        "expression": "content"
       }
     ]
   },
@@ -2334,6 +2484,16 @@
         ],
         "clues": [
           "Direct the operation of a machine"
+        ],
+        "expression": "control"
+      },
+      {
+        "meaning": "experimental comparison",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Comparison condition in a scientific experiment"
         ],
         "expression": "control"
       }
@@ -2379,6 +2539,16 @@
         ],
         "clues": [
           "Where two walls meet"
+        ],
+        "expression": "corner"
+      },
+      {
+        "meaning": "force into a position with no escape",
+        "topics": [
+          "actions"
+        ],
+        "clues": [
+          "Trap someone so there is no way out"
         ],
         "expression": "corner"
       }
@@ -2471,6 +2641,26 @@
           "Surface on which a cashier places purchases"
         ],
         "expression": "counter"
+      },
+      {
+        "meaning": "respond with an opposing argument",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Respond to an argument with a rebuttal"
+        ],
+        "expression": "counter"
+      },
+      {
+        "meaning": "device that tallies occurrences",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Device that keeps a running tally"
+        ],
+        "expression": "counter"
       }
     ]
   },
@@ -2516,6 +2706,16 @@
           "Two people in a romantic relationship, perhaps"
         ],
         "expression": "couple"
+      },
+      {
+        "meaning": "connect two things",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Join two railway cars together"
+        ],
+        "expression": "couple"
       }
     ]
   },
@@ -2529,6 +2729,26 @@
         ],
         "clues": [
           "One of several successive dishes at dinner"
+        ],
+        "expression": "course"
+      },
+      {
+        "meaning": "sequence of lessons",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Series of classes on one subject"
+        ],
+        "expression": "course"
+      },
+      {
+        "meaning": "route taken",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Path charted by a navigator"
         ],
         "expression": "course"
       }
@@ -2589,6 +2809,16 @@
         ],
         "clues": [
           "Recognition for an accomplishment"
+        ],
+        "expression": "credit"
+      },
+      {
+        "meaning": "ability to buy now and pay later",
+        "topics": [
+          "money"
+        ],
+        "clues": [
+          "Purchasing power based on a promise to pay later"
         ],
         "expression": "credit"
       }
@@ -2664,6 +2894,26 @@
         ],
         "clues": [
           "Taking place now"
+        ],
+        "expression": "current"
+      },
+      {
+        "meaning": "flow of water",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Moving water that can carry a swimmer away"
+        ],
+        "expression": "current"
+      },
+      {
+        "meaning": "flow of electric charge",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Quantity measured in amperes"
         ],
         "expression": "current"
       }
@@ -2891,6 +3141,26 @@
           "Qualification awarded after university study"
         ],
         "expression": "degree"
+      },
+      {
+        "meaning": "unit of plane angle",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "One three-hundred-sixtieth of a full turn"
+        ],
+        "expression": "degree"
+      },
+      {
+        "meaning": "unit of temperature",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Unit on a Celsius scale"
+        ],
+        "expression": "degree"
       }
     ]
   },
@@ -2934,6 +3204,16 @@
         ],
         "clues": [
           "Insistent request that leaves little room for refusal"
+        ],
+        "expression": "demand"
+      },
+      {
+        "meaning": "market willingness to purchase",
+        "topics": [
+          "commerce"
+        ],
+        "clues": [
+          "Economic counterpart of supply"
         ],
         "expression": "demand"
       }
@@ -3071,6 +3351,16 @@
           "Small feature that may escape a casual observer"
         ],
         "expression": "detail"
+      },
+      {
+        "meaning": "group assigned to a particular duty",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Group assigned to guard a dignitary, perhaps"
+        ],
+        "expression": "detail"
       }
     ]
   },
@@ -3114,6 +3404,16 @@
         ],
         "clues": [
           "Piece of equipment designed for a particular task"
+        ],
+        "expression": "device"
+      },
+      {
+        "meaning": "literary technique",
+        "topics": [
+          "writing"
+        ],
+        "clues": [
+          "Foreshadowing, for instance, as a narrative technique"
         ],
         "expression": "device"
       }
@@ -3206,6 +3506,26 @@
           "Tell someone which way to go"
         ],
         "expression": "direct"
+      },
+      {
+        "meaning": "oversee a theatrical performance",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Guide the actors in a stage production"
+        ],
+        "expression": "direct"
+      },
+      {
+        "meaning": "without intermediaries or transfers",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Like a journey with no change of vehicle"
+        ],
+        "expression": "direct"
       }
     ]
   },
@@ -3219,6 +3539,16 @@
         ],
         "clues": [
           "Put on view"
+        ],
+        "expression": "display"
+      },
+      {
+        "meaning": "visual output component",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Part of a phone that presents images and text"
         ],
         "expression": "display"
       }
@@ -3266,6 +3596,16 @@
           "Separate a whole into portions"
         ],
         "expression": "divide"
+      },
+      {
+        "meaning": "boundary between drainage basins",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Ridge separating two watersheds"
+        ],
+        "expression": "divide"
       }
     ]
   },
@@ -3311,6 +3651,26 @@
           "Sphere of knowledge or activity"
         ],
         "expression": "domain"
+      },
+      {
+        "meaning": "set of permitted function inputs",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Set of values for which a function is defined"
+        ],
+        "expression": "domain"
+      },
+      {
+        "meaning": "internet naming space",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Named subdivision of the internet's address space"
+        ],
+        "expression": "domain"
       }
     ]
   },
@@ -3324,6 +3684,16 @@
         ],
         "clues": [
           "Make twice as large"
+        ],
+        "expression": "double"
+      },
+      {
+        "meaning": "person who resembles another",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Look-alike who can stand in for an actor"
         ],
         "expression": "double"
       }
@@ -3384,6 +3754,26 @@
         ],
         "clues": [
           "Person at the wheel"
+        ],
+        "expression": "driver"
+      },
+      {
+        "meaning": "golf club",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Club often used for a long tee shot"
+        ],
+        "expression": "driver"
+      },
+      {
+        "meaning": "software controlling a peripheral",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Software that lets a computer communicate with a printer"
         ],
         "expression": "driver"
       }
@@ -3579,6 +3969,16 @@
         ],
         "clues": [
           "Result produced by a cause"
+        ],
+        "expression": "effect"
+      },
+      {
+        "meaning": "bring about",
+        "topics": [
+          "actions"
+        ],
+        "clues": [
+          "Bring about a change"
         ],
         "expression": "effect"
       }
@@ -4106,6 +4506,26 @@
           "Take a substance out of a mixture"
         ],
         "expression": "extract"
+      },
+      {
+        "meaning": "selected passage from a text",
+        "topics": [
+          "writing"
+        ],
+        "clues": [
+          "Passage taken from a longer written work"
+        ],
+        "expression": "extract"
+      },
+      {
+        "meaning": "concentrated flavoring",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Vanilla flavoring added by the teaspoon, often"
+        ],
+        "expression": "extract"
       }
     ]
   },
@@ -4134,6 +4554,16 @@
         ],
         "clues": [
           "One of the circumstances contributing to a result"
+        ],
+        "expression": "factor"
+      },
+      {
+        "meaning": "number dividing another exactly",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Three, in relation to twelve"
         ],
         "expression": "factor"
       }
@@ -4226,6 +4656,16 @@
           "Group of people related by birth or marriage"
         ],
         "expression": "family"
+      },
+      {
+        "meaning": "taxonomic grouping",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Biological rank between order and genus"
+        ],
+        "expression": "family"
       }
     ]
   },
@@ -4254,6 +4694,16 @@
         ],
         "clues": [
           "Prevailing style of dress"
+        ],
+        "expression": "fashion"
+      },
+      {
+        "meaning": "shape or make",
+        "topics": [
+          "actions"
+        ],
+        "clues": [
+          "Shape a piece of clay into an ornament"
         ],
         "expression": "fashion"
       }
@@ -4391,6 +4841,26 @@
           "Numeral appearing in a bank statement"
         ],
         "expression": "figure"
+      },
+      {
+        "meaning": "illustration in a publication",
+        "topics": [
+          "writing"
+        ],
+        "clues": [
+          "Numbered illustration in a textbook"
+        ],
+        "expression": "figure"
+      },
+      {
+        "meaning": "person's bodily shape",
+        "topics": [
+          "anatomy"
+        ],
+        "clues": [
+          "Shape of a person's body"
+        ],
+        "expression": "figure"
       }
     ]
   },
@@ -4481,6 +4951,16 @@
           "Bring a task to its conclusion"
         ],
         "expression": "finish"
+      },
+      {
+        "meaning": "surface treatment",
+        "topics": [
+          "design"
+        ],
+        "clues": [
+          "Matte or gloss, on a painted surface"
+        ],
+        "expression": "finish"
       }
     ]
   },
@@ -4554,6 +5034,26 @@
         ],
         "clues": [
           "Trip listed on an airport departure board"
+        ],
+        "expression": "flight"
+      },
+      {
+        "meaning": "series of stairs",
+        "topics": [
+          "architecture"
+        ],
+        "clues": [
+          "Uninterrupted run of stairs between landings"
+        ],
+        "expression": "flight"
+      },
+      {
+        "meaning": "act of fleeing",
+        "topics": [
+          "actions"
+        ],
+        "clues": [
+          "Escape from danger"
         ],
         "expression": "flight"
       }
@@ -4676,6 +5176,16 @@
           "Like attire specified for a black-tie dinner"
         ],
         "expression": "formal"
+      },
+      {
+        "meaning": "following established conventions",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Like a letter addressed to an official, rather than a casual text"
+        ],
+        "expression": "formal"
       }
     ]
   },
@@ -4689,6 +5199,16 @@
         ],
         "clues": [
           "Way in which information is presented"
+        ],
+        "expression": "format"
+      },
+      {
+        "meaning": "prepare a storage medium for use",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Prepare a disk with a file system"
         ],
         "expression": "format"
       }
@@ -5051,6 +5571,36 @@
           "What one's feet stand on outdoors"
         ],
         "expression": "ground"
+      },
+      {
+        "meaning": "reason for an action or belief",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Basis for an objection"
+        ],
+        "expression": "ground"
+      },
+      {
+        "meaning": "electrical reference connection",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Reference point assigned zero volts in a circuit"
+        ],
+        "expression": "ground"
+      },
+      {
+        "meaning": "reduced to particles by grinding",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Like coffee beans ready to be brewed"
+        ],
+        "expression": "ground"
       }
     ]
   },
@@ -5124,6 +5674,26 @@
         ],
         "clues": [
           "Deal effectively with a difficult situation"
+        ],
+        "expression": "handle"
+      },
+      {
+        "meaning": "part grasped by hand",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Part of a mug that keeps fingers off its hot sides"
+        ],
+        "expression": "handle"
+      },
+      {
+        "meaning": "online username",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Nickname used on a discussion forum"
         ],
         "expression": "handle"
       }
@@ -5244,6 +5814,26 @@
         ],
         "clues": [
           "Text repeated at the top of a page"
+        ],
+        "expression": "header"
+      },
+      {
+        "meaning": "shot made with the head in soccer",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Soccer shot directed with the forehead"
+        ],
+        "expression": "header"
+      },
+      {
+        "meaning": "data at the start of a message",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Metadata preceding the body of a network packet"
         ],
         "expression": "header"
       }
@@ -5576,6 +6166,16 @@
           "Forceful contact between two colliding objects"
         ],
         "expression": "impact"
+      },
+      {
+        "meaning": "influence or consequence",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Effect of a policy on the people it affects"
+        ],
+        "expression": "impact"
       }
     ]
   },
@@ -5739,6 +6339,16 @@
         ],
         "clues": [
           "Put a key into a lock, for example"
+        ],
+        "expression": "insert"
+      },
+      {
+        "meaning": "supplement placed inside a publication",
+        "topics": [
+          "media"
+        ],
+        "clues": [
+          "Loose advertising supplement inside a newspaper"
         ],
         "expression": "insert"
       }
@@ -6101,6 +6711,26 @@
           "Person at the head of a group"
         ],
         "expression": "leader"
+      },
+      {
+        "meaning": "initial stretch of film",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Blank length of film used to thread a projector"
+        ],
+        "expression": "leader"
+      },
+      {
+        "meaning": "editorial article expressing a newspaper's position",
+        "topics": [
+          "writing"
+        ],
+        "clues": [
+          "Newspaper editorial, in British usage"
+        ],
+        "expression": "leader"
       }
     ]
   },
@@ -6236,6 +6866,16 @@
           "Message sent in an envelope"
         ],
         "expression": "letter"
+      },
+      {
+        "meaning": "alphabetic character",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "One of the twenty-six symbols in the English alphabet"
+        ],
+        "expression": "letter"
       }
     ]
   },
@@ -6294,6 +6934,16 @@
         ],
         "clues": [
           "Fixtures switched on when a room grows dark"
+        ],
+        "expression": "lights"
+      },
+      {
+        "meaning": "ignites",
+        "topics": [
+          "actions"
+        ],
+        "clues": [
+          "Sets a candle aflame"
         ],
         "expression": "lights"
       }
@@ -6641,6 +7291,16 @@
           "Book of operating instructions"
         ],
         "expression": "manual"
+      },
+      {
+        "meaning": "operated by hand",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Like a car with a clutch pedal and a gear lever"
+        ],
+        "expression": "manual"
       }
     ]
   },
@@ -6686,6 +7346,16 @@
           "Place where vendors sell their goods"
         ],
         "expression": "market"
+      },
+      {
+        "meaning": "potential purchasers",
+        "topics": [
+          "commerce"
+        ],
+        "clues": [
+          "Group of prospective buyers for a product"
+        ],
+        "expression": "market"
       }
     ]
   },
@@ -6714,6 +7384,16 @@
         ],
         "clues": [
           "Person who has attained exceptional skill"
+        ],
+        "expression": "master"
+      },
+      {
+        "meaning": "original from which copies are produced",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Original recording used to make copies"
         ],
         "expression": "master"
       }
@@ -6806,6 +7486,26 @@
           "Neither small nor large"
         ],
         "expression": "medium"
+      },
+      {
+        "meaning": "means of artistic expression",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Watercolor or oil paint, for an artist"
+        ],
+        "expression": "medium"
+      },
+      {
+        "meaning": "person claiming to communicate with spirits",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Person who purportedly contacts the dead at a seance"
+        ],
+        "expression": "medium"
       }
     ]
   },
@@ -6834,6 +7534,16 @@
         ],
         "clues": [
           "Person who belongs to a club"
+        ],
+        "expression": "member"
+      },
+      {
+        "meaning": "structural element",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Individual beam or brace in a truss"
         ],
         "expression": "member"
       }
@@ -7196,6 +7906,16 @@
           "What a stationary object lacks"
         ],
         "expression": "motion"
+      },
+      {
+        "meaning": "formal proposal",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Proposal put before an assembly for a vote"
+        ],
+        "expression": "motion"
       }
     ]
   },
@@ -7466,6 +8186,16 @@
           "Written announcement posted on a door"
         ],
         "expression": "notice"
+      },
+      {
+        "meaning": "become aware of",
+        "topics": [
+          "psychology"
+        ],
+        "clues": [
+          "Spot a change in someone's appearance"
+        ],
+        "expression": "notice"
       }
     ]
   },
@@ -7526,6 +8256,16 @@
           "A quantity such as seven"
         ],
         "expression": "number"
+      },
+      {
+        "meaning": "musical selection",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "One song in a staged musical"
+        ],
+        "expression": "number"
       }
     ]
   },
@@ -7554,6 +8294,26 @@
         ],
         "clues": [
           "Physical thing one can handle"
+        ],
+        "expression": "object"
+      },
+      {
+        "meaning": "express opposition",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Voice disagreement with a proposal"
+        ],
+        "expression": "object"
+      },
+      {
+        "meaning": "aim or purpose",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Goal of an exercise"
         ],
         "expression": "object"
       }
@@ -7674,6 +8434,16 @@
         ],
         "clues": [
           "Room in which administrative work is done"
+        ],
+        "expression": "office"
+      },
+      {
+        "meaning": "position of authority",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Elected position held for a term"
         ],
         "expression": "office"
       }
@@ -7841,6 +8611,16 @@
           "Point from which something begins"
         ],
         "expression": "origin"
+      },
+      {
+        "meaning": "zero point of coordinate axes",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Point where the x- and y-axes intersect"
+        ],
+        "expression": "origin"
       }
     ]
   },
@@ -7869,6 +8649,16 @@
         ],
         "clues": [
           "What emerges from a manufacturing process"
+        ],
+        "expression": "output"
+      },
+      {
+        "meaning": "produce a result from a computer",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Send processed data to a display"
         ],
         "expression": "output"
       }
@@ -7946,6 +8736,16 @@
           "Little package of seeds, perhaps"
         ],
         "expression": "packet"
+      },
+      {
+        "meaning": "unit of transmitted network data",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Small unit of data routed across a network"
+        ],
+        "expression": "packet"
       }
     ]
   },
@@ -7989,6 +8789,16 @@
         ],
         "clues": [
           "Someone with a child"
+        ],
+        "expression": "parent"
+      },
+      {
+        "meaning": "source company of a subsidiary",
+        "topics": [
+          "commerce"
+        ],
+        "clues": [
+          "Company that controls a subsidiary"
         ],
         "expression": "parent"
       }
@@ -8139,6 +8949,26 @@
         ],
         "clues": [
           "Span of time"
+        ],
+        "expression": "period"
+      },
+      {
+        "meaning": "punctuation at the end of a sentence",
+        "topics": [
+          "writing"
+        ],
+        "clues": [
+          "Full stop, in American usage"
+        ],
+        "expression": "period"
+      },
+      {
+        "meaning": "time for one complete oscillation",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Time taken for a pendulum to complete one cycle"
         ],
         "expression": "period"
       }
@@ -8409,6 +9239,16 @@
         ],
         "clues": [
           "Little pouch sewn into a pair of trousers"
+        ],
+        "expression": "pocket"
+      },
+      {
+        "meaning": "isolated small area",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Small isolated area of a larger region"
         ],
         "expression": "pocket"
       }
@@ -8801,6 +9641,16 @@
           "Cue that reminds an actor of a line"
         ],
         "expression": "prompt"
+      },
+      {
+        "meaning": "without delay",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Punctual in responding to a request"
+        ],
+        "expression": "prompt"
       }
     ]
   },
@@ -8904,6 +9754,16 @@
         ],
         "clues": [
           "Available for everyone to use"
+        ],
+        "expression": "public"
+      },
+      {
+        "meaning": "people collectively",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "People at large, as distinct from officials"
         ],
         "expression": "public"
       }
@@ -9019,6 +9879,16 @@
         ],
         "clues": [
           "US coin bearing a value of twenty-five cents"
+        ],
+        "expression": "quarter"
+      },
+      {
+        "meaning": "district of a city",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "District of a city with a distinctive character"
         ],
         "expression": "quarter"
       }
@@ -9216,6 +10086,16 @@
           "Why something happened"
         ],
         "expression": "reason"
+      },
+      {
+        "meaning": "think logically",
+        "topics": [
+          "psychology"
+        ],
+        "clues": [
+          "Draw conclusions through logical thought"
+        ],
+        "expression": "reason"
       }
     ]
   },
@@ -9289,6 +10169,26 @@
         ],
         "clues": [
           "Written account kept for future reference"
+        ],
+        "expression": "record"
+      },
+      {
+        "meaning": "best performance ever achieved",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Mark an athlete might hope to break"
+        ],
+        "expression": "record"
+      },
+      {
+        "meaning": "disc carrying sound",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Vinyl disc played on a turntable"
         ],
         "expression": "record"
       }
@@ -9561,6 +10461,16 @@
           "Far from populated places"
         ],
         "expression": "remote"
+      },
+      {
+        "meaning": "handheld control device",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Gadget used to change channels from the couch"
+        ],
+        "expression": "remote"
       }
     ]
   },
@@ -9681,6 +10591,16 @@
           "Written account of an investigation"
         ],
         "expression": "report"
+      },
+      {
+        "meaning": "loud sudden noise",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Sharp sound of a gunshot"
+        ],
+        "expression": "report"
       }
     ]
   },
@@ -9754,6 +10674,16 @@
         ],
         "clues": [
           "Place where vacationers go to relax"
+        ],
+        "expression": "resort"
+      },
+      {
+        "meaning": "turn to as a last option",
+        "topics": [
+          "actions"
+        ],
+        "clues": [
+          "Turn to a desperate measure, with \"to\""
         ],
         "expression": "resort"
       }
@@ -9861,6 +10791,26 @@
           "Come back to where one started"
         ],
         "expression": "return"
+      },
+      {
+        "meaning": "yield on an investment",
+        "topics": [
+          "money"
+        ],
+        "clues": [
+          "Gain from an investment"
+        ],
+        "expression": "return"
+      },
+      {
+        "meaning": "hit a ball back to an opponent",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Hit an opponent's serve back across the net"
+        ],
+        "expression": "return"
       }
     ]
   },
@@ -9919,6 +10869,16 @@
         ],
         "clues": [
           "Critical assessment of a new book"
+        ],
+        "expression": "review"
+      },
+      {
+        "meaning": "study again",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Go over class notes before an exam"
         ],
         "expression": "review"
       }
@@ -9996,6 +10956,16 @@
           "Material of a traditional elastic band"
         ],
         "expression": "rubber"
+      },
+      {
+        "meaning": "deciding contest in a series",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Deciding match when a series is tied"
+        ],
+        "expression": "rubber"
       }
     ]
   },
@@ -10071,6 +11041,16 @@
           "Small portion taken for testing"
         ],
         "expression": "sample"
+      },
+      {
+        "meaning": "short recorded sound reused in music",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Snippet of an existing recording reused in a new track"
+        ],
+        "expression": "sample"
       }
     ]
   },
@@ -10129,6 +11109,26 @@
         ],
         "clues": [
           "Place where pupils attend lessons"
+        ],
+        "expression": "school"
+      },
+      {
+        "meaning": "group of fish",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Group of fish swimming together"
+        ],
+        "expression": "school"
+      },
+      {
+        "meaning": "tradition of thought or art",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Group of artists sharing a distinctive approach"
         ],
         "expression": "school"
       }
@@ -10206,6 +11206,26 @@
           "Surface on which a movie is shown"
         ],
         "expression": "screen"
+      },
+      {
+        "meaning": "conceal from view",
+        "topics": [
+          "actions"
+        ],
+        "clues": [
+          "Hide a patio behind a hedge, say"
+        ],
+        "expression": "screen"
+      },
+      {
+        "meaning": "test for a medical condition",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Test apparently healthy people for signs of disease"
+        ],
+        "expression": "screen"
       }
     ]
   },
@@ -10234,6 +11254,26 @@
         ],
         "clues": [
           "Written dialogue an actor rehearses"
+        ],
+        "expression": "script"
+      },
+      {
+        "meaning": "writing system",
+        "topics": [
+          "writing"
+        ],
+        "clues": [
+          "System of written characters, such as the Cyrillic alphabet"
+        ],
+        "expression": "script"
+      },
+      {
+        "meaning": "automated instructions",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Short program often used to automate routine tasks"
         ],
         "expression": "script"
       }
@@ -10266,6 +11306,26 @@
           "Spring or autumn, for example"
         ],
         "expression": "season"
+      },
+      {
+        "meaning": "add flavor to food",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Add salt and herbs to a dish"
+        ],
+        "expression": "season"
+      },
+      {
+        "meaning": "series of episodes of a show",
+        "topics": [
+          "media"
+        ],
+        "clues": [
+          "One run of episodes in a television series"
+        ],
+        "expression": "season"
       }
     ]
   },
@@ -10279,6 +11339,26 @@
         ],
         "clues": [
           "Immediately after first"
+        ],
+        "expression": "second"
+      },
+      {
+        "meaning": "unit of time",
+        "topics": [
+          "time"
+        ],
+        "clues": [
+          "One sixtieth of a minute"
+        ],
+        "expression": "second"
+      },
+      {
+        "meaning": "formally support a proposal",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Express support so a proposal can be considered"
         ],
         "expression": "second"
       }
@@ -10431,6 +11511,16 @@
           "Story published in successive installments"
         ],
         "expression": "serial"
+      },
+      {
+        "meaning": "published in successive parts",
+        "topics": [
+          "media"
+        ],
+        "clues": [
+          "Like a novel appearing chapter by chapter in a magazine"
+        ],
+        "expression": "serial"
       }
     ]
   },
@@ -10489,6 +11579,16 @@
         ],
         "clues": [
           "Computer providing resources to other computers"
+        ],
+        "expression": "server"
+      },
+      {
+        "meaning": "person serving food",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Person who brings diners their orders"
         ],
         "expression": "server"
       }
@@ -10654,6 +11754,16 @@
         ],
         "clues": [
           "What a green traffic light gives a driver"
+        ],
+        "expression": "signal"
+      },
+      {
+        "meaning": "transmitted electrical or radio information",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Radio transmission picked up by an antenna"
         ],
         "expression": "signal"
       }
@@ -10971,6 +12081,16 @@
           "Where information originates"
         ],
         "expression": "source"
+      },
+      {
+        "meaning": "supplier of information",
+        "topics": [
+          "writing"
+        ],
+        "clues": [
+          "Person a journalist quotes for inside information"
+        ],
+        "expression": "source"
       }
     ]
   },
@@ -11061,6 +12181,16 @@
           "Remarks delivered to an audience"
         ],
         "expression": "speech"
+      },
+      {
+        "meaning": "faculty of spoken communication",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Ability to communicate using spoken words"
+        ],
+        "expression": "speech"
       }
     ]
   },
@@ -11089,6 +12219,26 @@
         ],
         "clues": [
           "Lively enthusiasm, as shown by a cheering crowd"
+        ],
+        "expression": "spirit"
+      },
+      {
+        "meaning": "ghost",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Apparition said to haunt an old house"
+        ],
+        "expression": "spirit"
+      },
+      {
+        "meaning": "underlying intent",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Intended character of a rule, as opposed to its letter"
         ],
         "expression": "spirit"
       }
@@ -11121,6 +12271,26 @@
           "Distribute over a wide area"
         ],
         "expression": "spread"
+      },
+      {
+        "meaning": "soft food applied to bread",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Topping for toast, such as jam"
+        ],
+        "expression": "spread"
+      },
+      {
+        "meaning": "two facing pages",
+        "topics": [
+          "writing"
+        ],
+        "clues": [
+          "Pair of facing pages in a magazine"
+        ],
+        "expression": "spread"
       }
     ]
   },
@@ -11134,6 +12304,36 @@
         ],
         "clues": [
           "Season associated with new blossoms"
+        ],
+        "expression": "spring"
+      },
+      {
+        "meaning": "elastic mechanical component",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Coiled component that returns to shape after compression"
+        ],
+        "expression": "spring"
+      },
+      {
+        "meaning": "natural water outlet",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Place where groundwater flows naturally to the surface"
+        ],
+        "expression": "spring"
+      },
+      {
+        "meaning": "leap suddenly",
+        "topics": [
+          "actions"
+        ],
+        "clues": [
+          "Leap suddenly from a crouch"
         ],
         "expression": "spring"
       }
@@ -11151,6 +12351,26 @@
           "Four-sided figure with equal sides and right angles"
         ],
         "expression": "square"
+      },
+      {
+        "meaning": "open urban space",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Open public area surrounded by city buildings"
+        ],
+        "expression": "square"
+      },
+      {
+        "meaning": "number multiplied by itself",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Nine, in relation to three"
+        ],
+        "expression": "square"
       }
     ]
   },
@@ -11166,6 +12386,16 @@
           "Unlikely to tip or shift"
         ],
         "expression": "stable"
+      },
+      {
+        "meaning": "building for horses",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Building where horses are housed"
+        ],
+        "expression": "stable"
       }
     ]
   },
@@ -11179,6 +12409,16 @@
         ],
         "clues": [
           "Platforms on which actors perform"
+        ],
+        "expression": "stages"
+      },
+      {
+        "meaning": "phases in a process",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Successive phases of a project"
         ],
         "expression": "stages"
       }
@@ -11346,6 +12586,16 @@
           "Small flowing body of water"
         ],
         "expression": "stream"
+      },
+      {
+        "meaning": "play media as it arrives over a network",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Watch a video as its data arrives, rather than downloading it first"
+        ],
+        "expression": "stream"
       }
     ]
   },
@@ -11391,6 +12641,36 @@
           "Collective refusal to work during a labor dispute"
         ],
         "expression": "strike"
+      },
+      {
+        "meaning": "failure to hit a pitched ball",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Call after a batter swings and misses"
+        ],
+        "expression": "strike"
+      },
+      {
+        "meaning": "successful bowling roll",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Knocking down all ten pins with the first ball"
+        ],
+        "expression": "strike"
+      },
+      {
+        "meaning": "hit forcefully",
+        "topics": [
+          "actions"
+        ],
+        "clues": [
+          "Deliver a blow to an object"
+        ],
+        "expression": "strike"
       }
     ]
   },
@@ -11404,6 +12684,26 @@
         ],
         "clues": [
           "What one might use to tie up a parcel"
+        ],
+        "expression": "string"
+      },
+      {
+        "meaning": "sequence of characters",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Text value in a programming language"
+        ],
+        "expression": "string"
+      },
+      {
+        "meaning": "part of a musical instrument",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Taut part of a violin set vibrating by a bow"
         ],
         "expression": "string"
       }
@@ -11661,6 +12961,16 @@
           "Furnish what is needed"
         ],
         "expression": "supply"
+      },
+      {
+        "meaning": "stock of available material",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Quantity of provisions available for use"
+        ],
+        "expression": "supply"
       }
     ]
   },
@@ -11781,6 +13091,16 @@
           "Change from one alternative to another"
         ],
         "expression": "switch"
+      },
+      {
+        "meaning": "device opening or closing an electrical circuit",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Wall control that turns a lamp on or off"
+        ],
+        "expression": "switch"
       }
     ]
   },
@@ -11794,6 +13114,16 @@
         ],
         "clues": [
           "Sign standing for an idea"
+        ],
+        "expression": "symbol"
+      },
+      {
+        "meaning": "character representing a mathematical operation",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Plus sign or multiplication sign, for example"
         ],
         "expression": "symbol"
       }
@@ -11854,6 +13184,16 @@
         ],
         "clues": [
           "Object at which an arrow is aimed"
+        ],
+        "expression": "target"
+      },
+      {
+        "meaning": "intended audience or recipient",
+        "topics": [
+          "commerce"
+        ],
+        "clues": [
+          "Person or group an advertising campaign aims to reach"
         ],
         "expression": "target"
       }
@@ -12049,6 +13389,16 @@
         ],
         "clues": [
           "What one may present at a cinema entrance"
+        ],
+        "expression": "ticket"
+      },
+      {
+        "meaning": "citation for a violation",
+        "topics": [
+          "law"
+        ],
+        "clues": [
+          "Notice issued for illegal parking"
         ],
         "expression": "ticket"
       }
@@ -12726,6 +14076,16 @@
           "Quantity having magnitude and direction"
         ],
         "expression": "vector"
+      },
+      {
+        "meaning": "organism transmitting a pathogen",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Mosquito that carries a disease-causing organism between hosts"
+        ],
+        "expression": "vector"
       }
     ]
   },
@@ -12799,6 +14159,26 @@
         ],
         "clues": [
           "Amount of space occupied by an object"
+        ],
+        "expression": "volume"
+      },
+      {
+        "meaning": "book in a series",
+        "topics": [
+          "literature"
+        ],
+        "clues": [
+          "One book in a multibook set"
+        ],
+        "expression": "volume"
+      },
+      {
+        "meaning": "loudness",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "What a stereo knob adjusts"
         ],
         "expression": "volume"
       }
@@ -12949,6 +14329,16 @@
         ],
         "clues": [
           "Force due to gravity on an object"
+        ],
+        "expression": "weight"
+      },
+      {
+        "meaning": "object used as a load",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Heavy object lifted during strength training"
         ],
         "expression": "weight"
       }
@@ -13116,6 +14506,26 @@
           "Opening that admits daylight into a room"
         ],
         "expression": "window"
+      },
+      {
+        "meaning": "interval of opportunity",
+        "topics": [
+          "time"
+        ],
+        "clues": [
+          "Limited interval in which an action is possible"
+        ],
+        "expression": "window"
+      },
+      {
+        "meaning": "rectangular area in a graphical interface",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Rectangular area displaying an application on a desktop"
+        ],
+        "expression": "window"
       }
     ]
   },
@@ -13191,6 +14601,16 @@
           "Feel amazement at something"
         ],
         "expression": "wonder"
+      },
+      {
+        "meaning": "remarkable thing",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Remarkable sight that inspires awe"
+        ],
+        "expression": "wonder"
       }
     ]
   },
@@ -13249,6 +14669,16 @@
         ],
         "clues": [
           "Person employed to perform a task"
+        ],
+        "expression": "worker"
+      },
+      {
+        "meaning": "member of an insect colony responsible for labor",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Bee in the caste responsible for foraging"
         ],
         "expression": "worker"
       }
@@ -13369,6 +14799,16 @@
         ],
         "clues": [
           "Color of a ripe lemon"
+        ],
+        "expression": "yellow"
+      },
+      {
+        "meaning": "cowardly",
+        "topics": [
+          "informal language"
+        ],
+        "clues": [
+          "Cowardly, in old-fashioned slang"
         ],
         "expression": "yellow"
       }
