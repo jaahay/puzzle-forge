@@ -8,7 +8,7 @@
           "music"
         ],
         "clues": [
-          "Concert pianos with horizontal strings"
+          "Pianos with horizontal strings, for short"
         ],
         "expression": "grands"
       }
@@ -23,7 +23,7 @@
           "history"
         ],
         "clues": [
-          "Put to death by suspension from a rope"
+          "Executed at the gallows"
         ],
         "expression": "hanged"
       }
@@ -338,7 +338,7 @@
           "everyday"
         ],
         "clues": [
-          "Watched without intervening"
+          "Kept under close watch"
         ],
         "expression": "observed"
       }
@@ -506,6 +506,21 @@
           "In the process of happening"
         ],
         "expression": "occurring"
+      }
+    ]
+  },
+  {
+    "answer": "OCCURS",
+    "senses": [
+      {
+        "meaning": "happens",
+        "topics": [
+          "time"
+        ],
+        "clues": [
+          "Comes about, as an event"
+        ],
+        "expression": "occurs"
       }
     ]
   },
@@ -938,7 +953,7 @@
           "art"
         ],
         "clues": [
-          "An evening of live theater, perhaps"
+          "A stage presentation before a live audience"
         ],
         "expression": "performance"
       }
@@ -1223,7 +1238,7 @@
           "everyday"
         ],
         "clues": [
-          "To no avail, as an exercise"
+          "Like an argument that can achieve nothing"
         ],
         "expression": "pointless"
       }
@@ -1493,7 +1508,7 @@
           "everyday"
         ],
         "clues": [
-          "Wrapped surprises under a Christmas tree"
+          "Wrapped surprises at a birthday party"
         ],
         "expression": "presents"
       }
@@ -1778,7 +1793,7 @@
           "work"
         ],
         "clues": [
-          "Goods on a manufacturer's catalog"
+          "Items in a manufacturer's catalog"
         ],
         "expression": "products"
       }
@@ -1793,7 +1808,7 @@
           "work"
         ],
         "clues": [
-          "Someone who gets paid to practice a particular profession"
+          "Person paid for work that amateurs may do for pleasure"
         ],
         "expression": "professional"
       }
@@ -2363,7 +2378,7 @@
           "everyday"
         ],
         "clues": [
-          "Calling it quits, as a job"
+          "Handing in one's resignation"
         ],
         "expression": "quitting"
       }
@@ -3098,7 +3113,7 @@
           "language"
         ],
         "clues": [
-          "Recounts a story"
+          "Tells an anecdote"
         ],
         "expression": "relates"
       }
@@ -4043,7 +4058,7 @@
           "everyday"
         ],
         "clues": [
-          "Freeing a garden of weeds (___ it of weeds)"
+          "Freeing (___ a garden of weeds)"
         ],
         "expression": "ridding"
       }
@@ -4485,6 +4500,21 @@
     ]
   },
   {
+    "answer": "SHOWED",
+    "senses": [
+      {
+        "meaning": "displayed or demonstrated",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Displayed for others to see"
+        ],
+        "expression": "showed"
+      }
+    ]
+  },
+  {
     "answer": "SHOWING",
     "senses": [
       {
@@ -4748,7 +4778,7 @@
           "time"
         ],
         "clues": [
-          "Before any of the other alternatives"
+          "With the least delay"
         ],
         "expression": "soonest"
       }
@@ -4808,7 +4838,7 @@
           "technology"
         ],
         "clues": [
-          "Making a system more elaborate"
+          "Refining to a more complex state"
         ],
         "expression": "sophisticating"
       }
@@ -5306,6 +5336,21 @@
           "Remaining rather than leaving"
         ],
         "expression": "staying"
+      }
+    ]
+  },
+  {
+    "answer": "STICKING",
+    "senses": [
+      {
+        "meaning": "adhering",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Adhering to the sole of a shoe, as gum might be"
+        ],
+        "expression": "sticking"
       }
     ]
   },
