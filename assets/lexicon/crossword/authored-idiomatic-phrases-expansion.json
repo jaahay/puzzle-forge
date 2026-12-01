@@ -1,0 +1,1832 @@
+[
+  {
+    "answer": "ABUMRAP",
+    "senses": [
+      {
+        "meaning": "an unfair accusation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "An undeserved charge, in slang"
+        ],
+        "expression": "a bum rap"
+      }
+    ]
+  },
+  {
+    "answer": "ACLEANSLATE",
+    "senses": [
+      {
+        "meaning": "a chance to start without past liabilities",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "A chance to begin with no old mistakes held against you"
+        ],
+        "expression": "a clean slate"
+      }
+    ]
+  },
+  {
+    "answer": "ACLOSESHAVE",
+    "senses": [
+      {
+        "meaning": "a narrow escape",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "A narrow escape from harm, figuratively"
+        ],
+        "expression": "a close shave"
+      }
+    ]
+  },
+  {
+    "answer": "ADEADEND",
+    "senses": [
+      {
+        "meaning": "a street with no outlet",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "A road that leads nowhere beyond its terminus"
+        ],
+        "expression": "a dead end"
+      }
+    ]
+  },
+  {
+    "answer": "ADONEDEAL",
+    "senses": [
+      {
+        "meaning": "a settled arrangement",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "An agreement that is effectively settled"
+        ],
+        "expression": "a done deal"
+      }
+    ]
+  },
+  {
+    "answer": "AFALSESTART",
+    "senses": [
+      {
+        "meaning": "an unsuccessful or premature beginning",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "A beginning that has to be abandoned and attempted again"
+        ],
+        "expression": "a false start"
+      }
+    ]
+  },
+  {
+    "answer": "AFRESHSTART",
+    "senses": [
+      {
+        "meaning": "a new beginning",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "A chance to begin anew"
+        ],
+        "expression": "a fresh start"
+      }
+    ]
+  },
+  {
+    "answer": "ALONGSHOT",
+    "senses": [
+      {
+        "meaning": "an unlikely attempt",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "An unlikely bid for success"
+        ],
+        "expression": "a long shot"
+      }
+    ]
+  },
+  {
+    "answer": "ALOSTCAUSE",
+    "senses": [
+      {
+        "meaning": "a hopeless undertaking",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "An undertaking with virtually no prospect of success"
+        ],
+        "expression": "a lost cause"
+      }
+    ]
+  },
+  {
+    "answer": "ARAWDEAL",
+    "senses": [
+      {
+        "meaning": "unfair treatment",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "An unfair bargain, figuratively"
+        ],
+        "expression": "a raw deal"
+      }
+    ]
+  },
+  {
+    "answer": "AREDHERRING",
+    "senses": [
+      {
+        "meaning": "a misleading distraction",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "A misleading lead in a mystery story"
+        ],
+        "expression": "a red herring"
+      }
+    ]
+  },
+  {
+    "answer": "ASAFEBET",
+    "senses": [
+      {
+        "meaning": "a relatively certain choice",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "A choice with little apparent risk"
+        ],
+        "expression": "a safe bet"
+      }
+    ]
+  },
+  {
+    "answer": "ASOREPOINT",
+    "senses": [
+      {
+        "meaning": "a sensitive issue",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "A subject that readily causes resentment"
+        ],
+        "expression": "a sore point"
+      }
+    ]
+  },
+  {
+    "answer": "ASTICKINGPOINT",
+    "senses": [
+      {
+        "meaning": "an obstacle to agreement",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "An issue preventing negotiations from reaching agreement"
+        ],
+        "expression": "a sticking point"
+      }
+    ]
+  },
+  {
+    "answer": "ASURETHING",
+    "senses": [
+      {
+        "meaning": "a virtually certain outcome",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "An outcome that seems virtually guaranteed"
+        ],
+        "expression": "a sure thing"
+      }
+    ]
+  },
+  {
+    "answer": "ATALLORDER",
+    "senses": [
+      {
+        "meaning": "a difficult demand",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "A formidable request to fulfill"
+        ],
+        "expression": "a tall order"
+      }
+    ]
+  },
+  {
+    "answer": "ATAPREMIUM",
+    "senses": [
+      {
+        "meaning": "above the usual price",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Selling for more than face value, as a scarce ticket might be"
+        ],
+        "expression": "at a premium"
+      }
+    ]
+  },
+  {
+    "answer": "ATASTANDSTILL",
+    "senses": [
+      {
+        "meaning": "without movement or progress",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Like traffic when every lane has stopped moving"
+        ],
+        "expression": "at a standstill"
+      }
+    ]
+  },
+  {
+    "answer": "ATASTRETCH",
+    "senses": [
+      {
+        "meaning": "continuously",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Without a break for several hours, say"
+        ],
+        "expression": "at a stretch"
+      }
+    ]
+  },
+  {
+    "answer": "ATBEST",
+    "senses": [
+      {
+        "meaning": "under the most favorable interpretation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Taking the most optimistic view"
+        ],
+        "expression": "at best"
+      }
+    ]
+  },
+  {
+    "answer": "ATDAWN",
+    "senses": [
+      {
+        "meaning": "at daybreak",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "When a sunrise hike might reach its destination"
+        ],
+        "expression": "at dawn"
+      }
+    ]
+  },
+  {
+    "answer": "ATFAULT",
+    "senses": [
+      {
+        "meaning": "responsible for an error",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "To blame for an accident"
+        ],
+        "expression": "at fault"
+      }
+    ]
+  },
+  {
+    "answer": "ATHEART",
+    "senses": [
+      {
+        "meaning": "in one's essential nature",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Deep down, as in \"a romantic ___\""
+        ],
+        "expression": "at heart"
+      }
+    ]
+  },
+  {
+    "answer": "ATLARGE",
+    "senses": [
+      {
+        "meaning": "not confined",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Like an escaped prisoner who has not been recaptured"
+        ],
+        "expression": "at large"
+      }
+    ]
+  },
+  {
+    "answer": "ATODDS",
+    "senses": [
+      {
+        "meaning": "in disagreement",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Like two negotiators who cannot agree"
+        ],
+        "expression": "at odds"
+      }
+    ]
+  },
+  {
+    "answer": "ATONCE",
+    "senses": [
+      {
+        "meaning": "immediately",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Without waiting another moment"
+        ],
+        "expression": "at once"
+      }
+    ]
+  },
+  {
+    "answer": "ATOUGHSELL",
+    "senses": [
+      {
+        "meaning": "a difficult proposition to persuade others to accept",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "A proposal likely to meet considerable resistance"
+        ],
+        "expression": "a tough sell"
+      }
+    ]
+  },
+  {
+    "answer": "ATSTAKE",
+    "senses": [
+      {
+        "meaning": "at risk",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "What the money is during a high-stakes wager (money ___)"
+        ],
+        "expression": "at stake"
+      }
+    ]
+  },
+  {
+    "answer": "ATWORST",
+    "senses": [
+      {
+        "meaning": "under the least favorable interpretation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "In the least favorable scenario"
+        ],
+        "expression": "at worst"
+      }
+    ]
+  },
+  {
+    "answer": "BENDOVERBACKWARD",
+    "senses": [
+      {
+        "meaning": "make an extraordinary effort",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Go to extraordinary lengths to accommodate someone"
+        ],
+        "expression": "bend over backward"
+      }
+    ]
+  },
+  {
+    "answer": "BYCHANCE",
+    "senses": [
+      {
+        "meaning": "accidentally",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "How two friends might meet at an unfamiliar airport"
+        ],
+        "expression": "by chance"
+      }
+    ]
+  },
+  {
+    "answer": "BYDEFAULT",
+    "senses": [
+      {
+        "meaning": "in the absence of an alternative",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "How an entrant might win when no opponent shows up"
+        ],
+        "expression": "by default"
+      }
+    ]
+  },
+  {
+    "answer": "BYDESIGN",
+    "senses": [
+      {
+        "meaning": "deliberately",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Intentionally rather than accidentally"
+        ],
+        "expression": "by design"
+      }
+    ]
+  },
+  {
+    "answer": "BYHAND",
+    "senses": [
+      {
+        "meaning": "manually",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Without the aid of machinery"
+        ],
+        "expression": "by hand"
+      }
+    ]
+  },
+  {
+    "answer": "BYNATURE",
+    "senses": [
+      {
+        "meaning": "inherently",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Inherently, as in \"curious ___\""
+        ],
+        "expression": "by nature"
+      }
+    ]
+  },
+  {
+    "answer": "BYNOMEANS",
+    "senses": [
+      {
+        "meaning": "not at all",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Not in the slightest: \"___ certain\""
+        ],
+        "expression": "by no means"
+      }
+    ]
+  },
+  {
+    "answer": "BYRIGHTS",
+    "senses": [
+      {
+        "meaning": "properly or justly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "If things were as justice demands"
+        ],
+        "expression": "by rights"
+      }
+    ]
+  },
+  {
+    "answer": "BYTHEBY",
+    "senses": [
+      {
+        "meaning": "incidentally",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Incidentally, in an old-fashioned aside"
+        ],
+        "expression": "by the by"
+      }
+    ]
+  },
+  {
+    "answer": "BYTHENUMBERS",
+    "senses": [
+      {
+        "meaning": "according to a prescribed procedure",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Following a prescribed routine without improvising"
+        ],
+        "expression": "by the numbers"
+      }
+    ]
+  },
+  {
+    "answer": "BYTHEWAY",
+    "senses": [
+      {
+        "meaning": "incidentally",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words introducing an incidental remark"
+        ],
+        "expression": "by the way"
+      }
+    ]
+  },
+  {
+    "answer": "BYTURNS",
+    "senses": [
+      {
+        "meaning": "alternately",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Alternately, as in \"___ elated and dejected\""
+        ],
+        "expression": "by turns"
+      }
+    ]
+  },
+  {
+    "answer": "DOWNFORTHECOUNT",
+    "senses": [
+      {
+        "meaning": "unable to continue",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Like a boxer unable to rise before the referee finishes counting"
+        ],
+        "expression": "down for the count"
+      }
+    ]
+  },
+  {
+    "answer": "DOWNTHEHATCH",
+    "senses": [
+      {
+        "meaning": "into the stomach",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words uttered before swallowing a drink"
+        ],
+        "expression": "down the hatch"
+      }
+    ]
+  },
+  {
+    "answer": "DOWNTHEROAD",
+    "senses": [
+      {
+        "meaning": "at a future time",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Later on, figuratively"
+        ],
+        "expression": "down the road"
+      }
+    ]
+  },
+  {
+    "answer": "DOWNTOTHEWIRE",
+    "senses": [
+      {
+        "meaning": "continuing until the last possible moment",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Until the final moments of a close contest"
+        ],
+        "expression": "down to the wire"
+      }
+    ]
+  },
+  {
+    "answer": "FORACHANGE",
+    "senses": [
+      {
+        "meaning": "as a departure from routine",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words suggesting a welcome break from the usual"
+        ],
+        "expression": "for a change"
+      }
+    ]
+  },
+  {
+    "answer": "FORASONG",
+    "senses": [
+      {
+        "meaning": "at a very low price",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "For much less than something is worth, figuratively"
+        ],
+        "expression": "for a song"
+      }
+    ]
+  },
+  {
+    "answer": "FORFREE",
+    "senses": [
+      {
+        "meaning": "without payment",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "What complimentary samples are given away ___"
+        ],
+        "expression": "for free"
+      }
+    ]
+  },
+  {
+    "answer": "FORKEEPS",
+    "senses": [
+      {
+        "meaning": "permanently",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "With no intention of giving it back, informally"
+        ],
+        "expression": "for keeps"
+      }
+    ]
+  },
+  {
+    "answer": "FORNOTHING",
+    "senses": [
+      {
+        "meaning": "in vain",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Without any result to justify the effort"
+        ],
+        "expression": "for nothing"
+      }
+    ]
+  },
+  {
+    "answer": "FORNOW",
+    "senses": [
+      {
+        "meaning": "for the present",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Until further notice, perhaps"
+        ],
+        "expression": "for now"
+      }
+    ]
+  },
+  {
+    "answer": "FORSHOW",
+    "senses": [
+      {
+        "meaning": "for appearances only",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Merely to impress onlookers"
+        ],
+        "expression": "for show"
+      }
+    ]
+  },
+  {
+    "answer": "GETTHEPICTURE",
+    "senses": [
+      {
+        "meaning": "understand the situation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Grasp what is really going on, informally"
+        ],
+        "expression": "get the picture"
+      }
+    ]
+  },
+  {
+    "answer": "GIVETHESLIP",
+    "senses": [
+      {
+        "meaning": "escape from pursuit",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Elude a pursuer, informally"
+        ],
+        "expression": "give the slip"
+      }
+    ]
+  },
+  {
+    "answer": "GOAGAINSTTHEGRAIN",
+    "senses": [
+      {
+        "meaning": "act contrary to convention or disposition",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Run contrary to one's inclinations, figuratively"
+        ],
+        "expression": "go against the grain"
+      }
+    ]
+  },
+  {
+    "answer": "HITTHEHAY",
+    "senses": [
+      {
+        "meaning": "go to bed",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Turn in for the night, colloquially"
+        ],
+        "expression": "hit the hay"
+      }
+    ]
+  },
+  {
+    "answer": "HOLDTHEFORT",
+    "senses": [
+      {
+        "meaning": "maintain a position in another's absence",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Look after things until the person in charge returns"
+        ],
+        "expression": "hold the fort"
+      }
+    ]
+  },
+  {
+    "answer": "INADAZE",
+    "senses": [
+      {
+        "meaning": "bewildered",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "How someone might wander after receiving shocking news"
+        ],
+        "expression": "in a daze"
+      }
+    ]
+  },
+  {
+    "answer": "INAFIX",
+    "senses": [
+      {
+        "meaning": "in trouble",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Facing a predicament, informally"
+        ],
+        "expression": "in a fix"
+      }
+    ]
+  },
+  {
+    "answer": "INAFLASH",
+    "senses": [
+      {
+        "meaning": "very quickly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Before you can say Jack Robinson"
+        ],
+        "expression": "in a flash"
+      }
+    ]
+  },
+  {
+    "answer": "INAFOG",
+    "senses": [
+      {
+        "meaning": "mentally confused",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Unable to think clearly, figuratively"
+        ],
+        "expression": "in a fog"
+      }
+    ]
+  },
+  {
+    "answer": "INAHEAP",
+    "senses": [
+      {
+        "meaning": "in an untidy pile",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "How clothes might land when dumped on the floor"
+        ],
+        "expression": "in a heap"
+      }
+    ]
+  },
+  {
+    "answer": "INAHUFF",
+    "senses": [
+      {
+        "meaning": "in a petulant mood",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "How someone might storm out after taking offense"
+        ],
+        "expression": "in a huff"
+      }
+    ]
+  },
+  {
+    "answer": "INAJAM",
+    "senses": [
+      {
+        "meaning": "in a difficult situation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Needing an urgent favor, perhaps"
+        ],
+        "expression": "in a jam"
+      }
+    ]
+  },
+  {
+    "answer": "INALATHER",
+    "senses": [
+      {
+        "meaning": "agitated",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Worked up enough to be figuratively foaming"
+        ],
+        "expression": "in a lather"
+      }
+    ]
+  },
+  {
+    "answer": "INASNAP",
+    "senses": [
+      {
+        "meaning": "very quickly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "How quickly a simple task can be done, informally"
+        ],
+        "expression": "in a snap"
+      }
+    ]
+  },
+  {
+    "answer": "INASTEW",
+    "senses": [
+      {
+        "meaning": "in a state of agitation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Worried and agitated, figuratively"
+        ],
+        "expression": "in a stew"
+      }
+    ]
+  },
+  {
+    "answer": "INATIZZY",
+    "senses": [
+      {
+        "meaning": "flustered",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "All worked up, informally"
+        ],
+        "expression": "in a tizzy"
+      }
+    ]
+  },
+  {
+    "answer": "KEEPTABSON",
+    "senses": [
+      {
+        "meaning": "monitor",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Follow someone's activities closely, informally"
+        ],
+        "expression": "keep tabs on"
+      }
+    ]
+  },
+  {
+    "answer": "KEEPTHEPEACE",
+    "senses": [
+      {
+        "meaning": "maintain harmony",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Prevent a quarrel from escalating"
+        ],
+        "expression": "keep the peace"
+      }
+    ]
+  },
+  {
+    "answer": "LETOFFSTEAM",
+    "senses": [
+      {
+        "meaning": "release pent-up emotion",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Relieve pent-up frustration, figuratively"
+        ],
+        "expression": "let off steam"
+      }
+    ]
+  },
+  {
+    "answer": "LOSEFACE",
+    "senses": [
+      {
+        "meaning": "suffer humiliation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Suffer a loss of standing or dignity"
+        ],
+        "expression": "lose face"
+      }
+    ]
+  },
+  {
+    "answer": "MAKEASPLASH",
+    "senses": [
+      {
+        "meaning": "attract considerable attention",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Cause a stir on making one's debut"
+        ],
+        "expression": "make a splash"
+      }
+    ]
+  },
+  {
+    "answer": "OFFTHEAIR",
+    "senses": [
+      {
+        "meaning": "not broadcasting",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Like a radio station after it has ceased broadcasting"
+        ],
+        "expression": "off the air"
+      }
+    ]
+  },
+  {
+    "answer": "OFFTHECLOCK",
+    "senses": [
+      {
+        "meaning": "outside paid working hours",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "No longer on paid duty"
+        ],
+        "expression": "off the clock"
+      }
+    ]
+  },
+  {
+    "answer": "OFFTHEGRID",
+    "senses": [
+      {
+        "meaning": "independent of public utilities",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Like a remote cabin powered entirely by its own solar panels"
+        ],
+        "expression": "off the grid"
+      }
+    ]
+  },
+  {
+    "answer": "OFFTHEMARK",
+    "senses": [
+      {
+        "meaning": "inaccurate",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Wide of the intended target, figuratively"
+        ],
+        "expression": "off the mark"
+      }
+    ]
+  },
+  {
+    "answer": "OFFTHERACK",
+    "senses": [
+      {
+        "meaning": "ready-made",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Like a suit bought without custom tailoring"
+        ],
+        "expression": "off the rack"
+      }
+    ]
+  },
+  {
+    "answer": "OFFTHESHELF",
+    "senses": [
+      {
+        "meaning": "readily available without customization",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Like software purchased ready-made rather than specially commissioned"
+        ],
+        "expression": "off the shelf"
+      }
+    ]
+  },
+  {
+    "answer": "OFFTHETABLE",
+    "senses": [
+      {
+        "meaning": "no longer under consideration",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Like an offer withdrawn from negotiations"
+        ],
+        "expression": "off the table"
+      }
+    ]
+  },
+  {
+    "answer": "OFFTHEWALL",
+    "senses": [
+      {
+        "meaning": "unconventional",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Wildly unconventional, colloquially"
+        ],
+        "expression": "off the wall"
+      }
+    ]
+  },
+  {
+    "answer": "ONTHEBLINK",
+    "senses": [
+      {
+        "meaning": "malfunctioning",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Like a television that keeps cutting out, informally"
+        ],
+        "expression": "on the blink"
+      }
+    ]
+  },
+  {
+    "answer": "ONTHEFRITZ",
+    "senses": [
+      {
+        "meaning": "not working properly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Like a malfunctioning appliance, colloquially"
+        ],
+        "expression": "on the fritz"
+      }
+    ]
+  },
+  {
+    "answer": "ONTHELAM",
+    "senses": [
+      {
+        "meaning": "fleeing capture",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Like a fugitive evading the police, in slang"
+        ],
+        "expression": "on the lam"
+      }
+    ]
+  },
+  {
+    "answer": "ONTHELOOSE",
+    "senses": [
+      {
+        "meaning": "at liberty after escape",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Like an escaped zoo animal before it is recaptured"
+        ],
+        "expression": "on the loose"
+      }
+    ]
+  },
+  {
+    "answer": "ONTHENOSE",
+    "senses": [
+      {
+        "meaning": "exactly correct",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Exactly right, as a successful estimate"
+        ],
+        "expression": "on the nose"
+      }
+    ]
+  },
+  {
+    "answer": "ONTHESLY",
+    "senses": [
+      {
+        "meaning": "secretly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "How a child might sneak a cookie without being noticed"
+        ],
+        "expression": "on the sly"
+      }
+    ]
+  },
+  {
+    "answer": "OUTOFDATE",
+    "senses": [
+      {
+        "meaning": "no longer current",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Like a calendar from last year"
+        ],
+        "expression": "out of date"
+      }
+    ]
+  },
+  {
+    "answer": "OUTOFHAND",
+    "senses": [
+      {
+        "meaning": "beyond control",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Like a situation that can no longer be managed"
+        ],
+        "expression": "out of hand"
+      }
+    ]
+  },
+  {
+    "answer": "OUTOFLINE",
+    "senses": [
+      {
+        "meaning": "behaving inappropriately",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Beyond the bounds of acceptable conduct"
+        ],
+        "expression": "out of line"
+      }
+    ]
+  },
+  {
+    "answer": "OUTOFPLACE",
+    "senses": [
+      {
+        "meaning": "in an unsuitable setting",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Like a penguin at a desert watering hole"
+        ],
+        "expression": "out of place"
+      }
+    ]
+  },
+  {
+    "answer": "OUTOFPRINT",
+    "senses": [
+      {
+        "meaning": "no longer being published",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Like a book whose publisher no longer produces copies"
+        ],
+        "expression": "out of print"
+      }
+    ]
+  },
+  {
+    "answer": "OUTOFSIGHT",
+    "senses": [
+      {
+        "meaning": "not visible",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Beyond the reach of one's eyes"
+        ],
+        "expression": "out of sight"
+      }
+    ]
+  },
+  {
+    "answer": "OUTOFSPITE",
+    "senses": [
+      {
+        "meaning": "from malice",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "With the sole intention of getting even, perhaps"
+        ],
+        "expression": "out of spite"
+      }
+    ]
+  },
+  {
+    "answer": "OUTOFSTEP",
+    "senses": [
+      {
+        "meaning": "not in rhythm or agreement",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Marching with the wrong foot, perhaps"
+        ],
+        "expression": "out of step"
+      }
+    ]
+  },
+  {
+    "answer": "OUTOFSTOCK",
+    "senses": [
+      {
+        "meaning": "unavailable from inventory",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Like an item a retailer cannot currently supply"
+        ],
+        "expression": "out of stock"
+      }
+    ]
+  },
+  {
+    "answer": "OUTOFTHELOOP",
+    "senses": [
+      {
+        "meaning": "uninformed about developments",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Not included in the exchange of important updates"
+        ],
+        "expression": "out of the loop"
+      }
+    ]
+  },
+  {
+    "answer": "OUTOFTHEWAY",
+    "senses": [
+      {
+        "meaning": "remote from usual routes",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Like a cafe far from the main road"
+        ],
+        "expression": "out of the way"
+      }
+    ]
+  },
+  {
+    "answer": "OUTOFTOUCH",
+    "senses": [
+      {
+        "meaning": "unaware of current developments",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Unaware of what is happening in contemporary life"
+        ],
+        "expression": "out of touch"
+      }
+    ]
+  },
+  {
+    "answer": "OUTOFTUNE",
+    "senses": [
+      {
+        "meaning": "not at the correct pitch",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "How a neglected piano might sound"
+        ],
+        "expression": "out of tune"
+      }
+    ]
+  },
+  {
+    "answer": "OVERANDABOVE",
+    "senses": [
+      {
+        "meaning": "in addition to",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Beyond what has already been accounted for"
+        ],
+        "expression": "over and above"
+      }
+    ]
+  },
+  {
+    "answer": "OVERANDDONEWITH",
+    "senses": [
+      {
+        "meaning": "completely finished",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Finished and no longer worth dwelling on"
+        ],
+        "expression": "over and done with"
+      }
+    ]
+  },
+  {
+    "answer": "OVERTHECOUNTER",
+    "senses": [
+      {
+        "meaning": "without a prescription",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "How some medicines can be obtained without a doctor's order"
+        ],
+        "expression": "over the counter"
+      }
+    ]
+  },
+  {
+    "answer": "OVERTHETOP",
+    "senses": [
+      {
+        "meaning": "excessive",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Extravagant beyond what the occasion calls for"
+        ],
+        "expression": "over the top"
+      }
+    ]
+  },
+  {
+    "answer": "PLAYITBYEAR",
+    "senses": [
+      {
+        "meaning": "improvise",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Proceed without a fixed plan, as the situation develops"
+        ],
+        "expression": "play it by ear"
+      }
+    ]
+  },
+  {
+    "answer": "PULLSTRINGS",
+    "senses": [
+      {
+        "meaning": "use personal influence",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Use one's connections to arrange a favor"
+        ],
+        "expression": "pull strings"
+      }
+    ]
+  },
+  {
+    "answer": "PUTONAIRS",
+    "senses": [
+      {
+        "meaning": "act pretentiously",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Pretend to be more important than one is"
+        ],
+        "expression": "put on airs"
+      }
+    ]
+  },
+  {
+    "answer": "SAVEFACE",
+    "senses": [
+      {
+        "meaning": "avoid humiliation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Preserve one's dignity after an embarrassing setback"
+        ],
+        "expression": "save face"
+      }
+    ]
+  },
+  {
+    "answer": "TAKEWITHAGRAINOFSALT",
+    "senses": [
+      {
+        "meaning": "treat skeptically",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Accept only with reservations about its accuracy"
+        ],
+        "expression": "take with a grain of salt"
+      }
+    ]
+  },
+  {
+    "answer": "UNDERFIRE",
+    "senses": [
+      {
+        "meaning": "subject to criticism",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Facing a barrage of criticism"
+        ],
+        "expression": "under fire"
+      }
+    ]
+  },
+  {
+    "answer": "UNDEROATH",
+    "senses": [
+      {
+        "meaning": "bound by a sworn promise",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Like a witness who has sworn to tell the truth"
+        ],
+        "expression": "under oath"
+      }
+    ]
+  },
+  {
+    "answer": "UNDERPAR",
+    "senses": [
+      {
+        "meaning": "below the expected standard",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Below the usual standard, figuratively"
+        ],
+        "expression": "under par"
+      }
+    ]
+  },
+  {
+    "answer": "UNDERTHETABLE",
+    "senses": [
+      {
+        "meaning": "secretly and unofficially",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "How an unreported cash payment might be made"
+        ],
+        "expression": "under the table"
+      }
+    ]
+  },
+  {
+    "answer": "UNDERTHEWIRE",
+    "senses": [
+      {
+        "meaning": "just before a deadline",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Barely in time, as a last-minute submission"
+        ],
+        "expression": "under the wire"
+      }
+    ]
+  },
+  {
+    "answer": "UNDERWRAPS",
+    "senses": [
+      {
+        "meaning": "kept secret",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "How a company may keep an unreleased product"
+        ],
+        "expression": "under wraps"
+      }
+    ]
+  },
+  {
+    "answer": "UPATREE",
+    "senses": [
+      {
+        "meaning": "in a predicament",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "In a pickle, in an informal turn of phrase"
+        ],
+        "expression": "up a tree"
+      }
+    ]
+  },
+  {
+    "answer": "UPFORDEBATE",
+    "senses": [
+      {
+        "meaning": "open to discussion",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Not yet settled and open to argument"
+        ],
+        "expression": "up for debate"
+      }
+    ]
+  },
+  {
+    "answer": "UPFORGRABS",
+    "senses": [
+      {
+        "meaning": "available to anyone who claims it",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Available to whoever can secure it, informally"
+        ],
+        "expression": "up for grabs"
+      }
+    ]
+  },
+  {
+    "answer": "UPTODATE",
+    "senses": [
+      {
+        "meaning": "current",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Like a record that includes the latest changes"
+        ],
+        "expression": "up to date"
+      }
+    ]
+  },
+  {
+    "answer": "UPTONOGOOD",
+    "senses": [
+      {
+        "meaning": "engaged in mischief",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Probably plotting mischief, as a suspiciously quiet child might be"
+        ],
+        "expression": "up to no good"
+      }
+    ]
+  },
+  {
+    "answer": "UPTOPAR",
+    "senses": [
+      {
+        "meaning": "at the expected standard",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Meeting the required standard, figuratively"
+        ],
+        "expression": "up to par"
+      }
+    ]
+  },
+  {
+    "answer": "UPTOSPEED",
+    "senses": [
+      {
+        "meaning": "fully informed",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Fully briefed on recent developments"
+        ],
+        "expression": "up to speed"
+      }
+    ]
+  }
+]
