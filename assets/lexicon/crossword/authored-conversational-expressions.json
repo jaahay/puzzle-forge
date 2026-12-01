@@ -8,7 +8,7 @@
           "language"
         ],
         "clues": [
-          "Setting the jokes aside for a moment"
+          "Seriously, putting the humor to one side"
         ],
         "expression": "all kidding aside"
       }
@@ -1133,7 +1133,7 @@
           "language"
         ],
         "clues": [
-          "Coincidental-query acknowledgment"
+          "Words when a question touches on something you were just thinking about"
         ],
         "expression": "funny you should ask"
       }
@@ -1845,6 +1845,21 @@
     ]
   },
   {
+    "answer": "INANYCASE",
+    "senses": [
+      {
+        "meaning": "regardless of other circumstances",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Whatever the situation may be"
+        ],
+        "expression": "in any case"
+      }
+    ]
+  },
+  {
     "answer": "INAPINCH",
     "senses": [
       {
@@ -1928,7 +1943,7 @@
           "language"
         ],
         "clues": [
-          "In those actual terms, approximately"
+          "Explicitly, rather than by implication"
         ],
         "expression": "in so many words"
       }
@@ -2453,7 +2468,7 @@
           "language"
         ],
         "clues": [
-          "Watch where you're going!"
+          "Watch out for danger!"
         ],
         "expression": "look out"
       }
@@ -2498,7 +2513,7 @@
           "language"
         ],
         "clues": [
-          "Words inviting someone to provide a satisfying occasion"
+          "Go ahead and give me something to smile about"
         ],
         "expression": "make my day"
       }
@@ -2648,7 +2663,7 @@
           "language"
         ],
         "clues": [
-          "Press interviewer's least illuminating reply"
+          "Tight-lipped response to a reporter's question"
         ],
         "expression": "no comment"
       }
@@ -3758,7 +3773,7 @@
           "language"
         ],
         "clues": [
-          "Sideline advice for a slight knock"
+          "Recover from a minor knock by moving around, as a sports expression"
         ],
         "expression": "walk it off"
       }
