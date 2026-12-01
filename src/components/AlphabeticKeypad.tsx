@@ -67,16 +67,16 @@ export const AlphabeticKeypad = ({ label, disabled = false, marks, leadingAction
   return <div class="alphabetic-keypad" role="toolbar" aria-label={label} ref={toolbar} onKeyDown={navigate}>
     {rows.map((row, index) => <div class="alphabetic-keypad-row" key={index}>
       {row.map(key => {
-        const leading = key === leadingAction?.key;
+        const leading = key === leadingAction?.key ? leadingAction : undefined;
         const backspace = key === "Backspace";
         const mark = marks?.[key];
         return <button type="button" key={key} data-alphabetic-key={key}
           class={`alphabetic-key${leading || backspace ? " wide" : ""}${mark ? " " + mark : ""}`}
-          aria-label={leading ? leadingAction.ariaLabel ?? leadingAction.label : backspace ? "Backspace" : mark ? `${key}, ${mark}` : key}
+          aria-label={leading ? leading.ariaLabel ?? leading.label : backspace ? "Backspace" : mark ? `${key}, ${mark}` : key}
           disabled={disabled} tabIndex={key === activeKey ? 0 : -1}
           onFocus={() => setFocusedKey(key)}
           onPointerDown={event => { if (event.isPrimary && event.button === 0) event.preventDefault(); }}
-          onClick={() => activate(key)}>{leading ? leadingAction.label : backspace ? "⌫" : key}</button>;
+          onClick={() => activate(key)}>{leading ? leading.label : backspace ? "⌫" : key}</button>;
       })}
     </div>)}
   </div>;

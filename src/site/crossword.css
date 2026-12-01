@@ -274,7 +274,8 @@
 /* On short touch-capable surfaces, keep the full-width keypad beside the
    board rather than squeezing it into the height-limited board column. */
 @media (max-height: 48rem) and (any-pointer: coarse) {
-  @container (min-width: 36rem) {
+  .crossword-grid { width: min(100%, 26rem, max(12rem, calc(100dvh - 17rem))); }
+  @container (min-width: 32rem) {
     .crossword-play {
       grid-template-columns: minmax(12rem, min(26rem, 42%)) minmax(0, 1fr);
       grid-template-rows: auto auto;
@@ -283,7 +284,7 @@
     .crossword-action-column { grid-column: 2; grid-row: 1; }
     .crossword-clue-list { grid-column: 1 / -1; grid-row: 2; max-height: none; overflow: visible; }
     .crossword-active-clue { display: block; }
-    .crossword-grid { width: min(100%, max(12rem, calc(100dvh - 8rem))); }
+    .crossword-grid { width: min(100%, 26rem, max(12rem, calc(100dvh - 8rem))); }
   }
 }
 @media (max-height: 48rem) and (not (any-pointer: coarse)) {

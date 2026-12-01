@@ -260,6 +260,10 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
     setMessage(won ? `Solved in ${nextSubmittedRows}/${puzzle.height}.` : lost ? `No match. The word was ${answer}.` : formatRemainingAttempts(puzzle.height - nextSubmittedRows));
   };
 
+  const boardShell = useRef<HTMLDivElement>(null);
+  const focusBoard = () => {
+    if (status === "playing" && !disabled && dictionaryReady && !isPuzzleModalOpen()) boardShell.current?.focus({ preventScroll: true });
+  };
   const inputLetter = (letter: string) => {
     if (status !== "playing" || disabled || !dictionaryReady) {
       return;
@@ -369,6 +373,9 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
 
       <div
         class="word-guess-board-shell"
+        ref={boardShell}
+        tabIndex={-1}
+        onClick={focusBoard}
         style={{
           "--word-guess-columns": puzzle.width,
           "--word-guess-rows": puzzle.height,
@@ -402,7 +409,13 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
       <AlphabeticKeypad label="Word Guess on-screen keyboard" marks={letterMarks}
         disabled={status !== "playing" || disabled || !dictionaryReady}
         leadingAction={{ label: "Enter", key: "Enter" }}
-        onKey={key => { if (key === "Enter") submitGuess(); else if (key === "Backspace") backspace(); else inputLetter(key); }} />
+        onKey={(key, retainFocus) => {
+          if (!retainFocus) focusBoard();
+          if (key === "Enter") submitGuess();
+          else if (key === "Backspace") backspace();
+          else inputLetter(key);
+        }} />
+      {status === "playing" ? <p class="sr-only" role="status">Current guess: {rowGuesses[activeRow]?.split("").join(" ") || "empty"}</p> : null}
 
       {terminalState.kind !== "playing" ? (
         <PuzzleTerminalDock

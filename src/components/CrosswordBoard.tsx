@@ -39,6 +39,7 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
   }, [identity, board]);
   const grid = useRef<HTMLDivElement>(null);
   const [announcement, setAnnouncement] = useState("");
+  useEffect(() => setAnnouncement(""), [identity]);
 
   // A committed catalog choice can leave its select focused while generation
   // finishes. Hand off only that focus, never a later focused control or input.
@@ -73,7 +74,7 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
     if (!action) return false;
     if (action.progress !== progress) onProgressChange(action.progress);
     select(action.selection, focus || isCrosswordComplete(board, action.progress), scroll);
-    return true;
+    return action;
   };
   // Like Word Guess, the selected cell is ready even before DOM focus enters
   // the board. Claim only ordinary letters from an otherwise unowned page;
@@ -114,17 +115,16 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
 
   const onScreenKey = (key: string, retainFocus: boolean) => {
     if (disabled || solved || isPuzzleModalOpen()) return;
-    const action = applyCrosswordKey(board, progress, selection, key);
+    const action = applyKey(key, !retainFocus, selection, false);
     if (!action) return;
-    if (!applyKey(key, !retainFocus, selection, false)) return;
     if (retainFocus) {
       const next = action.selection;
       const nextEntry = activeCrosswordEntry(board, next);
       const letter = action.progress.letters[next.cell];
       const editedCell = key === "Backspace" ? next.cell : selection.cell;
       const position = (cell: number) => `row ${Math.floor(cell / board.width) + 1}, column ${cell % board.width + 1}`;
-      const edit = key === "Backspace" ? `Cleared ${position(editedCell)}. ` : /^[A-Z]$/.test(key) ? `${key} at ${position(editedCell)}. ` : "";
-      setAnnouncement(`${edit}${nextEntry ? nextEntry.number + " " + directionLabel(nextEntry.direction) + ". " : ""}${position(next.cell)}, ${letter === "." ? "empty" : letter}.`);
+      const edit = key === "Backspace" && action.progress !== progress ? `Cleared ${position(editedCell)}. ` : /^[A-Z]$/.test(key) ? `${key} at ${position(editedCell)}. ` : "";
+      setAnnouncement(`${edit}${nextEntry ? nextEntry.number + " " + directionLabel(nextEntry.direction) + ". " + (key === "Enter" ? nextEntry.clue + ". " : "") : ""}${position(next.cell)}, ${letter === "." ? "empty" : letter}.`);
     }
   };
 
