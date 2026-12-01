@@ -3668,7 +3668,7 @@
           "technology"
         ],
         "clues": [
-          "Named subdivision of the internet's address space"
+          "Named subdivision of the internet's DNS hierarchy"
         ],
         "expression": "domain"
       }
@@ -5178,12 +5178,12 @@
         "expression": "formal"
       },
       {
-        "meaning": "following established conventions",
+        "meaning": "using a conventional or elevated register",
         "topics": [
           "language"
         ],
         "clues": [
-          "Like a letter addressed to an official, rather than a casual text"
+          "Like 'I cannot attend' rather than 'Can't make it'"
         ],
         "expression": "formal"
       }
@@ -13114,16 +13114,6 @@
         ],
         "clues": [
           "Sign standing for an idea"
-        ],
-        "expression": "symbol"
-      },
-      {
-        "meaning": "character representing a mathematical operation",
-        "topics": [
-          "mathematics"
-        ],
-        "clues": [
-          "Plus sign or multiplication sign, for example"
         ],
         "expression": "symbol"
       }
