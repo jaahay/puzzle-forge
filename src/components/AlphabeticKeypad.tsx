@@ -1,5 +1,5 @@
 import type { JSX } from "preact";
-import { useRef, useState } from "preact/hooks";
+import { useId, useRef, useState } from "preact/hooks";
 import { isPuzzleModalOpen } from "../interactions/keyboardOwnership";
 import "../site/alphabetic-keypad.css";
 
@@ -33,6 +33,20 @@ export const nextAlphabeticKey = (rows: readonly (readonly string[])[], current:
   return null;
 };
 
+// A physical letter is direct puzzle input, not activation of the focused
+// toolbar button. Returning play focus restores the puzzle's Enter semantics.
+export const alphabeticKeyIntent = (
+  rows: readonly (readonly string[])[], current: string, key: string, repeat: boolean,
+): { kind: "focus" | "type"; key: string } | { kind: "suppress" | "native" } => {
+  if (repeat && (key === "Enter" || key === " ")) return { kind: "suppress" };
+  const next = nextAlphabeticKey(rows, current, key);
+  if (next !== null) return { kind: "focus", key: next };
+  if (/^[a-zA-Z]$/.test(key) || key === "Backspace") {
+    return { kind: "type", key: key === "Backspace" ? key : key.toUpperCase() };
+  }
+  return { kind: "native" };
+};
+
 type Props = {
   label: string;
   disabled?: boolean;
@@ -45,6 +59,7 @@ export const AlphabeticKeypad = ({ label, disabled = false, marks, leadingAction
   const rows = alphabeticKeyRows(leadingAction?.key);
   const [focusedKey, setFocusedKey] = useState("Q");
   const toolbar = useRef<HTMLDivElement>(null);
+  const helpId = useId();
   const activeKey = rows.some(row => row.includes(focusedKey)) ? focusedKey : "Q";
   const activate = (key: string) => {
     if (!disabled && !isPuzzleModalOpen()) onKey(key, Boolean(toolbar.current?.contains(document.activeElement)));
@@ -54,17 +69,18 @@ export const AlphabeticKeypad = ({ label, disabled = false, marks, leadingAction
     const target = event.target as HTMLButtonElement;
     const current = target.dataset?.alphabeticKey;
     if (!current) return;
-    const next = nextAlphabeticKey(rows, current, event.key);
-    if (next !== null) {
-      event.preventDefault();
-      toolbar.current?.querySelector<HTMLButtonElement>(`[data-alphabetic-key="${next}"]`)?.focus({ preventScroll: true });
-    } else if (/^[a-zA-Z]$/.test(event.key) || event.key === "Backspace") {
-      event.preventDefault();
-      activate(event.key === "Backspace" ? event.key : event.key.toUpperCase());
+    const intent = alphabeticKeyIntent(rows, current, event.key, event.repeat);
+    if (intent.kind === "native") return;
+    event.preventDefault();
+    if (intent.kind === "focus") {
+      toolbar.current?.querySelector<HTMLButtonElement>(`[data-alphabetic-key="${intent.key}"]`)?.focus({ preventScroll: true });
+    } else if (intent.kind === "type") {
+      onKey(intent.key, false);
     }
   };
 
-  return <div class="alphabetic-keypad" role="toolbar" aria-label={label} ref={toolbar} onKeyDown={navigate}>
+  return <div class="alphabetic-keypad" role="toolbar" aria-label={label} aria-describedby={helpId} ref={toolbar} onKeyDown={navigate}>
+    <span id={helpId} class="sr-only">Arrow keys move between keys. Enter or Space activates the focused key. Typing a letter or Backspace returns to puzzle input.</span>
     {rows.map((row, index) => <div class="alphabetic-keypad-row" key={index}>
       {row.map(key => {
         const leading = key === leadingAction?.key ? leadingAction : undefined;

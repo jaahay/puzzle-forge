@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { alphabeticKeyRows, nextAlphabeticKey } from "./AlphabeticKeypad";
+import { alphabeticKeyRows, nextAlphabeticKey, alphabeticKeyIntent } from "./AlphabeticKeypad";
 
 describe("alphabetic keypad navigation", () => {
   it("provides the alphabet once plus optional action and deletion", () => {
@@ -19,5 +19,17 @@ describe("alphabetic keypad navigation", () => {
     expect(nextAlphabeticKey(rows, "G", "End")).toBe("Backspace");
     expect(nextAlphabeticKey(rows, "G", "Enter")).toBeNull();
     expect(nextAlphabeticKey(rows, "G", "Tab")).toBeNull();
+  });
+
+  it("distinguishes direct typing from accessible key activation and suppresses held activation keys", () => {
+    const rows = alphabeticKeyRows("Enter");
+    expect(alphabeticKeyIntent(rows, "Q", "b", false)).toEqual({ kind: "type", key: "B" });
+    expect(alphabeticKeyIntent(rows, "Q", "Backspace", true)).toEqual({ kind: "type", key: "Backspace" });
+    expect(alphabeticKeyIntent(rows, "Q", "ArrowRight", true)).toEqual({ kind: "focus", key: "W" });
+    for (const key of ["Enter", " "]) {
+      expect(alphabeticKeyIntent(rows, "Q", key, false)).toEqual({ kind: "native" });
+      expect(alphabeticKeyIntent(rows, "Q", key, true)).toEqual({ kind: "suppress" });
+    }
+    expect(alphabeticKeyIntent(rows, "Q", "Tab", false)).toEqual({ kind: "native" });
   });
 });

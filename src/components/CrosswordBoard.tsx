@@ -133,7 +133,7 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
       <div class="crossword-play">
       <div class="crossword-board-column">
         <div class="crossword-grid" ref={grid} tabIndex={-1} role="group" aria-label="Crossword letter cells"
-          aria-describedby={helpId} style={{ "--crossword-columns": board.width } as JSX.CSSProperties}>
+          aria-describedby={helpId} data-workspace-play-focus style={{ "--crossword-columns": board.width } as JSX.CSSProperties}>
           {board.blocks.map((block, cell) => {
             if (block) return <div key={cell} class="crossword-block" aria-hidden="true" />;
             const letter = progress.letters[cell] === "." ? "" : progress.letters[cell];
@@ -159,11 +159,11 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
         <p id={helpId} class="sr-only">Type letters or use the on-screen keyboard to fill the active clue, even before selecting a cell. Filling an empty cell skips existing letters; replacing a letter moves one cell forward. Arrow keys move between cells and set direction. Enter or Space changes direction without moving. Backspace clears a letter. Choose a clue to change the active entry. Tab moves to the next control.</p>
       </div>
       <div class="crossword-action-column">
-        {entry ? <p class="crossword-active-clue" aria-hidden="true">
+        {entry ? <p class="crossword-active-clue" key={entryId(entry)} aria-hidden="true">
           <strong>{entry.number} {directionLabel(entry.direction)}</strong> · {entry.clue}
         </p> : null}
         <div class="sr-only" role="status">{announcement}</div>
-        {completionPhase !== "completed" ? <AlphabeticKeypad label="Crossword on-screen keyboard"
+        {!solved || completionPhase !== "completed" ? <AlphabeticKeypad label="Crossword on-screen keyboard"
           disabled={disabled || solved} onKey={onScreenKey}
           leadingAction={{ key: "Enter", label: selection.direction === "across" ? "Down" : "Across",
             ariaLabel: `Switch to ${selection.direction === "across" ? "Down" : "Across"}` }} /> : null}

@@ -24,8 +24,8 @@ describe("Crossword keyboard workspace ownership", () => {
     expect(source).toContain('<button type="button" data-crossword-cell={cell}');
     expect(source).toContain("<AlphabeticKeypad");
     expect(source).toContain("applyKey(key, !retainFocus, selection, false)");
-    expect(source).toContain('completionPhase !== "completed"');
-    expect(styles).toContain("@media (max-height: 48rem) and (any-pointer: coarse)");
+    expect(source).toContain('!solved || completionPhase !== "completed"');
+    expect(styles).toContain("(max-height: 48rem) and (any-pointer: coarse)");
   });
 
   it("accepts letters before cell focus through the same transition as focused input", () => {

@@ -273,7 +273,10 @@
 }
 /* On short touch-capable surfaces, keep the full-width keypad beside the
    board rather than squeezing it into the height-limited board column. */
-@media (max-height: 48rem) and (any-pointer: coarse) {
+@media (max-height: 48rem) and (max-width: 700px),
+       (max-height: 48rem) and (any-pointer: coarse),
+       (max-height: 48rem) and (hover: none),
+       (max-height: 48rem) and (pointer: none) {
   .crossword-grid { width: min(100%, 26rem, max(12rem, calc(100dvh - 17rem))); }
   @container (min-width: 32rem) {
     .crossword-play {
@@ -287,7 +290,7 @@
     .crossword-grid { width: min(100%, 26rem, max(12rem, calc(100dvh - 8rem))); }
   }
 }
-@media (max-height: 48rem) and (not (any-pointer: coarse)) {
+@media (max-height: 48rem) and (min-width: 701px) and (pointer: fine) and (hover: hover) and (not (any-pointer: coarse)) {
   @container (min-width: 36rem) {
     .crossword-play {
       grid-template-columns: minmax(0, min(26rem, max(14rem, calc(100dvh - 9rem)))) minmax(0, 1fr);

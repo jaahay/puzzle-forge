@@ -255,6 +255,9 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
     const won = guess === answer;
     const lost = !won && nextSubmittedRows >= puzzle.height;
 
+    // The keypad and Submit control disappear on completion. Move focus to
+    // the still-mounted play surface before the terminal controls replace them.
+    if (won || lost) boardShell.current?.focus({ preventScroll: true });
     setSubmittedRows(nextSubmittedRows);
     setStatus(won ? "won" : lost ? "lost" : "playing");
     setMessage(won ? `Solved in ${nextSubmittedRows}/${puzzle.height}.` : lost ? `No match. The word was ${answer}.` : formatRemainingAttempts(puzzle.height - nextSubmittedRows));
@@ -375,6 +378,9 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
         class="word-guess-board-shell"
         ref={boardShell}
         tabIndex={-1}
+        role="group"
+        aria-label="Word Guess play surface"
+        data-workspace-play-focus
         onClick={focusBoard}
         style={{
           "--word-guess-columns": puzzle.width,
@@ -406,15 +412,15 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
         </div>
       </div>
 
-      <AlphabeticKeypad label="Word Guess on-screen keyboard" marks={letterMarks}
-        disabled={status !== "playing" || disabled || !dictionaryReady}
+      {status === "playing" ? <AlphabeticKeypad label="Word Guess on-screen keyboard" marks={letterMarks}
+        disabled={disabled || !dictionaryReady}
         leadingAction={{ label: "Enter", key: "Enter" }}
         onKey={(key, retainFocus) => {
           if (!retainFocus) focusBoard();
           if (key === "Enter") submitGuess();
           else if (key === "Backspace") backspace();
           else inputLetter(key);
-        }} />
+        }} /> : null}
       {status === "playing" ? <p class="sr-only" role="status">Current guess: {rowGuesses[activeRow]?.split("").join(" ") || "empty"}</p> : null}
 
       {terminalState.kind !== "playing" ? (
