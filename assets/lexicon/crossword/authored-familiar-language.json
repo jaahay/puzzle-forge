@@ -5788,7 +5788,7 @@
           "everyday"
         ],
         "clues": [
-          "Hand out in portions, with out"
+          "Distribute sparingly (___ out)"
         ],
         "expression": "dole"
       }
@@ -7198,7 +7198,7 @@
           "everyday"
         ],
         "clues": [
-          "Having a liking for, with of"
+          "Affectionate (often followed by 'of')"
         ],
         "expression": "fond"
       }
@@ -10283,7 +10283,8 @@
           "everyday"
         ],
         "clues": [
-          "Network of passages with a tricky exit"
+          "Network of passages with a tricky exit",
+          "Puzzle with wrong turns"
         ],
         "expression": "maze"
       }
@@ -12310,7 +12311,8 @@
           "language"
         ],
         "clues": [
-          "Draw a door toward oneself"
+          "Draw a door toward oneself",
+          "Door instruction opposite PUSH"
         ],
         "expression": "pull"
       }
@@ -12565,7 +12567,7 @@
           "everyday"
         ],
         "clues": [
-          "Sudden surprise incursion"
+          "Sudden incursion"
         ],
         "expression": "raid"
       }
@@ -14350,7 +14352,8 @@
           "everyday"
         ],
         "clues": [
-          "Like muscles after a hard workout"
+          "Like muscles after a hard workout",
+          "How muscles may feel the morning after leg day"
         ],
         "expression": "sore"
       }
@@ -14605,7 +14608,8 @@
           "language"
         ],
         "clues": [
-          "Rod connecting a wheel's hub to its rim"
+          "Rod connecting a wheel's hub to its rim",
+          "One of the rays of a bicycle wheel"
         ],
         "expression": "spoke"
       }

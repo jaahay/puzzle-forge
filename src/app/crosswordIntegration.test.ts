@@ -2,6 +2,7 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { getPuzzleDefinition, isGeneratable } from "../catalog/puzzleCatalog";
 import { generatePuzzle } from "../games/registry";
+import { parseMiniClueBank } from "../games/crossword/clues";
 import { defaultSolitaireVariation } from "../games/solitaire/variation";
 import { defaultSudokuVariation } from "../games/sudoku/variation";
 import { canMoveCrosswordHistory, crosswordHistoryLimit, isCrosswordComplete, moveCrosswordHistory, recordCrosswordEdit, restoreCrosswordProgress, writeCrosswordLetter } from "../games/crossword/progress";
@@ -23,6 +24,9 @@ const identity = resolveGenerationIdentity({
   makeSeed: () => "unused",
 });
 const generate = () => generatePuzzle(identity, undefined, undefined, bank);
+const generateWithRevisedClues = () => generatePuzzle(identity, undefined, undefined, parseMiniClueBank(bank).map(record => ({
+  ...record, senses: record.senses.map(sense => ({ ...sense, clues: sense.clues.map(clue => clue + " (revised)") })),
+})));
 
 describe("Crossword platform integration", () => {
   it("registers Mini as a fixed format with seed-only configuration and a daily track", () => {
@@ -57,8 +61,15 @@ describe("Crossword platform integration", () => {
     const persisted = buildPersistedPuzzleSession(resource, { ...session, progress: { kind: "crossword", ...undone } })!;
     expect(persisted.progress).toEqual({ kind: "crossword", letters: a.letters,
       history: { undo: [fresh.letters], redo: [z.letters] } });
-    const restored = restorePuzzleSessionFromPersisted(persisted, generate());
+    const revised = generateWithRevisedClues();
+    if (revised.kind !== "crossword") throw new Error("Unexpected puzzle kind");
+    expect(revised.solution).toBe(board.solution);
+    expect(revised.entries[0].clue).not.toBe(board.entries[0].clue);
+    expect(revised.checksum).toBe(board.checksum);
+    const restored = restorePuzzleSessionFromPersisted(persisted, revised);
     if (restored?.kind !== "crossword") throw new Error("History did not restore");
+    expect(restored.progress.letters).toBe(undone.letters);
+    expect(restored.progress.history).toEqual(undone.history);
     expect(moveCrosswordHistory(board, restored.progress, "redo")?.letters).toBe(z.letters);
     const branched = recordCrosswordEdit(board, restored.progress, writeCrosswordLetter(board, restored.progress, cell, "B"))!;
     expect(canMoveCrosswordHistory(board, branched, "redo")).toBe(false);
@@ -96,8 +107,18 @@ describe("Crossword platform integration", () => {
     const solved = { ...progress, letters: session.puzzle.solution };
     expect(isCrosswordComplete(session.puzzle, solved)).toBe(true);
     const completed = buildPersistedPuzzleSession(resource, { ...current, progress: { kind: "crossword", ...solved } })!;
-    const restored = restorePuzzleSessionFromPersisted(completed, generate());
+    const revised = generateWithRevisedClues();
+    expect(restorePuzzleSessionFromPersisted(persisted, revised)?.progress).toEqual(current.progress);
+    const restored = restorePuzzleSessionFromPersisted(completed, revised);
     expect(restored?.kind === "crossword" && isCrosswordComplete(restored.puzzle, restored.progress)).toBe(true);
+    // Removing a used answer forces a different fill for the same resource.
+    const answer = session.puzzle.entries[0].cells.map(index => session.puzzle.solution[index]).join("");
+    const changed = generatePuzzle(identity, undefined, undefined, parseMiniClueBank(bank).filter(record => record.answer !== answer));
+    if (changed.kind !== "crossword") throw new Error("Unexpected puzzle kind");
+    expect(changed.solution).not.toBe(session.puzzle.solution);
+    expect(changed.checksum).not.toBe(session.puzzle.checksum);
+    expect(restorePuzzleSessionFromPersisted(persisted, changed)).toBeNull();
+    expect(restorePuzzleSessionFromPersisted(completed, changed)).toBeNull();
     const share = getPuzzleShareResource({ kind: "resource", ...resource }, session.puzzle, "https://example.test");
     expect(share?.url).toBe("https://example.test/crossword/" + resource.generationId);
     const report = { gridCells: null, cardStacks: null, solitaireStats: initialSolitaireStats,

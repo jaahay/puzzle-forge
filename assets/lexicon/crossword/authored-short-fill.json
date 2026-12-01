@@ -2993,7 +2993,7 @@
           "language"
         ],
         "clues": [
-          "Makes a surface level, with out"
+          "Makes a surface level (___ out)"
         ],
         "expression": "evens"
       }
@@ -3973,7 +3973,7 @@
           "everyday"
         ],
         "clues": [
-          "Young female children"
+          "Female children"
         ],
         "expression": "girls"
       }
@@ -4598,7 +4598,8 @@
           "language"
         ],
         "clues": [
-          "Little nudges toward the right answer"
+          "Little nudges toward the right answer",
+          "Small clues from a helpful friend"
         ],
         "expression": "hints"
       }
@@ -5033,7 +5034,7 @@
           "everyday"
         ],
         "clues": [
-          "Entered data using keys, with in"
+          "Typed data (___ in)"
         ],
         "expression": "keyed"
       }
@@ -6083,7 +6084,7 @@
           "everyday"
         ],
         "clues": [
-          "Cleans a stable, with out"
+          "Removes dirty bedding from a stable (___ out)"
         ],
         "expression": "mucks"
       }
@@ -7128,7 +7129,7 @@
           "everyday"
         ],
         "clues": [
-          "Kicks a ball released from the hands before it touches the ground"
+          "Kicks a dropped football before it hits the ground"
         ],
         "expression": "punts"
       }
@@ -8293,7 +8294,7 @@
           "everyday"
         ],
         "clues": [
-          "Took someone's part in a dispute, with with"
+          "Backed one party in a dispute (___ with)"
         ],
         "expression": "sided"
       }

@@ -149,14 +149,19 @@ describe("Mini Crossword construction", () => {
     }
   });
 
-  it("includes clue text in the exact baseline and fails explicitly with insufficient fill", () => {
+  it("keeps the progress baseline stable across clue edits", () => {
     const board = generateMiniCrossword("baseline", bank);
     const answer = board.entries[0].cells.map(cell => board.solution[cell]).join("");
     const revised = generateMiniCrossword("baseline", bank.map(record => record.answer === answer ? {
       ...record, senses: record.senses.map(sense => ({ ...sense, clues: sense.clues.map(clue => clue + " (revised)") })),
     } : record));
     expect(revised.solution).toBe(board.solution);
-    expect(revised.checksum).not.toBe(board.checksum);
+    expect(revised.entries[0].clue).not.toBe(board.entries[0].clue);
+    expect(board.checksum).toBe(JSON.stringify([board.format, board.width, board.height, board.solution]));
+    expect(revised.checksum).toBe(board.checksum);
+  });
+
+  it("fails explicitly with insufficient fill", () => {
     expect(() => generateMiniCrossword("impossible", [{ answer: "CAT", senses: [{ meaning: "animal", topics: ["animals"], clues: ["Pet"] }] }])).toThrow("Could not construct");
   });
 });
