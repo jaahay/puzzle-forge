@@ -7,7 +7,7 @@ import { getWordGuessAnalysis } from "../games/wordGuess/analysis";
 import { scoreWordGuess } from "../games/wordGuess/feedback";
 import { readWordGuessProgress, writeWordGuessProgress, type WordGuessProgressStatus } from "../games/wordGuess/progress";
 import { formatWordGuessShareText } from "../games/wordGuess/share";
-import { normalizeWordGuessNativeInput } from "../games/wordGuess/input";
+import { AlphabeticKeypad } from "./AlphabeticKeypad";
 import { isPuzzleModalOpen, shouldHandlePuzzleShortcut } from "../interactions/keyboardOwnership";
 import { isValidWordGuess, isWordGuessAnswer, loadWordGuessBank, normalizeWordGuessWord, type WordGuessWordBank } from "../games/wordGuess/words";
 import { PuzzleTerminalDock } from "./PuzzleTerminalDock";
@@ -20,7 +20,6 @@ const difficultyLabels = {
   severe: "Severe",
 } as const;
 
-const keyboardRows = ["QWERTYUIOP", "ASDFGHJKL", "ZXCVBNM"];
 const markRank = {
   absent: 1,
   present: 2,
@@ -131,13 +130,8 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
   const [hardMode, setHardMode] = useState(false);
   const restoredPuzzleId = useRef<string | null>(null);
   const skipNextSave = useRef(false);
-  const nativeInputRef = useRef<HTMLInputElement>(null);
   const activeRow = status === "playing" ? submittedRows : -1;
   const rowGuesses = rows.map(getGuess);
-  const nativeInputValue =
-    activeRow >= 0
-      ? normalizeWordGuessNativeInput(rowGuesses[activeRow] ?? "", puzzle.width)
-      : "";
   const submittedGuesses = rowGuesses.slice(0, submittedRows).filter((guess) => guess.length === puzzle.width);
   const submittedGuessKey = submittedGuesses.join("|");
   const analysis = useMemo(() => solverOpen && wordBank ? getWordGuessAnalysis(answer, submittedGuesses, wordBank) : null, [answer, submittedGuessKey, wordBank, solverOpen]);
@@ -297,39 +291,6 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
 
   };
 
-  const applyNativeInput = (value: string) => {
-    if (status !== "playing" || disabled || !dictionaryReady) {
-      return;
-    }
-
-    const rowCells = rows[activeRow] ?? [];
-    const nextValue = normalizeWordGuessNativeInput(value, puzzle.width);
-
-    rowCells.forEach((cell, columnIndex) => {
-      const nextLetter = nextValue[columnIndex] ?? "";
-      if (cell.value !== nextLetter) {
-        onCellInput(cell, nextLetter);
-      }
-    });
-
-    setMessage(`Type a ${puzzle.width}-letter word.`);
-  };
-
-  const focusNativeInput = () => {
-    if (status !== "playing" || disabled || !dictionaryReady) {
-      return;
-    }
-
-    const input = nativeInputRef.current;
-    if (!input) {
-      return;
-    }
-
-    input.focus({ preventScroll: true });
-    const end = input.value.length;
-    input.setSelectionRange(end, end);
-  };
-
   const resetGame = () => {
     onReset(() => {
       skipNextSave.current = true;
@@ -413,34 +374,7 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
           "--word-guess-rows": puzzle.height,
           "--word-guess-ideal-width": `${puzzle.width * 3.85}rem`,
         } as JSX.CSSProperties}
-        onClick={focusNativeInput}
       >
-        <input
-          ref={nativeInputRef}
-          class="word-guess-native-input"
-          type="text"
-          value={nativeInputValue}
-          inputMode="text"
-          enterKeyHint="done"
-          autoComplete="off"
-          autoCapitalize="characters"
-          autoCorrect="off"
-          spellcheck={false}
-          tabIndex={-1}
-          aria-label="Type your Word Guess"
-          disabled={status !== "playing" || disabled || !dictionaryReady}
-          onInput={(event) => applyNativeInput(event.currentTarget.value)}
-          onKeyDown={(event) => {
-            if (event.key === "Enter") {
-              event.preventDefault();
-              submitGuess();
-            }
-          }}
-          onFocus={(event) => {
-            const end = event.currentTarget.value.length;
-            event.currentTarget.setSelectionRange(end, end);
-          }}
-        />
         <div class="word-guess-board" aria-label="Word Guess board">
           {rows.map((rowCells, rowIndex) => {
             const guess = getGuess(rowCells);
@@ -465,31 +399,10 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
         </div>
       </div>
 
-      <div class="word-guess-keyboard" aria-label="Word Guess on-screen keyboard">
-        {keyboardRows.map((row, rowIndex) => (
-          <div class="word-guess-keyboard-row" key={row}>
-            {rowIndex === 2 ? (
-              <button class="word-guess-key wide" type="button" onClick={submitGuess} disabled={status !== "playing" || disabled || !dictionaryReady}>
-                Enter
-              </button>
-            ) : null}
-            {Array.from(row).map((letter) => {
-              const mark = letterMarks[letter];
-
-              return (
-                <button class={`word-guess-key ${mark ?? "unknown"}`} key={letter} type="button" onClick={() => inputLetter(letter)} disabled={status !== "playing" || disabled || !dictionaryReady}>
-                  {letter}
-                </button>
-              );
-            })}
-            {rowIndex === 2 ? (
-              <button class="word-guess-key wide" type="button" onClick={backspace} disabled={status !== "playing" || disabled || !dictionaryReady} aria-label="Backspace">
-                ⌫
-              </button>
-            ) : null}
-          </div>
-        ))}
-      </div>
+      <AlphabeticKeypad label="Word Guess on-screen keyboard" marks={letterMarks}
+        disabled={status !== "playing" || disabled || !dictionaryReady}
+        leadingAction={{ label: "Enter", key: "Enter" }}
+        onKey={key => { if (key === "Enter") submitGuess(); else if (key === "Backspace") backspace(); else inputLetter(key); }} />
 
       {terminalState.kind !== "playing" ? (
         <PuzzleTerminalDock

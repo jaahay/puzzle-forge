@@ -19,18 +19,13 @@ describe("Crossword keyboard workspace ownership", () => {
     expect(handoff).not.toContain("querySelector");
   });
 
-  it("uses non-text cell controls and a touch-capable keyboard with common transitions", () => {
+  it("uses non-text cells and the shared alphabetic keypad", () => {
     expect(source).not.toContain("<input");
-    expect(source).not.toContain("inputMode=");
     expect(source).toContain('<button type="button" data-crossword-cell={cell}');
-    expect(source).toContain('["QWERTYUIOP", "ASDFGHJKL", "ZXCVBNM"]');
-    expect(source).toContain("applyKey(key, event.detail > 0, selection, false)");
-    expect(source).toContain('onScreenKey(event, "Backspace")');
-    expect(source).toContain('onScreenKey(event, "Enter")');
-    expect(source).toContain("disabled={disabled || solved}");
-    expect(styles).toContain("@media (min-width: 701px) and (pointer: fine) and (hover: hover)");
-    expect(styles).toContain("@media (any-pointer: coarse)");
-    expect(styles).toContain(".crossword-keyboard { display: grid; }");
+    expect(source).toContain("<AlphabeticKeypad");
+    expect(source).toContain("applyKey(key, !retainFocus, selection, false)");
+    expect(source).toContain('completionPhase !== "completed"');
+    expect(styles).toContain("@media (max-height: 48rem) and (any-pointer: coarse)");
   });
 
   it("accepts letters before cell focus through the same transition as focused input", () => {

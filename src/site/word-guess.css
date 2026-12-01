@@ -26,18 +26,6 @@
   width: min(100%, var(--word-guess-ideal-width));
   max-width: 100%;
   margin: 0 auto;
-  cursor: text;
-}
-
-.word-guess-native-input {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  border: 0;
-  opacity: 0;
-  pointer-events: none;
-  font-size: 16px;
 }
 
 .word-guess-board {
@@ -87,75 +75,6 @@
 .word-guess-tile.absent {
   color: #e5e7eb;
   background: #334155;
-}
-
-.word-guess-keyboard {
-  box-sizing: border-box;
-  display: grid;
-  gap: 0.45rem;
-  justify-items: center;
-  width: min(100%, 42rem);
-  margin: 0.15rem auto 0;
-  padding: 0 0.2rem;
-}
-
-.word-guess-keyboard-row {
-  display: flex;
-  width: 100%;
-  gap: clamp(0.18rem, 1.1vw, 0.35rem);
-  justify-content: center;
-}
-
-.word-guess-key {
-  flex: 1 1 0;
-  min-width: 0;
-  max-width: 2.75rem;
-  min-height: 2.8rem;
-  border: 1px solid #334155;
-  border-radius: 0.65rem;
-  padding: 0.45rem 0.2rem;
-  color: #e5e7eb;
-  background: #1e293b;
-  cursor: pointer;
-  font-size: 0.9rem;
-  font-weight: 900;
-}
-
-.word-guess-key.wide {
-  flex-grow: 1.55;
-  max-width: 5.5rem;
-  font-size: 0.78rem;
-  text-transform: uppercase;
-}
-
-.word-guess-key.correct {
-  border-color: #a7f3d0;
-  color: #0f172a;
-  background: #a7f3d0;
-}
-
-.word-guess-key.present {
-  border-color: #facc15;
-  color: #0f172a;
-  background: #facc15;
-}
-
-.word-guess-key.absent {
-  border-color: #334155;
-  color: #e5e7eb;
-  background: #334155;
-}
-
-.word-guess-key:hover:not(:disabled),
-.word-guess-key:focus-visible {
-  border-color: #a7f3d0;
-  box-shadow: 0 0 0 3px rgba(167, 243, 208, 0.28);
-  outline: none;
-}
-
-.word-guess-key:disabled {
-  cursor: not-allowed;
-  opacity: 0.68;
 }
 
 .word-guess-actions {
@@ -294,12 +213,6 @@
   margin: 0.75rem 0 0;
 }
 
-@media (min-width: 701px) and (pointer: fine) and (hover: hover) {
-  .word-guess-keyboard {
-    display: none;
-  }
-}
-
 @media (max-width: 620px) {
   .word-guess-analysis-header,
   .word-guess-candidate-steps li {
@@ -320,6 +233,5 @@
 }
 /* A connected mouse does not remove the touch input path on hybrid devices. */
 @media (any-pointer: coarse) {
-  .word-guess-keyboard { display: grid; }
   .word-guess-board-shell { --word-guess-input-reserve: 16rem; }
 }

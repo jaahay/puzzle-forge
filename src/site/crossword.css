@@ -229,58 +229,21 @@
   overflow-wrap: anywhere;
 }
 
-.crossword-keyboard {
-  display: grid;
-  gap: 0.35rem;
-  width: min(100%, 26rem);
-  margin: 0.55rem auto 0;
-}
-
-.crossword-keyboard-row {
-  display: flex;
-  justify-content: center;
-  gap: clamp(0.15rem, 0.8vw, 0.3rem);
-}
-
-.crossword-key {
-  flex: 1 1 0;
-  min-width: 0;
-  max-width: 2.75rem;
-  min-height: 2.8rem;
-  border: 1px solid #334155;
-  border-radius: 0.65rem;
-  padding: 0.35rem 0.1rem;
-  color: #e5e7eb;
-  background: #1e293b;
-  font-size: 0.9rem;
-  font-weight: 750;
-  touch-action: manipulation;
-}
-
-.crossword-key.wide {
-  flex-grow: 1.8;
-  max-width: 5rem;
-  font-size: 0.75rem;
-}
-
-.crossword-key:focus-visible {
-  outline: 2px solid #93c5fd;
-  outline-offset: 1px;
-}
-
-.crossword-key:disabled { opacity: 0.68; }
-
-@media (min-width: 701px) and (pointer: fine) and (hover: hover) {
-  .crossword-keyboard { display: none; }
-}
-
-@media (any-pointer: coarse) {
-  .crossword-keyboard { display: grid; }
-}
-
 .crossword-action-column {
+  width: min(100%, 26rem);
+  margin-inline: auto;
   min-width: 0;
 }
+
+.crossword-action-column .alphabetic-keypad { margin-block: 0.35rem; }
+.crossword-active-clue {
+  line-height: 1.35;
+  block-size: 4.05em;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  margin: 0 0 0.35rem;
+}
+
 
 /* Keep the current entry and its clues visible together on wide surfaces. */
 @container (min-width: 36rem) {
@@ -308,7 +271,22 @@
     display: none;
   }
 }
-@media (max-height: 48rem) {
+/* On short touch-capable surfaces, keep the full-width keypad beside the
+   board rather than squeezing it into the height-limited board column. */
+@media (max-height: 48rem) and (any-pointer: coarse) {
+  @container (min-width: 36rem) {
+    .crossword-play {
+      grid-template-columns: minmax(12rem, min(26rem, 42%)) minmax(0, 1fr);
+      grid-template-rows: auto auto;
+    }
+    .crossword-board-column { grid-column: 1; grid-row: 1; }
+    .crossword-action-column { grid-column: 2; grid-row: 1; }
+    .crossword-clue-list { grid-column: 1 / -1; grid-row: 2; max-height: none; overflow: visible; }
+    .crossword-active-clue { display: block; }
+    .crossword-grid { width: min(100%, max(12rem, calc(100dvh - 8rem))); }
+  }
+}
+@media (max-height: 48rem) and (not (any-pointer: coarse)) {
   @container (min-width: 36rem) {
     .crossword-play {
       grid-template-columns: minmax(0, min(26rem, max(14rem, calc(100dvh - 9rem)))) minmax(0, 1fr);
