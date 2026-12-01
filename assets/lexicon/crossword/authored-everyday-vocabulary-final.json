@@ -1,0 +1,1772 @@
+[
+  {
+    "answer": "LEAVED",
+    "senses": [
+      {
+        "meaning": "having leaves of a specified kind",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Having foliage (as in broad-___)"
+        ],
+        "expression": "leaved"
+      }
+    ]
+  },
+  {
+    "answer": "SUFFERS",
+    "senses": [
+      {
+        "meaning": "experiences pain or hardship",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Endures physical or emotional distress"
+        ],
+        "expression": "suffers"
+      }
+    ]
+  },
+  {
+    "answer": "SUFFICIENTLY",
+    "senses": [
+      {
+        "meaning": "to an adequate degree",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "To a degree that meets the need"
+        ],
+        "expression": "sufficiently"
+      }
+    ]
+  },
+  {
+    "answer": "SUGGESTED",
+    "senses": [
+      {
+        "meaning": "put forward for consideration",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Put forward as a possible solution"
+        ],
+        "expression": "suggested"
+      }
+    ]
+  },
+  {
+    "answer": "SUGGESTING",
+    "senses": [
+      {
+        "meaning": "putting forward for consideration",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Offering an idea for others to consider"
+        ],
+        "expression": "suggesting"
+      }
+    ]
+  },
+  {
+    "answer": "SUGGESTIONS",
+    "senses": [
+      {
+        "meaning": "proposals for consideration",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Ideas collected in a feedback box"
+        ],
+        "expression": "suggestions"
+      }
+    ]
+  },
+  {
+    "answer": "SUGGESTS",
+    "senses": [
+      {
+        "meaning": "puts forward for consideration",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Offers an idea for consideration"
+        ],
+        "expression": "suggests"
+      }
+    ]
+  },
+  {
+    "answer": "SUITING",
+    "senses": [
+      {
+        "meaning": "being appropriate for",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Meeting the needs of, as a schedule might"
+        ],
+        "expression": "suiting"
+      }
+    ]
+  },
+  {
+    "answer": "SUPPLIED",
+    "senses": [
+      {
+        "meaning": "provided a necessary resource",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Furnished with the necessary equipment"
+        ],
+        "expression": "supplied"
+      }
+    ]
+  },
+  {
+    "answer": "SUPPLIES",
+    "senses": [
+      {
+        "meaning": "materials available for use",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Materials stocked for an emergency"
+        ],
+        "expression": "supplies"
+      }
+    ]
+  },
+  {
+    "answer": "SUPPLYING",
+    "senses": [
+      {
+        "meaning": "providing resources",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Furnishing a workshop with materials"
+        ],
+        "expression": "supplying"
+      }
+    ]
+  },
+  {
+    "answer": "SUPPORTED",
+    "senses": [
+      {
+        "meaning": "held up or sustained",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Held upright by a brace, for example"
+        ],
+        "expression": "supported"
+      }
+    ]
+  },
+  {
+    "answer": "SUPPORTING",
+    "senses": [
+      {
+        "meaning": "bearing the weight of",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Holding up a shelf from below"
+        ],
+        "expression": "supporting"
+      }
+    ]
+  },
+  {
+    "answer": "SUPPORTS",
+    "senses": [
+      {
+        "meaning": "things that bear weight",
+        "topics": [
+          "architecture"
+        ],
+        "clues": [
+          "Braces holding up a structure"
+        ],
+        "expression": "supports"
+      }
+    ]
+  },
+  {
+    "answer": "SUPPOSED",
+    "senses": [
+      {
+        "meaning": "assumed to be true",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Taken to be true without definite proof"
+        ],
+        "expression": "supposed"
+      }
+    ]
+  },
+  {
+    "answer": "SUPPOSES",
+    "senses": [
+      {
+        "meaning": "assumes to be true",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Takes something to be true for the sake of argument"
+        ],
+        "expression": "supposes"
+      }
+    ]
+  },
+  {
+    "answer": "SUPPOSING",
+    "senses": [
+      {
+        "meaning": "assuming for the sake of argument",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Assuming a certain outcome, for argument's sake"
+        ],
+        "expression": "supposing"
+      }
+    ]
+  },
+  {
+    "answer": "SURPRISED",
+    "senses": [
+      {
+        "meaning": "taken unawares",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Caught off guard by unexpected news"
+        ],
+        "expression": "surprised"
+      }
+    ]
+  },
+  {
+    "answer": "SURPRISES",
+    "senses": [
+      {
+        "meaning": "unexpected occurrences",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Things that catch people off guard"
+        ],
+        "expression": "surprises"
+      }
+    ]
+  },
+  {
+    "answer": "SURPRISING",
+    "senses": [
+      {
+        "meaning": "unexpected",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Not at all what one would have predicted"
+        ],
+        "expression": "surprising"
+      }
+    ]
+  },
+  {
+    "answer": "SURVIVED",
+    "senses": [
+      {
+        "meaning": "remained alive",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Lived through a harsh winter"
+        ],
+        "expression": "survived"
+      }
+    ]
+  },
+  {
+    "answer": "SURVIVES",
+    "senses": [
+      {
+        "meaning": "remains in existence",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Endures despite the passage of time"
+        ],
+        "expression": "survives"
+      }
+    ]
+  },
+  {
+    "answer": "SURVIVING",
+    "senses": [
+      {
+        "meaning": "remaining alive",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Living through unfavorable conditions"
+        ],
+        "expression": "surviving"
+      }
+    ]
+  },
+  {
+    "answer": "SUSPECTED",
+    "senses": [
+      {
+        "meaning": "believed possible without proof",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Believed something might be true"
+        ],
+        "expression": "suspected"
+      }
+    ]
+  },
+  {
+    "answer": "SUSPECTING",
+    "senses": [
+      {
+        "meaning": "believing possible without proof",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Harboring a hunch about something"
+        ],
+        "expression": "suspecting"
+      }
+    ]
+  },
+  {
+    "answer": "SUSPECTS",
+    "senses": [
+      {
+        "meaning": "people thought possibly responsible for an offense",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "People a detective may be investigating"
+        ],
+        "expression": "suspects"
+      }
+    ]
+  },
+  {
+    "answer": "SUSPENDED",
+    "senses": [
+      {
+        "meaning": "hanging from above",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Like a lamp dangling from the ceiling"
+        ],
+        "expression": "suspended"
+      }
+    ]
+  },
+  {
+    "answer": "SUSPENDING",
+    "senses": [
+      {
+        "meaning": "temporarily stopping",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Putting an activity on hold for a while"
+        ],
+        "expression": "suspending"
+      }
+    ]
+  },
+  {
+    "answer": "SUSPENDS",
+    "senses": [
+      {
+        "meaning": "temporarily stops",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Puts a service on hold"
+        ],
+        "expression": "suspends"
+      }
+    ]
+  },
+  {
+    "answer": "SWITCHED",
+    "senses": [
+      {
+        "meaning": "changed from one thing to another",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Changed over to a different provider"
+        ],
+        "expression": "switched"
+      }
+    ]
+  },
+  {
+    "answer": "SWITCHES",
+    "senses": [
+      {
+        "meaning": "devices for making or breaking circuits",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Devices used to turn lights on and off"
+        ],
+        "expression": "switches"
+      }
+    ]
+  },
+  {
+    "answer": "SWITCHING",
+    "senses": [
+      {
+        "meaning": "changing from one thing to another",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Changing from one channel to another"
+        ],
+        "expression": "switching"
+      }
+    ]
+  },
+  {
+    "answer": "SYMBOLS",
+    "senses": [
+      {
+        "meaning": "marks representing something",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Signs on a map explained by its legend"
+        ],
+        "expression": "symbols"
+      }
+    ]
+  },
+  {
+    "answer": "SYSTEMS",
+    "senses": [
+      {
+        "meaning": "sets of connected elements",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Sets of interacting components that work together"
+        ],
+        "expression": "systems"
+      }
+    ]
+  },
+  {
+    "answer": "TAKING",
+    "senses": [
+      {
+        "meaning": "acquiring possession",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Picking up something to carry away"
+        ],
+        "expression": "taking"
+      }
+    ]
+  },
+  {
+    "answer": "TALKED",
+    "senses": [
+      {
+        "meaning": "spoke with someone",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Had a conversation"
+        ],
+        "expression": "talked"
+      }
+    ]
+  },
+  {
+    "answer": "TALKING",
+    "senses": [
+      {
+        "meaning": "speaking",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Having a chat"
+        ],
+        "expression": "talking"
+      }
+    ]
+  },
+  {
+    "answer": "TEACHES",
+    "senses": [
+      {
+        "meaning": "imparts knowledge or skill",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Shows pupils how to do something"
+        ],
+        "expression": "teaches"
+      }
+    ]
+  },
+  {
+    "answer": "TEACHING",
+    "senses": [
+      {
+        "meaning": "imparting knowledge or skill",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Helping pupils learn a new skill"
+        ],
+        "expression": "teaching"
+      }
+    ]
+  },
+  {
+    "answer": "TECHNIQUES",
+    "senses": [
+      {
+        "meaning": "methods for carrying out tasks",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Methods a craftsperson learns through practice"
+        ],
+        "expression": "techniques"
+      }
+    ]
+  },
+  {
+    "answer": "TELLING",
+    "senses": [
+      {
+        "meaning": "communicating information",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Relating a story to someone"
+        ],
+        "expression": "telling"
+      }
+    ]
+  },
+  {
+    "answer": "TEMPERATURE",
+    "senses": [
+      {
+        "meaning": "degree of hotness or coldness",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Reading on a thermometer"
+        ],
+        "expression": "temperature"
+      }
+    ]
+  },
+  {
+    "answer": "TEMPORARILY",
+    "senses": [
+      {
+        "meaning": "for a limited time",
+        "topics": [
+          "time"
+        ],
+        "clues": [
+          "For the time being, rather than permanently"
+        ],
+        "expression": "temporarily"
+      }
+    ]
+  },
+  {
+    "answer": "TERMINALS",
+    "senses": [
+      {
+        "meaning": "endpoints for transportation services",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Airport buildings where passengers board flights"
+        ],
+        "expression": "terminals"
+      }
+    ]
+  },
+  {
+    "answer": "TERMINOLOGY",
+    "senses": [
+      {
+        "meaning": "specialized vocabulary",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Vocabulary peculiar to a field of study"
+        ],
+        "expression": "terminology"
+      }
+    ]
+  },
+  {
+    "answer": "TESTING",
+    "senses": [
+      {
+        "meaning": "evaluating by trial",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Checking whether a prototype works"
+        ],
+        "expression": "testing"
+      }
+    ]
+  },
+  {
+    "answer": "THEMSELVES",
+    "senses": [
+      {
+        "meaning": "reflexive form of they",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "They built the shed all by ___"
+        ],
+        "expression": "themselves"
+      }
+    ]
+  },
+  {
+    "answer": "THEORETICAL",
+    "senses": [
+      {
+        "meaning": "based on theory rather than practice",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Based on an abstract model rather than experimental results"
+        ],
+        "expression": "theoretical"
+      }
+    ]
+  },
+  {
+    "answer": "THINGS",
+    "senses": [
+      {
+        "meaning": "objects or items",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Items of assorted kinds"
+        ],
+        "expression": "things"
+      }
+    ]
+  },
+  {
+    "answer": "THINKS",
+    "senses": [
+      {
+        "meaning": "forms thoughts or opinions",
+        "topics": [
+          "psychology"
+        ],
+        "clues": [
+          "Uses the mind to reason"
+        ],
+        "expression": "thinks"
+      }
+    ]
+  },
+  {
+    "answer": "THOUGHTS",
+    "senses": [
+      {
+        "meaning": "ideas arising in the mind",
+        "topics": [
+          "psychology"
+        ],
+        "clues": [
+          "Ideas that come to mind"
+        ],
+        "expression": "thoughts"
+      }
+    ]
+  },
+  {
+    "answer": "THOUSANDS",
+    "senses": [
+      {
+        "meaning": "multiples of one thousand",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Numbers like 2,000 and 5,000"
+        ],
+        "expression": "thousands"
+      }
+    ]
+  },
+  {
+    "answer": "THROWING",
+    "senses": [
+      {
+        "meaning": "propelling through the air by hand",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Sending a ball flying by hand"
+        ],
+        "expression": "throwing"
+      }
+    ]
+  },
+  {
+    "answer": "THROWS",
+    "senses": [
+      {
+        "meaning": "propels through the air by hand",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Hurls a ball toward a teammate"
+        ],
+        "expression": "throws"
+      }
+    ]
+  },
+  {
+    "answer": "TOUCHES",
+    "senses": [
+      {
+        "meaning": "makes contact with",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Makes contact with the surface of"
+        ],
+        "expression": "touches"
+      }
+    ]
+  },
+  {
+    "answer": "TOUCHING",
+    "senses": [
+      {
+        "meaning": "causing tender emotion",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Moving enough to bring a tear to the eye"
+        ],
+        "expression": "touching"
+      }
+    ]
+  },
+  {
+    "answer": "TRADITIONAL",
+    "senses": [
+      {
+        "meaning": "following established customs",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "In keeping with longstanding customs"
+        ],
+        "expression": "traditional"
+      }
+    ]
+  },
+  {
+    "answer": "TRAINING",
+    "senses": [
+      {
+        "meaning": "practice to develop skill",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Practice undertaken to prepare for a competition"
+        ],
+        "expression": "training"
+      }
+    ]
+  },
+  {
+    "answer": "TRANSFERRED",
+    "senses": [
+      {
+        "meaning": "moved from one place to another",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Moved from one account into another"
+        ],
+        "expression": "transferred"
+      }
+    ]
+  },
+  {
+    "answer": "TRANSFERRING",
+    "senses": [
+      {
+        "meaning": "moving from one place to another",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Moving funds between bank accounts"
+        ],
+        "expression": "transferring"
+      }
+    ]
+  },
+  {
+    "answer": "TRANSFERS",
+    "senses": [
+      {
+        "meaning": "moves from one place to another",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Moves funds from one account to another"
+        ],
+        "expression": "transfers"
+      }
+    ]
+  },
+  {
+    "answer": "TRANSLATED",
+    "senses": [
+      {
+        "meaning": "rendered in another language",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Rendered in a different language"
+        ],
+        "expression": "translated"
+      }
+    ]
+  },
+  {
+    "answer": "TRANSLATES",
+    "senses": [
+      {
+        "meaning": "renders in another language",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Renders a passage from one language into another"
+        ],
+        "expression": "translates"
+      }
+    ]
+  },
+  {
+    "answer": "TRANSLATING",
+    "senses": [
+      {
+        "meaning": "rendering in another language",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Converting a passage into another language"
+        ],
+        "expression": "translating"
+      }
+    ]
+  },
+  {
+    "answer": "TRANSLATION",
+    "senses": [
+      {
+        "meaning": "text rendered in another language",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "A book rendered in a language different from the original"
+        ],
+        "expression": "translation"
+      }
+    ]
+  },
+  {
+    "answer": "TRAPPING",
+    "senses": [
+      {
+        "meaning": "catching and confining",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Catching a mouse in a cage"
+        ],
+        "expression": "trapping"
+      }
+    ]
+  },
+  {
+    "answer": "TREATING",
+    "senses": [
+      {
+        "meaning": "providing care for an illness",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Providing medical care for a condition"
+        ],
+        "expression": "treating"
+      }
+    ]
+  },
+  {
+    "answer": "TREATS",
+    "senses": [
+      {
+        "meaning": "special pleasures or delicacies",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Little rewards such as cookies or candy"
+        ],
+        "expression": "treats"
+      }
+    ]
+  },
+  {
+    "answer": "TRUSTING",
+    "senses": [
+      {
+        "meaning": "inclined to believe in others",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Ready to take people at their word"
+        ],
+        "expression": "trusting"
+      }
+    ]
+  },
+  {
+    "answer": "TRUSTS",
+    "senses": [
+      {
+        "meaning": "has confidence in",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Has faith in someone's honesty"
+        ],
+        "expression": "trusts"
+      }
+    ]
+  },
+  {
+    "answer": "TRYING",
+    "senses": [
+      {
+        "meaning": "making an effort",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Making an attempt despite uncertainty"
+        ],
+        "expression": "trying"
+      }
+    ]
+  },
+  {
+    "answer": "TURNING",
+    "senses": [
+      {
+        "meaning": "rotating",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Rotating a knob"
+        ],
+        "expression": "turning"
+      }
+    ]
+  },
+  {
+    "answer": "UNACCEPTABLE",
+    "senses": [
+      {
+        "meaning": "not satisfactory or permissible",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Below the minimum standard one can tolerate"
+        ],
+        "expression": "unacceptable"
+      }
+    ]
+  },
+  {
+    "answer": "UNDERGRADUATE",
+    "senses": [
+      {
+        "meaning": "student pursuing a first degree",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "University student studying for a bachelor's degree"
+        ],
+        "expression": "undergraduate"
+      }
+    ]
+  },
+  {
+    "answer": "UNDERGRADUATES",
+    "senses": [
+      {
+        "meaning": "students pursuing first degrees",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Students working toward their first university degrees"
+        ],
+        "expression": "undergraduates"
+      }
+    ]
+  },
+  {
+    "answer": "UNDERSTANDING",
+    "senses": [
+      {
+        "meaning": "comprehension",
+        "topics": [
+          "psychology"
+        ],
+        "clues": [
+          "Grasp of the meaning of something"
+        ],
+        "expression": "understanding"
+      }
+    ]
+  },
+  {
+    "answer": "UNDERSTANDS",
+    "senses": [
+      {
+        "meaning": "comprehends",
+        "topics": [
+          "psychology"
+        ],
+        "clues": [
+          "Gets the meaning of a remark"
+        ],
+        "expression": "understands"
+      }
+    ]
+  },
+  {
+    "answer": "UNFORTUNATE",
+    "senses": [
+      {
+        "meaning": "unlucky or regrettable",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Regrettable, as a turn of events"
+        ],
+        "expression": "unfortunate"
+      }
+    ]
+  },
+  {
+    "answer": "UNFORTUNATELY",
+    "senses": [
+      {
+        "meaning": "regrettably",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Alas, in less poetic language"
+        ],
+        "expression": "unfortunately"
+      }
+    ]
+  },
+  {
+    "answer": "UNIVERSITIES",
+    "senses": [
+      {
+        "meaning": "institutions of higher education",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Institutions awarding academic degrees"
+        ],
+        "expression": "universities"
+      }
+    ]
+  },
+  {
+    "answer": "UNLIMITED",
+    "senses": [
+      {
+        "meaning": "without a specified limit",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Like a plan with no cap on data usage"
+        ],
+        "expression": "unlimited"
+      }
+    ]
+  },
+  {
+    "answer": "UNNECESSARILY",
+    "senses": [
+      {
+        "meaning": "without need",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Without any good reason for doing so"
+        ],
+        "expression": "unnecessarily"
+      }
+    ]
+  },
+  {
+    "answer": "UNNECESSARY",
+    "senses": [
+      {
+        "meaning": "not needed",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Superfluous rather than essential"
+        ],
+        "expression": "unnecessary"
+      }
+    ]
+  },
+  {
+    "answer": "UNWANTED",
+    "senses": [
+      {
+        "meaning": "not desired",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Like a gift the recipient never asked for"
+        ],
+        "expression": "unwanted"
+      }
+    ]
+  },
+  {
+    "answer": "UPDATED",
+    "senses": [
+      {
+        "meaning": "made current",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Brought in line with the latest information"
+        ],
+        "expression": "updated"
+      }
+    ]
+  },
+  {
+    "answer": "UPDATES",
+    "senses": [
+      {
+        "meaning": "revisions bringing something current",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "New versions delivered to installed software"
+        ],
+        "expression": "updates"
+      }
+    ]
+  },
+  {
+    "answer": "UPDATING",
+    "senses": [
+      {
+        "meaning": "bringing something current",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Making an old address book current"
+        ],
+        "expression": "updating"
+      }
+    ]
+  },
+  {
+    "answer": "UPSETS",
+    "senses": [
+      {
+        "meaning": "unexpected defeats of favored competitors",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Victories by underdogs over favorites"
+        ],
+        "expression": "upsets"
+      }
+    ]
+  },
+  {
+    "answer": "UPSETTING",
+    "senses": [
+      {
+        "meaning": "causing distress",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Likely to cause emotional distress"
+        ],
+        "expression": "upsetting"
+      }
+    ]
+  },
+  {
+    "answer": "VACATIONS",
+    "senses": [
+      {
+        "meaning": "periods of leisure away from usual work",
+        "topics": [
+          "travel"
+        ],
+        "clues": [
+          "Breaks from work that might involve trips abroad"
+        ],
+        "expression": "vacations"
+      }
+    ]
+  },
+  {
+    "answer": "VARIABLES",
+    "senses": [
+      {
+        "meaning": "quantities that may change",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Unknowns such as x and y in an equation"
+        ],
+        "expression": "variables"
+      }
+    ]
+  },
+  {
+    "answer": "VASTLY",
+    "senses": [
+      {
+        "meaning": "to a very great degree",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "To an enormous extent"
+        ],
+        "expression": "vastly"
+      }
+    ]
+  },
+  {
+    "answer": "VERSIONS",
+    "senses": [
+      {
+        "meaning": "distinct forms of the same thing",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Different editions of the same work"
+        ],
+        "expression": "versions"
+      }
+    ]
+  },
+  {
+    "answer": "WAITING",
+    "senses": [
+      {
+        "meaning": "remaining until something happens",
+        "topics": [
+          "time"
+        ],
+        "clues": [
+          "Passing the time until an appointment begins"
+        ],
+        "expression": "waiting"
+      }
+    ]
+  },
+  {
+    "answer": "WALKING",
+    "senses": [
+      {
+        "meaning": "moving on foot at a pace slower than running",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Traveling on foot at a leisurely pace"
+        ],
+        "expression": "walking"
+      }
+    ]
+  },
+  {
+    "answer": "WANTING",
+    "senses": [
+      {
+        "meaning": "lacking in a necessary quality",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Found to be deficient"
+        ],
+        "expression": "wanting"
+      }
+    ]
+  },
+  {
+    "answer": "WASTES",
+    "senses": [
+      {
+        "meaning": "uses resources without worthwhile result",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Squanders time or money"
+        ],
+        "expression": "wastes"
+      }
+    ]
+  },
+  {
+    "answer": "WASTING",
+    "senses": [
+      {
+        "meaning": "using resources without worthwhile result",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Squandering precious resources"
+        ],
+        "expression": "wasting"
+      }
+    ]
+  },
+  {
+    "answer": "WATCHED",
+    "senses": [
+      {
+        "meaning": "looked at attentively",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Kept an eye on"
+        ],
+        "expression": "watched"
+      }
+    ]
+  },
+  {
+    "answer": "WATCHING",
+    "senses": [
+      {
+        "meaning": "looking at attentively",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Keeping an eye on a baking cake"
+        ],
+        "expression": "watching"
+      }
+    ]
+  },
+  {
+    "answer": "WEAPON",
+    "senses": [
+      {
+        "meaning": "instrument used in combat",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Instrument intended for fighting"
+        ],
+        "expression": "weapon"
+      }
+    ]
+  },
+  {
+    "answer": "WEARING",
+    "senses": [
+      {
+        "meaning": "having on one's body",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Having on, as a coat"
+        ],
+        "expression": "wearing"
+      }
+    ]
+  },
+  {
+    "answer": "WELCOMED",
+    "senses": [
+      {
+        "meaning": "received with pleasure",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Received with open arms"
+        ],
+        "expression": "welcomed"
+      }
+    ]
+  },
+  {
+    "answer": "WELCOMES",
+    "senses": [
+      {
+        "meaning": "greets with pleasure",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Greets a visitor warmly"
+        ],
+        "expression": "welcomes"
+      }
+    ]
+  },
+  {
+    "answer": "WELCOMING",
+    "senses": [
+      {
+        "meaning": "friendly toward arrivals",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Like a host who makes guests feel at home"
+        ],
+        "expression": "welcoming"
+      }
+    ]
+  },
+  {
+    "answer": "WIDEST",
+    "senses": [
+      {
+        "meaning": "greatest in breadth",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Greatest from side to side"
+        ],
+        "expression": "widest"
+      }
+    ]
+  },
+  {
+    "answer": "WILLED",
+    "senses": [
+      {
+        "meaning": "bequeathed by testament",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Left to an heir in a testament"
+        ],
+        "expression": "willed"
+      }
+    ]
+  },
+  {
+    "answer": "WINNING",
+    "senses": [
+      {
+        "meaning": "achieving victory",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Coming out ahead in a contest"
+        ],
+        "expression": "winning"
+      }
+    ]
+  },
+  {
+    "answer": "WISHED",
+    "senses": [
+      {
+        "meaning": "expressed a desire or hope",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Hoped something would come true"
+        ],
+        "expression": "wished"
+      }
+    ]
+  },
+  {
+    "answer": "WISHES",
+    "senses": [
+      {
+        "meaning": "expressions of hope or goodwill",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Hopes made when blowing out birthday candles"
+        ],
+        "expression": "wishes"
+      }
+    ]
+  },
+  {
+    "answer": "WISHING",
+    "senses": [
+      {
+        "meaning": "hoping for something",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Making a silent hope before tossing a coin into a fountain"
+        ],
+        "expression": "wishing"
+      }
+    ]
+  },
+  {
+    "answer": "WONDERED",
+    "senses": [
+      {
+        "meaning": "was curious to know",
+        "topics": [
+          "psychology"
+        ],
+        "clues": [
+          "Asked oneself why something had happened"
+        ],
+        "expression": "wondered"
+      }
+    ]
+  },
+  {
+    "answer": "WONDERING",
+    "senses": [
+      {
+        "meaning": "being curious to know",
+        "topics": [
+          "psychology"
+        ],
+        "clues": [
+          "Asking oneself how something came to be"
+        ],
+        "expression": "wondering"
+      }
+    ]
+  },
+  {
+    "answer": "WONDERS",
+    "senses": [
+      {
+        "meaning": "remarkable or astonishing things",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Marvels that inspire awe"
+        ],
+        "expression": "wonders"
+      }
+    ]
+  },
+  {
+    "answer": "WORDED",
+    "senses": [
+      {
+        "meaning": "expressed in a particular way",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Phrased in a particular manner"
+        ],
+        "expression": "worded"
+      }
+    ]
+  },
+  {
+    "answer": "WORKING",
+    "senses": [
+      {
+        "meaning": "functioning properly",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Like a clock that isn't broken"
+        ],
+        "expression": "working"
+      }
+    ]
+  },
+  {
+    "answer": "WORRIES",
+    "senses": [
+      {
+        "meaning": "anxieties",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Concerns that may keep someone awake at night"
+        ],
+        "expression": "worries"
+      }
+    ]
+  },
+  {
+    "answer": "WORRYING",
+    "senses": [
+      {
+        "meaning": "causing concern",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Likely to give someone cause for concern"
+        ],
+        "expression": "worrying"
+      }
+    ]
+  }
+]

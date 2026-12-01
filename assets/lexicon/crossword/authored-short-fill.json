@@ -1228,7 +1228,8 @@
           "everyday"
         ],
         "clues": [
-          "Injuries caused by exposure to intense heat"
+          "Injuries caused by exposure to intense heat",
+          "Injuries that may result from touching a hot stove"
         ],
         "expression": "burns"
       }
@@ -2078,7 +2079,7 @@
           "everyday"
         ],
         "clues": [
-          "Act punishable under criminal law"
+          "Offense that may carry a prison sentence"
         ],
         "expression": "crime"
       }
@@ -4989,7 +4990,8 @@
           "everyday"
         ],
         "clues": [
-          "Merry and cheerful"
+          "Merry and cheerful",
+          "Like a Santa with a hearty laugh"
         ],
         "expression": "jolly"
       }
@@ -5469,7 +5471,7 @@
           "language"
         ],
         "clues": [
-          "Parts of the face coated with lipstick"
+          "Parts of the face that may be pursed"
         ],
         "expression": "lips"
       }
@@ -5589,7 +5591,7 @@
           "everyday"
         ],
         "clues": [
-          "Nobles with a particular title"
+          "Nobles in Britain's House of ___"
         ],
         "expression": "lords"
       }
@@ -6919,7 +6921,8 @@
           "everyday"
         ],
         "clues": [
-          "Works of verse written by poets"
+          "Works of verse written by poets",
+          "Works that may be written in stanzas"
         ],
         "expression": "poems"
       }
@@ -7159,7 +7162,8 @@
           "everyday"
         ],
         "clues": [
-          "Chess piece that can move any distance along an open diagonal or straight line"
+          "Chess piece that can move any distance along an open diagonal or straight line",
+          "Chess piece combining a rook's and a bishop's moves"
         ],
         "expression": "queen"
       }
@@ -9209,7 +9213,7 @@
           "everyday"
         ],
         "clues": [
-          "Make a solemn declaration under oath"
+          "Promise to tell the truth in court"
         ],
         "expression": "swear"
       }
@@ -9329,7 +9333,8 @@
           "everyday"
         ],
         "clues": [
-          "Small pointed fasteners used to attach paper to a board"
+          "Small pointed fasteners used to attach paper to a board",
+          "What may hold a notice to a corkboard"
         ],
         "expression": "tacks"
       }
@@ -10309,7 +10314,8 @@
           "language"
         ],
         "clues": [
-          "To, in an old-fashioned biblical expression"
+          "To, in an old-fashioned biblical expression",
+          "Do ___ others, in the Golden Rule"
         ],
         "expression": "unto"
       }
