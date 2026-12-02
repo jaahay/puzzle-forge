@@ -105,6 +105,21 @@
     ]
   },
   {
+    "answer": "ADZE",
+    "senses": [
+      {
+        "meaning": "woodworking tool with a transverse blade",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Woodworker's cutting tool swung with its blade across the handle"
+        ],
+        "expression": "adze"
+      }
+    ]
+  },
+  {
     "answer": "AGING",
     "senses": [
       {
@@ -400,6 +415,21 @@
     ]
   },
   {
+    "answer": "AWLS",
+    "senses": [
+      {
+        "meaning": "pointed piercing tools",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Pointed tools for making pilot holes in leather"
+        ],
+        "expression": "awls"
+      }
+    ]
+  },
+  {
     "answer": "AXES",
     "senses": [
       {
@@ -515,7 +545,7 @@
       {
         "meaning": "musical groups",
         "topics": [
-          "everyday"
+          "music"
         ],
         "clues": [
           "Groups of musicians performing together"
@@ -1021,6 +1051,16 @@
           "Close and reopen the eyes quickly"
         ],
         "expression": "blink"
+      },
+      {
+        "meaning": "flash intermittently",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Flash on and off like a warning light"
+        ],
+        "expression": "blink"
       }
     ]
   },
@@ -1066,6 +1106,16 @@
           "Forceful strikes, as in a boxing match"
         ],
         "expression": "blows"
+      },
+      {
+        "meaning": "moves as air",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Moves as the wind does through trees"
+        ],
+        "expression": "blows"
       }
     ]
   },
@@ -1094,6 +1144,16 @@
         ],
         "clues": [
           "Moves like a cork on choppy water"
+        ],
+        "expression": "bobs"
+      },
+      {
+        "meaning": "short haircuts",
+        "topics": [
+          "fashion"
+        ],
+        "clues": [
+          "Short haircuts ending around the jawline"
         ],
         "expression": "bobs"
       }
@@ -1126,6 +1186,16 @@
           "Heats water until vapor bubbles form"
         ],
         "expression": "boils"
+      },
+      {
+        "meaning": "inflamed pus-filled skin swellings",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Painful pus-filled lumps on the skin"
+        ],
+        "expression": "boils"
       }
     ]
   },
@@ -1135,10 +1205,20 @@
       {
         "meaning": "skeletal structures",
         "topics": [
-          "everyday"
+          "anatomy"
         ],
         "clues": [
           "Hard structures that make up a skeleton"
+        ],
+        "expression": "bones"
+      },
+      {
+        "meaning": "removes bones from meat",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Removes the skeleton from a fish before cooking"
         ],
         "expression": "bones"
       }
@@ -1255,6 +1335,21 @@
     ]
   },
   {
+    "answer": "BRAD",
+    "senses": [
+      {
+        "meaning": "small slender nail",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Tiny nail used to attach decorative molding"
+        ],
+        "expression": "brad"
+      }
+    ]
+  },
+  {
     "answer": "BRAVE",
     "senses": [
       {
@@ -1309,6 +1404,16 @@
         ],
         "clues": [
           "Dollars, informally"
+        ],
+        "expression": "bucks"
+      },
+      {
+        "meaning": "male deer",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Male deer with antlers, typically"
         ],
         "expression": "bucks"
       }
@@ -1380,6 +1485,21 @@
     ]
   },
   {
+    "answer": "BURL",
+    "senses": [
+      {
+        "meaning": "knobby growth on a tree",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Knobby tree growth valued for its patterned wood"
+        ],
+        "expression": "burl"
+      }
+    ]
+  },
+  {
     "answer": "BURNS",
     "senses": [
       {
@@ -1407,6 +1527,21 @@
           "Like toast left in the toaster too long"
         ],
         "expression": "burnt"
+      }
+    ]
+  },
+  {
+    "answer": "BURRS",
+    "senses": [
+      {
+        "meaning": "prickly seed cases",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Prickly seed cases that cling to a dog's fur"
+        ],
+        "expression": "burrs"
       }
     ]
   },
@@ -1497,6 +1632,16 @@
           "Rings someone up"
         ],
         "expression": "calls"
+      },
+      {
+        "meaning": "official decisions",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Decisions made by umpires"
+        ],
+        "expression": "calls"
       }
     ]
   },
@@ -1525,6 +1670,16 @@
         ],
         "clues": [
           "Containers opened to get at preserved soup"
+        ],
+        "expression": "cans"
+      },
+      {
+        "meaning": "preserves in sealed containers",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Preserves peaches in sealed jars"
         ],
         "expression": "cans"
       }
@@ -1561,10 +1716,20 @@
       {
         "meaning": "playing pieces",
         "topics": [
-          "language"
+          "games"
         ],
         "clues": [
           "What a dealer shuffles"
+        ],
+        "expression": "cards"
+      },
+      {
+        "meaning": "greeting messages on folded paper",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "What well-wishers send for birthdays"
         ],
         "expression": "cards"
       }
@@ -1667,6 +1832,21 @@
           "Pets that might chase a laser pointer"
         ],
         "expression": "cats"
+      }
+    ]
+  },
+  {
+    "answer": "CAULK",
+    "senses": [
+      {
+        "meaning": "seal gaps against leakage",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Seal the gap around a bathtub"
+        ],
+        "expression": "caulk"
       }
     ]
   },
@@ -1877,6 +2057,16 @@
           "Toss something away, informally"
         ],
         "expression": "chuck"
+      },
+      {
+        "meaning": "device gripping a drill bit",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Part of a drill that holds the bit"
+        ],
+        "expression": "chuck"
       }
     ]
   },
@@ -1922,6 +2112,16 @@
           "Polite rather than openly hostile"
         ],
         "expression": "civil"
+      },
+      {
+        "meaning": "pertaining to noncriminal legal matters",
+        "topics": [
+          "law"
+        ],
+        "clues": [
+          "Like a lawsuit seeking damages rather than a criminal prosecution"
+        ],
+        "expression": "civil"
       }
     ]
   },
@@ -1941,15 +2141,55 @@
     ]
   },
   {
+    "answer": "CLEAT",
+    "senses": [
+      {
+        "meaning": "stud on the sole of a sports shoe",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Traction stud beneath a soccer shoe"
+        ],
+        "expression": "cleat"
+      }
+    ]
+  },
+  {
+    "answer": "CLEFS",
+    "senses": [
+      {
+        "meaning": "symbols identifying pitch on a staff",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Symbols at the left ends of musical staves"
+        ],
+        "expression": "clefs"
+      }
+    ]
+  },
+  {
     "answer": "CLICK",
     "senses": [
       {
         "meaning": "mouse action",
         "topics": [
-          "everyday"
+          "technology"
         ],
         "clues": [
           "Press and release a mouse button"
+        ],
+        "expression": "click"
+      },
+      {
+        "meaning": "short sharp sound",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Sound of a latch snapping into place"
         ],
         "expression": "click"
       }
@@ -2001,10 +2241,20 @@
       {
         "meaning": "genetic copy",
         "topics": [
-          "everyday"
+          "science"
         ],
         "clues": [
           "Organism genetically identical to another"
+        ],
+        "expression": "clone"
+      },
+      {
+        "meaning": "copy an existing repository",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Make a local copy of a Git repository"
         ],
         "expression": "clone"
       }
@@ -2086,10 +2336,20 @@
       {
         "meaning": "metal money",
         "topics": [
-          "everyday"
+          "money"
         ],
         "clues": [
           "What may accumulate in a change jar"
+        ],
+        "expression": "coins"
+      },
+      {
+        "meaning": "invents new terms",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Introduces a newly invented phrase"
         ],
         "expression": "coins"
       }
@@ -2101,7 +2361,7 @@
       {
         "meaning": "carbon fuel",
         "topics": [
-          "language"
+          "engineering"
         ],
         "clues": [
           "Fuel made by heating coal in limited air"
@@ -2237,6 +2497,26 @@
           "Thin break in a pane of glass"
         ],
         "expression": "crack"
+      },
+      {
+        "meaning": "sharp sudden noise",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Sharp sound of a twig snapping"
+        ],
+        "expression": "crack"
+      },
+      {
+        "meaning": "solve or decipher",
+        "topics": [
+          "actions"
+        ],
+        "clues": [
+          "Decipher a secret code"
+        ],
+        "expression": "crack"
       }
     ]
   },
@@ -2265,6 +2545,16 @@
         ],
         "clues": [
           "Move quietly to avoid being noticed"
+        ],
+        "expression": "creep"
+      },
+      {
+        "meaning": "gradual deformation under sustained stress",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Slow deformation of a loaded material over time"
         ],
         "expression": "creep"
       }
@@ -2411,15 +2701,40 @@
     ]
   },
   {
+    "answer": "CUBIT",
+    "senses": [
+      {
+        "meaning": "ancient measure based on forearm length",
+        "topics": [
+          "measurement"
+        ],
+        "clues": [
+          "Ancient unit based on the distance from elbow to fingertip"
+        ],
+        "expression": "cubit"
+      }
+    ]
+  },
+  {
     "answer": "CUPS",
     "senses": [
       {
         "meaning": "drinking vessels",
         "topics": [
-          "language"
+          "home"
         ],
         "clues": [
           "Vessels set out beside a teapot"
+        ],
+        "expression": "cups"
+      },
+      {
+        "meaning": "trophies shaped like cups",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Trophies raised by winning teams"
         ],
         "expression": "cups"
       }
@@ -2435,6 +2750,16 @@
         ],
         "clues": [
           "Rid of an illness"
+        ],
+        "expression": "cured"
+      },
+      {
+        "meaning": "preserved by salt or other treatment",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Like ham preserved with salt"
         ],
         "expression": "cured"
       }
@@ -2497,6 +2822,16 @@
           "Marks left by a sharp blade"
         ],
         "expression": "cuts"
+      },
+      {
+        "meaning": "tracks on a recording",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Tracks on an album, informally"
+        ],
+        "expression": "cuts"
       }
     ]
   },
@@ -2516,6 +2851,21 @@
     ]
   },
   {
+    "answer": "DADO",
+    "senses": [
+      {
+        "meaning": "groove cut across wood grain",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Groove across a board into which a shelf can fit"
+        ],
+        "expression": "dado"
+      }
+    ]
+  },
+  {
     "answer": "DARES",
     "senses": [
       {
@@ -2527,6 +2877,21 @@
           "Challenges someone to take a risk"
         ],
         "expression": "dares"
+      }
+    ]
+  },
+  {
+    "answer": "DARTS",
+    "senses": [
+      {
+        "meaning": "game of throwing small pointed missiles",
+        "topics": [
+          "games"
+        ],
+        "clues": [
+          "Pub game with a numbered circular target"
+        ],
+        "expression": "darts"
       }
     ]
   },
@@ -2555,6 +2920,16 @@
         ],
         "clues": [
           "Agreements reached after bargaining"
+        ],
+        "expression": "deals"
+      },
+      {
+        "meaning": "distributes playing cards",
+        "topics": [
+          "games"
+        ],
+        "clues": [
+          "Hands out cards before a game"
         ],
         "expression": "deals"
       }
@@ -2731,7 +3106,7 @@
       {
         "meaning": "circular objects",
         "topics": [
-          "language"
+          "music"
         ],
         "clues": [
           "Circular objects stored in record sleeves"
@@ -2761,10 +3136,20 @@
       {
         "meaning": "plunges",
         "topics": [
-          "everyday"
+          "sports"
         ],
         "clues": [
           "Enters a pool headfirst"
+        ],
+        "expression": "dives"
+      },
+      {
+        "meaning": "disreputable bars",
+        "topics": [
+          "informal language"
+        ],
+        "clues": [
+          "Shabby drinking establishments, informally"
         ],
         "expression": "dives"
       }
@@ -2810,6 +3195,16 @@
         ],
         "clues": [
           "Animals that may bark at a doorbell"
+        ],
+        "expression": "dogs"
+      },
+      {
+        "meaning": "follows persistently",
+        "topics": [
+          "actions"
+        ],
+        "clues": [
+          "Follows someone persistently, as trouble might"
         ],
         "expression": "dogs"
       }
@@ -2885,6 +3280,16 @@
         ],
         "clues": [
           "Little marks over lowercase i's"
+        ],
+        "expression": "dots"
+      },
+      {
+        "meaning": "marks extending note duration",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Marks after written notes that extend their duration"
         ],
         "expression": "dots"
       }
@@ -3002,6 +3407,16 @@
           "Move without propulsion, carried by a current"
         ],
         "expression": "drift"
+      },
+      {
+        "meaning": "general meaning or direction",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "General gist of an argument"
+        ],
+        "expression": "drift"
       }
     ]
   },
@@ -3066,10 +3481,20 @@
       {
         "meaning": "percussion instruments",
         "topics": [
-          "everyday"
+          "music"
         ],
         "clues": [
           "Instruments struck with sticks or hands"
+        ],
+        "expression": "drums"
+      },
+      {
+        "meaning": "taps rhythmically",
+        "topics": [
+          "actions"
+        ],
+        "clues": [
+          "Taps fingers rhythmically on a tabletop"
         ],
         "expression": "drums"
       }
@@ -3125,6 +3550,16 @@
         ],
         "clues": [
           "Life-size figure used to display clothing"
+        ],
+        "expression": "dummy"
+      },
+      {
+        "meaning": "placeholder or substitute",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Placeholder object used in a software test"
         ],
         "expression": "dummy"
       }
@@ -3212,6 +3647,16 @@
           "Outer boundaries of a flat object"
         ],
         "expression": "edges"
+      },
+      {
+        "meaning": "moves slowly sideways",
+        "topics": [
+          "actions"
+        ],
+        "clues": [
+          "Inches toward the door"
+        ],
+        "expression": "edges"
       }
     ]
   },
@@ -3291,6 +3736,21 @@
     ]
   },
   {
+    "answer": "ETCH",
+    "senses": [
+      {
+        "meaning": "incise a design with acid",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Cut a design into a metal printing plate using acid"
+        ],
+        "expression": "etch"
+      }
+    ]
+  },
+  {
     "answer": "ETHIC",
     "senses": [
       {
@@ -3336,6 +3796,21 @@
     ]
   },
   {
+    "answer": "EWER",
+    "senses": [
+      {
+        "meaning": "wide-mouthed water pitcher",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Pitcher traditionally paired with a washbasin"
+        ],
+        "expression": "ewer"
+      }
+    ]
+  },
+  {
     "answer": "EXAMS",
     "senses": [
       {
@@ -3360,6 +3835,16 @@
         ],
         "clues": [
           "Doorways marked for emergency escape"
+        ],
+        "expression": "exits"
+      },
+      {
+        "meaning": "leaves",
+        "topics": [
+          "actions"
+        ],
+        "clues": [
+          "Leaves the stage after a final line"
         ],
         "expression": "exits"
       }
@@ -3417,6 +3902,21 @@
           "Things established to be true"
         ],
         "expression": "facts"
+      }
+    ]
+  },
+  {
+    "answer": "FADER",
+    "senses": [
+      {
+        "meaning": "sliding control for audio level",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Sliding volume control on a mixing console"
+        ],
+        "expression": "fader"
       }
     ]
   },
@@ -3581,6 +4081,21 @@
     ]
   },
   {
+    "answer": "FERNS",
+    "senses": [
+      {
+        "meaning": "spore-producing plants with fronds",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Plants with unfurling fronds rather than blossoms"
+        ],
+        "expression": "ferns"
+      }
+    ]
+  },
+  {
     "answer": "FETCH",
     "senses": [
       {
@@ -3592,6 +4107,21 @@
           "Go and bring something back"
         ],
         "expression": "fetch"
+      }
+    ]
+  },
+  {
+    "answer": "FETES",
+    "senses": [
+      {
+        "meaning": "celebratory events",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Festive outdoor gatherings, in British usage"
+        ],
+        "expression": "fetes"
       }
     ]
   },
@@ -3662,6 +4192,16 @@
           "Formally submitted a document"
         ],
         "expression": "filed"
+      },
+      {
+        "meaning": "smoothed with a file",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Smoothed a rough metal edge with an abrasive tool"
+        ],
+        "expression": "filed"
       }
     ]
   },
@@ -3715,6 +4255,16 @@
         ],
         "clues": [
           "Works screened at a cinema"
+        ],
+        "expression": "films"
+      },
+      {
+        "meaning": "thin layers of material",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Thin layers coating a surface"
         ],
         "expression": "films"
       }
@@ -3777,6 +4327,16 @@
           "Dismissed from employment"
         ],
         "expression": "fired"
+      },
+      {
+        "meaning": "heated in a kiln",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Hardened a clay bowl in a kiln"
+        ],
+        "expression": "fired"
       }
     ]
   },
@@ -3786,10 +4346,20 @@
       {
         "meaning": "combustion events",
         "topics": [
-          "everyday"
+          "nature"
         ],
         "clues": [
           "Blazes that firefighters extinguish"
+        ],
+        "expression": "fires"
+      },
+      {
+        "meaning": "discharges a projectile",
+        "topics": [
+          "actions"
+        ],
+        "clues": [
+          "Discharges a projectile from a launcher"
         ],
         "expression": "fires"
       }
@@ -3820,6 +4390,16 @@
         ],
         "clues": [
           "Is the right size for someone"
+        ],
+        "expression": "fits"
+      },
+      {
+        "meaning": "sudden seizures or episodes",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Sudden bouts of convulsions, traditionally"
         ],
         "expression": "fits"
       }
@@ -3871,15 +4451,40 @@
     ]
   },
   {
+    "answer": "FLAX",
+    "senses": [
+      {
+        "meaning": "plant yielding linen fiber",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Plant whose fibers are spun to make linen"
+        ],
+        "expression": "flax"
+      }
+    ]
+  },
+  {
     "answer": "FLEET",
     "senses": [
       {
         "meaning": "group of vessels",
         "topics": [
-          "everyday"
+          "transport"
         ],
         "clues": [
           "Group of ships operating together"
+        ],
+        "expression": "fleet"
+      },
+      {
+        "meaning": "swift in movement",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Quick on one's feet, poetically"
         ],
         "expression": "fleet"
       }
@@ -3911,6 +4516,21 @@
     ]
   },
   {
+    "answer": "FLINT",
+    "senses": [
+      {
+        "meaning": "hard stone that can spark against steel",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Hard stone struck against steel to start a fire"
+        ],
+        "expression": "flint"
+      }
+    ]
+  },
+  {
     "answer": "FLIPS",
     "senses": [
       {
@@ -3920,6 +4540,16 @@
         ],
         "clues": [
           "Turns a pancake over"
+        ],
+        "expression": "flips"
+      },
+      {
+        "meaning": "somersaults",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Acrobatic rotations in the air"
         ],
         "expression": "flips"
       }
@@ -3950,6 +4580,16 @@
         ],
         "clues": [
           "Moves like water down a channel"
+        ],
+        "expression": "flows"
+      },
+      {
+        "meaning": "proceeds smoothly in rhythm",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Moves smoothly from one phrase to the next, as a melody does"
         ],
         "expression": "flows"
       }
@@ -4201,6 +4841,21 @@
     ]
   },
   {
+    "answer": "FRETS",
+    "senses": [
+      {
+        "meaning": "raised strips on a stringed instrument",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Raised strips across the neck of a guitar"
+        ],
+        "expression": "frets"
+      }
+    ]
+  },
+  {
     "answer": "FROWN",
     "senses": [
       {
@@ -4291,6 +4946,21 @@
     ]
   },
   {
+    "answer": "GABLE",
+    "senses": [
+      {
+        "meaning": "triangular wall section beneath a pitched roof",
+        "topics": [
+          "architecture"
+        ],
+        "clues": [
+          "Triangular wall section under a roof's sloping sides"
+        ],
+        "expression": "gable"
+      }
+    ]
+  },
+  {
     "answer": "GAINS",
     "senses": [
       {
@@ -4326,10 +4996,20 @@
       {
         "meaning": "barriers",
         "topics": [
-          "everyday"
+          "home"
         ],
         "clues": [
           "Swinging barriers at the entrances to fields"
+        ],
+        "expression": "gates"
+      },
+      {
+        "meaning": "logic circuit elements",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Basic digital circuit elements such as AND and OR"
         ],
         "expression": "gates"
       }
@@ -4347,6 +5027,21 @@
           "Attracted to people of one's own gender, as an orientation"
         ],
         "expression": "gay"
+      }
+    ]
+  },
+  {
+    "answer": "GESSO",
+    "senses": [
+      {
+        "meaning": "preparatory coating for painting",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "White primer applied to a canvas before painting"
+        ],
+        "expression": "gesso"
       }
     ]
   },
@@ -4392,6 +5087,21 @@
           "Things wrapped for a birthday"
         ],
         "expression": "gifts"
+      }
+    ]
+  },
+  {
+    "answer": "GILDS",
+    "senses": [
+      {
+        "meaning": "coats with gold",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Applies a thin coating of gold"
+        ],
+        "expression": "gilds"
       }
     ]
   },
@@ -4511,6 +5221,21 @@
     ]
   },
   {
+    "answer": "GONGS",
+    "senses": [
+      {
+        "meaning": "resonant metal percussion instruments",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Metal discs struck with padded mallets"
+        ],
+        "expression": "gongs"
+      }
+    ]
+  },
+  {
     "answer": "GOODY",
     "senses": [
       {
@@ -4522,6 +5247,36 @@
           "Little treat, in informal speech"
         ],
         "expression": "goody"
+      }
+    ]
+  },
+  {
+    "answer": "GOUGE",
+    "senses": [
+      {
+        "meaning": "curved-bladed chisel",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Chisel with a curved cutting edge"
+        ],
+        "expression": "gouge"
+      }
+    ]
+  },
+  {
+    "answer": "GOUT",
+    "senses": [
+      {
+        "meaning": "inflammatory arthritis associated with urate crystals",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Painful condition that often affects the big toe"
+        ],
+        "expression": "gout"
       }
     ]
   },
@@ -4602,6 +5357,16 @@
           "Understand the significance of an idea"
         ],
         "expression": "grasp"
+      },
+      {
+        "meaning": "seize firmly",
+        "topics": [
+          "actions"
+        ],
+        "clues": [
+          "Take firmly in the hand"
+        ],
+        "expression": "grasp"
       }
     ]
   },
@@ -4645,6 +5410,16 @@
         ],
         "clues": [
           "Holds something tightly"
+        ],
+        "expression": "grips"
+      },
+      {
+        "meaning": "handles for holding",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Rubber handles on bicycle handlebars"
         ],
         "expression": "grips"
       }
@@ -4851,6 +5626,21 @@
     ]
   },
   {
+    "answer": "HANK",
+    "senses": [
+      {
+        "meaning": "coiled length of yarn",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Coiled bundle of yarn before it is wound into a ball"
+        ],
+        "expression": "hank"
+      }
+    ]
+  },
+  {
     "answer": "HARDY",
     "senses": [
       {
@@ -5011,10 +5801,20 @@
       {
         "meaning": "rear parts of feet",
         "topics": [
-          "everyday"
+          "anatomy"
         ],
         "clues": [
           "Parts of the feet raised when standing on tiptoe"
+        ],
+        "expression": "heels"
+      },
+      {
+        "meaning": "raised rear parts of shoes",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Raised rear parts of dress shoes"
         ],
         "expression": "heels"
       }
@@ -5047,6 +5847,36 @@
           "Lends a hand"
         ],
         "expression": "helps"
+      }
+    ]
+  },
+  {
+    "answer": "HEMS",
+    "senses": [
+      {
+        "meaning": "folded finished edges of fabric",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Folded and sewn edges of garments"
+        ],
+        "expression": "hems"
+      }
+    ]
+  },
+  {
+    "answer": "HEWN",
+    "senses": [
+      {
+        "meaning": "shaped by chopping or cutting",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Like a log shaped with an axe"
+        ],
+        "expression": "hewn"
       }
     ]
   },
@@ -5158,6 +5988,16 @@
           "Keeps something in one's grasp"
         ],
         "expression": "holds"
+      },
+      {
+        "meaning": "cargo spaces aboard ships",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Cargo spaces below a ship's deck"
+        ],
+        "expression": "holds"
       }
     ]
   },
@@ -5203,6 +6043,21 @@
           "Places where families live"
         ],
         "expression": "homes"
+      }
+    ]
+  },
+  {
+    "answer": "HONES",
+    "senses": [
+      {
+        "meaning": "sharpens on an abrasive surface",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Puts a sharper edge on a blade"
+        ],
+        "expression": "hones"
       }
     ]
   },
@@ -5258,6 +6113,21 @@
           "Wishes that a desired outcome will occur"
         ],
         "expression": "hopes"
+      }
+    ]
+  },
+  {
+    "answer": "HORNS",
+    "senses": [
+      {
+        "meaning": "brass wind instruments",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Brass instruments whose players may place a hand inside the bell"
+        ],
+        "expression": "horns"
       }
     ]
   },
@@ -5447,6 +6317,21 @@
     ]
   },
   {
+    "answer": "IRONS",
+    "senses": [
+      {
+        "meaning": "golf clubs with angled metal heads",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Golf clubs often numbered from three to nine"
+        ],
+        "expression": "irons"
+      }
+    ]
+  },
+  {
     "answer": "ITEMS",
     "senses": [
       {
@@ -5458,6 +6343,21 @@
           "Individual entries on a shopping list"
         ],
         "expression": "items"
+      }
+    ]
+  },
+  {
+    "answer": "JAMBS",
+    "senses": [
+      {
+        "meaning": "vertical sides of openings",
+        "topics": [
+          "architecture"
+        ],
+        "clues": [
+          "Vertical sides of a doorway"
+        ],
+        "expression": "jambs"
       }
     ]
   },
@@ -5483,6 +6383,36 @@
           "Traffic snarl-ups"
         ],
         "expression": "jams"
+      }
+    ]
+  },
+  {
+    "answer": "JIBS",
+    "senses": [
+      {
+        "meaning": "triangular sails forward of a mast",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Triangular sails set ahead of a mast"
+        ],
+        "expression": "jibs"
+      }
+    ]
+  },
+  {
+    "answer": "JIGS",
+    "senses": [
+      {
+        "meaning": "lively dance tunes",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Lively dance tunes often in six-eight time"
+        ],
+        "expression": "jigs"
       }
     ]
   },
@@ -5563,6 +6493,21 @@
     ]
   },
   {
+    "answer": "KAZOO",
+    "senses": [
+      {
+        "meaning": "instrument with a vibrating membrane",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Buzzing musical toy played by humming into it"
+        ],
+        "expression": "kazoo"
+      }
+    ]
+  },
+  {
     "answer": "KEEPS",
     "senses": [
       {
@@ -5574,6 +6519,21 @@
           "Retains rather than discards"
         ],
         "expression": "keeps"
+      }
+    ]
+  },
+  {
+    "answer": "KERF",
+    "senses": [
+      {
+        "meaning": "width of a saw cut",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Width of the cut left by a saw blade"
+        ],
+        "expression": "kerf"
       }
     ]
   },
@@ -5602,6 +6562,16 @@
         ],
         "clues": [
           "Blows delivered with the feet"
+        ],
+        "expression": "kicks"
+      },
+      {
+        "meaning": "pleasures or thrills",
+        "topics": [
+          "informal language"
+        ],
+        "clues": [
+          "Thrills sought just for fun, slangily"
         ],
         "expression": "kicks"
       }
@@ -5633,6 +6603,21 @@
     ]
   },
   {
+    "answer": "KILNS",
+    "senses": [
+      {
+        "meaning": "ovens for firing ceramics",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "High-temperature ovens used to fire clay"
+        ],
+        "expression": "kilns"
+      }
+    ]
+  },
+  {
     "answer": "KINDS",
     "senses": [
       {
@@ -5653,10 +6638,20 @@
       {
         "meaning": "male monarchs",
         "topics": [
-          "everyday"
+          "society"
         ],
         "clues": [
           "Male rulers who may wear crowns"
+        ],
+        "expression": "kings"
+      },
+      {
+        "meaning": "chess pieces that must be protected",
+        "topics": [
+          "games"
+        ],
+        "clues": [
+          "Chess pieces that may never move into check"
         ],
         "expression": "kings"
       }
@@ -5678,6 +6673,21 @@
     ]
   },
   {
+    "answer": "KNOTS",
+    "senses": [
+      {
+        "meaning": "nautical speed units",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Units of speed used aboard ships"
+        ],
+        "expression": "knots"
+      }
+    ]
+  },
+  {
     "answer": "KNOWS",
     "senses": [
       {
@@ -5689,6 +6699,36 @@
           "Has knowledge of a fact"
         ],
         "expression": "knows"
+      }
+    ]
+  },
+  {
+    "answer": "KNURL",
+    "senses": [
+      {
+        "meaning": "roughen a surface with small ridges",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Give a metal knob a patterned grip"
+        ],
+        "expression": "knurl"
+      }
+    ]
+  },
+  {
+    "answer": "LACES",
+    "senses": [
+      {
+        "meaning": "cords used to fasten shoes",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Cords threaded through sneaker eyelets"
+        ],
+        "expression": "laces"
       }
     ]
   },
@@ -5734,6 +6774,16 @@
           "Touches down after a flight"
         ],
         "expression": "lands"
+      },
+      {
+        "meaning": "territories or countries",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Territories ruled by different monarchs"
+        ],
+        "expression": "lands"
       }
     ]
   },
@@ -5749,6 +6799,21 @@
           "Continues for a given duration"
         ],
         "expression": "lasts"
+      }
+    ]
+  },
+  {
+    "answer": "LATHS",
+    "senses": [
+      {
+        "meaning": "thin supporting strips of wood",
+        "topics": [
+          "architecture"
+        ],
+        "clues": [
+          "Thin strips that traditionally support plaster"
+        ],
+        "expression": "laths"
       }
     ]
   },
@@ -5847,6 +6912,16 @@
         ],
         "clues": [
           "Supports beneath a table"
+        ],
+        "expression": "legs"
+      },
+      {
+        "meaning": "sections of a relay or journey",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Stages of a relay race"
         ],
         "expression": "legs"
       }
@@ -6019,6 +7094,31 @@
           "Like a coat with fabric on the inside"
         ],
         "expression": "lined"
+      },
+      {
+        "meaning": "stood along the sides of",
+        "topics": [
+          "actions"
+        ],
+        "clues": [
+          "Stood along both sides of a parade route"
+        ],
+        "expression": "lined"
+      }
+    ]
+  },
+  {
+    "answer": "LINEN",
+    "senses": [
+      {
+        "meaning": "fabric made from flax",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Fabric woven from flax fibers"
+        ],
+        "expression": "linen"
       }
     ]
   },
@@ -6097,6 +7197,16 @@
         ],
         "clues": [
           "Collections of items written one after another"
+        ],
+        "expression": "lists"
+      },
+      {
+        "meaning": "tilts to one side",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Leans to port or starboard"
         ],
         "expression": "lists"
       }
@@ -6188,6 +7298,21 @@
     ]
   },
   {
+    "answer": "LOOMS",
+    "senses": [
+      {
+        "meaning": "machines for interlacing yarn",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Machines that interlace warp and weft"
+        ],
+        "expression": "looms"
+      }
+    ]
+  },
+  {
     "answer": "LOOPS",
     "senses": [
       {
@@ -6197,6 +7322,16 @@
         ],
         "clues": [
           "Curves made by bringing a cord back around itself"
+        ],
+        "expression": "loops"
+      },
+      {
+        "meaning": "repeated instruction sequences",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Program structures that repeat instructions"
         ],
         "expression": "loops"
       }
@@ -6338,6 +7473,21 @@
     ]
   },
   {
+    "answer": "LUTES",
+    "senses": [
+      {
+        "meaning": "fretted stringed instruments with rounded bodies",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Plucked instruments often depicted in Renaissance paintings"
+        ],
+        "expression": "lutes"
+      }
+    ]
+  },
+  {
     "answer": "LYING",
     "senses": [
       {
@@ -6349,6 +7499,31 @@
           "Resting in a horizontal position"
         ],
         "expression": "lying"
+      },
+      {
+        "meaning": "telling falsehoods",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Deliberately saying something untrue"
+        ],
+        "expression": "lying"
+      }
+    ]
+  },
+  {
+    "answer": "LYRES",
+    "senses": [
+      {
+        "meaning": "stringed instruments with yoke-shaped frames",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Stringed instruments associated with ancient Greek poetry"
+        ],
+        "expression": "lyres"
       }
     ]
   },
@@ -6373,7 +7548,7 @@
       {
         "meaning": "principal utility pipes",
         "topics": [
-          "everyday"
+          "engineering"
         ],
         "clues": [
           "Principal pipes supplying water to streets"
@@ -6428,6 +7603,21 @@
     ]
   },
   {
+    "answer": "MALTS",
+    "senses": [
+      {
+        "meaning": "drinks flavored with malted milk",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Milkshakes flavored with malted milk powder"
+        ],
+        "expression": "malts"
+      }
+    ]
+  },
+  {
     "answer": "MAPS",
     "senses": [
       {
@@ -6464,6 +7654,21 @@
           "Traces left by muddy shoes"
         ],
         "expression": "marks"
+      }
+    ]
+  },
+  {
+    "answer": "MASON",
+    "senses": [
+      {
+        "meaning": "worker building with stone or brick",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Builder who works with blocks and mortar"
+        ],
+        "expression": "mason"
       }
     ]
   },
@@ -6628,6 +7833,21 @@
     ]
   },
   {
+    "answer": "MITER",
+    "senses": [
+      {
+        "meaning": "angled joint between two pieces",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Angled joint at a picture frame's corner, in American spelling"
+        ],
+        "expression": "miter"
+      }
+    ]
+  },
+  {
     "answer": "MIXES",
     "senses": [
       {
@@ -6648,10 +7868,21 @@
       {
         "meaning": "game modification",
         "topics": [
-          "language"
+          "games",
+          "technology"
         ],
         "clues": [
           "Unofficial game alteration, for short"
+        ],
+        "expression": "mod"
+      },
+      {
+        "meaning": "member of a British youth subculture",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "1960s British scooter-riding style enthusiast"
         ],
         "expression": "mod"
       }
@@ -6673,17 +7904,57 @@
     ]
   },
   {
+    "answer": "MOIRE",
+    "senses": [
+      {
+        "meaning": "watered appearance on fabric",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Wavy, watered pattern on fabric"
+        ],
+        "expression": "moire"
+      }
+    ]
+  },
+  {
     "answer": "MOONS",
     "senses": [
       {
         "meaning": "natural satellites",
         "topics": [
-          "everyday"
+          "space"
         ],
         "clues": [
           "Natural satellites orbiting planets"
         ],
         "expression": "moons"
+      },
+      {
+        "meaning": "exposes one's buttocks as a prank",
+        "topics": [
+          "actions"
+        ],
+        "clues": [
+          "Exposes one's backside as a prank"
+        ],
+        "expression": "moons"
+      }
+    ]
+  },
+  {
+    "answer": "MOTET",
+    "senses": [
+      {
+        "meaning": "choral composition often on a sacred text",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Choral work often based on a sacred text"
+        ],
+        "expression": "motet"
       }
     ]
   },
@@ -6722,6 +7993,16 @@
         ],
         "clues": [
           "Changes from one position to another"
+        ],
+        "expression": "moves"
+      },
+      {
+        "meaning": "turns in a board game",
+        "topics": [
+          "games"
+        ],
+        "clues": [
+          "Actions taken in turn on a chessboard"
         ],
         "expression": "moves"
       }
@@ -6789,6 +8070,21 @@
           "Mum, affectionately in Britain"
         ],
         "expression": "mummy"
+      }
+    ]
+  },
+  {
+    "answer": "MUTES",
+    "senses": [
+      {
+        "meaning": "devices reducing instrument sound",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Devices fitted into trumpet bells to alter their sound"
+        ],
+        "expression": "mutes"
       }
     ]
   },
@@ -6898,10 +8194,20 @@
       {
         "meaning": "animal homes",
         "topics": [
-          "everyday"
+          "animals"
         ],
         "clues": [
           "Homes built by birds for their young"
+        ],
+        "expression": "nests"
+      },
+      {
+        "meaning": "places structures inside others",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Places one data structure inside another"
         ],
         "expression": "nests"
       }
@@ -7019,6 +8325,16 @@
           "Took notice of a fact"
         ],
         "expression": "noted"
+      },
+      {
+        "meaning": "well known or distinguished",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Widely recognized, as an eminent scientist"
+        ],
+        "expression": "noted"
       }
     ]
   },
@@ -7108,6 +8424,21 @@
     ]
   },
   {
+    "answer": "OBOES",
+    "senses": [
+      {
+        "meaning": "double-reed woodwinds",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Woodwinds that traditionally give the orchestra its tuning A"
+        ],
+        "expression": "oboes"
+      }
+    ]
+  },
+  {
     "answer": "ODDLY",
     "senses": [
       {
@@ -7119,6 +8450,21 @@
           "In an unusual manner"
         ],
         "expression": "oddly"
+      }
+    ]
+  },
+  {
+    "answer": "OILER",
+    "senses": [
+      {
+        "meaning": "device dispensing lubricating oil",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Device that supplies lubricant to moving machine parts"
+        ],
+        "expression": "oiler"
       }
     ]
   },
@@ -7228,6 +8574,21 @@
     ]
   },
   {
+    "answer": "OXIDE",
+    "senses": [
+      {
+        "meaning": "compound of oxygen with another element",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Type of compound formed when iron rusts"
+        ],
+        "expression": "oxide"
+      }
+    ]
+  },
+  {
     "answer": "PACKS",
     "senses": [
       {
@@ -7288,12 +8649,27 @@
       {
         "meaning": "book leaves",
         "topics": [
-          "language"
+          "writing"
         ],
         "clues": [
           "What a reader turns"
         ],
         "expression": "pages"
+      }
+    ]
+  },
+  {
+    "answer": "PAILS",
+    "senses": [
+      {
+        "meaning": "buckets",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Containers a child might fill with sand at the beach"
+        ],
+        "expression": "pails"
       }
     ]
   },
@@ -7328,6 +8704,21 @@
     ]
   },
   {
+    "answer": "PALMS",
+    "senses": [
+      {
+        "meaning": "trees with crowns of large leaves",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Trees with fronds that line many tropical streets"
+        ],
+        "expression": "palms"
+      }
+    ]
+  },
+  {
     "answer": "PANIC",
     "senses": [
       {
@@ -7343,15 +8734,40 @@
     ]
   },
   {
+    "answer": "PARCH",
+    "senses": [
+      {
+        "meaning": "dry with heat",
+        "topics": [
+          "actions"
+        ],
+        "clues": [
+          "Dry out soil through prolonged heat"
+        ],
+        "expression": "parch"
+      }
+    ]
+  },
+  {
     "answer": "PARKS",
     "senses": [
       {
         "meaning": "public green spaces",
         "topics": [
-          "everyday"
+          "nature"
         ],
         "clues": [
           "Public spaces with lawns and walking paths"
+        ],
+        "expression": "parks"
+      },
+      {
+        "meaning": "leaves a vehicle stationary",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Leaves a car in a marked space"
         ],
         "expression": "parks"
       }
@@ -7367,6 +8783,16 @@
         ],
         "clues": [
           "Components supplied for assembly"
+        ],
+        "expression": "parts"
+      },
+      {
+        "meaning": "roles played by performers",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Roles assigned to actors"
         ],
         "expression": "parts"
       }
@@ -7408,12 +8834,37 @@
       {
         "meaning": "summits",
         "topics": [
-          "everyday"
+          "geography"
         ],
         "clues": [
           "Highest points of mountains"
         ],
         "expression": "peaks"
+      },
+      {
+        "meaning": "reaches its highest level",
+        "topics": [
+          "actions"
+        ],
+        "clues": [
+          "Reaches a maximum, as demand does"
+        ],
+        "expression": "peaks"
+      }
+    ]
+  },
+  {
+    "answer": "PEALS",
+    "senses": [
+      {
+        "meaning": "loud ringing sequences",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Successions of ringing sounds from a bell tower"
+        ],
+        "expression": "peals"
       }
     ]
   },
@@ -7439,6 +8890,36 @@
           "Looks closely through a keyhole"
         ],
         "expression": "peers"
+      }
+    ]
+  },
+  {
+    "answer": "PEGS",
+    "senses": [
+      {
+        "meaning": "small pins used to fasten or hang objects",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Small pins in a rack for hanging coats"
+        ],
+        "expression": "pegs"
+      }
+    ]
+  },
+  {
+    "answer": "PELTS",
+    "senses": [
+      {
+        "meaning": "animal skins with fur",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Animal skins with the fur still attached"
+        ],
+        "expression": "pelts"
       }
     ]
   },
@@ -7479,6 +8960,21 @@
           "Small implements for strumming guitars"
         ],
         "expression": "picks"
+      }
+    ]
+  },
+  {
+    "answer": "PICOT",
+    "senses": [
+      {
+        "meaning": "small decorative loop in an edging",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Tiny decorative loop along a lace edging"
+        ],
+        "expression": "picot"
       }
     ]
   },
@@ -7633,6 +9129,21 @@
     ]
   },
   {
+    "answer": "PLEAT",
+    "senses": [
+      {
+        "meaning": "fold in cloth",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Fold of fabric pressed into a skirt"
+        ],
+        "expression": "pleat"
+      }
+    ]
+  },
+  {
     "answer": "PLOTS",
     "senses": [
       {
@@ -7663,12 +9174,47 @@
       {
         "meaning": "stoppers",
         "topics": [
-          "everyday"
+          "home"
         ],
         "clues": [
           "Stoppers placed in drain openings"
         ],
         "expression": "plugs"
+      },
+      {
+        "meaning": "electrical connectors",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Connectors inserted into wall sockets"
+        ],
+        "expression": "plugs"
+      },
+      {
+        "meaning": "promotes publicly",
+        "topics": [
+          "media"
+        ],
+        "clues": [
+          "Promotes a new book during a television appearance"
+        ],
+        "expression": "plugs"
+      }
+    ]
+  },
+  {
+    "answer": "PLUSH",
+    "senses": [
+      {
+        "meaning": "fabric with a soft raised pile",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Soft deep-pile fabric used for stuffed toys"
+        ],
+        "expression": "plush"
       }
     ]
   },
@@ -7770,6 +9316,16 @@
           "Presents a question for consideration"
         ],
         "expression": "poses"
+      },
+      {
+        "meaning": "postures held for an artist",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Postures held by a model for a painter"
+        ],
+        "expression": "poses"
       }
     ]
   },
@@ -7869,6 +9425,21 @@
     ]
   },
   {
+    "answer": "PRONG",
+    "senses": [
+      {
+        "meaning": "projecting tine",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "One projecting point of a fork"
+        ],
+        "expression": "prong"
+      }
+    ]
+  },
+  {
     "answer": "PROUD",
     "senses": [
       {
@@ -7949,6 +9520,21 @@
     ]
   },
   {
+    "answer": "PURL",
+    "senses": [
+      {
+        "meaning": "knitting stitch made with yarn in front",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Knit a stitch with the working yarn held in front"
+        ],
+        "expression": "purl"
+      }
+    ]
+  },
+  {
     "answer": "PUTS",
     "senses": [
       {
@@ -7964,16 +9550,51 @@
     ]
   },
   {
+    "answer": "PUTTY",
+    "senses": [
+      {
+        "meaning": "pliable sealing compound",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Pliable compound traditionally used to secure windowpanes"
+        ],
+        "expression": "putty"
+      }
+    ]
+  },
+  {
     "answer": "QUEEN",
     "senses": [
       {
         "meaning": "chess piece",
         "topics": [
-          "everyday"
+          "games"
         ],
         "clues": [
           "Chess piece that can move any distance along an open diagonal or straight line",
           "Chess piece combining a rook's and a bishop's moves"
+        ],
+        "expression": "queen"
+      },
+      {
+        "meaning": "female monarch",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Female sovereign who may wear a crown"
+        ],
+        "expression": "queen"
+      },
+      {
+        "meaning": "reproductive female social insect",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Egg-laying female at the center of a honeybee colony"
         ],
         "expression": "queen"
       }
@@ -8045,10 +9666,20 @@
       {
         "meaning": "speed contests",
         "topics": [
-          "everyday"
+          "sports"
         ],
         "clues": [
           "Contests decided by who reaches the finish first"
+        ],
+        "expression": "races"
+      },
+      {
+        "meaning": "moves very quickly",
+        "topics": [
+          "actions"
+        ],
+        "clues": [
+          "Rushes toward a finish line"
         ],
         "expression": "races"
       }
@@ -8115,6 +9746,36 @@
     ]
   },
   {
+    "answer": "RAKES",
+    "senses": [
+      {
+        "meaning": "tools with rows of teeth",
+        "topics": [
+          "garden"
+        ],
+        "clues": [
+          "Garden tools used to gather fallen leaves"
+        ],
+        "expression": "rakes"
+      }
+    ]
+  },
+  {
+    "answer": "RAMPS",
+    "senses": [
+      {
+        "meaning": "inclined surfaces for access",
+        "topics": [
+          "architecture"
+        ],
+        "clues": [
+          "Inclined paths allowing wheels to bypass steps"
+        ],
+        "expression": "ramps"
+      }
+    ]
+  },
+  {
     "answer": "RANKS",
     "senses": [
       {
@@ -8170,6 +9831,21 @@
     ]
   },
   {
+    "answer": "RASPS",
+    "senses": [
+      {
+        "meaning": "coarse cutting files",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Coarse files used to shape wood"
+        ],
+        "expression": "rasps"
+      }
+    ]
+  },
+  {
     "answer": "RATES",
     "senses": [
       {
@@ -8190,10 +9866,20 @@
       {
         "meaning": "rodents",
         "topics": [
-          "language"
+          "animals"
         ],
         "clues": [
           "Rodents often larger than mice"
+        ],
+        "expression": "rats"
+      },
+      {
+        "meaning": "informs against someone",
+        "topics": [
+          "informal language"
+        ],
+        "clues": [
+          "Betrays an accomplice to the authorities, slangily"
         ],
         "expression": "rats"
       }
@@ -8211,6 +9897,16 @@
           "Speaks with great enthusiasm about a show"
         ],
         "expression": "raves"
+      },
+      {
+        "meaning": "dance parties featuring electronic music",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Late-night dance parties with electronic music"
+        ],
+        "expression": "raves"
       }
     ]
   },
@@ -8226,6 +9922,61 @@
           "Looks at and understands written words"
         ],
         "expression": "reads"
+      },
+      {
+        "meaning": "retrieves data from storage",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Retrieves information from a disk"
+        ],
+        "expression": "reads"
+      }
+    ]
+  },
+  {
+    "answer": "REAMS",
+    "senses": [
+      {
+        "meaning": "large quantities of paper",
+        "topics": [
+          "writing"
+        ],
+        "clues": [
+          "Stacks of paper traditionally containing 500 sheets each"
+        ],
+        "expression": "reams"
+      }
+    ]
+  },
+  {
+    "answer": "REEDS",
+    "senses": [
+      {
+        "meaning": "vibrating tongues in wind instruments",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Thin vibrating strips in clarinet mouthpieces"
+        ],
+        "expression": "reeds"
+      }
+    ]
+  },
+  {
+    "answer": "REELS",
+    "senses": [
+      {
+        "meaning": "spools for winding material",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Spools on which thread or film can be wound"
+        ],
+        "expression": "reels"
       }
     ]
   },
@@ -8266,6 +10017,21 @@
           "Race in which a baton changes hands"
         ],
         "expression": "relay"
+      }
+    ]
+  },
+  {
+    "answer": "RESIN",
+    "senses": [
+      {
+        "meaning": "sticky secretion of some plants",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Sticky substance that seeps from certain tree wounds"
+        ],
+        "expression": "resin"
       }
     ]
   },
@@ -8650,6 +10416,36 @@
     ]
   },
   {
+    "answer": "RUMBA",
+    "senses": [
+      {
+        "meaning": "dance and musical style of Cuban origin",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Ballroom dance with Cuban roots"
+        ],
+        "expression": "rumba"
+      }
+    ]
+  },
+  {
+    "answer": "RUNES",
+    "senses": [
+      {
+        "meaning": "characters of ancient Germanic alphabets",
+        "topics": [
+          "writing"
+        ],
+        "clues": [
+          "Characters found in old Norse inscriptions"
+        ],
+        "expression": "runes"
+      }
+    ]
+  },
+  {
     "answer": "RUNS",
     "senses": [
       {
@@ -8765,6 +10561,36 @@
     ]
   },
   {
+    "answer": "SAMBA",
+    "senses": [
+      {
+        "meaning": "Brazilian dance and music",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Dance associated with Rio's Carnival"
+        ],
+        "expression": "samba"
+      }
+    ]
+  },
+  {
+    "answer": "SASH",
+    "senses": [
+      {
+        "meaning": "decorative band worn around the body",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Decorative band worn across a beauty pageant contestant's torso"
+        ],
+        "expression": "sash"
+      }
+    ]
+  },
+  {
     "answer": "SAVED",
     "senses": [
       {
@@ -8825,6 +10651,21 @@
     ]
   },
   {
+    "answer": "SCRIM",
+    "senses": [
+      {
+        "meaning": "gauze stage curtain",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Gauze curtain that can become transparent under stage lighting"
+        ],
+        "expression": "scrim"
+      }
+    ]
+  },
+  {
     "answer": "SEALS",
     "senses": [
       {
@@ -8846,6 +10687,36 @@
           "Closes an envelope with adhesive"
         ],
         "expression": "seals"
+      }
+    ]
+  },
+  {
+    "answer": "SEAMS",
+    "senses": [
+      {
+        "meaning": "lines joining pieces of fabric",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Lines of stitching joining two pieces of cloth"
+        ],
+        "expression": "seams"
+      }
+    ]
+  },
+  {
+    "answer": "SEARS",
+    "senses": [
+      {
+        "meaning": "browns the surface with intense heat",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Browns the outside of a steak over high heat"
+        ],
+        "expression": "sears"
       }
     ]
   },
@@ -8876,6 +10747,21 @@
           "Groups separated from a larger religious tradition"
         ],
         "expression": "sects"
+      }
+    ]
+  },
+  {
+    "answer": "SEEDS",
+    "senses": [
+      {
+        "meaning": "plant reproductive structures",
+        "topics": [
+          "garden"
+        ],
+        "clues": [
+          "What gardeners sow in rows"
+        ],
+        "expression": "seeds"
       }
     ]
   },
@@ -8955,6 +10841,36 @@
     ]
   },
   {
+    "answer": "SEPAL",
+    "senses": [
+      {
+        "meaning": "outer leaflike flower part",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Leaflike part that protects a developing flower bud"
+        ],
+        "expression": "sepal"
+      }
+    ]
+  },
+  {
+    "answer": "SERGE",
+    "senses": [
+      {
+        "meaning": "durable twill fabric",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Durable twill once commonly used for uniforms"
+        ],
+        "expression": "serge"
+      }
+    ]
+  },
+  {
     "answer": "SETS",
     "senses": [
       {
@@ -8991,6 +10907,21 @@
           "Biological classification often recorded alongside age in a study"
         ],
         "expression": "sex"
+      }
+    ]
+  },
+  {
+    "answer": "SHAFT",
+    "senses": [
+      {
+        "meaning": "rotating mechanical rod",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Rotating rod transmitting torque from a motor"
+        ],
+        "expression": "shaft"
       }
     ]
   },
@@ -9035,6 +10966,21 @@
     ]
   },
   {
+    "answer": "SHAWL",
+    "senses": [
+      {
+        "meaning": "cloth worn over the shoulders",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Wrap draped over the shoulders on a chilly evening"
+        ],
+        "expression": "shawl"
+      }
+    ]
+  },
+  {
     "answer": "SHEER",
     "senses": [
       {
@@ -9056,6 +11002,21 @@
           "Utter, as in ___ coincidence"
         ],
         "expression": "sheer"
+      }
+    ]
+  },
+  {
+    "answer": "SHIMS",
+    "senses": [
+      {
+        "meaning": "thin pieces used to adjust fit",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Thin wedges used to level an uneven cabinet"
+        ],
+        "expression": "shims"
       }
     ]
   },
@@ -9215,6 +11176,21 @@
     ]
   },
   {
+    "answer": "SHUNT",
+    "senses": [
+      {
+        "meaning": "alternative electrical path",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Parallel connection that diverts electrical flow"
+        ],
+        "expression": "shunt"
+      }
+    ]
+  },
+  {
     "answer": "SHUTS",
     "senses": [
       {
@@ -9281,6 +11257,36 @@
           "Adds one's signature to a document"
         ],
         "expression": "signs"
+      }
+    ]
+  },
+  {
+    "answer": "SILKS",
+    "senses": [
+      {
+        "meaning": "fabrics made from silk",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Fabrics woven from the fibers produced by certain caterpillars"
+        ],
+        "expression": "silks"
+      }
+    ]
+  },
+  {
+    "answer": "SINES",
+    "senses": [
+      {
+        "meaning": "trigonometric functions of angles",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Trigonometric functions giving opposite-over-hypotenuse ratios"
+        ],
+        "expression": "sines"
       }
     ]
   },
@@ -9415,6 +11421,21 @@
     ]
   },
   {
+    "answer": "SKEIN",
+    "senses": [
+      {
+        "meaning": "loosely coiled length of yarn",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Length of yarn sold in a loose coil"
+        ],
+        "expression": "skein"
+      }
+    ]
+  },
+  {
     "answer": "SKIPS",
     "senses": [
       {
@@ -9430,6 +11451,21 @@
     ]
   },
   {
+    "answer": "SLACK",
+    "senses": [
+      {
+        "meaning": "looseness in a line",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "What a sailor takes up by hauling on a loose rope"
+        ],
+        "expression": "slack"
+      }
+    ]
+  },
+  {
     "answer": "SLASH",
     "senses": [
       {
@@ -9441,6 +11477,21 @@
           "Cut with a sweeping stroke"
         ],
         "expression": "slash"
+      }
+    ]
+  },
+  {
+    "answer": "SLATS",
+    "senses": [
+      {
+        "meaning": "narrow flat strips",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Narrow strips that form a Venetian blind"
+        ],
+        "expression": "slats"
       }
     ]
   },
@@ -9630,6 +11681,21 @@
     ]
   },
   {
+    "answer": "SNAGS",
+    "senses": [
+      {
+        "meaning": "threads caught and pulled",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Pulled loops in a knitted sweater"
+        ],
+        "expression": "snags"
+      }
+    ]
+  },
+  {
     "answer": "SNEAK",
     "senses": [
       {
@@ -9700,6 +11766,21 @@
     ]
   },
   {
+    "answer": "SONAR",
+    "senses": [
+      {
+        "meaning": "sound-based detection system",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "System that locates submerged objects using sound"
+        ],
+        "expression": "sonar"
+      }
+    ]
+  },
+  {
     "answer": "SONGS",
     "senses": [
       {
@@ -9756,6 +11837,36 @@
           "Spiritual essences of people in many religious beliefs"
         ],
         "expression": "souls"
+      }
+    ]
+  },
+  {
+    "answer": "SPADE",
+    "senses": [
+      {
+        "meaning": "digging tool with a flat blade",
+        "topics": [
+          "garden"
+        ],
+        "clues": [
+          "Digging implement with a broad flat blade"
+        ],
+        "expression": "spade"
+      }
+    ]
+  },
+  {
+    "answer": "SPARS",
+    "senses": [
+      {
+        "meaning": "poles supporting sails or rigging",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Poles supporting the sails of a ship"
+        ],
+        "expression": "spars"
       }
     ]
   },
@@ -9985,6 +12096,21 @@
     ]
   },
   {
+    "answer": "STEIN",
+    "senses": [
+      {
+        "meaning": "large beer mug",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Large beer mug that may have a hinged lid"
+        ],
+        "expression": "stein"
+      }
+    ]
+  },
+  {
     "answer": "STEMS",
     "senses": [
       {
@@ -10050,6 +12176,36 @@
     ]
   },
   {
+    "answer": "STILE",
+    "senses": [
+      {
+        "meaning": "steps or structure permitting passage over a fence",
+        "topics": [
+          "architecture"
+        ],
+        "clues": [
+          "Steps that let walkers cross a fence without opening a gate"
+        ],
+        "expression": "stile"
+      }
+    ]
+  },
+  {
+    "answer": "STILT",
+    "senses": [
+      {
+        "meaning": "long supporting post",
+        "topics": [
+          "architecture"
+        ],
+        "clues": [
+          "Long post supporting a building above water"
+        ],
+        "expression": "stilt"
+      }
+    ]
+  },
+  {
     "answer": "STIRS",
     "senses": [
       {
@@ -10105,6 +12261,21 @@
     ]
   },
   {
+    "answer": "STRAP",
+    "senses": [
+      {
+        "meaning": "strip used to secure or carry something",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Band that lets a bag hang from a shoulder"
+        ],
+        "expression": "strap"
+      }
+    ]
+  },
+  {
     "answer": "STRAY",
     "senses": [
       {
@@ -10116,6 +12287,51 @@
           "Wander away from the intended path"
         ],
         "expression": "stray"
+      }
+    ]
+  },
+  {
+    "answer": "STRUT",
+    "senses": [
+      {
+        "meaning": "structural compression member",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Rigid support that resists compression"
+        ],
+        "expression": "strut"
+      }
+    ]
+  },
+  {
+    "answer": "STUDS",
+    "senses": [
+      {
+        "meaning": "vertical framing members",
+        "topics": [
+          "architecture"
+        ],
+        "clues": [
+          "Vertical framing members hidden behind drywall"
+        ],
+        "expression": "studs"
+      }
+    ]
+  },
+  {
+    "answer": "STUMP",
+    "senses": [
+      {
+        "meaning": "part of a tree remaining after felling",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "What remains rooted after a tree is felled"
+        ],
+        "expression": "stump"
       }
     ]
   },
@@ -10265,6 +12481,21 @@
     ]
   },
   {
+    "answer": "SWARF",
+    "senses": [
+      {
+        "meaning": "shavings from machining",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Metal shavings produced by a machine tool"
+        ],
+        "expression": "swarf"
+      }
+    ]
+  },
+  {
     "answer": "SWEAR",
     "senses": [
       {
@@ -10301,6 +12532,21 @@
           "Moisture produced by skin during exercise"
         ],
         "expression": "sweat"
+      }
+    ]
+  },
+  {
+    "answer": "SWELL",
+    "senses": [
+      {
+        "meaning": "rolling ocean waves",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Long rolling waves on the open sea"
+        ],
+        "expression": "swell"
       }
     ]
   },
@@ -10502,6 +12748,21 @@
           "Expresses oneself aloud"
         ],
         "expression": "talks"
+      }
+    ]
+  },
+  {
+    "answer": "TANGS",
+    "senses": [
+      {
+        "meaning": "extensions of blades fitted inside handles",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Parts of file blades that fit inside their handles"
+        ],
+        "expression": "tangs"
       }
     ]
   },
@@ -10756,6 +13017,21 @@
     ]
   },
   {
+    "answer": "TETRA",
+    "senses": [
+      {
+        "meaning": "small freshwater fish",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Small aquarium fish with a neon variety"
+        ],
+        "expression": "tetra"
+      }
+    ]
+  },
+  {
     "answer": "TEXTS",
     "senses": [
       {
@@ -10831,6 +13107,21 @@
     ]
   },
   {
+    "answer": "TILDE",
+    "senses": [
+      {
+        "meaning": "wavelike written mark",
+        "topics": [
+          "writing"
+        ],
+        "clues": [
+          "Wavy mark over the n in a Spanish word"
+        ],
+        "expression": "tilde"
+      }
+    ]
+  },
+  {
     "answer": "TIMED",
     "senses": [
       {
@@ -10857,6 +13148,21 @@
           "Occasions on which something occurred"
         ],
         "expression": "times"
+      }
+    ]
+  },
+  {
+    "answer": "TINES",
+    "senses": [
+      {
+        "meaning": "pointed projecting prongs",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Points of a garden fork"
+        ],
+        "expression": "tines"
       }
     ]
   },
@@ -10956,6 +13262,21 @@
     ]
   },
   {
+    "answer": "TOILE",
+    "senses": [
+      {
+        "meaning": "fabric with a repeated pictorial design",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Decorative fabric often printed with pastoral scenes"
+        ],
+        "expression": "toile"
+      }
+    ]
+  },
+  {
     "answer": "TONES",
     "senses": [
       {
@@ -10967,6 +13288,21 @@
           "Qualities of sound produced by musical instruments"
         ],
         "expression": "tones"
+      }
+    ]
+  },
+  {
+    "answer": "TONGS",
+    "senses": [
+      {
+        "meaning": "paired gripping implement",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Kitchen implement for lifting a hot piece of food"
+        ],
+        "expression": "tongs"
       }
     ]
   },
@@ -11116,6 +13452,21 @@
     ]
   },
   {
+    "answer": "TRAMS",
+    "senses": [
+      {
+        "meaning": "street railway vehicles",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Passenger vehicles that run on rails along city streets"
+        ],
+        "expression": "trams"
+      }
+    ]
+  },
+  {
     "answer": "TRAPS",
     "senses": [
       {
@@ -11176,6 +13527,21 @@
     ]
   },
   {
+    "answer": "TRIAD",
+    "senses": [
+      {
+        "meaning": "chord of three notes",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Chord comprising a root, third and fifth"
+        ],
+        "expression": "triad"
+      }
+    ]
+  },
+  {
     "answer": "TRIBE",
     "senses": [
       {
@@ -11202,6 +13568,21 @@
           "Makes an attempt"
         ],
         "expression": "tries"
+      }
+    ]
+  },
+  {
+    "answer": "TRILL",
+    "senses": [
+      {
+        "meaning": "rapid alternation between adjacent notes",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Rapid alternation between neighboring notes"
+        ],
+        "expression": "trill"
       }
     ]
   },
@@ -11242,6 +13623,51 @@
           "Group of scouts, for instance"
         ],
         "expression": "troop"
+      }
+    ]
+  },
+  {
+    "answer": "TRUSS",
+    "senses": [
+      {
+        "meaning": "framework of joined structural members",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Triangulated framework supporting a roof or bridge"
+        ],
+        "expression": "truss"
+      }
+    ]
+  },
+  {
+    "answer": "TUBAS",
+    "senses": [
+      {
+        "meaning": "low-pitched brass instruments",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Large brass instruments at the low end of a band"
+        ],
+        "expression": "tubas"
+      }
+    ]
+  },
+  {
+    "answer": "TULLE",
+    "senses": [
+      {
+        "meaning": "fine net fabric",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Fine netting used in a ballerina's tutu"
+        ],
+        "expression": "tulle"
       }
     ]
   },
@@ -11297,6 +13723,51 @@
           "Chances to roll the dice in a board game"
         ],
         "expression": "turns"
+      }
+    ]
+  },
+  {
+    "answer": "TWEED",
+    "senses": [
+      {
+        "meaning": "rough woolen cloth",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Rough wool fabric associated with country jackets"
+        ],
+        "expression": "tweed"
+      }
+    ]
+  },
+  {
+    "answer": "TWILL",
+    "senses": [
+      {
+        "meaning": "fabric with diagonal ribs",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Weave with diagonal ribs visible in denim"
+        ],
+        "expression": "twill"
+      }
+    ]
+  },
+  {
+    "answer": "TWINE",
+    "senses": [
+      {
+        "meaning": "thin cord made from twisted strands",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Thin twisted cord for tying parcels"
+        ],
+        "expression": "twine"
       }
     ]
   },
@@ -11682,6 +14153,36 @@
     ]
   },
   {
+    "answer": "VIOLS",
+    "senses": [
+      {
+        "meaning": "historical bowed string instruments",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Historical bowed instruments often played between the knees"
+        ],
+        "expression": "viols"
+      }
+    ]
+  },
+  {
+    "answer": "VISES",
+    "senses": [
+      {
+        "meaning": "devices clamping workpieces",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Bench-mounted clamps that hold pieces steady, in American spelling"
+        ],
+        "expression": "vises"
+      }
+    ]
+  },
+  {
     "answer": "VOCAL",
     "senses": [
       {
@@ -11693,6 +14194,21 @@
           "Produced by or involving the voice"
         ],
         "expression": "vocal"
+      }
+    ]
+  },
+  {
+    "answer": "VOILE",
+    "senses": [
+      {
+        "meaning": "lightweight sheer fabric",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Sheer lightweight fabric used for curtains"
+        ],
+        "expression": "voile"
       }
     ]
   },
@@ -11872,6 +14388,21 @@
     ]
   },
   {
+    "answer": "WANDS",
+    "senses": [
+      {
+        "meaning": "slender rods associated with magic",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Props waved by stage magicians"
+        ],
+        "expression": "wands"
+      }
+    ]
+  },
+  {
     "answer": "WANTS",
     "senses": [
       {
@@ -11962,6 +14493,21 @@
     ]
   },
   {
+    "answer": "WASPS",
+    "senses": [
+      {
+        "meaning": "winged insects often capable of stinging",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Insects that may build papery nests"
+        ],
+        "expression": "wasps"
+      }
+    ]
+  },
+  {
     "answer": "WAVED",
     "senses": [
       {
@@ -12002,6 +14548,36 @@
     ]
   },
   {
+    "answer": "WAXED",
+    "senses": [
+      {
+        "meaning": "coated with wax",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Like a floor given a protective coating of polish"
+        ],
+        "expression": "waxed"
+      }
+    ]
+  },
+  {
+    "answer": "WEAVE",
+    "senses": [
+      {
+        "meaning": "form cloth by interlacing threads",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Interlace threads to make cloth"
+        ],
+        "expression": "weave"
+      }
+    ]
+  },
+  {
     "answer": "WEDS",
     "senses": [
       {
@@ -12032,6 +14608,21 @@
     ]
   },
   {
+    "answer": "WEFT",
+    "senses": [
+      {
+        "meaning": "threads running across woven fabric",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Yarn that crosses the warp on a loom"
+        ],
+        "expression": "weft"
+      }
+    ]
+  },
+  {
     "answer": "WEIGH",
     "senses": [
       {
@@ -12043,6 +14634,21 @@
           "Determine how heavy an object is"
         ],
         "expression": "weigh"
+      }
+    ]
+  },
+  {
+    "answer": "WELDS",
+    "senses": [
+      {
+        "meaning": "joins materials by fusion",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Joins metal pieces by melting their adjoining surfaces"
+        ],
+        "expression": "welds"
       }
     ]
   },
@@ -12062,6 +14668,66 @@
     ]
   },
   {
+    "answer": "WHARF",
+    "senses": [
+      {
+        "meaning": "structure alongside water for loading ships",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Structure where ships dock to unload cargo"
+        ],
+        "expression": "wharf"
+      }
+    ]
+  },
+  {
+    "answer": "WHELK",
+    "senses": [
+      {
+        "meaning": "marine snail",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Marine snail with a spiraled shell"
+        ],
+        "expression": "whelk"
+      }
+    ]
+  },
+  {
+    "answer": "WHET",
+    "senses": [
+      {
+        "meaning": "sharpen by abrasion",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Sharpen a knife against a stone"
+        ],
+        "expression": "whet"
+      }
+    ]
+  },
+  {
+    "answer": "WICKS",
+    "senses": [
+      {
+        "meaning": "fibrous strands drawing fuel to flames",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Strands that carry molten candle wax to a flame"
+        ],
+        "expression": "wicks"
+      }
+    ]
+  },
+  {
     "answer": "WIDER",
     "senses": [
       {
@@ -12073,6 +14739,21 @@
           "Extending farther from side to side"
         ],
         "expression": "wider"
+      }
+    ]
+  },
+  {
+    "answer": "WINCH",
+    "senses": [
+      {
+        "meaning": "mechanism winding a rope or cable",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Device that winds a cable to lift a heavy load"
+        ],
+        "expression": "winch"
       }
     ]
   },
@@ -12187,6 +14868,21 @@
     ]
   },
   {
+    "answer": "WISPS",
+    "senses": [
+      {
+        "meaning": "thin delicate strands",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Thin drifting strands of smoke"
+        ],
+        "expression": "wisps"
+      }
+    ]
+  },
+  {
     "answer": "WITCH",
     "senses": [
       {
@@ -12287,6 +14983,21 @@
     ]
   },
   {
+    "answer": "WOVEN",
+    "senses": [
+      {
+        "meaning": "formed by interlacing",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Like cloth made by interlacing yarn"
+        ],
+        "expression": "woven"
+      }
+    ]
+  },
+  {
     "answer": "WRAPS",
     "senses": [
       {
@@ -12332,6 +15043,21 @@
     ]
   },
   {
+    "answer": "WRENS",
+    "senses": [
+      {
+        "meaning": "small songbirds",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Small songbirds often with upright tails"
+        ],
+        "expression": "wrens"
+      }
+    ]
+  },
+  {
     "answer": "YARDS",
     "senses": [
       {
@@ -12357,6 +15083,36 @@
     ]
   },
   {
+    "answer": "YARNS",
+    "senses": [
+      {
+        "meaning": "spun fibers used in textiles",
+        "topics": [
+          "crafts"
+        ],
+        "clues": [
+          "Spun strands used to knit sweaters"
+        ],
+        "expression": "yarns"
+      }
+    ]
+  },
+  {
+    "answer": "YAWLS",
+    "senses": [
+      {
+        "meaning": "two-masted sailing boats",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Sailboats with a small mast positioned aft of the rudderpost"
+        ],
+        "expression": "yawls"
+      }
+    ]
+  },
+  {
     "answer": "YEARS",
     "senses": [
       {
@@ -12368,6 +15124,36 @@
           "Periods each containing twelve months"
         ],
         "expression": "years"
+      }
+    ]
+  },
+  {
+    "answer": "YODEL",
+    "senses": [
+      {
+        "meaning": "sing with rapid register changes",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Sing by switching rapidly between chest and head voice"
+        ],
+        "expression": "yodel"
+      }
+    ]
+  },
+  {
+    "answer": "YOKES",
+    "senses": [
+      {
+        "meaning": "crosspieces joining draft animals",
+        "topics": [
+          "agriculture"
+        ],
+        "clues": [
+          "Crossbars connecting pairs of oxen"
+        ],
+        "expression": "yokes"
       }
     ]
   },
