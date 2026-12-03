@@ -83,7 +83,7 @@
           "music"
         ],
         "clues": [
-          "Note a semitone below A natural"
+          "Note a semitone below A natural (hyph.)"
         ],
         "expression": "A-flat"
       }
@@ -113,7 +113,7 @@
           "language"
         ],
         "clues": [
-          "Old-fashioned sigh of lament"
+          "Old-fashioned sigh of lament (2 wds.)"
         ],
         "expression": "ah me"
       }
@@ -323,7 +323,7 @@
           "language"
         ],
         "clues": [
-          "From one point to another (from ___)"
+          "From one point to another (from ___) (3 wds.)"
         ],
         "expression": "A to B"
       }
@@ -1838,7 +1838,7 @@
           "language"
         ],
         "clues": [
-          "Fine as far as I'm concerned (fine ___)"
+          "Fine as far as I'm concerned (fine ___) (2 wds.)"
         ],
         "expression": "by me"
       }
