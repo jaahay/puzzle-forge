@@ -46,5 +46,17 @@
     "bytes": 11363503,
     "license": "CC BY 4.0",
     "licenseNotice": "public/lexicon/NOTICE.txt"
+  },
+  "crosswordNexus": {
+    "id": "crossword-nexus-collaborative-word-list",
+    "name": "Crossword Nexus Collaborative Word List",
+    "repository": "https://github.com/Crossword-Nexus/collaborative-word-list",
+    "upstreamPath": "xwordlist.dict",
+    "gitBlobSha1": "59d82fc400052c266e33a0f4488b12116b378d1f",
+    "sha256": "a945a839a5f1e6f48caf9c8de446e5cd85f3567d7f62afcf54c6b738e8906ff4",
+    "bytes": 8301868,
+    "license": "MIT",
+    "licenseNotice": "public/lexicon/NOTICE.txt",
+    "use": "Offline crossword candidate discovery; scores prioritize editorial review, not admission, clue difficulty or runtime behavior. Original clues and natural expressions are independently authored."
   }
 }

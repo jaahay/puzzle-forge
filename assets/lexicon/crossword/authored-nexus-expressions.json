@@ -1,0 +1,3002 @@
+[
+  {
+    "answer": "AIRPOLLUTION",
+    "senses": [
+      {
+        "meaning": "atmospheric contamination",
+        "topics": [
+          "environment"
+        ],
+        "clues": [
+          "Contamination of the atmosphere by harmful substances (2 wds.)"
+        ],
+        "expression": "air pollution"
+      }
+    ]
+  },
+  {
+    "answer": "ANIMALPRINTS",
+    "senses": [
+      {
+        "meaning": "animal-skin patterns",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Leopard spots and zebra stripes on fabrics, for example (2 wds.)"
+        ],
+        "expression": "animal prints"
+      }
+    ]
+  },
+  {
+    "answer": "BAKEDALASKA",
+    "senses": [
+      {
+        "meaning": "ice cream and meringue dessert",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Dessert with ice cream beneath browned meringue (2 wds.)"
+        ],
+        "expression": "baked Alaska"
+      }
+    ]
+  },
+  {
+    "answer": "BALLOONPAYMENTS",
+    "senses": [
+      {
+        "meaning": "large final loan payments",
+        "topics": [
+          "finance"
+        ],
+        "clues": [
+          "Unusually large installments due at the end of loans (2 wds.)"
+        ],
+        "expression": "balloon payments"
+      }
+    ]
+  },
+  {
+    "answer": "BALLOTING",
+    "senses": [
+      {
+        "meaning": "voting",
+        "topics": [
+          "civics"
+        ],
+        "clues": [
+          "Casting votes, typically in secret"
+        ],
+        "expression": "balloting"
+      }
+    ]
+  },
+  {
+    "answer": "BAREBACKRIDER",
+    "senses": [
+      {
+        "meaning": "rider without saddle",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Equestrian who rides without a saddle (2 wds.)"
+        ],
+        "expression": "bareback rider"
+      }
+    ]
+  },
+  {
+    "answer": "BEARFRUIT",
+    "senses": [
+      {
+        "meaning": "yield results",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Produce worthwhile results, figuratively (2 wds.)"
+        ],
+        "expression": "bear fruit"
+      }
+    ]
+  },
+  {
+    "answer": "BELGIANWAFFLE",
+    "senses": [
+      {
+        "meaning": "deep-grid waffle",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Breakfast item with deep square pockets for syrup (2 wds.)"
+        ],
+        "expression": "Belgian waffle"
+      }
+    ]
+  },
+  {
+    "answer": "BELLBOTTOMPANTS",
+    "senses": [
+      {
+        "meaning": "flared trousers",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Trousers widening dramatically below the knees (hyph.)"
+        ],
+        "expression": "bell-bottom pants"
+      }
+    ]
+  },
+  {
+    "answer": "BELLYACHING",
+    "senses": [
+      {
+        "meaning": "complaining",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Whining about a grievance, informally"
+        ],
+        "expression": "bellyaching"
+      }
+    ]
+  },
+  {
+    "answer": "BELTANDBRACES",
+    "senses": [
+      {
+        "meaning": "redundant precautions",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Overly cautious approach using two safeguards, in British idiom (3 wds.)"
+        ],
+        "expression": "belt and braces"
+      }
+    ]
+  },
+  {
+    "answer": "BEMYVALENTINE",
+    "senses": [
+      {
+        "meaning": "romantic invitation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Invitation printed on a heart-shaped card, perhaps (3 wds.)"
+        ],
+        "expression": "be my Valentine"
+      }
+    ]
+  },
+  {
+    "answer": "BENCHING",
+    "senses": [
+      {
+        "meaning": "removing from play",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Taking a player out of the lineup"
+        ],
+        "expression": "benching"
+      }
+    ]
+  },
+  {
+    "answer": "BETATEST",
+    "senses": [
+      {
+        "meaning": "pre-release trial",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Trial with users before a software product's general release (2 wds.)"
+        ],
+        "expression": "beta test"
+      }
+    ]
+  },
+  {
+    "answer": "BICYCLEKICK",
+    "senses": [
+      {
+        "meaning": "acrobatic soccer kick",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Soccer shot made by kicking overhead while falling backward (2 wds.)"
+        ],
+        "expression": "bicycle kick"
+      }
+    ]
+  },
+  {
+    "answer": "BOTTOMFEEDER",
+    "senses": [
+      {
+        "meaning": "organism feeding on floor of water",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Aquatic creature that finds food on the bed of a body of water (2 wds.)"
+        ],
+        "expression": "bottom feeder"
+      }
+    ]
+  },
+  {
+    "answer": "BRIDGETABLE",
+    "senses": [
+      {
+        "meaning": "card-playing furniture",
+        "topics": [
+          "games"
+        ],
+        "clues": [
+          "Folding table for a four-handed card game, perhaps (2 wds.)"
+        ],
+        "expression": "bridge table"
+      }
+    ]
+  },
+  {
+    "answer": "BURIALGROUND",
+    "senses": [
+      {
+        "meaning": "cemetery",
+        "topics": [
+          "history"
+        ],
+        "clues": [
+          "Land set aside for graves (2 wds.)"
+        ],
+        "expression": "burial ground"
+      }
+    ]
+  },
+  {
+    "answer": "BUTTERSCOTCH",
+    "senses": [
+      {
+        "meaning": "brown sugar butter confection",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Confection or sauce made with butter and brown sugar"
+        ],
+        "expression": "butterscotch"
+      }
+    ]
+  },
+  {
+    "answer": "CANVASBACK",
+    "senses": [
+      {
+        "meaning": "diving duck",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "North American diving duck whose male has a reddish head and pale back"
+        ],
+        "expression": "canvasback"
+      }
+    ]
+  },
+  {
+    "answer": "CARBONMONOXIDE",
+    "senses": [
+      {
+        "meaning": "toxic colorless gas",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Colorless gas produced by incomplete combustion (2 wds.)"
+        ],
+        "expression": "carbon monoxide"
+      }
+    ]
+  },
+  {
+    "answer": "CARDSONTHETABLE",
+    "senses": [
+      {
+        "meaning": "open disclosure",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Full disclosure of one's intentions, idiomatically (4 wds.)"
+        ],
+        "expression": "cards on the table"
+      }
+    ]
+  },
+  {
+    "answer": "CARROTCAKE",
+    "senses": [
+      {
+        "meaning": "root vegetable dessert",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Spiced dessert often finished with cream cheese frosting (2 wds.)"
+        ],
+        "expression": "carrot cake"
+      }
+    ]
+  },
+  {
+    "answer": "CASTTOTHEWINDS",
+    "senses": [
+      {
+        "meaning": "discard heedlessly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Discard recklessly, as caution (4 wds.)"
+        ],
+        "expression": "cast to the winds"
+      }
+    ]
+  },
+  {
+    "answer": "CATCHIEST",
+    "senses": [
+      {
+        "meaning": "most memorable",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Most likely to become an earworm"
+        ],
+        "expression": "catchiest"
+      }
+    ]
+  },
+  {
+    "answer": "CAVEPAINTINGS",
+    "senses": [
+      {
+        "meaning": "prehistoric wall art",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Ancient images found on rock walls at sites such as Lascaux (2 wds.)"
+        ],
+        "expression": "cave paintings"
+      }
+    ]
+  },
+  {
+    "answer": "CHEDDARCHEESE",
+    "senses": [
+      {
+        "meaning": "firm cheese",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Firm cheese named for a village in Somerset (2 wds.)"
+        ],
+        "expression": "Cheddar cheese"
+      }
+    ]
+  },
+  {
+    "answer": "CHILDRENSBOOK",
+    "senses": [
+      {
+        "meaning": "book for young readers",
+        "topics": [
+          "literature"
+        ],
+        "clues": [
+          "Volume written for young readers (2 wds.)"
+        ],
+        "expression": "children's book"
+      }
+    ]
+  },
+  {
+    "answer": "CLODHOPPER",
+    "senses": [
+      {
+        "meaning": "clumsy person",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Clumsy, uncouth person, informally"
+        ],
+        "expression": "clodhopper"
+      }
+    ]
+  },
+  {
+    "answer": "COFFEEGROUNDS",
+    "senses": [
+      {
+        "meaning": "ground coffee residue",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Residue left in a brewer's filter (2 wds.)"
+        ],
+        "expression": "coffee grounds"
+      }
+    ]
+  },
+  {
+    "answer": "COMESTIBLE",
+    "senses": [
+      {
+        "meaning": "edible item",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Something suitable for eating, formally"
+        ],
+        "expression": "comestible"
+      }
+    ]
+  },
+  {
+    "answer": "COMEUPPANCE",
+    "senses": [
+      {
+        "meaning": "deserved punishment",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Deserved unpleasant consequence for bad behavior"
+        ],
+        "expression": "comeuppance"
+      }
+    ]
+  },
+  {
+    "answer": "COMMENCEMENTDAY",
+    "senses": [
+      {
+        "meaning": "graduation occasion",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Occasion for students to receive diplomas (2 wds.)"
+        ],
+        "expression": "commencement day"
+      }
+    ]
+  },
+  {
+    "answer": "CONNIPTIONFIT",
+    "senses": [
+      {
+        "meaning": "outburst of anger",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Tantrum, in informal American speech (2 wds.)"
+        ],
+        "expression": "conniption fit"
+      }
+    ]
+  },
+  {
+    "answer": "CONTRACTBRIDGE",
+    "senses": [
+      {
+        "meaning": "trick-taking card game",
+        "topics": [
+          "games"
+        ],
+        "clues": [
+          "Four-player trick-taking game with a bidding phase (2 wds.)"
+        ],
+        "expression": "contract bridge"
+      }
+    ]
+  },
+  {
+    "answer": "COOLIT",
+    "senses": [
+      {
+        "meaning": "calm down",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Informal request to calm down (2 wds.)"
+        ],
+        "expression": "cool it"
+      }
+    ]
+  },
+  {
+    "answer": "CORNERSTONE",
+    "senses": [
+      {
+        "meaning": "essential foundation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Fundamental basis of an enterprise, figuratively"
+        ],
+        "expression": "cornerstone"
+      }
+    ]
+  },
+  {
+    "answer": "CRITICALACCLAIM",
+    "senses": [
+      {
+        "meaning": "praise from reviewers",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Enthusiastic praise from reviewers (2 wds.)"
+        ],
+        "expression": "critical acclaim"
+      }
+    ]
+  },
+  {
+    "answer": "CRYSTALLIZATION",
+    "senses": [
+      {
+        "meaning": "formation of crystals",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Formation of an orderly solid from a solution, for example"
+        ],
+        "expression": "crystallization"
+      }
+    ]
+  },
+  {
+    "answer": "DEADRINGER",
+    "senses": [
+      {
+        "meaning": "exact lookalike",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Someone who looks remarkably like another person (2 wds.)"
+        ],
+        "expression": "dead ringer"
+      }
+    ]
+  },
+  {
+    "answer": "DEBITBALANCE",
+    "senses": [
+      {
+        "meaning": "accounting balance",
+        "topics": [
+          "finance"
+        ],
+        "clues": [
+          "Net amount by which an account's debits exceed its credits (2 wds.)"
+        ],
+        "expression": "debit balance"
+      }
+    ]
+  },
+  {
+    "answer": "DIESELENGINE",
+    "senses": [
+      {
+        "meaning": "compression ignition motor",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Motor that uses compression ignition rather than spark plugs (2 wds.)"
+        ],
+        "expression": "diesel engine"
+      }
+    ]
+  },
+  {
+    "answer": "DIRECTTAXES",
+    "senses": [
+      {
+        "meaning": "levies on income or property",
+        "topics": [
+          "finance"
+        ],
+        "clues": [
+          "Levies paid directly by those on whom they are imposed (2 wds.)"
+        ],
+        "expression": "direct taxes"
+      }
+    ]
+  },
+  {
+    "answer": "DOMINOTHEORY",
+    "senses": [
+      {
+        "meaning": "political chain reaction doctrine",
+        "topics": [
+          "history"
+        ],
+        "clues": [
+          "Cold War idea that one country's political change would trigger others (2 wds.)"
+        ],
+        "expression": "domino theory"
+      }
+    ]
+  },
+  {
+    "answer": "DOTEDON",
+    "senses": [
+      {
+        "meaning": "lavished affection on",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Lavished affection upon (2 wds.)"
+        ],
+        "expression": "doted on"
+      }
+    ]
+  },
+  {
+    "answer": "DOUBLENEGATIVE",
+    "senses": [
+      {
+        "meaning": "two negations",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Construction such as I don't know nothing (2 wds.)"
+        ],
+        "expression": "double negative"
+      }
+    ]
+  },
+  {
+    "answer": "DOWNSTREAM",
+    "senses": [
+      {
+        "meaning": "toward river mouth",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "In the direction a river flows"
+        ],
+        "expression": "downstream"
+      }
+    ]
+  },
+  {
+    "answer": "DRILLTEAM",
+    "senses": [
+      {
+        "meaning": "precision marching group",
+        "topics": [
+          "performing arts"
+        ],
+        "clues": [
+          "Group performing synchronized marching routines (2 wds.)"
+        ],
+        "expression": "drill team"
+      }
+    ]
+  },
+  {
+    "answer": "DRYASABONE",
+    "senses": [
+      {
+        "meaning": "completely dry",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Utterly lacking moisture, idiomatically (4 wds.)"
+        ],
+        "expression": "dry as a bone"
+      }
+    ]
+  },
+  {
+    "answer": "DWARFSTAR",
+    "senses": [
+      {
+        "meaning": "relatively small star",
+        "topics": [
+          "astronomy"
+        ],
+        "clues": [
+          "Relatively small star, as opposed to a giant (2 wds.)"
+        ],
+        "expression": "dwarf star"
+      }
+    ]
+  },
+  {
+    "answer": "DYNAMICALLY",
+    "senses": [
+      {
+        "meaning": "in an adaptive way",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "In a way that changes in response to conditions"
+        ],
+        "expression": "dynamically"
+      }
+    ]
+  },
+  {
+    "answer": "EMPTYTHREAT",
+    "senses": [
+      {
+        "meaning": "warning without intention",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Warning not backed by an intention to act (2 wds.)"
+        ],
+        "expression": "empty threat"
+      }
+    ]
+  },
+  {
+    "answer": "FENCEIN",
+    "senses": [
+      {
+        "meaning": "enclose with barrier",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Enclose a yard with a barrier (2 wds.)"
+        ],
+        "expression": "fence in"
+      }
+    ]
+  },
+  {
+    "answer": "FISHINGREEL",
+    "senses": [
+      {
+        "meaning": "line winding device",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Device that winds an angler's line onto a spool (2 wds.)"
+        ],
+        "expression": "fishing reel"
+      }
+    ]
+  },
+  {
+    "answer": "FOOTFAULTED",
+    "senses": [
+      {
+        "meaning": "committed a service foot fault",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Committed a positioning violation while serving in tennis (hyph.)"
+        ],
+        "expression": "foot-faulted"
+      }
+    ]
+  },
+  {
+    "answer": "FORALLTHEWORLD",
+    "senses": [
+      {
+        "meaning": "exactly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Exactly, as in looked ___ like his father (4 wds.)"
+        ],
+        "expression": "for all the world"
+      }
+    ]
+  },
+  {
+    "answer": "FREEDOMOFSPEECH",
+    "senses": [
+      {
+        "meaning": "right of expression",
+        "topics": [
+          "civics"
+        ],
+        "clues": [
+          "Civil liberty protecting expression from government restriction (3 wds.)"
+        ],
+        "expression": "freedom of speech"
+      }
+    ]
+  },
+  {
+    "answer": "FREIGHTER",
+    "senses": [
+      {
+        "meaning": "cargo ship",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Ship that carries goods rather than passengers"
+        ],
+        "expression": "freighter"
+      }
+    ]
+  },
+  {
+    "answer": "FRENCHQUARTER",
+    "senses": [
+      {
+        "meaning": "New Orleans historic district",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Historic New Orleans neighborhood containing Bourbon Street (2 wds.)"
+        ],
+        "expression": "French Quarter"
+      }
+    ]
+  },
+  {
+    "answer": "GETTHEBESTOF",
+    "senses": [
+      {
+        "meaning": "overcome",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Gain the upper hand over (4 wds.)"
+        ],
+        "expression": "get the best of"
+      }
+    ]
+  },
+  {
+    "answer": "GIVEAHIGHFIVE",
+    "senses": [
+      {
+        "meaning": "slap raised hands",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Celebrate with a slap of raised palms (4 wds.)"
+        ],
+        "expression": "give a high five"
+      }
+    ]
+  },
+  {
+    "answer": "GOHAYWIRE",
+    "senses": [
+      {
+        "meaning": "malfunction erratically",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Start behaving in a wildly erratic way (2 wds.)"
+        ],
+        "expression": "go haywire"
+      }
+    ]
+  },
+  {
+    "answer": "GOOFFYOURROCKER",
+    "senses": [
+      {
+        "meaning": "become irrational",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Become irrational, in a colloquial idiom (4 wds.)"
+        ],
+        "expression": "go off your rocker"
+      }
+    ]
+  },
+  {
+    "answer": "GYMNASIUMS",
+    "senses": [
+      {
+        "meaning": "indoor athletic halls",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Indoor halls for exercise and sports"
+        ],
+        "expression": "gymnasiums"
+      }
+    ]
+  },
+  {
+    "answer": "HAIRSTYLIST",
+    "senses": [
+      {
+        "meaning": "hairdressing professional",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Salon worker who cuts and arranges locks"
+        ],
+        "expression": "hairstylist"
+      }
+    ]
+  },
+  {
+    "answer": "HANKERING",
+    "senses": [
+      {
+        "meaning": "strong desire",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Strong longing for something, informally"
+        ],
+        "expression": "hankering"
+      }
+    ]
+  },
+  {
+    "answer": "HASHOUT",
+    "senses": [
+      {
+        "meaning": "discuss to resolve",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Talk through the details of a disagreement (2 wds.)"
+        ],
+        "expression": "hash out"
+      }
+    ]
+  },
+  {
+    "answer": "HAVEAGOODCHANCE",
+    "senses": [
+      {
+        "meaning": "be likely to succeed",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Stand a reasonable prospect of success (4 wds.)"
+        ],
+        "expression": "have a good chance"
+      }
+    ]
+  },
+  {
+    "answer": "HIGHTEA",
+    "senses": [
+      {
+        "meaning": "substantial evening meal",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Substantial evening meal in traditional British usage (2 wds.)"
+        ],
+        "expression": "high tea"
+      }
+    ]
+  },
+  {
+    "answer": "HITRECORDS",
+    "senses": [
+      {
+        "meaning": "popular recordings",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Popular releases that have climbed the music charts (2 wds.)"
+        ],
+        "expression": "hit records"
+      }
+    ]
+  },
+  {
+    "answer": "HOECAKE",
+    "senses": [
+      {
+        "meaning": "cornmeal cake",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Flat cornmeal cake associated with Southern cooking"
+        ],
+        "expression": "hoecake"
+      }
+    ]
+  },
+  {
+    "answer": "HOMEBODIES",
+    "senses": [
+      {
+        "meaning": "people who prefer home",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "People who would rather stay in than go out"
+        ],
+        "expression": "homebodies"
+      }
+    ]
+  },
+  {
+    "answer": "HONORARYDEGREES",
+    "senses": [
+      {
+        "meaning": "academic distinctions",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Academic distinctions awarded without the usual course of study (2 wds.)"
+        ],
+        "expression": "honorary degrees"
+      }
+    ]
+  },
+  {
+    "answer": "HOPEAGAINSTHOPE",
+    "senses": [
+      {
+        "meaning": "remain optimistic despite odds",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Keep believing despite extremely slim prospects (3 wds.)"
+        ],
+        "expression": "hope against hope"
+      }
+    ]
+  },
+  {
+    "answer": "HORNETSTING",
+    "senses": [
+      {
+        "meaning": "insect puncture",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Painful puncture inflicted by a large wasp (2 wds.)"
+        ],
+        "expression": "hornet sting"
+      }
+    ]
+  },
+  {
+    "answer": "HORSEANDBUGGY",
+    "senses": [
+      {
+        "meaning": "horse-drawn carriage",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Old-fashioned transport drawn by a single animal (3 wds.)"
+        ],
+        "expression": "horse and buggy"
+      }
+    ]
+  },
+  {
+    "answer": "HOTCOCOA",
+    "senses": [
+      {
+        "meaning": "warm chocolate beverage",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Drink often topped with marshmallows (2 wds.)"
+        ],
+        "expression": "hot cocoa"
+      }
+    ]
+  },
+  {
+    "answer": "HOTMILK",
+    "senses": [
+      {
+        "meaning": "heated dairy drink",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Warm bedtime drink, perhaps (2 wds.)"
+        ],
+        "expression": "hot milk"
+      }
+    ]
+  },
+  {
+    "answer": "HUNTINGGROUND",
+    "senses": [
+      {
+        "meaning": "area for seeking prey",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Area where a predator seeks prey (2 wds.)"
+        ],
+        "expression": "hunting ground"
+      }
+    ]
+  },
+  {
+    "answer": "IMHERE",
+    "senses": [
+      {
+        "meaning": "arrival declaration",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Call to announce one's arrival (2 wds.)"
+        ],
+        "expression": "I'm here"
+      }
+    ]
+  },
+  {
+    "answer": "IMPLIEDWARRANTY",
+    "senses": [
+      {
+        "meaning": "unstated legal assurance",
+        "topics": [
+          "law"
+        ],
+        "clues": [
+          "Product guarantee arising by law without express words (2 wds.)"
+        ],
+        "expression": "implied warranty"
+      }
+    ]
+  },
+  {
+    "answer": "IMPUTABLE",
+    "senses": [
+      {
+        "meaning": "attributable",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Capable of being attributed to someone"
+        ],
+        "expression": "imputable"
+      }
+    ]
+  },
+  {
+    "answer": "INQUESTION",
+    "senses": [
+      {
+        "meaning": "under discussion",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Being discussed or considered (2 wds.)"
+        ],
+        "expression": "in question"
+      }
+    ]
+  },
+  {
+    "answer": "INTUNE",
+    "senses": [
+      {
+        "meaning": "matching correct pitch",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "At the correct musical pitch (2 wds.)"
+        ],
+        "expression": "in tune"
+      }
+    ]
+  },
+  {
+    "answer": "ITSALONGSTORY",
+    "senses": [
+      {
+        "meaning": "explanation too lengthy",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Reply when the explanation would take too much time (4 wds.)"
+        ],
+        "expression": "it's a long story"
+      }
+    ]
+  },
+  {
+    "answer": "IWANTIT",
+    "senses": [
+      {
+        "meaning": "expression of desire",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Child's declaration in a toy store, perhaps (3 wds.)"
+        ],
+        "expression": "I want it"
+      }
+    ]
+  },
+  {
+    "answer": "JUSTWHATIWANTED",
+    "senses": [
+      {
+        "meaning": "expression of satisfaction",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Enthusiastic response to the perfect present (4 wds.)"
+        ],
+        "expression": "just what I wanted"
+      }
+    ]
+  },
+  {
+    "answer": "LACEUP",
+    "senses": [
+      {
+        "meaning": "fasten with laces",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Tie the fastenings on a pair of boots (2 wds.)"
+        ],
+        "expression": "lace up"
+      }
+    ]
+  },
+  {
+    "answer": "LATCHKEYCHILD",
+    "senses": [
+      {
+        "meaning": "unsupervised child after school",
+        "topics": [
+          "family"
+        ],
+        "clues": [
+          "Youngster who comes home to an empty house after school (2 wds.)"
+        ],
+        "expression": "latchkey child"
+      }
+    ]
+  },
+  {
+    "answer": "LATINAMERICAN",
+    "senses": [
+      {
+        "meaning": "from Latin America",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "From a region including Mexico, Chile and Brazil (2 wds.)"
+        ],
+        "expression": "Latin American"
+      }
+    ]
+  },
+  {
+    "answer": "LAWNDARTS",
+    "senses": [
+      {
+        "meaning": "outdoor tossing game",
+        "topics": [
+          "games"
+        ],
+        "clues": [
+          "Pointed throwing implements from a once-popular backyard game (2 wds.)"
+        ],
+        "expression": "lawn darts"
+      }
+    ]
+  },
+  {
+    "answer": "LAYETTE",
+    "senses": [
+      {
+        "meaning": "baby clothing set",
+        "topics": [
+          "family"
+        ],
+        "clues": [
+          "Set of clothes and linens for a newborn"
+        ],
+        "expression": "layette"
+      }
+    ]
+  },
+  {
+    "answer": "LEFTTOCHANCE",
+    "senses": [
+      {
+        "meaning": "not deliberately determined",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Allowed to depend on luck (3 wds.)"
+        ],
+        "expression": "left to chance"
+      }
+    ]
+  },
+  {
+    "answer": "LETEMHAVEIT",
+    "senses": [
+      {
+        "meaning": "attack or rebuke forcefully",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Give them a severe dressing-down, informally (4 wds.)"
+        ],
+        "expression": "let 'em have it"
+      }
+    ]
+  },
+  {
+    "answer": "LICKETYSPLIT",
+    "senses": [
+      {
+        "meaning": "very quickly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "At top speed, colloquially (hyph.)"
+        ],
+        "expression": "lickety-split"
+      }
+    ]
+  },
+  {
+    "answer": "LIFEGUARD",
+    "senses": [
+      {
+        "meaning": "swimmer safety attendant",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Pool attendant watching for swimmers in distress"
+        ],
+        "expression": "lifeguard"
+      }
+    ]
+  },
+  {
+    "answer": "LISTENTO",
+    "senses": [
+      {
+        "meaning": "pay attention to speech",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Pay attention to what someone is saying (2 wds.)"
+        ],
+        "expression": "listen to"
+      }
+    ]
+  },
+  {
+    "answer": "MACKERELSKY",
+    "senses": [
+      {
+        "meaning": "patterned cloud cover",
+        "topics": [
+          "weather"
+        ],
+        "clues": [
+          "Cloud cover resembling rows of fish scales (2 wds.)"
+        ],
+        "expression": "mackerel sky"
+      }
+    ]
+  },
+  {
+    "answer": "MADEACLEANSWEEP",
+    "senses": [
+      {
+        "meaning": "won everything",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Won every contest in a series, idiomatically (4 wds.)"
+        ],
+        "expression": "made a clean sweep"
+      }
+    ]
+  },
+  {
+    "answer": "MAKEABIDFOR",
+    "senses": [
+      {
+        "meaning": "attempt to obtain",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Attempt to win or acquire (4 wds.)"
+        ],
+        "expression": "make a bid for"
+      }
+    ]
+  },
+  {
+    "answer": "MASKINGTAPE",
+    "senses": [
+      {
+        "meaning": "temporary protective adhesive tape",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Adhesive strip used to protect edges while painting (2 wds.)"
+        ],
+        "expression": "masking tape"
+      }
+    ]
+  },
+  {
+    "answer": "MEATHEAD",
+    "senses": [
+      {
+        "meaning": "foolish person",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Dense or foolish person, insultingly"
+        ],
+        "expression": "meathead"
+      }
+    ]
+  },
+  {
+    "answer": "MEGABYTE",
+    "senses": [
+      {
+        "meaning": "digital storage unit",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Storage unit commonly defined as one million bytes"
+        ],
+        "expression": "megabyte"
+      }
+    ]
+  },
+  {
+    "answer": "MILEAGE",
+    "senses": [
+      {
+        "meaning": "distance traveled",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Figure recorded by a car's odometer"
+        ],
+        "expression": "mileage"
+      }
+    ]
+  },
+  {
+    "answer": "MILKCHOCOLATE",
+    "senses": [
+      {
+        "meaning": "chocolate with dairy",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Variety of chocolate containing dairy solids (2 wds.)"
+        ],
+        "expression": "milk chocolate"
+      }
+    ]
+  },
+  {
+    "answer": "MOTHEROFPEARL",
+    "senses": [
+      {
+        "meaning": "iridescent shell lining",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Iridescent material lining some mollusk shells (3 wds.)"
+        ],
+        "expression": "mother of pearl"
+      }
+    ]
+  },
+  {
+    "answer": "MUDPIE",
+    "senses": [
+      {
+        "meaning": "pretend food",
+        "topics": [
+          "childhood"
+        ],
+        "clues": [
+          "Pretend pastry made in a sandbox (2 wds.)"
+        ],
+        "expression": "mud pie"
+      }
+    ]
+  },
+  {
+    "answer": "MUSICALSAWS",
+    "senses": [
+      {
+        "meaning": "bowed metal instruments",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Flexible metal blades played with a bow to produce gliding notes (2 wds.)"
+        ],
+        "expression": "musical saws"
+      }
+    ]
+  },
+  {
+    "answer": "MUTABLE",
+    "senses": [
+      {
+        "meaning": "changeable",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Capable of being altered"
+        ],
+        "expression": "mutable"
+      }
+    ]
+  },
+  {
+    "answer": "NATIONALDEBT",
+    "senses": [
+      {
+        "meaning": "government borrowing total",
+        "topics": [
+          "finance"
+        ],
+        "clues": [
+          "Total outstanding borrowing of a country's government (2 wds.)"
+        ],
+        "expression": "national debt"
+      }
+    ]
+  },
+  {
+    "answer": "NIPSINTHEBUD",
+    "senses": [
+      {
+        "meaning": "stops early",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Stops a problem before it fully develops (4 wds.)"
+        ],
+        "expression": "nips in the bud"
+      }
+    ]
+  },
+  {
+    "answer": "NOODLECASSEROLE",
+    "senses": [
+      {
+        "meaning": "baked pasta dish",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Oven-baked pasta dish often served family-style (2 wds.)"
+        ],
+        "expression": "noodle casserole"
+      }
+    ]
+  },
+  {
+    "answer": "NOTONABET",
+    "senses": [
+      {
+        "meaning": "emphatic refusal",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Absolutely not, in a wagering idiom (4 wds.)"
+        ],
+        "expression": "not on a bet"
+      }
+    ]
+  },
+  {
+    "answer": "OATMEALCOOKIE",
+    "senses": [
+      {
+        "meaning": "oat-based biscuit",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Biscuit often baked with rolled oats and raisins (2 wds.)"
+        ],
+        "expression": "oatmeal cookie"
+      }
+    ]
+  },
+  {
+    "answer": "ONNOOCCASION",
+    "senses": [
+      {
+        "meaning": "never",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Never, in three words"
+        ],
+        "expression": "on no occasion"
+      }
+    ]
+  },
+  {
+    "answer": "ONTHEBRINKOF",
+    "senses": [
+      {
+        "meaning": "about to experience",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Very close to experiencing (4 wds.)"
+        ],
+        "expression": "on the brink of"
+      }
+    ]
+  },
+  {
+    "answer": "ORDERIN",
+    "senses": [
+      {
+        "meaning": "request food delivery",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Request delivery instead of cooking dinner (2 wds.)"
+        ],
+        "expression": "order in"
+      }
+    ]
+  },
+  {
+    "answer": "OUTINTHEOPEN",
+    "senses": [
+      {
+        "meaning": "no longer concealed",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "No longer kept secret (4 wds.)"
+        ],
+        "expression": "out in the open"
+      }
+    ]
+  },
+  {
+    "answer": "OXYGENMASKS",
+    "senses": [
+      {
+        "meaning": "breathing equipment",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Emergency breathing equipment in an aircraft cabin (2 wds.)"
+        ],
+        "expression": "oxygen masks"
+      }
+    ]
+  },
+  {
+    "answer": "PAGEORIENTATION",
+    "senses": [
+      {
+        "meaning": "portrait or landscape layout",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Print setting that chooses portrait or landscape (2 wds.)"
+        ],
+        "expression": "page orientation"
+      }
+    ]
+  },
+  {
+    "answer": "PAREXCELLENCE",
+    "senses": [
+      {
+        "meaning": "preeminent example",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Above all others, from French (2 wds.)"
+        ],
+        "expression": "par excellence"
+      }
+    ]
+  },
+  {
+    "answer": "PARTICIPLES",
+    "senses": [
+      {
+        "meaning": "verb forms",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Verb forms such as falling in falling leaves or broken in broken glass"
+        ],
+        "expression": "participles"
+      }
+    ]
+  },
+  {
+    "answer": "PAVLOVIAN",
+    "senses": [
+      {
+        "meaning": "conditioned response related",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Like a learned response elicited by a previously neutral cue"
+        ],
+        "expression": "Pavlovian"
+      }
+    ]
+  },
+  {
+    "answer": "PERKEDUP",
+    "senses": [
+      {
+        "meaning": "became more cheerful",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Brightened after hearing some good news (2 wds.)"
+        ],
+        "expression": "perked up"
+      }
+    ]
+  },
+  {
+    "answer": "PERMANENCE",
+    "senses": [
+      {
+        "meaning": "lasting quality",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Quality of being expected to last indefinitely"
+        ],
+        "expression": "permanence"
+      }
+    ]
+  },
+  {
+    "answer": "PERMANENTPRESS",
+    "senses": [
+      {
+        "meaning": "wrinkle-resistant finish",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Fabric treatment intended to resist creasing (2 wds.)"
+        ],
+        "expression": "permanent press"
+      }
+    ]
+  },
+  {
+    "answer": "PIZZAGREASE",
+    "senses": [
+      {
+        "meaning": "oil from pizza",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Oily residue left on a cardboard delivery box, perhaps (2 wds.)"
+        ],
+        "expression": "pizza grease"
+      }
+    ]
+  },
+  {
+    "answer": "PLASTICBAG",
+    "senses": [
+      {
+        "meaning": "flexible polymer container",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Flexible container for groceries, perhaps (2 wds.)"
+        ],
+        "expression": "plastic bag"
+      }
+    ]
+  },
+  {
+    "answer": "POLECAT",
+    "senses": [
+      {
+        "meaning": "mustelid",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "European relative of the domesticated ferret"
+        ],
+        "expression": "polecat"
+      }
+    ]
+  },
+  {
+    "answer": "POPINJAY",
+    "senses": [
+      {
+        "meaning": "conceited person",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Vain, showy person, in old-fashioned usage"
+        ],
+        "expression": "popinjay"
+      }
+    ]
+  },
+  {
+    "answer": "POSTAGESTAMPS",
+    "senses": [
+      {
+        "meaning": "postal payment labels",
+        "topics": [
+          "communication"
+        ],
+        "clues": [
+          "Small adhesive labels paying for mail delivery (2 wds.)"
+        ],
+        "expression": "postage stamps"
+      }
+    ]
+  },
+  {
+    "answer": "POUNDIT",
+    "senses": [
+      {
+        "meaning": "fist bump request",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Invitation to a fist bump, informally (2 wds.)"
+        ],
+        "expression": "pound it"
+      }
+    ]
+  },
+  {
+    "answer": "PREPAIDINTEREST",
+    "senses": [
+      {
+        "meaning": "interest paid in advance",
+        "topics": [
+          "finance"
+        ],
+        "clues": [
+          "Borrowing charge paid in advance (2 wds.)"
+        ],
+        "expression": "prepaid interest"
+      }
+    ]
+  },
+  {
+    "answer": "PREPOSTEROUS",
+    "senses": [
+      {
+        "meaning": "absurd",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Utterly contrary to common sense"
+        ],
+        "expression": "preposterous"
+      }
+    ]
+  },
+  {
+    "answer": "PRODUCTIONLINES",
+    "senses": [
+      {
+        "meaning": "manufacturing sequences",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Arrangements of factory stations for successive operations (2 wds.)"
+        ],
+        "expression": "production lines"
+      }
+    ]
+  },
+  {
+    "answer": "PROVINGGROUND",
+    "senses": [
+      {
+        "meaning": "testing place",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Place where an experimental design is put to the test (2 wds.)"
+        ],
+        "expression": "proving ground"
+      }
+    ]
+  },
+  {
+    "answer": "PSALMIST",
+    "senses": [
+      {
+        "meaning": "composer of sacred songs",
+        "topics": [
+          "religion"
+        ],
+        "clues": [
+          "Writer of sacred songs of praise"
+        ],
+        "expression": "psalmist"
+      }
+    ]
+  },
+  {
+    "answer": "PUBLICFIGURE",
+    "senses": [
+      {
+        "meaning": "widely known person",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Person prominent in public life (2 wds.)"
+        ],
+        "expression": "public figure"
+      }
+    ]
+  },
+  {
+    "answer": "PUTTOBED",
+    "senses": [
+      {
+        "meaning": "prepare for sleep",
+        "topics": [
+          "family"
+        ],
+        "clues": [
+          "Tuck a child in for the night (3 wds.)"
+        ],
+        "expression": "put to bed"
+      }
+    ]
+  },
+  {
+    "answer": "QUANTUMPHYSICS",
+    "senses": [
+      {
+        "meaning": "physics of quantum systems",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Branch of science dealing with discrete energy levels and wavefunctions (2 wds.)"
+        ],
+        "expression": "quantum physics"
+      }
+    ]
+  },
+  {
+    "answer": "QUESTIONNAIRES",
+    "senses": [
+      {
+        "meaning": "survey forms",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Forms containing questions for survey respondents"
+        ],
+        "expression": "questionnaires"
+      }
+    ]
+  },
+  {
+    "answer": "RAVEUPS",
+    "senses": [
+      {
+        "meaning": "lively celebrations",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Lively parties, in British slang (hyph.)"
+        ],
+        "expression": "rave-ups"
+      }
+    ]
+  },
+  {
+    "answer": "RINGMASTERS",
+    "senses": [
+      {
+        "meaning": "circus presenters",
+        "topics": [
+          "performing arts"
+        ],
+        "clues": [
+          "Circus presenters who introduce acts"
+        ],
+        "expression": "ringmasters"
+      }
+    ]
+  },
+  {
+    "answer": "ROOMIES",
+    "senses": [
+      {
+        "meaning": "roommates",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "People sharing an apartment, informally"
+        ],
+        "expression": "roomies"
+      }
+    ]
+  },
+  {
+    "answer": "ROSETTES",
+    "senses": [
+      {
+        "meaning": "rose-shaped ornaments",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Circular decorations resembling flowers"
+        ],
+        "expression": "rosettes"
+      }
+    ]
+  },
+  {
+    "answer": "SAVINGSACCOUNTS",
+    "senses": [
+      {
+        "meaning": "interest bearing bank accounts",
+        "topics": [
+          "finance"
+        ],
+        "clues": [
+          "Bank deposits intended for accumulating funds (2 wds.)"
+        ],
+        "expression": "savings accounts"
+      }
+    ]
+  },
+  {
+    "answer": "SAVINGUP",
+    "senses": [
+      {
+        "meaning": "accumulating funds",
+        "topics": [
+          "finance"
+        ],
+        "clues": [
+          "Putting money aside for a purchase (2 wds.)"
+        ],
+        "expression": "saving up"
+      }
+    ]
+  },
+  {
+    "answer": "SEALSUP",
+    "senses": [
+      {
+        "meaning": "closes airtight",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Closes an opening so air cannot get through (2 wds.)"
+        ],
+        "expression": "seals up"
+      }
+    ]
+  },
+  {
+    "answer": "SEASIDERESORT",
+    "senses": [
+      {
+        "meaning": "coastal holiday destination",
+        "topics": [
+          "travel"
+        ],
+        "clues": [
+          "Vacation destination beside the ocean (2 wds.)"
+        ],
+        "expression": "seaside resort"
+      }
+    ]
+  },
+  {
+    "answer": "SEDIMENTARYROCK",
+    "senses": [
+      {
+        "meaning": "rock formed from deposited material",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Sandstone or shale, for example (2 wds.)"
+        ],
+        "expression": "sedimentary rock"
+      }
+    ]
+  },
+  {
+    "answer": "SEVENTYEIGHT",
+    "senses": [
+      {
+        "meaning": "number",
+        "topics": [
+          "math"
+        ],
+        "clues": [
+          "Number of degrees in an angle twelve degrees short of a right angle (hyph.)"
+        ],
+        "expression": "seventy-eight"
+      }
+    ]
+  },
+  {
+    "answer": "SHAKESLIKEALEAF",
+    "senses": [
+      {
+        "meaning": "trembles greatly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Trembles with fear, idiomatically (4 wds.)"
+        ],
+        "expression": "shakes like a leaf"
+      }
+    ]
+  },
+  {
+    "answer": "SHEEPHERDER",
+    "senses": [
+      {
+        "meaning": "flock tender",
+        "topics": [
+          "farming"
+        ],
+        "clues": [
+          "Worker tending a flock of woolly animals"
+        ],
+        "expression": "sheepherder"
+      }
+    ]
+  },
+  {
+    "answer": "SHILLYSHALLYING",
+    "senses": [
+      {
+        "meaning": "indecisive delay",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Wasting time through indecision (hyph.)"
+        ],
+        "expression": "shilly-shallying"
+      }
+    ]
+  },
+  {
+    "answer": "SHOOTHOOPS",
+    "senses": [
+      {
+        "meaning": "play casual basketball",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Practice sinking baskets, informally (2 wds.)"
+        ],
+        "expression": "shoot hoops"
+      }
+    ]
+  },
+  {
+    "answer": "SHORTSLEEVED",
+    "senses": [
+      {
+        "meaning": "with abbreviated sleeves",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Like a shirt that leaves the forearms bare (hyph.)"
+        ],
+        "expression": "short-sleeved"
+      }
+    ]
+  },
+  {
+    "answer": "SHOTGUNWEDDINGS",
+    "senses": [
+      {
+        "meaning": "marriages under pressure",
+        "topics": [
+          "family"
+        ],
+        "clues": [
+          "Marriages hurried along by an unplanned pregnancy, informally (2 wds.)"
+        ],
+        "expression": "shotgun weddings"
+      }
+    ]
+  },
+  {
+    "answer": "SHOVELED",
+    "senses": [
+      {
+        "meaning": "moved with a shovel",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Cleared snow with a scooping tool"
+        ],
+        "expression": "shoveled"
+      }
+    ]
+  },
+  {
+    "answer": "SIDETRACKED",
+    "senses": [
+      {
+        "meaning": "diverted from task",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Distracted from the matter at hand"
+        ],
+        "expression": "sidetracked"
+      }
+    ]
+  },
+  {
+    "answer": "SILICONE",
+    "senses": [
+      {
+        "meaning": "synthetic polymer material",
+        "topics": [
+          "materials"
+        ],
+        "clues": [
+          "Flexible heat-resistant material used in many baking mats"
+        ],
+        "expression": "silicone"
+      }
+    ]
+  },
+  {
+    "answer": "SILVERSIDE",
+    "senses": [
+      {
+        "meaning": "cut of beef",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Cut of beef from the hindquarters, in British usage"
+        ],
+        "expression": "silverside"
+      }
+    ]
+  },
+  {
+    "answer": "SITNEXTTO",
+    "senses": [
+      {
+        "meaning": "be seated beside",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Take a seat beside (3 wds.)"
+        ],
+        "expression": "sit next to"
+      }
+    ]
+  },
+  {
+    "answer": "SKIRTINGBOARDS",
+    "senses": [
+      {
+        "meaning": "baseboard moldings",
+        "topics": [
+          "architecture"
+        ],
+        "clues": [
+          "Trim running along the bottom of walls, in British usage (2 wds.)"
+        ],
+        "expression": "skirting boards"
+      }
+    ]
+  },
+  {
+    "answer": "SLOWDANCING",
+    "senses": [
+      {
+        "meaning": "gentle partnered dancing",
+        "topics": [
+          "dance"
+        ],
+        "clues": [
+          "Moving with a partner to a leisurely ballad (2 wds.)"
+        ],
+        "expression": "slow dancing"
+      }
+    ]
+  },
+  {
+    "answer": "SMEARCAMPAIGN",
+    "senses": [
+      {
+        "meaning": "effort to damage reputation",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Organized effort to ruin someone's reputation (2 wds.)"
+        ],
+        "expression": "smear campaign"
+      }
+    ]
+  },
+  {
+    "answer": "SMOKINGJACKET",
+    "senses": [
+      {
+        "meaning": "informal indoor coat",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Informal house coat traditionally worn while enjoying a cigar (2 wds.)"
+        ],
+        "expression": "smoking jacket"
+      }
+    ]
+  },
+  {
+    "answer": "SOAKINGWET",
+    "senses": [
+      {
+        "meaning": "extremely wet",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Like clothes caught in a downpour (2 wds.)"
+        ],
+        "expression": "soaking wet"
+      }
+    ]
+  },
+  {
+    "answer": "SOCIALSERVICE",
+    "senses": [
+      {
+        "meaning": "community assistance",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Public or charitable assistance for people in need (2 wds.)"
+        ],
+        "expression": "social service"
+      }
+    ]
+  },
+  {
+    "answer": "SPELLOUT",
+    "senses": [
+      {
+        "meaning": "explain explicitly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Explain something without leaving details implicit (2 wds.)"
+        ],
+        "expression": "spell out"
+      }
+    ]
+  },
+  {
+    "answer": "SPENDINGMONEY",
+    "senses": [
+      {
+        "meaning": "discretionary cash",
+        "topics": [
+          "finance"
+        ],
+        "clues": [
+          "Cash set aside for little personal purchases (2 wds.)"
+        ],
+        "expression": "spending money"
+      }
+    ]
+  },
+  {
+    "answer": "STAFFOFFICER",
+    "senses": [
+      {
+        "meaning": "military planning officer",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Military officer assigned to administrative or planning duties (2 wds.)"
+        ],
+        "expression": "staff officer"
+      }
+    ]
+  },
+  {
+    "answer": "STATECAPITALS",
+    "senses": [
+      {
+        "meaning": "regional government seats",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Seats of government such as Sacramento and Albany (2 wds.)"
+        ],
+        "expression": "state capitals"
+      }
+    ]
+  },
+  {
+    "answer": "STORMCLOUDS",
+    "senses": [
+      {
+        "meaning": "clouds associated with storms",
+        "topics": [
+          "weather"
+        ],
+        "clues": [
+          "Dark masses gathering before a thunderstorm (2 wds.)"
+        ],
+        "expression": "storm clouds"
+      }
+    ]
+  },
+  {
+    "answer": "STRAIGHTARROW",
+    "senses": [
+      {
+        "meaning": "scrupulously honest person",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Scrupulously honest and conventional person, informally (2 wds.)"
+        ],
+        "expression": "straight arrow"
+      }
+    ]
+  },
+  {
+    "answer": "STRESSFRACTURES",
+    "senses": [
+      {
+        "meaning": "bone cracks from repeated force",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Tiny bone cracks caused by repetitive loading (2 wds.)"
+        ],
+        "expression": "stress fractures"
+      }
+    ]
+  },
+  {
+    "answer": "SUBDUING",
+    "senses": [
+      {
+        "meaning": "bringing under control",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Bringing under control"
+        ],
+        "expression": "subduing"
+      }
+    ]
+  },
+  {
+    "answer": "SUBJECTMATTER",
+    "senses": [
+      {
+        "meaning": "topic of discussion",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Content that a lecture is concerned with (2 wds.)"
+        ],
+        "expression": "subject matter"
+      }
+    ]
+  },
+  {
+    "answer": "SUBSCRIPT",
+    "senses": [
+      {
+        "meaning": "lowered text character",
+        "topics": [
+          "writing"
+        ],
+        "clues": [
+          "Lowered character, such as the 2 in H₂O"
+        ],
+        "expression": "subscript"
+      }
+    ]
+  },
+  {
+    "answer": "SWALLOWSTHEBAIT",
+    "senses": [
+      {
+        "meaning": "falls for deception",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Falls for a trick, figuratively (3 wds.)"
+        ],
+        "expression": "swallows the bait"
+      }
+    ]
+  },
+  {
+    "answer": "SWINGSBY",
+    "senses": [
+      {
+        "meaning": "visits briefly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Stops in for a quick visit, informally (2 wds.)"
+        ],
+        "expression": "swings by"
+      }
+    ]
+  },
+  {
+    "answer": "SWIVELCHAIR",
+    "senses": [
+      {
+        "meaning": "rotating seat",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Office seat that can turn on its base (2 wds.)"
+        ],
+        "expression": "swivel chair"
+      }
+    ]
+  },
+  {
+    "answer": "TAKESALOADOFF",
+    "senses": [
+      {
+        "meaning": "rests",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Sits down and rests, informally (4 wds.)"
+        ],
+        "expression": "takes a load off"
+      }
+    ]
+  },
+  {
+    "answer": "TAMPEREDWITH",
+    "senses": [
+      {
+        "meaning": "interfered improperly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Interfered with something without permission (2 wds.)"
+        ],
+        "expression": "tampered with"
+      }
+    ]
+  },
+  {
+    "answer": "TARNISHABLE",
+    "senses": [
+      {
+        "meaning": "able to lose luster",
+        "topics": [
+          "materials"
+        ],
+        "clues": [
+          "Susceptible to developing a dull surface film"
+        ],
+        "expression": "tarnishable"
+      }
+    ]
+  },
+  {
+    "answer": "TARTARICACID",
+    "senses": [
+      {
+        "meaning": "organic acid in grapes",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Organic acid naturally abundant in grapes (2 wds.)"
+        ],
+        "expression": "tartaric acid"
+      }
+    ]
+  },
+  {
+    "answer": "THANKGOD",
+    "senses": [
+      {
+        "meaning": "expression of relief",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Exclamation of heartfelt relief (2 wds.)"
+        ],
+        "expression": "thank God"
+      }
+    ]
+  },
+  {
+    "answer": "THEWORSEFORWEAR",
+    "senses": [
+      {
+        "meaning": "damaged by use",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Looking rather battered after use (4 wds.)"
+        ],
+        "expression": "the worse for wear"
+      }
+    ]
+  },
+  {
+    "answer": "TRAIPSES",
+    "senses": [
+      {
+        "meaning": "walks wearily",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Walks about wearily or aimlessly"
+        ],
+        "expression": "traipses"
+      }
+    ]
+  },
+  {
+    "answer": "TRAPEZES",
+    "senses": [
+      {
+        "meaning": "acrobatic swings",
+        "topics": [
+          "performing arts"
+        ],
+        "clues": [
+          "Bars suspended from ropes for aerial acrobats"
+        ],
+        "expression": "trapezes"
+      }
+    ]
+  },
+  {
+    "answer": "TRYANDTRYAGAIN",
+    "senses": [
+      {
+        "meaning": "persist",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Persist despite repeated failure (4 wds.)"
+        ],
+        "expression": "try and try again"
+      }
+    ]
+  },
+  {
+    "answer": "UNDILUTED",
+    "senses": [
+      {
+        "meaning": "not weakened with liquid",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Like juice to which no water has been added"
+        ],
+        "expression": "undiluted"
+      }
+    ]
+  },
+  {
+    "answer": "VENERATE",
+    "senses": [
+      {
+        "meaning": "regard reverently",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Regard with deep reverence"
+        ],
+        "expression": "venerate"
+      }
+    ]
+  },
+  {
+    "answer": "VETOPROOF",
+    "senses": [
+      {
+        "meaning": "able to override veto",
+        "topics": [
+          "civics"
+        ],
+        "clues": [
+          "Like a legislative majority large enough to override an executive rejection (hyph.)"
+        ],
+        "expression": "veto-proof"
+      }
+    ]
+  },
+  {
+    "answer": "WEDDINGBAND",
+    "senses": [
+      {
+        "meaning": "marital ring",
+        "topics": [
+          "family"
+        ],
+        "clues": [
+          "Ring exchanged at a marriage ceremony (2 wds.)"
+        ],
+        "expression": "wedding band"
+      }
+    ]
+  },
+  {
+    "answer": "WELOST",
+    "senses": [
+      {
+        "meaning": "admission of defeat",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Admission from the defeated team (2 wds.)"
+        ],
+        "expression": "we lost"
+      }
+    ]
+  },
+  {
+    "answer": "WHITECOLLARJOB",
+    "senses": [
+      {
+        "meaning": "office occupation",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Office-based occupation, as opposed to manual labor (3 wds., hyph.)"
+        ],
+        "expression": "white-collar job"
+      }
+    ]
+  },
+  {
+    "answer": "WHITERUSSIAN",
+    "senses": [
+      {
+        "meaning": "cream cocktail",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Cocktail typically made with vodka, coffee liqueur and cream (2 wds.)"
+        ],
+        "expression": "White Russian"
+      }
+    ]
+  },
+  {
+    "answer": "WORKPIECE",
+    "senses": [
+      {
+        "meaning": "object being machined",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Object being shaped by a machine tool"
+        ],
+        "expression": "workpiece"
+      }
+    ]
+  },
+  {
+    "answer": "WRISTBAND",
+    "senses": [
+      {
+        "meaning": "band worn around wrist",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Strip worn by a concertgoer as proof of admission, perhaps"
+        ],
+        "expression": "wristband"
+      }
+    ]
+  },
+  {
+    "answer": "YEAROFTHETIGER",
+    "senses": [
+      {
+        "meaning": "Chinese zodiac year",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Chinese zodiac year following that of the Ox (4 wds.)"
+        ],
+        "expression": "Year of the Tiger"
+      }
+    ]
+  }
+]
