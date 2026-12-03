@@ -73,8 +73,8 @@
           "music"
         ],
         "clues": [
-          "Playing music together without a fixed arrangement",
-          "Improvising with fellow musicians, informally"
+          "Improvising with other musicians, informally",
+          "What players might do together at an informal music session"
         ]
       }
     ]
@@ -723,7 +723,7 @@
         ],
         "clues": [
           "Opening play in a football match",
-          "Start of play after the referee's opening whistle, in soccer"
+          "What begins each half of a soccer match"
         ]
       }
     ]
@@ -1261,16 +1261,6 @@
           "Small printed sheet giving information",
           "Handout advertising a local event"
         ]
-      },
-      {
-        "expression": "leaflet",
-        "meaning": "small printed sheet",
-        "topics": [
-          "literature"
-        ],
-        "clues": [
-          "Printed handout"
-        ]
       }
     ]
   },
@@ -1648,8 +1638,8 @@
           "home"
         ],
         "clues": [
-          "Without a covering lid",
-          "Like an open container with no top"
+          "Having no removable top",
+          "Like an uncovered jar"
         ]
       }
     ]
@@ -1831,8 +1821,8 @@
           "nature"
         ],
         "clues": [
-          "Young lion (2 wds.)",
-          "Youngster in a pride (2 wds.)"
+          "Youngster in a pride (2 wds.)",
+          "Offspring born to a lioness (2 wds.)"
         ]
       }
     ]
@@ -1973,7 +1963,7 @@
           "language"
         ],
         "clues": [
-          "Subsist on (2 wds.)",
+          "Get one's nourishment from (2 wds.)",
           "Depend on for sustenance (2 wds.)"
         ]
       }
@@ -2223,8 +2213,7 @@
           "society"
         ],
         "clues": [
-          "Make a brief visit (___ on) (2 wds.)",
-          "Stop by to check someone's welfare (___ on) (2 wds.)"
+          "Pay a brief visit (2 wds.)"
         ]
       }
     ]
@@ -2527,7 +2516,8 @@
           "language"
         ],
         "clues": [
-          "Remaining concealed while waiting"
+          "Staying concealed while waiting",
+          "Hiding in the shadows, perhaps"
         ]
       }
     ]
@@ -3032,7 +3022,7 @@
     "senses": [
       {
         "expression": "marquee",
-        "meaning": "canopy or sign above an entrance",
+        "meaning": "theater sign above an entrance",
         "topics": [
           "arts"
         ],
@@ -3535,12 +3525,13 @@
     "senses": [
       {
         "expression": "mildly",
-        "meaning": "to a moderate degree",
+        "meaning": "to a slight degree",
         "topics": [
           "language"
         ],
         "clues": [
-          "To a moderate degree"
+          "To a slight degree",
+          "Without great intensity"
         ]
       }
     ]
@@ -4009,7 +4000,7 @@
           "nature"
         ],
         "clues": [
-          "Illuminated by the Moon",
+          "Naturally illuminated on a clear night, perhaps",
           "Like a landscape beneath a bright full moon"
         ]
       }
