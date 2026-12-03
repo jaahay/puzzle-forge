@@ -1,0 +1,5539 @@
+[
+  {
+    "answer": "FABRIC",
+    "senses": [
+      {
+        "expression": "fabric",
+        "meaning": "woven or knitted material",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Material sold by the yard at a sewing shop",
+          "What a dressmaker cuts before stitching"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FACING",
+    "senses": [
+      {
+        "expression": "facing",
+        "meaning": "oriented toward",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Looking in the direction of",
+          "With the front turned toward"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FACTORY",
+    "senses": [
+      {
+        "expression": "factory",
+        "meaning": "manufacturing facility",
+        "topics": [
+          "industry"
+        ],
+        "clues": [
+          "Building where goods are manufactured",
+          "Workplace with an assembly line, perhaps"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FACTUAL",
+    "senses": [
+      {
+        "expression": "factual",
+        "meaning": "based on facts",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Concerned with what actually happened",
+          "Not invented, as the details in a report"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FACULTY",
+    "senses": [
+      {
+        "expression": "faculty",
+        "meaning": "academic teaching staff",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Professors collectively",
+          "Teaching staff at a university"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FAINTER",
+    "senses": [
+      {
+        "expression": "fainter",
+        "meaning": "less perceptible",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Harder to hear, as a distant sound"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FAIRER",
+    "senses": [
+      {
+        "expression": "fairer",
+        "meaning": "more equitable",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "More impartial in judgment"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FAIREST",
+    "senses": [
+      {
+        "expression": "fairest",
+        "meaning": "most equitable",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Least biased of all"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FALLACY",
+    "senses": [
+      {
+        "expression": "fallacy",
+        "meaning": "mistaken reasoning",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Error in reasoning",
+          "Fault in an otherwise persuasive argument"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FAMINE",
+    "senses": [
+      {
+        "expression": "famine",
+        "meaning": "severe food scarcity",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Widespread shortage of food",
+          "Crisis in which a population lacks enough to eat"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FANTASY",
+    "senses": [
+      {
+        "expression": "fantasy",
+        "meaning": "imaginative fiction",
+        "topics": [
+          "literature"
+        ],
+        "clues": [
+          "Genre featuring invented worlds and magic",
+          "Bookshop section for tales of sorcery and dragons, often"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FARMER",
+    "senses": [
+      {
+        "expression": "farmer",
+        "meaning": "agricultural worker",
+        "topics": [
+          "garden"
+        ],
+        "clues": [
+          "Person who raises crops or livestock",
+          "Worker who might plow a field"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FARMERS",
+    "senses": [
+      {
+        "expression": "farmers",
+        "meaning": "agricultural workers",
+        "topics": [
+          "garden"
+        ],
+        "clues": [
+          "People who cultivate the land",
+          "Many tractor owners"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FATHERS",
+    "senses": [
+      {
+        "expression": "fathers",
+        "meaning": "male parents",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Dads"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FAUCET",
+    "senses": [
+      {
+        "expression": "faucet",
+        "meaning": "water outlet control",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Handle-operated outlet above a sink",
+          "What you turn on to fill a basin"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FAULTY",
+    "senses": [
+      {
+        "expression": "faulty",
+        "meaning": "defective",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Not functioning as it should",
+          "Like a switch with a broken contact"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FAVORED",
+    "senses": [
+      {
+        "expression": "favored",
+        "meaning": "preferred",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Given preference over others",
+          "Selected as more desirable"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FAVORS",
+    "senses": [
+      {
+        "expression": "favors",
+        "meaning": "acts of kindness",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Helpful deeds for friends",
+          "Things you might ask a neighbor to do"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FEARED",
+    "senses": [
+      {
+        "expression": "feared",
+        "meaning": "regarded with fear",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Was afraid of"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FEARING",
+    "senses": [
+      {
+        "expression": "fearing",
+        "meaning": "feeling apprehension",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Being afraid of"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FEEBLE",
+    "senses": [
+      {
+        "expression": "feeble",
+        "meaning": "physically weak",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Lacking strength",
+          "Like a barely audible voice, perhaps"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FELLOW",
+    "senses": [
+      {
+        "expression": "fellow",
+        "meaning": "man",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "A chap or guy"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FELLOWS",
+    "senses": [
+      {
+        "expression": "fellows",
+        "meaning": "companions or colleagues",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Associates in the same group",
+          "One's peers"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FENDER",
+    "senses": [
+      {
+        "expression": "fender",
+        "meaning": "vehicle wheel covering",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Car panel above a wheel",
+          "Bodywork that may be dented in a minor collision"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FENDERS",
+    "senses": [
+      {
+        "expression": "fenders",
+        "meaning": "vehicle wheel coverings",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Car panels surrounding the wheels",
+          "Body panels near a car's tires"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FIBERS",
+    "senses": [
+      {
+        "expression": "fibers",
+        "meaning": "threadlike strands",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Strands from which yarn may be spun",
+          "Tiny threads that can make up cloth"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FICTION",
+    "senses": [
+      {
+        "expression": "fiction",
+        "meaning": "invented narrative",
+        "topics": [
+          "literature"
+        ],
+        "clues": [
+          "Stories that are not presented as true",
+          "What a novelist typically writes"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FIDDLE",
+    "senses": [
+      {
+        "expression": "fiddle",
+        "meaning": "violin in folk music",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Stringed instrument heard in a hoedown",
+          "What a bluegrass violinist plays"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FIDDLES",
+    "senses": [
+      {
+        "expression": "fiddles",
+        "meaning": "violins in folk music",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Violins heard in many reels"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FIERCE",
+    "senses": [
+      {
+        "expression": "fierce",
+        "meaning": "intensely aggressive",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Ferocious",
+          "Like a tiger defending its cubs"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FIFTEEN",
+    "senses": [
+      {
+        "expression": "fifteen",
+        "meaning": "number",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Three times five",
+          "Number of minutes in a quarter of an hour"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FIGHTER",
+    "senses": [
+      {
+        "expression": "fighter",
+        "meaning": "combatant",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Person engaged in a fight",
+          "Boxer in the ring, for instance"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FIGHTS",
+    "senses": [
+      {
+        "expression": "fights",
+        "meaning": "physical contests",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Bouts in a boxing ring",
+          "Physical clashes between opponents"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FIGURED",
+    "senses": [
+      {
+        "expression": "figured",
+        "meaning": "concluded",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Supposed or reckoned"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FILMED",
+    "senses": [
+      {
+        "expression": "filmed",
+        "meaning": "recorded moving images",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Recorded with a movie camera",
+          "Shot footage of"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FILMING",
+    "senses": [
+      {
+        "expression": "filming",
+        "meaning": "recording moving images",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Capturing a scene on camera"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FILTER",
+    "senses": [
+      {
+        "expression": "filter",
+        "meaning": "device for separating material",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Device that traps particles in a liquid",
+          "What keeps grounds out of drip coffee"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FILTERS",
+    "senses": [
+      {
+        "expression": "filters",
+        "meaning": "devices for separating material",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Screens that remove particles",
+          "Things that may need replacing in an air purifier"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FILTHY",
+    "senses": [
+      {
+        "expression": "filthy",
+        "meaning": "very dirty",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Covered in dirt or grime",
+          "In dire need of washing"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FINALS",
+    "senses": [
+      {
+        "expression": "finals",
+        "meaning": "last round of competition",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Championship rounds of a tournament",
+          "Contests after the semifinals"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FINANCE",
+    "senses": [
+      {
+        "expression": "finance",
+        "meaning": "provide funding",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Supply money for a project",
+          "Pay for the purchase of, perhaps through a loan"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FINEST",
+    "senses": [
+      {
+        "expression": "finest",
+        "meaning": "highest quality",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Best in quality"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FINING",
+    "senses": [
+      {
+        "expression": "fining",
+        "meaning": "imposing a monetary penalty",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Charging a monetary penalty"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FIRING",
+    "senses": [
+      {
+        "expression": "firing",
+        "meaning": "dismissing from employment",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Terminating someone's employment"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FISHED",
+    "senses": [
+      {
+        "expression": "fished",
+        "meaning": "angled",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Tried to catch trout, say",
+          "Used a rod and reel"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FISHING",
+    "senses": [
+      {
+        "expression": "fishing",
+        "meaning": "catching fish",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Trying to catch a trout, say",
+          "Pastime involving bait and a hook"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FLAGGED",
+    "senses": [
+      {
+        "expression": "flagged",
+        "meaning": "marked for attention",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Marked for further review",
+          "Identified as needing attention"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FLAMES",
+    "senses": [
+      {
+        "expression": "flames",
+        "meaning": "visible tongues of fire",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Dancing tongues of a campfire",
+          "What the wind may fan at a bonfire"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FLAWED",
+    "senses": [
+      {
+        "expression": "flawed",
+        "meaning": "imperfect",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Containing a defect"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FLIPPED",
+    "senses": [
+      {
+        "expression": "flipped",
+        "meaning": "turned over",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Turned over",
+          "Tossed, as a coin before kickoff"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FLOODED",
+    "senses": [
+      {
+        "expression": "flooded",
+        "meaning": "inundated with water",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Covered with overflowing water",
+          "Like streets after a river bursts its banks"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FLOODS",
+    "senses": [
+      {
+        "expression": "floods",
+        "meaning": "inundations",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Periods of widespread inundation",
+          "Disasters caused by overflowing rivers, for example"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FLOORS",
+    "senses": [
+      {
+        "expression": "floors",
+        "meaning": "interior horizontal surfaces",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Surfaces swept with a broom",
+          "What a mop cleans"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FLOPPY",
+    "senses": [
+      {
+        "expression": "floppy",
+        "meaning": "limp",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Drooping rather than stiff",
+          "Like the ears of a basset hound"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FLOWED",
+    "senses": [
+      {
+        "expression": "flowed",
+        "meaning": "moved like a liquid",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Streamed along"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FLOWER",
+    "senses": [
+      {
+        "expression": "flower",
+        "meaning": "plant's reproductive bloom",
+        "topics": [
+          "garden"
+        ],
+        "clues": [
+          "Blossom on a stem",
+          "What a bee might visit for nectar"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FLOWERS",
+    "senses": [
+      {
+        "expression": "flowers",
+        "meaning": "blooms",
+        "topics": [
+          "garden"
+        ],
+        "clues": [
+          "Blossoms",
+          "Bouquet contents"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FLOWING",
+    "senses": [
+      {
+        "expression": "flowing",
+        "meaning": "moving like a liquid",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Streaming along"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FLUENT",
+    "senses": [
+      {
+        "expression": "fluent",
+        "meaning": "able to speak smoothly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Able to converse easily in a language",
+          "Speaking without much hesitation"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FLUFFY",
+    "senses": [
+      {
+        "expression": "fluffy",
+        "meaning": "soft and airy",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Soft and airy",
+          "Like freshly whipped egg whites"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FLUSHED",
+    "senses": [
+      {
+        "expression": "flushed",
+        "meaning": "reddened",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Became red in the face",
+          "Turned red, as cheeks after a brisk run"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FLUSHES",
+    "senses": [
+      {
+        "expression": "flushes",
+        "meaning": "clears with water",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Rinses away waste with a flow of water",
+          "Clears a toilet bowl"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FOLDED",
+    "senses": [
+      {
+        "expression": "folded",
+        "meaning": "bent over on itself",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Bent one portion over another",
+          "Like a letter ready for an envelope"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FOLDER",
+    "senses": [
+      {
+        "expression": "folder",
+        "meaning": "document holder",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Holder for loose documents",
+          "Stationery item that might have two pockets"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FOLDERS",
+    "senses": [
+      {
+        "expression": "folders",
+        "meaning": "document holders",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Holders for sheets of paper",
+          "Office supplies used to organize documents"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FOLDING",
+    "senses": [
+      {
+        "expression": "folding",
+        "meaning": "bending over",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Making creases to bring parts together",
+          "Preparing a paper crane by bending the sheet"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FOOLED",
+    "senses": [
+      {
+        "expression": "fooled",
+        "meaning": "deceived",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Tricked"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FOOLING",
+    "senses": [
+      {
+        "expression": "fooling",
+        "meaning": "deceiving",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Tricking someone"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FOOLISH",
+    "senses": [
+      {
+        "expression": "foolish",
+        "meaning": "lacking good sense",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Unwise",
+          "Showing poor judgment"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FORABIT",
+    "senses": [
+      {
+        "expression": "for a bit",
+        "meaning": "for a short time",
+        "topics": [
+          "time"
+        ],
+        "clues": [
+          "For a short while (3 wds.)",
+          "Briefly, in conversation (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FORBADE",
+    "senses": [
+      {
+        "expression": "forbade",
+        "meaning": "prohibited",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Prohibited by order"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FORBID",
+    "senses": [
+      {
+        "expression": "forbid",
+        "meaning": "prohibit",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Order someone not to do something"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FORBIDS",
+    "senses": [
+      {
+        "expression": "forbids",
+        "meaning": "prohibits",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Does not permit"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FOREST",
+    "senses": [
+      {
+        "expression": "forest",
+        "meaning": "woodland",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Large area covered with trees",
+          "Wooded habitat for many wild animals"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FORESTS",
+    "senses": [
+      {
+        "expression": "forests",
+        "meaning": "woodlands",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Large tracts of woodland",
+          "Areas where tree canopies cover much of the land"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FORGAVE",
+    "senses": [
+      {
+        "expression": "forgave",
+        "meaning": "pardoned",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Pardoned a wrongdoing"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FORGIVE",
+    "senses": [
+      {
+        "expression": "forgive",
+        "meaning": "pardon",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Cease to hold an offense against someone"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FORMATS",
+    "senses": [
+      {
+        "expression": "formats",
+        "meaning": "arrangements of information",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Ways of organizing information",
+          "Alternative file types, for example"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FORMULA",
+    "senses": [
+      {
+        "expression": "formula",
+        "meaning": "symbolic rule",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Rule expressed using mathematical symbols",
+          "Equation for calculating an area, for instance"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FOUGHT",
+    "senses": [
+      {
+        "expression": "fought",
+        "meaning": "engaged in combat",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Engaged in a battle"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FOUNDED",
+    "senses": [
+      {
+        "expression": "founded",
+        "meaning": "established",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Established an organization",
+          "Started, as a charitable institution"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FOUNDS",
+    "senses": [
+      {
+        "expression": "founds",
+        "meaning": "establishes",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Establishes an institution"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FRAGILE",
+    "senses": [
+      {
+        "expression": "fragile",
+        "meaning": "easily broken",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Easily shattered",
+          "Like glassware that needs careful packing"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FRAMES",
+    "senses": [
+      {
+        "expression": "frames",
+        "meaning": "surrounding supports",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Surrounds for pictures",
+          "Borders that hold photographs"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FRANKLY",
+    "senses": [
+      {
+        "expression": "frankly",
+        "meaning": "candidly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Without concealing one's opinion"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FRANTIC",
+    "senses": [
+      {
+        "expression": "frantic",
+        "meaning": "wildly anxious",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Wild with worry",
+          "Like someone desperately searching for misplaced keys before a flight"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FREEING",
+    "senses": [
+      {
+        "expression": "freeing",
+        "meaning": "liberating",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Setting at liberty",
+          "Releasing from confinement"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FREEWAY",
+    "senses": [
+      {
+        "expression": "freeway",
+        "meaning": "limited-access road",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "High-speed road with controlled access, in the US",
+          "Route with entrance and exit ramps, in American usage"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FREEZE",
+    "senses": [
+      {
+        "expression": "freeze",
+        "meaning": "become solid through cooling",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Become solid through cooling",
+          "What water can do in an ice tray"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FREEZES",
+    "senses": [
+      {
+        "expression": "freezes",
+        "meaning": "becomes solid through cooling",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Solidifies on cooling",
+          "What water does at sufficiently low temperatures"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FRINGE",
+    "senses": [
+      {
+        "expression": "fringe",
+        "meaning": "decorative edging",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Decorative border of hanging strands",
+          "Tassel-like trim on a rug"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FROWNED",
+    "senses": [
+      {
+        "expression": "frowned",
+        "meaning": "contracted brow in displeasure",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Creased one's brow in disapproval"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FROWNS",
+    "senses": [
+      {
+        "expression": "frowns",
+        "meaning": "contracts brow in displeasure",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Makes a disapproving facial expression"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FROZEN",
+    "senses": [
+      {
+        "expression": "frozen",
+        "meaning": "turned to ice or solidified by cold",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Solidified by cold",
+          "Like peas straight from the freezer"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FRUITS",
+    "senses": [
+      {
+        "expression": "fruits",
+        "meaning": "edible plant products",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Apples and peaches, for example",
+          "Produce often used in smoothies"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FRYING",
+    "senses": [
+      {
+        "expression": "frying",
+        "meaning": "cooking in hot fat",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Cooking in hot oil",
+          "Preparing eggs in a skillet, perhaps"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FULFILL",
+    "senses": [
+      {
+        "expression": "fulfill",
+        "meaning": "carry out or satisfy",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Carry out, as a promise",
+          "Meet the terms of an obligation"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FULLER",
+    "senses": [
+      {
+        "expression": "fuller",
+        "meaning": "more filled",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Containing more than before"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FULLEST",
+    "senses": [
+      {
+        "expression": "fullest",
+        "meaning": "most filled",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Containing the greatest amount"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FUNDED",
+    "senses": [
+      {
+        "expression": "funded",
+        "meaning": "provided financial support",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Provided the money for",
+          "Financed, as a research project"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FUNERAL",
+    "senses": [
+      {
+        "expression": "funeral",
+        "meaning": "ceremony after death",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Ceremony honoring someone who has died",
+          "Service preceding or accompanying a burial, often"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FUNNIER",
+    "senses": [
+      {
+        "expression": "funnier",
+        "meaning": "more amusing",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "More likely to elicit laughter",
+          "More comical"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FUSION",
+    "senses": [
+      {
+        "expression": "fusion",
+        "meaning": "combination into a whole",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Joining together into a single whole",
+          "Union of separate elements"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GALAXY",
+    "senses": [
+      {
+        "expression": "galaxy",
+        "meaning": "system of stars",
+        "topics": [
+          "astronomy"
+        ],
+        "clues": [
+          "Vast system containing many stars",
+          "What the Milky Way is"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GARAGE",
+    "senses": [
+      {
+        "expression": "garage",
+        "meaning": "vehicle storage building",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Shelter for a parked car",
+          "Building with a large vehicle-sized door"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GARBLE",
+    "senses": [
+      {
+        "expression": "garble",
+        "meaning": "distort a message",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Render a message unintelligible"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GARBLED",
+    "senses": [
+      {
+        "expression": "garbled",
+        "meaning": "distorted in transmission",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Made hard to understand by distortion"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GARBLES",
+    "senses": [
+      {
+        "expression": "garbles",
+        "meaning": "distorts a message",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Scrambles the wording of"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GARDENS",
+    "senses": [
+      {
+        "expression": "gardens",
+        "meaning": "cultivated plots",
+        "topics": [
+          "garden"
+        ],
+        "clues": [
+          "Plots where flowers or vegetables are grown",
+          "Places a horticulturist tends"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GATEWAY",
+    "senses": [
+      {
+        "expression": "gateway",
+        "meaning": "entrance or means of entry",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Means of entry",
+          "Entrance to a walled garden, perhaps"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GATHERS",
+    "senses": [
+      {
+        "expression": "gathers",
+        "meaning": "collects",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Brings together into one place"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GEARED",
+    "senses": [
+      {
+        "expression": "geared",
+        "meaning": "adapted for a purpose",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Adapted to serve a particular purpose"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GEARING",
+    "senses": [
+      {
+        "expression": "gearing",
+        "meaning": "gear mechanism",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Arrangement of toothed wheels in a machine"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GENERIC",
+    "senses": [
+      {
+        "expression": "generic",
+        "meaning": "not specific to a brand or type",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Not specific to a particular brand"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GENETIC",
+    "senses": [
+      {
+        "expression": "genetic",
+        "meaning": "relating to genes",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Pertaining to inherited traits and genes"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GENIUS",
+    "senses": [
+      {
+        "expression": "genius",
+        "meaning": "exceptionally talented person",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Person of extraordinary intellectual or creative ability",
+          "An exceptionally brilliant thinker"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GENTLE",
+    "senses": [
+      {
+        "expression": "gentle",
+        "meaning": "mild in action",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Not rough or harsh"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GENTLY",
+    "senses": [
+      {
+        "expression": "gently",
+        "meaning": "with mildness or care",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Softly, without roughness"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GEOLOGY",
+    "senses": [
+      {
+        "expression": "geology",
+        "meaning": "study of Earth materials and processes",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Science concerned with rocks and Earth's structure",
+          "Field in which strata and fault lines are studied"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GESTURE",
+    "senses": [
+      {
+        "expression": "gesture",
+        "meaning": "expressive movement",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Movement of a hand to convey meaning",
+          "A wave or a thumbs-up, for example"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GETEVEN",
+    "senses": [
+      {
+        "expression": "get even",
+        "meaning": "retaliate",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Retaliate for a wrong (2 wds.)",
+          "Settle a score (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GETLOST",
+    "senses": [
+      {
+        "expression": "get lost",
+        "meaning": "dismissive command",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Rude request to go away (2 wds.)",
+          "Dismissive words to an unwelcome intruder (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GETOFF",
+    "senses": [
+      {
+        "expression": "get off",
+        "meaning": "leave a vehicle",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Leave a bus or train (2 wds.)",
+          "Alight (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GETOUT",
+    "senses": [
+      {
+        "expression": "get out",
+        "meaning": "leave a place",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Leave an enclosed place (2 wds.)",
+          "Exit, in a command (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GETOVER",
+    "senses": [
+      {
+        "expression": "get over",
+        "meaning": "recover from",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Recover from, as a cold (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GETSET",
+    "senses": [
+      {
+        "expression": "get set",
+        "meaning": "prepare to start",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Prepare to begin (2 wds.)",
+          "Words between Ready and Go at the start of a race (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GETWELL",
+    "senses": [
+      {
+        "expression": "get well",
+        "meaning": "recover health",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Recover from illness (2 wds.)",
+          "Wish on a card sent to a sick friend (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GHASTLY",
+    "senses": [
+      {
+        "expression": "ghastly",
+        "meaning": "horrifying",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Horrifying in appearance or effect"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GIVEIN",
+    "senses": [
+      {
+        "expression": "give in",
+        "meaning": "yield",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Yield to pressure (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GIVEOFF",
+    "senses": [
+      {
+        "expression": "give off",
+        "meaning": "emit",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Emit (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GIVEUP",
+    "senses": [
+      {
+        "expression": "give up",
+        "meaning": "cease trying",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Stop trying (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GIVEWAY",
+    "senses": [
+      {
+        "expression": "give way",
+        "meaning": "collapse under pressure",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Collapse under pressure (2 wds.)",
+          "Fail, as an overloaded support (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GLADLY",
+    "senses": [
+      {
+        "expression": "gladly",
+        "meaning": "willingly and happily",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "With pleasure"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GLANCE",
+    "senses": [
+      {
+        "expression": "glance",
+        "meaning": "brief look",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Quick look"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GLASSES",
+    "senses": [
+      {
+        "expression": "glasses",
+        "meaning": "eyewear",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Spectacles",
+          "What may sit on the bridge of one's nose"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GLEANED",
+    "senses": [
+      {
+        "expression": "gleaned",
+        "meaning": "gathered information",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Picked up information bit by bit"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GLEANS",
+    "senses": [
+      {
+        "expression": "gleans",
+        "meaning": "gathers information",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Collects information from various sources"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GLOSSY",
+    "senses": [
+      {
+        "expression": "glossy",
+        "meaning": "shiny",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Having a polished sheen",
+          "Like the surface of many magazine covers"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GLOVES",
+    "senses": [
+      {
+        "expression": "gloves",
+        "meaning": "hand coverings",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Coverings for the hands",
+          "Winter accessories with fingers"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GLOWED",
+    "senses": [
+      {
+        "expression": "glowed",
+        "meaning": "emitted steady light",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Gave off steady light"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GLOWING",
+    "senses": [
+      {
+        "expression": "glowing",
+        "meaning": "emitting steady light",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Giving off steady light"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GOAWAY",
+    "senses": [
+      {
+        "expression": "go away",
+        "meaning": "leave a place",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Depart (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GOBACK",
+    "senses": [
+      {
+        "expression": "go back",
+        "meaning": "return",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Return to an earlier location (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GOBUST",
+    "senses": [
+      {
+        "expression": "go bust",
+        "meaning": "become bankrupt",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Become bankrupt, informally (2 wds.)",
+          "Run out of money as a business (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GOFLAT",
+    "senses": [
+      {
+        "expression": "go flat",
+        "meaning": "lose carbonation",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Lose one's fizz (2 wds.)",
+          "Become still, as soda left open (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GOFORIT",
+    "senses": [
+      {
+        "expression": "go for it",
+        "meaning": "proceed boldly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Encouragement to give something a try (3 wds.)",
+          "Words urging someone to seize an opportunity (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GOLDEN",
+    "senses": [
+      {
+        "expression": "golden",
+        "meaning": "gold-colored",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Having the color of gold",
+          "Like ripe wheat in sunlight"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GOODBYE",
+    "senses": [
+      {
+        "expression": "goodbye",
+        "meaning": "farewell",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Word spoken on departing",
+          "What one might say before hanging up"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GOODIES",
+    "senses": [
+      {
+        "expression": "goodies",
+        "meaning": "pleasant treats",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Treats in a party bag",
+          "Little delights, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GOOVER",
+    "senses": [
+      {
+        "expression": "go over",
+        "meaning": "review",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Review carefully (2 wds.)",
+          "Examine the notes again, say (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GOSPEL",
+    "senses": [
+      {
+        "expression": "gospel",
+        "meaning": "Christian message",
+        "topics": [
+          "religion"
+        ],
+        "clues": [
+          "The Christian message of salvation"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GOSSIP",
+    "senses": [
+      {
+        "expression": "gossip",
+        "meaning": "casual talk about others",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Talk about other people's private affairs",
+          "Rumors shared over the garden fence"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GOVERN",
+    "senses": [
+      {
+        "expression": "govern",
+        "meaning": "rule or direct",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Exercise authority over"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GOVERNS",
+    "senses": [
+      {
+        "expression": "governs",
+        "meaning": "rules or directs",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Exercises authority over"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GOWITH",
+    "senses": [
+      {
+        "expression": "go with",
+        "meaning": "choose",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Opt for (2 wds.)",
+          "Select from competing choices (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GRABBED",
+    "senses": [
+      {
+        "expression": "grabbed",
+        "meaning": "seized suddenly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Took hold of abruptly",
+          "Snatched up"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GRADES",
+    "senses": [
+      {
+        "expression": "grades",
+        "meaning": "academic marks",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Marks on a report card",
+          "Letters a teacher might assign to schoolwork"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GRADUAL",
+    "senses": [
+      {
+        "expression": "gradual",
+        "meaning": "occurring by degrees",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Taking place little by little",
+          "Progressing without sudden changes"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GRAMMAR",
+    "senses": [
+      {
+        "expression": "grammar",
+        "meaning": "rules of language structure",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Rules governing sentence structure",
+          "What subject-verb agreement belongs to"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GRAPHS",
+    "senses": [
+      {
+        "expression": "graphs",
+        "meaning": "charts of relationships",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Charts showing relationships between quantities",
+          "Plots with labeled axes, often"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GRAVITY",
+    "senses": [
+      {
+        "expression": "gravity",
+        "meaning": "gravitational attraction",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Attraction that keeps planets in orbit",
+          "What pulls a dropped apple toward Earth"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GREASY",
+    "senses": [
+      {
+        "expression": "greasy",
+        "meaning": "coated with fat or oil",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Coated with oil",
+          "Like fingers after eating many french fries"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GREEDY",
+    "senses": [
+      {
+        "expression": "greedy",
+        "meaning": "excessively desirous",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Wanting more than one's share",
+          "Unwilling to leave any treats for others, perhaps"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GROSSLY",
+    "senses": [
+      {
+        "expression": "grossly",
+        "meaning": "flagrantly or extremely",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "To an extreme degree"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GROUPED",
+    "senses": [
+      {
+        "expression": "grouped",
+        "meaning": "arranged in sets",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Sorted into clusters",
+          "Put together according to a shared feature"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GUARDED",
+    "senses": [
+      {
+        "expression": "guarded",
+        "meaning": "protected",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Kept under protection"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GUARDS",
+    "senses": [
+      {
+        "expression": "guards",
+        "meaning": "protective personnel",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "People stationed to provide security",
+          "Personnel who might watch a palace gate"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GUESTS",
+    "senses": [
+      {
+        "expression": "guests",
+        "meaning": "visitors",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "People invited to a party",
+          "Those welcomed by a host"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GUIDED",
+    "senses": [
+      {
+        "expression": "guided",
+        "meaning": "directed along a path",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Led along a route"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GUIDES",
+    "senses": [
+      {
+        "expression": "guides",
+        "meaning": "directs along a path",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Shows the way to"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GUIDING",
+    "senses": [
+      {
+        "expression": "guiding",
+        "meaning": "directing along a path",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Leading someone along a route"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GUILTY",
+    "senses": [
+      {
+        "expression": "guilty",
+        "meaning": "responsible for an offense",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Having committed an offense",
+          "Not innocent, in a verdict"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GUITAR",
+    "senses": [
+      {
+        "expression": "guitar",
+        "meaning": "stringed instrument",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Instrument often played with a pick",
+          "What a rock musician may strum"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GUTTER",
+    "senses": [
+      {
+        "expression": "gutter",
+        "meaning": "roof drainage channel",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Channel that carries rainwater from a roof",
+          "What a homeowner may clear of autumn leaves"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HACKED",
+    "senses": [
+      {
+        "expression": "hacked",
+        "meaning": "cut roughly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Chopped with rough blows",
+          "Cut at with an ax"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HAIRCUT",
+    "senses": [
+      {
+        "expression": "haircut",
+        "meaning": "cutting of hair",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "A trim at the barbershop",
+          "Service that may leave clippings on the floor"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HALFDAY",
+    "senses": [
+      {
+        "expression": "half-day",
+        "meaning": "period of half a day",
+        "topics": [
+          "time"
+        ],
+        "clues": [
+          "Shortened school session, perhaps (hyph.)",
+          "Work period lasting roughly half the usual day (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HALFWAY",
+    "senses": [
+      {
+        "expression": "halfway",
+        "meaning": "at the midpoint",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "At the midpoint",
+          "Midway between the start and finish"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HALTED",
+    "senses": [
+      {
+        "expression": "halted",
+        "meaning": "stopped",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Brought to a stop"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HALTING",
+    "senses": [
+      {
+        "expression": "halting",
+        "meaning": "hesitant",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Hesitant and interrupted",
+          "Like speech with many awkward pauses"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HALVES",
+    "senses": [
+      {
+        "expression": "halves",
+        "meaning": "two equal parts",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Two equal parts of a whole"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HAMMER",
+    "senses": [
+      {
+        "expression": "hammer",
+        "meaning": "striking tool",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Tool for driving nails",
+          "What you might use to tap a picture hook into a wall"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HANDFUL",
+    "senses": [
+      {
+        "expression": "handful",
+        "meaning": "amount held in one hand",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "As much as can be held in one palm",
+          "Small quantity of nuts scooped up at once, perhaps"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HANDIN",
+    "senses": [
+      {
+        "expression": "hand in",
+        "meaning": "submit",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Submit an assignment (2 wds.)",
+          "Turn in one's homework (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HANDLER",
+    "senses": [
+      {
+        "expression": "handler",
+        "meaning": "person managing an animal",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Person in charge of an animal",
+          "Professional who works with a trained dog, perhaps"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HANDOFF",
+    "senses": [
+      {
+        "expression": "handoff",
+        "meaning": "transfer of responsibility",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Transfer of responsibility to another person"
+        ]
+      },
+      {
+        "expression": "hand off",
+        "meaning": "transfer to another person",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Pass responsibility to a colleague (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HANDOUT",
+    "senses": [
+      {
+        "expression": "hand out",
+        "meaning": "distribute",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Distribute among recipients (2 wds.)",
+          "Pass around, as worksheets (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HANGON",
+    "senses": [
+      {
+        "expression": "hang on",
+        "meaning": "grip tightly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Grip tightly (2 wds.)",
+          "Cling to a support (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HANGOUT",
+    "senses": [
+      {
+        "expression": "hang out",
+        "meaning": "spend time socially",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Spend time together informally (2 wds.)",
+          "Socialize casually with friends (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HANGTEN",
+    "senses": [
+      {
+        "expression": "hang ten",
+        "meaning": "surfing maneuver",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Surf with all ten toes over the nose of the board (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HANGUP",
+    "senses": [
+      {
+        "expression": "hang up",
+        "meaning": "end a phone call",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "End a telephone conversation (2 wds.)",
+          "What you might do after saying goodbye on the phone (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HAPPIER",
+    "senses": [
+      {
+        "expression": "happier",
+        "meaning": "more pleased",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "More cheerful"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HARDEN",
+    "senses": [
+      {
+        "expression": "harden",
+        "meaning": "become firm",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Become solid or firm"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HARDENS",
+    "senses": [
+      {
+        "expression": "hardens",
+        "meaning": "becomes firm",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Becomes less soft"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HASSLE",
+    "senses": [
+      {
+        "expression": "hassle",
+        "meaning": "annoying difficulty",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "A troublesome inconvenience, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HATING",
+    "senses": [
+      {
+        "expression": "hating",
+        "meaning": "feeling intense dislike",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Feeling strong aversion"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HATRED",
+    "senses": [
+      {
+        "expression": "hatred",
+        "meaning": "intense dislike",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Intense animosity"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HAZARD",
+    "senses": [
+      {
+        "expression": "hazard",
+        "meaning": "source of danger",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Potential source of harm",
+          "An icy walkway, for instance"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HAZARDS",
+    "senses": [
+      {
+        "expression": "hazards",
+        "meaning": "sources of danger",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Potential sources of harm"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HEADERS",
+    "senses": [
+      {
+        "expression": "headers",
+        "meaning": "headings at the tops of pages",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Text appearing at the tops of pages",
+          "Page elements paired with footers"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HEADFOR",
+    "senses": [
+      {
+        "expression": "head for",
+        "meaning": "travel toward",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Travel toward (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HEADOFF",
+    "senses": [
+      {
+        "expression": "head off",
+        "meaning": "intercept or prevent",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Intercept or prevent (2 wds.)",
+          "Act early to avert a problem (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HEADON",
+    "senses": [
+      {
+        "expression": "head-on",
+        "meaning": "directly from the front",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Directly from the front (hyph.)",
+          "Like a collision between vehicles traveling straight toward each other (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HEADUP",
+    "senses": [
+      {
+        "expression": "head up",
+        "meaning": "lead",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Lead a team (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HEATED",
+    "senses": [
+      {
+        "expression": "heated",
+        "meaning": "made warm",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Raised in temperature"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HEATING",
+    "senses": [
+      {
+        "expression": "heating",
+        "meaning": "raising temperature",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Making something warmer"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HEATUP",
+    "senses": [
+      {
+        "expression": "heat up",
+        "meaning": "become warmer",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Become warmer (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HEAVENS",
+    "senses": [
+      {
+        "expression": "heavens",
+        "meaning": "sky",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "The skies, poetically"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HEAVIER",
+    "senses": [
+      {
+        "expression": "heavier",
+        "meaning": "of greater weight",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Weighing more"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HEIGHT",
+    "senses": [
+      {
+        "expression": "height",
+        "meaning": "vertical measurement",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Distance from base to top",
+          "Measurement that increases as a child grows taller"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HEIGHTS",
+    "senses": [
+      {
+        "expression": "heights",
+        "meaning": "vertical measurements",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Distances from bases to tops",
+          "Measurements of several children's stature"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HELMET",
+    "senses": [
+      {
+        "expression": "helmet",
+        "meaning": "protective headgear",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Protective head covering",
+          "What a cyclist should strap on before riding"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HERESY",
+    "senses": [
+      {
+        "expression": "heresy",
+        "meaning": "belief contrary to orthodox doctrine",
+        "topics": [
+          "religion"
+        ],
+        "clues": [
+          "Belief contrary to established religious doctrine"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HEROES",
+    "senses": [
+      {
+        "expression": "heroes",
+        "meaning": "admired courageous people",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "People admired for bravery"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HEROIC",
+    "senses": [
+      {
+        "expression": "heroic",
+        "meaning": "marked by courage",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Showing great bravery"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HERRING",
+    "senses": [
+      {
+        "expression": "herring",
+        "meaning": "small schooling fish",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Schooling fish often sold pickled",
+          "Fish used to make a traditional kipper"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HIDEOUS",
+    "senses": [
+      {
+        "expression": "hideous",
+        "meaning": "extremely ugly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Extremely ugly",
+          "Horrible to look at"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HIGHEND",
+    "senses": [
+      {
+        "expression": "high-end",
+        "meaning": "premium market segment",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "At the luxury end of the market (hyph.)",
+          "Like premium goods with correspondingly steep prices (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HIGHWAY",
+    "senses": [
+      {
+        "expression": "highway",
+        "meaning": "major road",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Main road between places",
+          "Route marked with a road number on a regional map, perhaps"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HINTED",
+    "senses": [
+      {
+        "expression": "hinted",
+        "meaning": "suggested indirectly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Suggested without stating outright"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HINTING",
+    "senses": [
+      {
+        "expression": "hinting",
+        "meaning": "suggesting indirectly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Suggesting without saying outright"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HIRING",
+    "senses": [
+      {
+        "expression": "hiring",
+        "meaning": "taking on employees",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Taking on staff",
+          "What a company does when recruiting new employees"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOLDER",
+    "senses": [
+      {
+        "expression": "holder",
+        "meaning": "object that supports or contains",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Something that supports or contains an item",
+          "A stand for a candle, for example"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOLDERS",
+    "senses": [
+      {
+        "expression": "holders",
+        "meaning": "objects that support or contain",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Objects used to support or contain other items",
+          "Stands for candles, for example"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOLDOFF",
+    "senses": [
+      {
+        "expression": "hold off",
+        "meaning": "postpone",
+        "topics": [
+          "time"
+        ],
+        "clues": [
+          "Postpone an action (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOLDON",
+    "senses": [
+      {
+        "expression": "hold on",
+        "meaning": "wait",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Wait a moment (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOLDOUT",
+    "senses": [
+      {
+        "expression": "hold out",
+        "meaning": "resist surrender",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Continue resisting (2 wds.)",
+          "Refuse to yield despite pressure (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOLDUP",
+    "senses": [
+      {
+        "expression": "hold up",
+        "meaning": "delay",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Cause a delay (2 wds.)",
+          "Keep someone from proceeding on time (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOLLOW",
+    "senses": [
+      {
+        "expression": "hollow",
+        "meaning": "having an empty interior",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Empty on the inside",
+          "Like a drinking straw"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HONESTY",
+    "senses": [
+      {
+        "expression": "honesty",
+        "meaning": "truthfulness",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Quality of being truthful"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HONORED",
+    "senses": [
+      {
+        "expression": "honored",
+        "meaning": "showed respect for",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Paid tribute to"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HONORS",
+    "senses": [
+      {
+        "expression": "honors",
+        "meaning": "shows respect for",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Pays tribute to"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOOKED",
+    "senses": [
+      {
+        "expression": "hooked",
+        "meaning": "caught by a hook",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Caught by an angler, perhaps",
+          "Snagged on a bent piece of metal"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOOKING",
+    "senses": [
+      {
+        "expression": "hooking",
+        "meaning": "catching by a hook",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Snagging with a curved implement",
+          "Catching something on a bent fastening device"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOPEFUL",
+    "senses": [
+      {
+        "expression": "hopeful",
+        "meaning": "expecting a favorable outcome",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Optimistic about what lies ahead",
+          "Looking forward with expectation of good news"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HORDES",
+    "senses": [
+      {
+        "expression": "hordes",
+        "meaning": "large crowds",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Vast throngs"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HORIZON",
+    "senses": [
+      {
+        "expression": "horizon",
+        "meaning": "apparent meeting line of land or sea and sky",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Apparent boundary between sea and sky",
+          "Where distant ships seem to disappear"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HORRID",
+    "senses": [
+      {
+        "expression": "horrid",
+        "meaning": "very unpleasant",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Dreadfully unpleasant"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HORRIFY",
+    "senses": [
+      {
+        "expression": "horrify",
+        "meaning": "fill with horror",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Fill with shock and dread"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HORROR",
+    "senses": [
+      {
+        "expression": "horror",
+        "meaning": "intense fear or dread",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Intense dread",
+          "Feeling evoked by a terrifying scene"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOSTILE",
+    "senses": [
+      {
+        "expression": "hostile",
+        "meaning": "unfriendly",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Unfriendly or antagonistic"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOTAIR",
+    "senses": [
+      {
+        "expression": "hot air",
+        "meaning": "empty talk",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Empty or boastful talk (2 wds.)",
+          "Impressive-sounding claims with little substance (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOTDOG",
+    "senses": [
+      {
+        "expression": "hot dog",
+        "meaning": "sausage in a bun",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Ballpark snack in a bun (2 wds.)",
+          "What a vendor might top with mustard and relish (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOTROD",
+    "senses": [
+      {
+        "expression": "hot rod",
+        "meaning": "modified performance car",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Car modified for speed (2 wds.)",
+          "Custom car built for high performance (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOTSEAT",
+    "senses": [
+      {
+        "expression": "hot seat",
+        "meaning": "uncomfortable position under scrutiny",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Position of intense scrutiny (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOUSED",
+    "senses": [
+      {
+        "expression": "housed",
+        "meaning": "provided lodging",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Provided shelter for"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOUSES",
+    "senses": [
+      {
+        "expression": "houses",
+        "meaning": "residential buildings",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Residential buildings"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOUSING",
+    "senses": [
+      {
+        "expression": "housing",
+        "meaning": "residential accommodation",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Accommodation for people to live in"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HUGELY",
+    "senses": [
+      {
+        "expression": "hugely",
+        "meaning": "to a great extent",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Enormously"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HUMANE",
+    "senses": [
+      {
+        "expression": "humane",
+        "meaning": "compassionate",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Showing compassion and kindness"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HUMANS",
+    "senses": [
+      {
+        "expression": "humans",
+        "meaning": "people",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Members of our species",
+          "Homo sapiens, collectively"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HUMBLE",
+    "senses": [
+      {
+        "expression": "humble",
+        "meaning": "modest",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Not boastful"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HUMBLY",
+    "senses": [
+      {
+        "expression": "humbly",
+        "meaning": "modestly",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Without boasting"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HUNGRY",
+    "senses": [
+      {
+        "expression": "hungry",
+        "meaning": "in need of food",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Feeling a need to eat",
+          "Like someone ready for a meal"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HUNTED",
+    "senses": [
+      {
+        "expression": "hunted",
+        "meaning": "pursued game",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Pursued wild animals"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HUNTING",
+    "senses": [
+      {
+        "expression": "hunting",
+        "meaning": "pursuit of game",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Pursuing wild animals"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HURTING",
+    "senses": [
+      {
+        "expression": "hurting",
+        "meaning": "causing pain",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Causing physical pain"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "IAGREE",
+    "senses": [
+      {
+        "expression": "I agree",
+        "meaning": "expression of agreement",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words of concurrence (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "IDEALLY",
+    "senses": [
+      {
+        "expression": "ideally",
+        "meaning": "in the best circumstances",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "In the best possible circumstances"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "IDEALS",
+    "senses": [
+      {
+        "expression": "ideals",
+        "meaning": "principles regarded as exemplary",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Principles one strives to uphold",
+          "Standards of excellence one aspires to"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "IDIOTIC",
+    "senses": [
+      {
+        "expression": "idiotic",
+        "meaning": "extremely foolish",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Extremely foolish"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "IFONLY",
+    "senses": [
+      {
+        "expression": "if only",
+        "meaning": "expression of wistful desire",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Words introducing a wistful wish (2 wds.)",
+          "___ I could turn back time (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ILLBET",
+    "senses": [
+      {
+        "expression": "I'll bet",
+        "meaning": "expression of confident supposition",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words introducing a confident supposition (2 wds.)",
+          "___ you were surprised! (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ILLNESS",
+    "senses": [
+      {
+        "expression": "illness",
+        "meaning": "state of being sick",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Period of sickness",
+          "What might keep someone home from work"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "IMMORAL",
+    "senses": [
+      {
+        "expression": "immoral",
+        "meaning": "contrary to moral principles",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Contrary to moral standards"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "IMMUNE",
+    "senses": [
+      {
+        "expression": "immune",
+        "meaning": "resistant to disease",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Resistant to a particular infection"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "IMPAIR",
+    "senses": [
+      {
+        "expression": "impair",
+        "meaning": "diminish function",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Make less effective"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "IMPAIRS",
+    "senses": [
+      {
+        "expression": "impairs",
+        "meaning": "diminishes function",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Makes less effective"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "IMPEND",
+    "senses": [
+      {
+        "expression": "impend",
+        "meaning": "be about to occur",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Be about to happen, especially something threatening"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "IMPORT",
+    "senses": [
+      {
+        "expression": "import",
+        "meaning": "bring goods from abroad",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Bring goods into a country from abroad",
+          "Do the opposite of export"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "IMPORTS",
+    "senses": [
+      {
+        "expression": "imports",
+        "meaning": "goods brought from abroad",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Goods purchased from another country"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "IMPRESS",
+    "senses": [
+      {
+        "expression": "impress",
+        "meaning": "produce admiration",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Win someone's admiration"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "IMPULSE",
+    "senses": [
+      {
+        "expression": "impulse",
+        "meaning": "sudden urge",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Sudden urge to act",
+          "What may prompt an unplanned purchase"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "IMSORRY",
+    "senses": [
+      {
+        "expression": "I'm sorry",
+        "meaning": "expression of apology",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words offered in apology (2 wds.)",
+          "Response after accidentally bumping into someone (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INAROW",
+    "senses": [
+      {
+        "expression": "in a row",
+        "meaning": "consecutively",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Consecutively (3 wds.)",
+          "Without an intervening break (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INAWORD",
+    "senses": [
+      {
+        "expression": "in a word",
+        "meaning": "summarily",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Expression introducing a one-term summary (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INBLOOM",
+    "senses": [
+      {
+        "expression": "in bloom",
+        "meaning": "flowering",
+        "topics": [
+          "garden"
+        ],
+        "clues": [
+          "Bearing blossoms (2 wds.)",
+          "Like roses at their flowering peak (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INBULK",
+    "senses": [
+      {
+        "expression": "in bulk",
+        "meaning": "in large quantities",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "In large quantities (2 wds.)",
+          "How one might buy rice at a warehouse store (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INCASH",
+    "senses": [
+      {
+        "expression": "in cash",
+        "meaning": "using currency",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Using bills and coins (2 wds.)",
+          "How to pay without using a card, perhaps (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INCURS",
+    "senses": [
+      {
+        "expression": "incurs",
+        "meaning": "becomes subject to",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Becomes liable for, as a debt"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INDEBT",
+    "senses": [
+      {
+        "expression": "in debt",
+        "meaning": "owing money",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Owing money (2 wds.)",
+          "Like a borrower who still has a balance to repay (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INDENT",
+    "senses": [
+      {
+        "expression": "indent",
+        "meaning": "set inward from a margin",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Start a line inward from the margin",
+          "Move the first line of a paragraph to the right, perhaps"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INDEXED",
+    "senses": [
+      {
+        "expression": "indexed",
+        "meaning": "organized for lookup",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Arranged for quick retrieval",
+          "Like a book whose subjects have been listed with page references"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INDEXES",
+    "senses": [
+      {
+        "expression": "indexes",
+        "meaning": "lookup lists",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Alphabetical lists of topics in books",
+          "Lists helping readers find specific subjects"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INDOUBT",
+    "senses": [
+      {
+        "expression": "in doubt",
+        "meaning": "uncertain",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Uncertain (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INDUCE",
+    "senses": [
+      {
+        "expression": "induce",
+        "meaning": "bring about",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Cause to happen"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INDUCED",
+    "senses": [
+      {
+        "expression": "induced",
+        "meaning": "brought about",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Caused to happen"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INDUCES",
+    "senses": [
+      {
+        "expression": "induces",
+        "meaning": "brings about",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Causes to happen"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INDULGE",
+    "senses": [
+      {
+        "expression": "indulge",
+        "meaning": "allow oneself a pleasure",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Allow oneself to enjoy a treat",
+          "Give in to a personal pleasure"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INFACT",
+    "senses": [
+      {
+        "expression": "in fact",
+        "meaning": "actually",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "As a matter of reality (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INFANT",
+    "senses": [
+      {
+        "expression": "infant",
+        "meaning": "very young child",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Baby",
+          "Child in the earliest stage of life"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INFECT",
+    "senses": [
+      {
+        "expression": "infect",
+        "meaning": "transmit disease-causing organism",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Introduce a pathogen into"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INFECTS",
+    "senses": [
+      {
+        "expression": "infects",
+        "meaning": "transmits disease-causing organism",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Introduces a pathogen into"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INFLICT",
+    "senses": [
+      {
+        "expression": "inflict",
+        "meaning": "impose something harmful",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Cause someone to suffer, as pain"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INFORCE",
+    "senses": [
+      {
+        "expression": "in force",
+        "meaning": "currently effective",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Currently effective, as a regulation (2 wds.)",
+          "Still operative, as a law (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INFULL",
+    "senses": [
+      {
+        "expression": "in full",
+        "meaning": "completely",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Without omitting any part (2 wds.)",
+          "How a debt can be paid off (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INGEAR",
+    "senses": [
+      {
+        "expression": "in gear",
+        "meaning": "with transmission engaged",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "With a vehicle's transmission engaged (2 wds.)",
+          "Not in neutral, as a car (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INHABIT",
+    "senses": [
+      {
+        "expression": "inhabit",
+        "meaning": "live in",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Live in a particular place"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INHAND",
+    "senses": [
+      {
+        "expression": "in hand",
+        "meaning": "in one's possession or control",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Already in one's possession (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INHERIT",
+    "senses": [
+      {
+        "expression": "inherit",
+        "meaning": "receive by succession",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Receive property from someone who has died",
+          "Become the owner of through a will, perhaps"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INHIBIT",
+    "senses": [
+      {
+        "expression": "inhibit",
+        "meaning": "restrain or hinder",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Hinder the progress of"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INJECT",
+    "senses": [
+      {
+        "expression": "inject",
+        "meaning": "introduce by syringe",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Introduce fluid into tissue using a needle",
+          "Administer through a syringe"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INJURE",
+    "senses": [
+      {
+        "expression": "injure",
+        "meaning": "cause bodily harm",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Cause physical harm to"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INJURED",
+    "senses": [
+      {
+        "expression": "injured",
+        "meaning": "physically harmed",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Hurt physically",
+          "Like an athlete sidelined by a sprain"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INJURES",
+    "senses": [
+      {
+        "expression": "injures",
+        "meaning": "causes bodily harm",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Causes bodily harm to"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INJURY",
+    "senses": [
+      {
+        "expression": "injury",
+        "meaning": "physical harm",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Bodily harm",
+          "A sprain or fracture, for example"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INKIND",
+    "senses": [
+      {
+        "expression": "in kind",
+        "meaning": "noncash contribution",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "With goods or services instead of money (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INLINE",
+    "senses": [
+      {
+        "expression": "in line",
+        "meaning": "queued",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Standing one behind another (2 wds.)",
+          "Waiting one's turn at a counter (2 wds.)"
+        ]
+      },
+      {
+        "expression": "inline",
+        "meaning": "positioned within the same line",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Placed within the surrounding line of text"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INLOVE",
+    "senses": [
+      {
+        "expression": "in love",
+        "meaning": "romantically attached",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Romantically attached (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INORDER",
+    "senses": [
+      {
+        "expression": "in order",
+        "meaning": "arranged properly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Arranged in the proper sequence (2 wds.)",
+          "Like alphabetized files (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INPAIRS",
+    "senses": [
+      {
+        "expression": "in pairs",
+        "meaning": "two at a time",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Two at a time (2 wds.)",
+          "How students may be asked to work together (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INPART",
+    "senses": [
+      {
+        "expression": "in part",
+        "meaning": "partly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Partly (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INPLACE",
+    "senses": [
+      {
+        "expression": "in place",
+        "meaning": "in the proper position",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "In the proper position (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INPLAY",
+    "senses": [
+      {
+        "expression": "in play",
+        "meaning": "active in a game",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Available for action during a game (2 wds.)",
+          "Like a ball that has not crossed the boundary (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INPRINT",
+    "senses": [
+      {
+        "expression": "in print",
+        "meaning": "available in published form",
+        "topics": [
+          "literature"
+        ],
+        "clues": [
+          "Available in published form (2 wds.)",
+          "Like a book still being issued by its publisher (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INQUIRE",
+    "senses": [
+      {
+        "expression": "inquire",
+        "meaning": "ask for information",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Seek information by asking"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INQUIRY",
+    "senses": [
+      {
+        "expression": "inquiry",
+        "meaning": "request for information",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "A request for information",
+          "Question directed to a customer service desk, perhaps"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INSECT",
+    "senses": [
+      {
+        "expression": "insect",
+        "meaning": "six-legged arthropod",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Arthropod with six legs as an adult",
+          "A beetle or bee, for example"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INSECTS",
+    "senses": [
+      {
+        "expression": "insects",
+        "meaning": "six-legged arthropods",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Beetles and butterflies, for example",
+          "Arthropods with three pairs of legs as adults"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INSHAPE",
+    "senses": [
+      {
+        "expression": "in shape",
+        "meaning": "physically fit",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Physically fit (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INSHORT",
+    "senses": [
+      {
+        "expression": "in short",
+        "meaning": "briefly stated",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "To summarize (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INSIGHT",
+    "senses": [
+      {
+        "expression": "insight",
+        "meaning": "deep understanding",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Clear understanding of a difficult matter",
+          "What a perceptive observation may provide"
+        ]
+      },
+      {
+        "expression": "in sight",
+        "meaning": "visible",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Visible to the eye (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INSPECT",
+    "senses": [
+      {
+        "expression": "inspect",
+        "meaning": "examine carefully",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Examine closely",
+          "Check for defects by looking carefully"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INSPIRE",
+    "senses": [
+      {
+        "expression": "inspire",
+        "meaning": "motivate creatively",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Fill someone with creative enthusiasm",
+          "Spark another person's imagination"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INSTEP",
+    "senses": [
+      {
+        "expression": "in step",
+        "meaning": "synchronized",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Moving in unison (2 wds.)",
+          "Like marchers keeping the same cadence (2 wds.)"
+        ]
+      },
+      {
+        "expression": "instep",
+        "meaning": "arched upper part of foot",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Upper arched part of the foot",
+          "Part of the foot beneath a shoe's laces"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INSTORE",
+    "senses": [
+      {
+        "expression": "in store",
+        "meaning": "awaiting someone",
+        "topics": [
+          "time"
+        ],
+        "clues": [
+          "Awaiting someone in the future (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INSTYLE",
+    "senses": [
+      {
+        "expression": "in style",
+        "meaning": "fashionably",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Fashionably (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INSULT",
+    "senses": [
+      {
+        "expression": "insult",
+        "meaning": "offensive remark",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Offensive or disparaging remark"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INSULTS",
+    "senses": [
+      {
+        "expression": "insults",
+        "meaning": "offensive remarks",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Offensive remarks"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INSYNC",
+    "senses": [
+      {
+        "expression": "in sync",
+        "meaning": "synchronized",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Moving or operating together (2 wds.)",
+          "Like two clocks showing the same time, colloquially (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INTACT",
+    "senses": [
+      {
+        "expression": "intact",
+        "meaning": "undamaged",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Whole and undamaged",
+          "Like a package with an unbroken seal"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INTAKE",
+    "senses": [
+      {
+        "expression": "intake",
+        "meaning": "amount taken in",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Amount consumed or absorbed",
+          "Quantity of food eaten over a period, for example"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INTEARS",
+    "senses": [
+      {
+        "expression": "in tears",
+        "meaning": "crying",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Crying (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INTENSE",
+    "senses": [
+      {
+        "expression": "intense",
+        "meaning": "very strong",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Very strong in degree"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INTENT",
+    "senses": [
+      {
+        "expression": "intent",
+        "meaning": "purpose",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Purpose behind an action"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INTERIM",
+    "senses": [
+      {
+        "expression": "interim",
+        "meaning": "intervening time",
+        "topics": [
+          "time"
+        ],
+        "clues": [
+          "Period between two events",
+          "Time between a departure and a replacement"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INTIME",
+    "senses": [
+      {
+        "expression": "in time",
+        "meaning": "before it is too late",
+        "topics": [
+          "time"
+        ],
+        "clues": [
+          "Before it is too late (2 wds.)",
+          "Early enough to catch the train, say (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INTOUCH",
+    "senses": [
+      {
+        "expression": "in touch",
+        "meaning": "in communication",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "In communication (2 wds.)",
+          "Still exchanging messages after graduation, say (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INTURN",
+    "senses": [
+      {
+        "expression": "in turn",
+        "meaning": "successively",
+        "topics": [
+          "time"
+        ],
+        "clues": [
+          "Successively (2 wds.)",
+          "One after another, as speakers at a meeting (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INVADE",
+    "senses": [
+      {
+        "expression": "invade",
+        "meaning": "enter by force",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Enter a territory by force"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INVADED",
+    "senses": [
+      {
+        "expression": "invaded",
+        "meaning": "entered by force",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Entered a territory by force"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INVADES",
+    "senses": [
+      {
+        "expression": "invades",
+        "meaning": "enters by force",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Enters a territory by force"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INVAIN",
+    "senses": [
+      {
+        "expression": "in vain",
+        "meaning": "without success",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Without achieving the intended result (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INVERSE",
+    "senses": [
+      {
+        "expression": "inverse",
+        "meaning": "reversed counterpart",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Opposite or reversed counterpart",
+          "Function that undoes another function, for example"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INVERT",
+    "senses": [
+      {
+        "expression": "invert",
+        "meaning": "turn upside down",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Turn upside down"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INVERTS",
+    "senses": [
+      {
+        "expression": "inverts",
+        "meaning": "turns upside down",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Turns upside down"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INVEST",
+    "senses": [
+      {
+        "expression": "invest",
+        "meaning": "commit resources in expectation of return",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Commit money in hopes of a return",
+          "Put capital into an enterprise"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INVOKE",
+    "senses": [
+      {
+        "expression": "invoke",
+        "meaning": "call upon",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Call upon, as a deity"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INVOKED",
+    "senses": [
+      {
+        "expression": "invoked",
+        "meaning": "called upon",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Called upon, as a deity"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INVOKES",
+    "senses": [
+      {
+        "expression": "invokes",
+        "meaning": "calls upon",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Calls upon, as a deity"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "IRONIC",
+    "senses": [
+      {
+        "expression": "ironic",
+        "meaning": "incongruously contrary to expectation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Marked by a striking contrast with expectation",
+          "Like a fire station burning down, perhaps"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ISLAND",
+    "senses": [
+      {
+        "expression": "island",
+        "meaning": "land surrounded by water",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Land surrounded by water",
+          "What a bridge or ferry may connect to the mainland"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ISLANDS",
+    "senses": [
+      {
+        "expression": "islands",
+        "meaning": "lands surrounded by water",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Land masses surrounded by water",
+          "Parts of an archipelago"
+        ]
+      }
+    ]
+  }
+]
