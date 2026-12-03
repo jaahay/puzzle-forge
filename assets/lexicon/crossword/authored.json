@@ -1845,7 +1845,7 @@
           "mathematics"
         ],
         "clues": [
-          "Maximum permitted amount"
+          "Ceiling on spending, perhaps"
         ]
       }
     ]
@@ -5720,7 +5720,7 @@
           "actions"
         ],
         "clues": [
-          "Put out of sight"
+          "Tucked away from view"
         ]
       }
     ]
@@ -14743,7 +14743,7 @@
           "informal language"
         ],
         "clues": [
-          "Figure out, often with out"
+          "Figure out, informally (___ out)"
         ],
         "expression": "Suss"
       }

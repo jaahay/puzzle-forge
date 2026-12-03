@@ -1,0 +1,1967 @@
+[
+  {
+    "answer": "BANDAGEROLL",
+    "senses": [
+      {
+        "meaning": "rolled strip of bandaging material",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Coiled strip for wrapping an injured limb"
+        ],
+        "expression": "bandage roll"
+      }
+    ]
+  },
+  {
+    "answer": "BELTLOOP",
+    "senses": [
+      {
+        "meaning": "loop for holding a belt",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Little strip of fabric through which a waistband accessory passes"
+        ],
+        "expression": "belt loop"
+      }
+    ]
+  },
+  {
+    "answer": "BINDERCLIP",
+    "senses": [
+      {
+        "meaning": "spring paper clamp",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Metal paper fastener with two folding wire handles"
+        ],
+        "expression": "binder clip"
+      }
+    ]
+  },
+  {
+    "answer": "BOOKEND",
+    "senses": [
+      {
+        "meaning": "support for upright books",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Support that keeps a row of novels from toppling"
+        ],
+        "expression": "bookend"
+      }
+    ]
+  },
+  {
+    "answer": "BOTTLEOPENER",
+    "senses": [
+      {
+        "meaning": "tool for removing bottle caps",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Tool that pries off a soda's metal cap"
+        ],
+        "expression": "bottle opener"
+      }
+    ]
+  },
+  {
+    "answer": "BREADBOX",
+    "senses": [
+      {
+        "meaning": "container for storing bread",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Countertop storage for a loaf"
+        ],
+        "expression": "bread box"
+      }
+    ]
+  },
+  {
+    "answer": "BUTTERKNIFE",
+    "senses": [
+      {
+        "meaning": "blunt knife for spreading butter",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Blunt utensil for spreading something on toast"
+        ],
+        "expression": "butter knife"
+      }
+    ]
+  },
+  {
+    "answer": "BUTTONHOLE",
+    "senses": [
+      {
+        "meaning": "opening for a button",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Slit that receives a button on a jacket"
+        ],
+        "expression": "buttonhole"
+      }
+    ]
+  },
+  {
+    "answer": "CANOPENER",
+    "senses": [
+      {
+        "meaning": "tool for opening tins",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Utensil that cuts around a tin's lid"
+        ],
+        "expression": "can opener"
+      }
+    ]
+  },
+  {
+    "answer": "CAPSLOCK",
+    "senses": [
+      {
+        "meaning": "keyboard mode for uppercase",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Keyboard control that keeps letters uppercase"
+        ],
+        "expression": "caps lock"
+      }
+    ]
+  },
+  {
+    "answer": "CARDHOLDER",
+    "senses": [
+      {
+        "meaning": "case for carrying cards",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Slim case for carrying identification and payment cards"
+        ],
+        "expression": "card holder"
+      }
+    ]
+  },
+  {
+    "answer": "CHARGINGCABLE",
+    "senses": [
+      {
+        "meaning": "cable for charging a device",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Cord connecting a phone to a power adapter"
+        ],
+        "expression": "charging cable"
+      }
+    ]
+  },
+  {
+    "answer": "CLOTHESLINE",
+    "senses": [
+      {
+        "meaning": "line for air-drying clothes",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Cord from which wet shirts can hang"
+        ],
+        "expression": "clothesline"
+      }
+    ]
+  },
+  {
+    "answer": "COASTER",
+    "senses": [
+      {
+        "meaning": "protective mat for a drink",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Small mat that prevents a cold glass from leaving a wet ring"
+        ],
+        "expression": "coaster"
+      }
+    ]
+  },
+  {
+    "answer": "COATHANGER",
+    "senses": [
+      {
+        "meaning": "support for hanging garments",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Shoulder-shaped support in a closet"
+        ],
+        "expression": "coat hanger"
+      }
+    ]
+  },
+  {
+    "answer": "COATRACK",
+    "senses": [
+      {
+        "meaning": "stand or fixture for coats",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Where visitors might hang their jackets"
+        ],
+        "expression": "coat rack"
+      }
+    ]
+  },
+  {
+    "answer": "COFFEEFILTER",
+    "senses": [
+      {
+        "meaning": "porous material for filtering coffee",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Paper cone that keeps grounds out of a brew"
+        ],
+        "expression": "coffee filter"
+      }
+    ]
+  },
+  {
+    "answer": "COFFEEMUG",
+    "senses": [
+      {
+        "meaning": "handled drinking vessel for coffee",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Handled cup often bearing an office joke"
+        ],
+        "expression": "coffee mug"
+      }
+    ]
+  },
+  {
+    "answer": "COINPURSE",
+    "senses": [
+      {
+        "meaning": "small purse for coins",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Little pouch for loose change"
+        ],
+        "expression": "coin purse"
+      }
+    ]
+  },
+  {
+    "answer": "CORKSCREW",
+    "senses": [
+      {
+        "meaning": "spiral tool for extracting corks",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Spiral tool for extracting a wine stopper"
+        ],
+        "expression": "corkscrew"
+      }
+    ]
+  },
+  {
+    "answer": "COTTONBALL",
+    "senses": [
+      {
+        "meaning": "small ball of cotton",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Soft tuft used to apply nail polish remover"
+        ],
+        "expression": "cotton ball"
+      }
+    ]
+  },
+  {
+    "answer": "COTTONSWAB",
+    "senses": [
+      {
+        "meaning": "small cotton-tipped applicator",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Little stick with a fluffy tip for applying ointment"
+        ],
+        "expression": "cotton swab"
+      }
+    ]
+  },
+  {
+    "answer": "CURTAINROD",
+    "senses": [
+      {
+        "meaning": "horizontal support for curtains",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "What drapes slide along"
+        ],
+        "expression": "curtain rod"
+      }
+    ]
+  },
+  {
+    "answer": "DENTALFLOSS",
+    "senses": [
+      {
+        "meaning": "thread for cleaning between teeth",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Thin thread for reaching between teeth"
+        ],
+        "expression": "dental floss"
+      }
+    ]
+  },
+  {
+    "answer": "DESKLAMP",
+    "senses": [
+      {
+        "meaning": "light for a desk",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Light that illuminates a workspace"
+        ],
+        "expression": "desk lamp"
+      }
+    ]
+  },
+  {
+    "answer": "DISHRACK",
+    "senses": [
+      {
+        "meaning": "rack for draining washed dishes",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Where freshly washed plates can stand upright"
+        ],
+        "expression": "dish rack"
+      }
+    ]
+  },
+  {
+    "answer": "DISHTOWEL",
+    "senses": [
+      {
+        "meaning": "cloth for drying dishes",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Cloth used to dry washed plates"
+        ],
+        "expression": "dish towel"
+      }
+    ]
+  },
+  {
+    "answer": "DISHWASHER",
+    "senses": [
+      {
+        "meaning": "appliance for washing dishes",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Appliance with racks for dirty plates and glasses"
+        ],
+        "expression": "dishwasher"
+      }
+    ]
+  },
+  {
+    "answer": "DRAINPLUG",
+    "senses": [
+      {
+        "meaning": "removable drain stopper",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Stopper that keeps water in a bathtub"
+        ],
+        "expression": "drain plug"
+      }
+    ]
+  },
+  {
+    "answer": "DRAWSTRING",
+    "senses": [
+      {
+        "meaning": "cord for closing or tightening",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Cord pulled to close a bag or tighten a hood"
+        ],
+        "expression": "drawstring"
+      }
+    ]
+  },
+  {
+    "answer": "DRYINGRACK",
+    "senses": [
+      {
+        "meaning": "frame for air-drying items",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Folding frame that lets damp garments air out"
+        ],
+        "expression": "drying rack"
+      }
+    ]
+  },
+  {
+    "answer": "EGGTIMER",
+    "senses": [
+      {
+        "meaning": "timer for cooking eggs",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Small kitchen device for timing a soft boil"
+        ],
+        "expression": "egg timer"
+      }
+    ]
+  },
+  {
+    "answer": "EYEGLASSCASE",
+    "senses": [
+      {
+        "meaning": "protective case for glasses",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Protective container for reading glasses"
+        ],
+        "expression": "eyeglass case"
+      }
+    ]
+  },
+  {
+    "answer": "FABRICSOFTENER",
+    "senses": [
+      {
+        "meaning": "laundry conditioning product",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Laundry additive intended to make towels feel less stiff"
+        ],
+        "expression": "fabric softener"
+      }
+    ]
+  },
+  {
+    "answer": "FEATHERDUSTER",
+    "senses": [
+      {
+        "meaning": "feather cleaning tool",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Feathery implement for cleaning a shelf"
+        ],
+        "expression": "feather duster"
+      }
+    ]
+  },
+  {
+    "answer": "FILEFOLDER",
+    "senses": [
+      {
+        "meaning": "folder for storing documents",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Folded cardstock holder for papers"
+        ],
+        "expression": "file folder"
+      }
+    ]
+  },
+  {
+    "answer": "FIRSTAIDKIT",
+    "senses": [
+      {
+        "meaning": "collection of emergency medical supplies",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Portable collection of bandages and antiseptic"
+        ],
+        "expression": "first aid kit"
+      }
+    ]
+  },
+  {
+    "answer": "FREEZERBAG",
+    "senses": [
+      {
+        "meaning": "bag designed for frozen storage",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Sealable pouch for storing frozen leftovers"
+        ],
+        "expression": "freezer bag"
+      }
+    ]
+  },
+  {
+    "answer": "FRYINGPAN",
+    "senses": [
+      {
+        "meaning": "shallow pan for frying",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Cookware for making an omelet"
+        ],
+        "expression": "frying pan"
+      }
+    ]
+  },
+  {
+    "answer": "FUSEBOX",
+    "senses": [
+      {
+        "meaning": "housing for electrical fuses",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Panel containing replaceable electrical safety devices"
+        ],
+        "expression": "fuse box"
+      }
+    ]
+  },
+  {
+    "answer": "GARBAGEBAG",
+    "senses": [
+      {
+        "meaning": "bag for refuse",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Disposable liner for household waste"
+        ],
+        "expression": "garbage bag"
+      }
+    ]
+  },
+  {
+    "answer": "GRAVYBOAT",
+    "senses": [
+      {
+        "meaning": "vessel for serving gravy",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Spouted vessel passed around at a roast dinner"
+        ],
+        "expression": "gravy boat"
+      }
+    ]
+  },
+  {
+    "answer": "HANDCREAM",
+    "senses": [
+      {
+        "meaning": "moisturizer for hands",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Lotion for dry knuckles"
+        ],
+        "expression": "hand cream"
+      }
+    ]
+  },
+  {
+    "answer": "HANDSOAP",
+    "senses": [
+      {
+        "meaning": "soap for washing hands",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Cleanser used before eating and after using the restroom"
+        ],
+        "expression": "hand soap"
+      }
+    ]
+  },
+  {
+    "answer": "HANDTOWEL",
+    "senses": [
+      {
+        "meaning": "small towel for drying hands",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Small piece of absorbent linen beside a bathroom basin"
+        ],
+        "expression": "hand towel"
+      }
+    ]
+  },
+  {
+    "answer": "HARDDRIVE",
+    "senses": [
+      {
+        "meaning": "magnetic disk storage device",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Storage device with spinning magnetic platters"
+        ],
+        "expression": "hard drive"
+      }
+    ]
+  },
+  {
+    "answer": "HOLEPUNCH",
+    "senses": [
+      {
+        "meaning": "paper perforating tool",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Device that prepares sheets for a ring binder"
+        ],
+        "expression": "hole punch"
+      }
+    ]
+  },
+  {
+    "answer": "HOTWATERBOTTLE",
+    "senses": [
+      {
+        "meaning": "fillable warming container",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Rubber container filled to warm a cold bed"
+        ],
+        "expression": "hot water bottle"
+      }
+    ]
+  },
+  {
+    "answer": "ICECUBE",
+    "senses": [
+      {
+        "meaning": "small block of frozen water",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "What may clink against a glass of lemonade"
+        ],
+        "expression": "ice cube"
+      }
+    ]
+  },
+  {
+    "answer": "ICEPACK",
+    "senses": [
+      {
+        "meaning": "cold compress",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Cold compress placed on a sprained ankle"
+        ],
+        "expression": "ice pack"
+      }
+    ]
+  },
+  {
+    "answer": "ICETRAY",
+    "senses": [
+      {
+        "meaning": "mold for making ice cubes",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Freezer mold divided into little compartments"
+        ],
+        "expression": "ice tray"
+      }
+    ]
+  },
+  {
+    "answer": "INKPAD",
+    "senses": [
+      {
+        "meaning": "inked surface for stamping",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "What a rubber stamp is pressed against"
+        ],
+        "expression": "ink pad"
+      }
+    ]
+  },
+  {
+    "answer": "IRONINGBOARD",
+    "senses": [
+      {
+        "meaning": "padded surface for pressing clothes",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Foldable platform for smoothing wrinkles in fabric"
+        ],
+        "expression": "ironing board"
+      }
+    ]
+  },
+  {
+    "answer": "KEYCHAIN",
+    "senses": [
+      {
+        "meaning": "chain for keys",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Accessory that might carry a tiny souvenir and house keys"
+        ],
+        "expression": "key chain"
+      }
+    ]
+  },
+  {
+    "answer": "KITCHENTIMER",
+    "senses": [
+      {
+        "meaning": "device for timing cooking",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Device that reminds a baker when the cookies are done"
+        ],
+        "expression": "kitchen timer"
+      }
+    ]
+  },
+  {
+    "answer": "LAUNDRYBAG",
+    "senses": [
+      {
+        "meaning": "bag for clothes awaiting washing",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Sack for dirty clothes"
+        ],
+        "expression": "laundry bag"
+      }
+    ]
+  },
+  {
+    "answer": "LAUNDRYBASKET",
+    "senses": [
+      {
+        "meaning": "container for laundry",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Often-ventilated container for clothes on wash day"
+        ],
+        "expression": "laundry basket"
+      }
+    ]
+  },
+  {
+    "answer": "LIGHTSWITCH",
+    "senses": [
+      {
+        "meaning": "switch for controlling a light",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Wall control flipped to brighten a dark room"
+        ],
+        "expression": "light switch"
+      }
+    ]
+  },
+  {
+    "answer": "LINTROLLER",
+    "senses": [
+      {
+        "meaning": "adhesive roller for removing lint",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Sticky cylinder for picking pet hair off clothing"
+        ],
+        "expression": "lint roller"
+      }
+    ]
+  },
+  {
+    "answer": "LOCKSMITH",
+    "senses": [
+      {
+        "meaning": "worker who makes or repairs locks",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Professional called when a door won't unlock"
+        ],
+        "expression": "locksmith"
+      }
+    ]
+  },
+  {
+    "answer": "LUNCHBOX",
+    "senses": [
+      {
+        "meaning": "portable food container",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Container a student might take to the cafeteria"
+        ],
+        "expression": "lunch box"
+      }
+    ]
+  },
+  {
+    "answer": "MIXINGBOWL",
+    "senses": [
+      {
+        "meaning": "bowl for combining ingredients",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Where batter ingredients meet"
+        ],
+        "expression": "mixing bowl"
+      }
+    ]
+  },
+  {
+    "answer": "MONEYCLIP",
+    "senses": [
+      {
+        "meaning": "clip for holding banknotes",
+        "topics": [
+          "money"
+        ],
+        "clues": [
+          "Spring-loaded holder for folded bills"
+        ],
+        "expression": "money clip"
+      }
+    ]
+  },
+  {
+    "answer": "MOPBUCKET",
+    "senses": [
+      {
+        "meaning": "bucket for mopping",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Container for floor-cleaning water and a wringer, perhaps"
+        ],
+        "expression": "mop bucket"
+      }
+    ]
+  },
+  {
+    "answer": "NAILCLIPPER",
+    "senses": [
+      {
+        "meaning": "tool for trimming nails",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Small lever-operated grooming tool for fingertips"
+        ],
+        "expression": "nail clipper"
+      }
+    ]
+  },
+  {
+    "answer": "NAPKINRING",
+    "senses": [
+      {
+        "meaning": "holder for a rolled napkin",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Loop around folded cloth at a place setting"
+        ],
+        "expression": "napkin ring"
+      }
+    ]
+  },
+  {
+    "answer": "NIGHTLIGHT",
+    "senses": [
+      {
+        "meaning": "dim light used at night",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Small lamp that reassures a child after bedtime"
+        ],
+        "expression": "night light"
+      }
+    ]
+  },
+  {
+    "answer": "PAPERTRAY",
+    "senses": [
+      {
+        "meaning": "tray holding paper in a printer",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Printer compartment that holds sheets ready for printing"
+        ],
+        "expression": "paper tray"
+      }
+    ]
+  },
+  {
+    "answer": "PARCHMENTPAPER",
+    "senses": [
+      {
+        "meaning": "nonstick baking paper",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Sheet used to keep cookies from sticking to a baking tray"
+        ],
+        "expression": "parchment paper"
+      }
+    ]
+  },
+  {
+    "answer": "PEEPHOLE",
+    "senses": [
+      {
+        "meaning": "small viewing aperture",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Opening for checking who's outside the door"
+        ],
+        "expression": "peephole"
+      }
+    ]
+  },
+  {
+    "answer": "PENCILSHARPENER",
+    "senses": [
+      {
+        "meaning": "tool for pointing pencils",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Device that produces wood shavings at a student's desk"
+        ],
+        "expression": "pencil sharpener"
+      }
+    ]
+  },
+  {
+    "answer": "PEPPERMILL",
+    "senses": [
+      {
+        "meaning": "grinder for peppercorns",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Tabletop grinder filled with peppercorns"
+        ],
+        "expression": "pepper mill"
+      }
+    ]
+  },
+  {
+    "answer": "PHONESTAND",
+    "senses": [
+      {
+        "meaning": "support for a phone",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Support that props up a handset for a video call"
+        ],
+        "expression": "phone stand"
+      }
+    ]
+  },
+  {
+    "answer": "PLACEMAT",
+    "senses": [
+      {
+        "meaning": "individual place-setting mat",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Protective mat under one diner's plate"
+        ],
+        "expression": "placemat"
+      }
+    ]
+  },
+  {
+    "answer": "PLUGSOCKET",
+    "senses": [
+      {
+        "meaning": "receptacle for electrical plug",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Receptacle for a mains plug, in British usage"
+        ],
+        "expression": "plug socket"
+      }
+    ]
+  },
+  {
+    "answer": "POTHOLDER",
+    "senses": [
+      {
+        "meaning": "heat-protective pad for handling cookware",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Insulating pad for gripping a hot handle"
+        ],
+        "expression": "pot holder"
+      }
+    ]
+  },
+  {
+    "answer": "PRESSURECOOKER",
+    "senses": [
+      {
+        "meaning": "sealed high-pressure cooking vessel",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Sealed cooking vessel that speeds up cooking with pressurized steam"
+        ],
+        "expression": "pressure cooker"
+      }
+    ]
+  },
+  {
+    "answer": "PUSHPIN",
+    "senses": [
+      {
+        "meaning": "pin with projecting grip",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Map marker with a point and a plastic grip"
+        ],
+        "expression": "pushpin"
+      }
+    ]
+  },
+  {
+    "answer": "RICECOOKER",
+    "senses": [
+      {
+        "meaning": "appliance for cooking rice",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Countertop appliance for preparing fluffy grains"
+        ],
+        "expression": "rice cooker"
+      }
+    ]
+  },
+  {
+    "answer": "RUBBERBAND",
+    "senses": [
+      {
+        "meaning": "elastic loop",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Stretchy loop for holding things together"
+        ],
+        "expression": "rubber band"
+      }
+    ]
+  },
+  {
+    "answer": "SAFETYPIN",
+    "senses": [
+      {
+        "meaning": "fastener with covered point",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Fastener whose sharp point snaps into a guard"
+        ],
+        "expression": "safety pin"
+      }
+    ]
+  },
+  {
+    "answer": "SALADSPINNER",
+    "senses": [
+      {
+        "meaning": "device for removing water from greens",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Device that spins water off washed lettuce"
+        ],
+        "expression": "salad spinner"
+      }
+    ]
+  },
+  {
+    "answer": "SALTSHAKER",
+    "senses": [
+      {
+        "meaning": "dispenser for salt",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Seasoning container with holes in its lid"
+        ],
+        "expression": "salt shaker"
+      }
+    ]
+  },
+  {
+    "answer": "SAUCEBOAT",
+    "senses": [
+      {
+        "meaning": "vessel for pouring sauce",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Small spouted serving vessel for a liquid accompaniment"
+        ],
+        "expression": "sauce boat"
+      }
+    ]
+  },
+  {
+    "answer": "SCROLLWHEEL",
+    "senses": [
+      {
+        "meaning": "wheel for scrolling on a mouse",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Mouse control rotated to move through a long page"
+        ],
+        "expression": "scroll wheel"
+      }
+    ]
+  },
+  {
+    "answer": "SCRUBBRUSH",
+    "senses": [
+      {
+        "meaning": "stiff-bristled cleaning brush",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Stiff-bristled tool for loosening stubborn dirt"
+        ],
+        "expression": "scrub brush"
+      }
+    ]
+  },
+  {
+    "answer": "SERVINGSPOON",
+    "senses": [
+      {
+        "meaning": "large spoon for portioning food",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Utensil for transferring a helping from a communal bowl"
+        ],
+        "expression": "serving spoon"
+      }
+    ]
+  },
+  {
+    "answer": "SHIFTKEY",
+    "senses": [
+      {
+        "meaning": "keyboard modifier for uppercase characters",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Key held while typing a capital letter"
+        ],
+        "expression": "shift key"
+      }
+    ]
+  },
+  {
+    "answer": "SHIRTCOLLAR",
+    "senses": [
+      {
+        "meaning": "neckband of a shirt",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Folded garment neckline framing a necktie"
+        ],
+        "expression": "shirt collar"
+      }
+    ]
+  },
+  {
+    "answer": "SHIRTCUFF",
+    "senses": [
+      {
+        "meaning": "end of a shirt sleeve",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Buttoned end of a dress sleeve"
+        ],
+        "expression": "shirt cuff"
+      }
+    ]
+  },
+  {
+    "answer": "SHOEPOLISH",
+    "senses": [
+      {
+        "meaning": "product for shining footwear",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Product buffed onto leather footwear for a shine"
+        ],
+        "expression": "shoe polish"
+      }
+    ]
+  },
+  {
+    "answer": "SHOERACK",
+    "senses": [
+      {
+        "meaning": "shelf for footwear",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Storage fixture for pairs of sneakers"
+        ],
+        "expression": "shoe rack"
+      }
+    ]
+  },
+  {
+    "answer": "SHOWERCAP",
+    "senses": [
+      {
+        "meaning": "waterproof head covering",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Head covering for keeping hair dry while bathing"
+        ],
+        "expression": "shower cap"
+      }
+    ]
+  },
+  {
+    "answer": "SHOWERCURTAIN",
+    "senses": [
+      {
+        "meaning": "water-resistant shower barrier",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Hanging barrier that keeps bath water off the floor"
+        ],
+        "expression": "shower curtain"
+      }
+    ]
+  },
+  {
+    "answer": "SINKTRAP",
+    "senses": [
+      {
+        "meaning": "curved drainpipe fitting",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Plumbing fitting that retains water to block sewer odors"
+        ],
+        "expression": "sink trap"
+      }
+    ]
+  },
+  {
+    "answer": "SLOWCOOKER",
+    "senses": [
+      {
+        "meaning": "low-temperature cooking appliance",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Appliance that can simmer a stew for hours unattended"
+        ],
+        "expression": "slow cooker"
+      }
+    ]
+  },
+  {
+    "answer": "SOAPBAR",
+    "senses": [
+      {
+        "meaning": "solid piece of soap",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Solid block that lathers when rubbed with water"
+        ],
+        "expression": "soap bar"
+      }
+    ]
+  },
+  {
+    "answer": "SOAPDISH",
+    "senses": [
+      {
+        "meaning": "receptacle for bar soap",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Small draining tray beside a sink"
+        ],
+        "expression": "soap dish"
+      }
+    ]
+  },
+  {
+    "answer": "SOUPSPOON",
+    "senses": [
+      {
+        "meaning": "spoon for eating soup",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Utensil with a deep bowl for sipping broth"
+        ],
+        "expression": "soup spoon"
+      }
+    ]
+  },
+  {
+    "answer": "SPACEBAR",
+    "senses": [
+      {
+        "meaning": "key that inserts a space",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Longest key on most computer keyboards"
+        ],
+        "expression": "space bar"
+      }
+    ]
+  },
+  {
+    "answer": "SPICERACK",
+    "senses": [
+      {
+        "meaning": "storage for seasonings",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Organizer for jars of cumin and cinnamon"
+        ],
+        "expression": "spice rack"
+      }
+    ]
+  },
+  {
+    "answer": "SPONGEMOP",
+    "senses": [
+      {
+        "meaning": "mop with absorbent sponge head",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Floor cleaner with a rectangular absorbent head"
+        ],
+        "expression": "sponge mop"
+      }
+    ]
+  },
+  {
+    "answer": "SPRAYBOTTLE",
+    "senses": [
+      {
+        "meaning": "bottle with spray nozzle",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Container that dispenses cleaner as a mist"
+        ],
+        "expression": "spray bottle"
+      }
+    ]
+  },
+  {
+    "answer": "STAINREMOVER",
+    "senses": [
+      {
+        "meaning": "product for eliminating marks",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Laundry treatment for a ketchup spot, perhaps"
+        ],
+        "expression": "stain remover"
+      }
+    ]
+  },
+  {
+    "answer": "STAMPPAD",
+    "senses": [
+      {
+        "meaning": "ink pad for stamping",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Source of color for a rubber stamp"
+        ],
+        "expression": "stamp pad"
+      }
+    ]
+  },
+  {
+    "answer": "STEAKKNIFE",
+    "senses": [
+      {
+        "meaning": "table knife for cutting steak",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Sharp table utensil suited to cutting a chop"
+        ],
+        "expression": "steak knife"
+      }
+    ]
+  },
+  {
+    "answer": "STEAMER",
+    "senses": [
+      {
+        "meaning": "cookware for steam cooking",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Cookware that holds vegetables above boiling water"
+        ],
+        "expression": "steamer"
+      }
+    ]
+  },
+  {
+    "answer": "STICKYNOTE",
+    "senses": [
+      {
+        "meaning": "removable adhesive memo",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Little reminder that adheres to a monitor"
+        ],
+        "expression": "sticky note"
+      }
+    ]
+  },
+  {
+    "answer": "STOCKPOT",
+    "senses": [
+      {
+        "meaning": "large deep cooking pot",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Deep vessel for making a big batch of broth"
+        ],
+        "expression": "stockpot"
+      }
+    ]
+  },
+  {
+    "answer": "SUGARBOWL",
+    "senses": [
+      {
+        "meaning": "container for table sugar",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Small lidded container for sweetening one's tea"
+        ],
+        "expression": "sugar bowl"
+      }
+    ]
+  },
+  {
+    "answer": "SUNGLASSES",
+    "senses": [
+      {
+        "meaning": "eyewear for bright sunlight",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Eyewear that shades the eyes on a bright day"
+        ],
+        "expression": "sunglasses"
+      }
+    ]
+  },
+  {
+    "answer": "TABLECLOTH",
+    "senses": [
+      {
+        "meaning": "cloth covering a table",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Fabric spread beneath the place settings"
+        ],
+        "expression": "tablecloth"
+      }
+    ]
+  },
+  {
+    "answer": "TEABAG",
+    "senses": [
+      {
+        "meaning": "porous sachet of tea leaves",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Little packet steeped in hot water"
+        ],
+        "expression": "tea bag"
+      }
+    ]
+  },
+  {
+    "answer": "TEASTRAINER",
+    "senses": [
+      {
+        "meaning": "device for removing tea leaves",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Mesh utensil that catches loose leaves as a drink is poured"
+        ],
+        "expression": "tea strainer"
+      }
+    ]
+  },
+  {
+    "answer": "TEATOWEL",
+    "senses": [
+      {
+        "meaning": "kitchen drying cloth",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Kitchen cloth, often printed with a decorative design"
+        ],
+        "expression": "tea towel"
+      }
+    ]
+  },
+  {
+    "answer": "THUMBTACK",
+    "senses": [
+      {
+        "meaning": "short pin with broad head",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Pin pressed into a bulletin board"
+        ],
+        "expression": "thumbtack"
+      }
+    ]
+  },
+  {
+    "answer": "TINFOIL",
+    "senses": [
+      {
+        "meaning": "common name for aluminum foil",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Shiny wrapping for leftovers, colloquially"
+        ],
+        "expression": "tin foil"
+      }
+    ]
+  },
+  {
+    "answer": "TISSUEBOX",
+    "senses": [
+      {
+        "meaning": "box dispensing tissues",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Cardboard container handy during a cold"
+        ],
+        "expression": "tissue box"
+      }
+    ]
+  },
+  {
+    "answer": "TOASTEROVEN",
+    "senses": [
+      {
+        "meaning": "small countertop oven",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Countertop appliance for browning a slice of bread or reheating pizza"
+        ],
+        "expression": "toaster oven"
+      }
+    ]
+  },
+  {
+    "answer": "TOWELRACK",
+    "senses": [
+      {
+        "meaning": "support for towels",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Bathroom fixture on which damp linens can air out"
+        ],
+        "expression": "towel rack"
+      }
+    ]
+  },
+  {
+    "answer": "TRACKPAD",
+    "senses": [
+      {
+        "meaning": "touch-sensitive pointing device",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Touch-sensitive surface for moving a laptop's pointer"
+        ],
+        "expression": "trackpad"
+      }
+    ]
+  },
+  {
+    "answer": "TRASHCAN",
+    "senses": [
+      {
+        "meaning": "container for refuse",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Where an empty snack wrapper belongs"
+        ],
+        "expression": "trash can"
+      }
+    ]
+  },
+  {
+    "answer": "VACUUMBAG",
+    "senses": [
+      {
+        "meaning": "bag for collected vacuum debris",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Replaceable container for dust sucked up from carpets"
+        ],
+        "expression": "vacuum bag"
+      }
+    ]
+  },
+  {
+    "answer": "WALLCLOCK",
+    "senses": [
+      {
+        "meaning": "clock mounted on a wall",
+        "topics": [
+          "time"
+        ],
+        "clues": [
+          "Timepiece that might hang above a classroom door"
+        ],
+        "expression": "wall clock"
+      }
+    ]
+  },
+  {
+    "answer": "WALLOUTLET",
+    "senses": [
+      {
+        "meaning": "wall-mounted electrical receptacle",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Where a charger can draw household electricity"
+        ],
+        "expression": "wall outlet"
+      }
+    ]
+  },
+  {
+    "answer": "WATCHSTRAP",
+    "senses": [
+      {
+        "meaning": "band attaching a watch to wrist",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Leather band securing a timepiece to an arm"
+        ],
+        "expression": "watch strap"
+      }
+    ]
+  },
+  {
+    "answer": "WAXPAPER",
+    "senses": [
+      {
+        "meaning": "wax-coated paper",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Translucent moisture-resistant wrapping used in the kitchen"
+        ],
+        "expression": "wax paper"
+      }
+    ]
+  },
+  {
+    "answer": "WEBCAM",
+    "senses": [
+      {
+        "meaning": "camera for online communication",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Camera that lets colleagues see you during a video meeting"
+        ],
+        "expression": "webcam"
+      }
+    ]
+  },
+  {
+    "answer": "WINEGLASS",
+    "senses": [
+      {
+        "meaning": "vessel for drinking wine",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Stemmed vessel for a toast"
+        ],
+        "expression": "wine glass"
+      }
+    ]
+  },
+  {
+    "answer": "WRISTWATCH",
+    "senses": [
+      {
+        "meaning": "watch worn on the wrist",
+        "topics": [
+          "time"
+        ],
+        "clues": [
+          "Timepiece worn just above the hand"
+        ],
+        "expression": "wristwatch"
+      }
+    ]
+  },
+  {
+    "answer": "ZIPFASTENER",
+    "senses": [
+      {
+        "meaning": "sliding garment fastener",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Interlocking teeth drawn together by a slider, in British usage"
+        ],
+        "expression": "zip fastener"
+      }
+    ]
+  }
+]
