@@ -1,0 +1,3512 @@
+[
+  {
+    "answer": "OAFS",
+    "senses": [
+      {
+        "meaning": "clumsy people",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Clumsy, ill-mannered people"
+        ],
+        "expression": "oafs"
+      }
+    ]
+  },
+  {
+    "answer": "OAKS",
+    "senses": [
+      {
+        "meaning": "trees",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Trees that produce acorns"
+        ],
+        "expression": "oaks"
+      }
+    ]
+  },
+  {
+    "answer": "OARS",
+    "senses": [
+      {
+        "meaning": "rowing implements",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Bladed poles used to propel a rowboat"
+        ],
+        "expression": "oars"
+      }
+    ]
+  },
+  {
+    "answer": "OATH",
+    "senses": [
+      {
+        "meaning": "solemn promise",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Promise made with a hand on a Bible, perhaps"
+        ],
+        "expression": "oath"
+      }
+    ]
+  },
+  {
+    "answer": "OATHS",
+    "senses": [
+      {
+        "meaning": "solemn promises",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Promises made by witnesses before testifying"
+        ],
+        "expression": "oaths"
+      }
+    ]
+  },
+  {
+    "answer": "OATS",
+    "senses": [
+      {
+        "meaning": "cereal grain",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Grains rolled for breakfast porridge"
+        ],
+        "expression": "oats"
+      }
+    ]
+  },
+  {
+    "answer": "OBESE",
+    "senses": [
+      {
+        "meaning": "extremely overweight",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Having a very high level of body fat"
+        ],
+        "expression": "obese"
+      }
+    ]
+  },
+  {
+    "answer": "OBITS",
+    "senses": [
+      {
+        "meaning": "death notices",
+        "topics": [
+          "media"
+        ],
+        "clues": [
+          "Newspaper death notices, informally"
+        ],
+        "expression": "obits"
+      }
+    ]
+  },
+  {
+    "answer": "OCHER",
+    "senses": [
+      {
+        "meaning": "earth pigment",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Earthy yellow-brown pigment, in U.S. spelling"
+        ],
+        "expression": "ocher"
+      }
+    ]
+  },
+  {
+    "answer": "ODDER",
+    "senses": [
+      {
+        "meaning": "stranger",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "More peculiar"
+        ],
+        "expression": "odder"
+      }
+    ]
+  },
+  {
+    "answer": "ODIUM",
+    "senses": [
+      {
+        "meaning": "hatred",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Intense hatred or loathing"
+        ],
+        "expression": "odium"
+      }
+    ]
+  },
+  {
+    "answer": "ODORS",
+    "senses": [
+      {
+        "meaning": "smells",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Scents that may prompt someone to open a window"
+        ],
+        "expression": "odors"
+      }
+    ]
+  },
+  {
+    "answer": "ODOUR",
+    "senses": [
+      {
+        "meaning": "smell",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Smell, in British spelling"
+        ],
+        "expression": "odour"
+      }
+    ]
+  },
+  {
+    "answer": "OFFAL",
+    "senses": [
+      {
+        "meaning": "organ meat",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Edible internal organs from a butcher"
+        ],
+        "expression": "offal"
+      }
+    ]
+  },
+  {
+    "answer": "OFFED",
+    "senses": [
+      {
+        "meaning": "killed",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Killed, in gangster slang"
+        ],
+        "expression": "offed"
+      }
+    ]
+  },
+  {
+    "answer": "OFFS",
+    "senses": [
+      {
+        "meaning": "kills",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Kills, in gangster slang"
+        ],
+        "expression": "offs"
+      }
+    ]
+  },
+  {
+    "answer": "OGLED",
+    "senses": [
+      {
+        "meaning": "stared at",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Stared at suggestively"
+        ],
+        "expression": "ogled"
+      }
+    ]
+  },
+  {
+    "answer": "OGLER",
+    "senses": [
+      {
+        "meaning": "one who stares",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Person who stares suggestively"
+        ],
+        "expression": "ogler"
+      }
+    ]
+  },
+  {
+    "answer": "OGLES",
+    "senses": [
+      {
+        "meaning": "stares at",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Stares at someone suggestively"
+        ],
+        "expression": "ogles"
+      }
+    ]
+  },
+  {
+    "answer": "OGRES",
+    "senses": [
+      {
+        "meaning": "monsters",
+        "topics": [
+          "fantasy"
+        ],
+        "clues": [
+          "Fairy-tale giants of unpleasant disposition"
+        ],
+        "expression": "ogres"
+      }
+    ]
+  },
+  {
+    "answer": "OHMIC",
+    "senses": [
+      {
+        "meaning": "obeying Ohm's law",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Like a conductor with a linear current-voltage relationship"
+        ],
+        "expression": "ohmic"
+      }
+    ]
+  },
+  {
+    "answer": "OHMS",
+    "senses": [
+      {
+        "meaning": "resistance units",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Units of electrical resistance"
+        ],
+        "expression": "ohms"
+      }
+    ]
+  },
+  {
+    "answer": "OILED",
+    "senses": [
+      {
+        "meaning": "lubricated",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Lubricated, as a squeaky hinge"
+        ],
+        "expression": "oiled"
+      }
+    ]
+  },
+  {
+    "answer": "OILS",
+    "senses": [
+      {
+        "meaning": "painting materials",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Paints often mixed on a palette"
+        ],
+        "expression": "oils"
+      }
+    ]
+  },
+  {
+    "answer": "OILY",
+    "senses": [
+      {
+        "meaning": "greasy",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Like a dressing heavy on olive oil"
+        ],
+        "expression": "oily"
+      }
+    ]
+  },
+  {
+    "answer": "OINKS",
+    "senses": [
+      {
+        "meaning": "pig sounds",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Sounds heard in a pigsty"
+        ],
+        "expression": "oinks"
+      }
+    ]
+  },
+  {
+    "answer": "OKAY",
+    "senses": [
+      {
+        "meaning": "acceptable",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Acceptable, though not wonderful"
+        ],
+        "expression": "okay"
+      }
+    ]
+  },
+  {
+    "answer": "OKAYS",
+    "senses": [
+      {
+        "meaning": "approves",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Gives the go-ahead to"
+        ],
+        "expression": "okays"
+      }
+    ]
+  },
+  {
+    "answer": "OKRA",
+    "senses": [
+      {
+        "meaning": "vegetable",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Green pods used to thicken gumbo"
+        ],
+        "expression": "okra"
+      }
+    ]
+  },
+  {
+    "answer": "OLDIE",
+    "senses": [
+      {
+        "meaning": "old song",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Hit from decades ago, informally"
+        ],
+        "expression": "oldie"
+      }
+    ]
+  },
+  {
+    "answer": "OMENS",
+    "senses": [
+      {
+        "meaning": "portents",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Signs interpreted as warnings of the future"
+        ],
+        "expression": "omens"
+      }
+    ]
+  },
+  {
+    "answer": "ONLAY",
+    "senses": [
+      {
+        "meaning": "dental restoration",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Dental restoration covering one or more cusps"
+        ],
+        "expression": "onlay"
+      }
+    ]
+  },
+  {
+    "answer": "OOHED",
+    "senses": [
+      {
+        "meaning": "expressed admiration",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Expressed admiration at a fireworks display"
+        ],
+        "expression": "oohed"
+      }
+    ]
+  },
+  {
+    "answer": "OOZED",
+    "senses": [
+      {
+        "meaning": "seeped",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Seeped slowly from a crack"
+        ],
+        "expression": "oozed"
+      }
+    ]
+  },
+  {
+    "answer": "OOZES",
+    "senses": [
+      {
+        "meaning": "seeps",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Seeps slowly, as sap from a tree"
+        ],
+        "expression": "oozes"
+      }
+    ]
+  },
+  {
+    "answer": "OPALS",
+    "senses": [
+      {
+        "meaning": "gemstones",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Gems that can display flashes of many colors"
+        ],
+        "expression": "opals"
+      }
+    ]
+  },
+  {
+    "answer": "OPINE",
+    "senses": [
+      {
+        "meaning": "express opinion",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Offer one's view on a subject"
+        ],
+        "expression": "opine"
+      }
+    ]
+  },
+  {
+    "answer": "OPIUM",
+    "senses": [
+      {
+        "meaning": "drug",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Drug derived from the milky sap of poppies"
+        ],
+        "expression": "opium"
+      }
+    ]
+  },
+  {
+    "answer": "ORALS",
+    "senses": [
+      {
+        "meaning": "spoken examinations",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Exams answered aloud, informally"
+        ],
+        "expression": "orals"
+      }
+    ]
+  },
+  {
+    "answer": "ORATE",
+    "senses": [
+      {
+        "meaning": "speak formally",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Deliver a formal speech"
+        ],
+        "expression": "orate"
+      }
+    ]
+  },
+  {
+    "answer": "ORBS",
+    "senses": [
+      {
+        "meaning": "spheres",
+        "topics": [
+          "objects"
+        ],
+        "clues": [
+          "Spherical objects"
+        ],
+        "expression": "orbs"
+      }
+    ]
+  },
+  {
+    "answer": "ORCAS",
+    "senses": [
+      {
+        "meaning": "whales",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Black-and-white dolphins often called killer whales"
+        ],
+        "expression": "orcas"
+      }
+    ]
+  },
+  {
+    "answer": "ORCS",
+    "senses": [
+      {
+        "meaning": "fantasy creatures",
+        "topics": [
+          "fantasy"
+        ],
+        "clues": [
+          "Monstrous soldiers in Tolkien's fiction"
+        ],
+        "expression": "orcs"
+      }
+    ]
+  },
+  {
+    "answer": "OREAD",
+    "senses": [
+      {
+        "meaning": "mountain nymph",
+        "topics": [
+          "mythology"
+        ],
+        "clues": [
+          "Mountain nymph of Greek myth"
+        ],
+        "expression": "oread"
+      }
+    ]
+  },
+  {
+    "answer": "ORIEL",
+    "senses": [
+      {
+        "meaning": "bay window",
+        "topics": [
+          "architecture"
+        ],
+        "clues": [
+          "Upper-story bay window projecting from a wall"
+        ],
+        "expression": "oriel"
+      }
+    ]
+  },
+  {
+    "answer": "OSIER",
+    "senses": [
+      {
+        "meaning": "willow",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Willow grown for basket-making rods"
+        ],
+        "expression": "osier"
+      }
+    ]
+  },
+  {
+    "answer": "OUNCE",
+    "senses": [
+      {
+        "meaning": "weight unit",
+        "topics": [
+          "measurement"
+        ],
+        "clues": [
+          "One sixteenth of an avoirdupois pound"
+        ],
+        "expression": "ounce"
+      }
+    ]
+  },
+  {
+    "answer": "OUSTS",
+    "senses": [
+      {
+        "meaning": "removes",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Removes someone from power"
+        ],
+        "expression": "ousts"
+      }
+    ]
+  },
+  {
+    "answer": "OUTDO",
+    "senses": [
+      {
+        "meaning": "surpass",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Perform better than"
+        ],
+        "expression": "outdo"
+      }
+    ]
+  },
+  {
+    "answer": "OUTED",
+    "senses": [
+      {
+        "meaning": "disclosed",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Publicly exposed someone's secret identity"
+        ],
+        "expression": "outed"
+      }
+    ]
+  },
+  {
+    "answer": "OUTGO",
+    "senses": [
+      {
+        "meaning": "outflow",
+        "topics": [
+          "finance"
+        ],
+        "clues": [
+          "Money paid out"
+        ],
+        "expression": "outgo"
+      }
+    ]
+  },
+  {
+    "answer": "OUTRE",
+    "senses": [
+      {
+        "meaning": "unconventional",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Bizarrely unconventional, from the French"
+        ],
+        "expression": "outre"
+      }
+    ]
+  },
+  {
+    "answer": "OVALS",
+    "senses": [
+      {
+        "meaning": "ellipselike shapes",
+        "topics": [
+          "geometry"
+        ],
+        "clues": [
+          "Shapes resembling elongated circles"
+        ],
+        "expression": "ovals"
+      }
+    ]
+  },
+  {
+    "answer": "OVENS",
+    "senses": [
+      {
+        "meaning": "cooking appliances",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Appliances used to bake bread"
+        ],
+        "expression": "ovens"
+      }
+    ]
+  },
+  {
+    "answer": "OVERS",
+    "senses": [
+      {
+        "meaning": "cricket units",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Six-ball sequences in cricket"
+        ],
+        "expression": "overs"
+      }
+    ]
+  },
+  {
+    "answer": "OVERT",
+    "senses": [
+      {
+        "meaning": "open",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Done openly rather than in secret"
+        ],
+        "expression": "overt"
+      }
+    ]
+  },
+  {
+    "answer": "OVINE",
+    "senses": [
+      {
+        "meaning": "sheep related",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Pertaining to sheep"
+        ],
+        "expression": "ovine"
+      }
+    ]
+  },
+  {
+    "answer": "OVUM",
+    "senses": [
+      {
+        "meaning": "egg cell",
+        "topics": [
+          "biology"
+        ],
+        "clues": [
+          "Egg cell, in biology"
+        ],
+        "expression": "ovum"
+      }
+    ]
+  },
+  {
+    "answer": "OWLET",
+    "senses": [
+      {
+        "meaning": "young owl",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Young nocturnal bird with a round face"
+        ],
+        "expression": "owlet"
+      }
+    ]
+  },
+  {
+    "answer": "OXBOW",
+    "senses": [
+      {
+        "meaning": "river bend",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "U-shaped bend in a river"
+        ],
+        "expression": "oxbow"
+      }
+    ]
+  },
+  {
+    "answer": "OXEN",
+    "senses": [
+      {
+        "meaning": "working cattle",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Cattle traditionally used to pull plows"
+        ],
+        "expression": "oxen"
+      }
+    ]
+  },
+  {
+    "answer": "PACES",
+    "senses": [
+      {
+        "meaning": "walks back and forth",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Walks to and fro while thinking"
+        ],
+        "expression": "paces"
+      }
+    ]
+  },
+  {
+    "answer": "PADDY",
+    "senses": [
+      {
+        "meaning": "rice field",
+        "topics": [
+          "farming"
+        ],
+        "clues": [
+          "Flooded field in which rice is grown"
+        ],
+        "expression": "paddy"
+      }
+    ]
+  },
+  {
+    "answer": "PADRE",
+    "senses": [
+      {
+        "meaning": "chaplain",
+        "topics": [
+          "religion"
+        ],
+        "clues": [
+          "Military chaplain, informally"
+        ],
+        "expression": "padre"
+      }
+    ]
+  },
+  {
+    "answer": "PAGAN",
+    "senses": [
+      {
+        "meaning": "religious adherent",
+        "topics": [
+          "religion"
+        ],
+        "clues": [
+          "Adherent of a modern nature-centered religion, for example"
+        ],
+        "expression": "pagan"
+      }
+    ]
+  },
+  {
+    "answer": "PAGER",
+    "senses": [
+      {
+        "meaning": "signaling device",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Pocket device once common for on-call doctors"
+        ],
+        "expression": "pager"
+      }
+    ]
+  },
+  {
+    "answer": "PALER",
+    "senses": [
+      {
+        "meaning": "less colorful",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Less vivid in color"
+        ],
+        "expression": "paler"
+      }
+    ]
+  },
+  {
+    "answer": "PALES",
+    "senses": [
+      {
+        "meaning": "loses color",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Loses color, as from fright"
+        ],
+        "expression": "pales"
+      }
+    ]
+  },
+  {
+    "answer": "PALLS",
+    "senses": [
+      {
+        "meaning": "becomes tiresome",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Loses its appeal through repetition"
+        ],
+        "expression": "palls"
+      }
+    ]
+  },
+  {
+    "answer": "PALS",
+    "senses": [
+      {
+        "meaning": "friends",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Buddies, informally"
+        ],
+        "expression": "pals"
+      }
+    ]
+  },
+  {
+    "answer": "PALSY",
+    "senses": [
+      {
+        "meaning": "paralysis",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Paralysis, in older medical terminology"
+        ],
+        "expression": "palsy"
+      }
+    ]
+  },
+  {
+    "answer": "PAMPA",
+    "senses": [
+      {
+        "meaning": "grassland",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "South American grassy plain"
+        ],
+        "expression": "pampa"
+      }
+    ]
+  },
+  {
+    "answer": "PANDA",
+    "senses": [
+      {
+        "meaning": "bear",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Bamboo-eating bear with black eye patches"
+        ],
+        "expression": "panda"
+      }
+    ]
+  },
+  {
+    "answer": "PANED",
+    "senses": [
+      {
+        "meaning": "with glass panes",
+        "topics": [
+          "architecture"
+        ],
+        "clues": [
+          "Fitted with sections of glass"
+        ],
+        "expression": "paned"
+      }
+    ]
+  },
+  {
+    "answer": "PANES",
+    "senses": [
+      {
+        "meaning": "window glass sections",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Individual pieces of glass in a window"
+        ],
+        "expression": "panes"
+      }
+    ]
+  },
+  {
+    "answer": "PANG",
+    "senses": [
+      {
+        "meaning": "sudden pain",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Sudden sharp feeling of regret, perhaps"
+        ],
+        "expression": "pang"
+      }
+    ]
+  },
+  {
+    "answer": "PANGS",
+    "senses": [
+      {
+        "meaning": "sudden pains",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Sharp feelings of guilt, perhaps"
+        ],
+        "expression": "pangs"
+      }
+    ]
+  },
+  {
+    "answer": "PANS",
+    "senses": [
+      {
+        "meaning": "cooking vessels",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Vessels used to fry eggs"
+        ],
+        "expression": "pans"
+      }
+    ]
+  },
+  {
+    "answer": "PANSY",
+    "senses": [
+      {
+        "meaning": "flower",
+        "topics": [
+          "garden"
+        ],
+        "clues": [
+          "Garden flower with a face-like pattern"
+        ],
+        "expression": "pansy"
+      }
+    ]
+  },
+  {
+    "answer": "PAPAS",
+    "senses": [
+      {
+        "meaning": "fathers",
+        "topics": [
+          "family"
+        ],
+        "clues": [
+          "Dads, affectionately"
+        ],
+        "expression": "papas"
+      }
+    ]
+  },
+  {
+    "answer": "PAPPY",
+    "senses": [
+      {
+        "meaning": "father",
+        "topics": [
+          "family"
+        ],
+        "clues": [
+          "Dad, in affectionate old-fashioned usage"
+        ],
+        "expression": "pappy"
+      }
+    ]
+  },
+  {
+    "answer": "PARED",
+    "senses": [
+      {
+        "meaning": "trimmed",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Trimmed away thin layers with a knife"
+        ],
+        "expression": "pared"
+      }
+    ]
+  },
+  {
+    "answer": "PARES",
+    "senses": [
+      {
+        "meaning": "trims",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Trims the skin from an apple"
+        ],
+        "expression": "pares"
+      }
+    ]
+  },
+  {
+    "answer": "PARKA",
+    "senses": [
+      {
+        "meaning": "coat",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Hooded coat for cold weather"
+        ],
+        "expression": "parka"
+      }
+    ]
+  },
+  {
+    "answer": "PARKY",
+    "senses": [
+      {
+        "meaning": "chilly",
+        "topics": [
+          "weather"
+        ],
+        "clues": [
+          "Rather cold, in informal British usage"
+        ],
+        "expression": "parky"
+      }
+    ]
+  },
+  {
+    "answer": "PARR",
+    "senses": [
+      {
+        "meaning": "young salmon",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Young salmon with dark vertical markings"
+        ],
+        "expression": "parr"
+      }
+    ]
+  },
+  {
+    "answer": "PASEO",
+    "senses": [
+      {
+        "meaning": "stroll",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Leisurely promenade, from Spanish"
+        ],
+        "expression": "paseo"
+      }
+    ]
+  },
+  {
+    "answer": "PASSE",
+    "senses": [
+      {
+        "meaning": "out of fashion",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "No longer fashionable"
+        ],
+        "expression": "passe"
+      }
+    ]
+  },
+  {
+    "answer": "PATS",
+    "senses": [
+      {
+        "meaning": "gentle taps",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Gentle taps on the back"
+        ],
+        "expression": "pats"
+      }
+    ]
+  },
+  {
+    "answer": "PATSY",
+    "senses": [
+      {
+        "meaning": "dupe",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Easy person to take advantage of, informally"
+        ],
+        "expression": "patsy"
+      }
+    ]
+  },
+  {
+    "answer": "PATTY",
+    "senses": [
+      {
+        "meaning": "flat food portion",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Flattened portion of ground beef"
+        ],
+        "expression": "patty"
+      }
+    ]
+  },
+  {
+    "answer": "PAWED",
+    "senses": [
+      {
+        "meaning": "scratched with foot",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Scraped the ground with a hoof"
+        ],
+        "expression": "pawed"
+      }
+    ]
+  },
+  {
+    "answer": "PAWNS",
+    "senses": [
+      {
+        "meaning": "chess pieces",
+        "topics": [
+          "games"
+        ],
+        "clues": [
+          "Chess pieces lined up in front of the royal pieces"
+        ],
+        "expression": "pawns"
+      }
+    ]
+  },
+  {
+    "answer": "PAWS",
+    "senses": [
+      {
+        "meaning": "animal feet",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Feet that leave a cat's tracks"
+        ],
+        "expression": "paws"
+      }
+    ]
+  },
+  {
+    "answer": "PAYEE",
+    "senses": [
+      {
+        "meaning": "payment recipient",
+        "topics": [
+          "finance"
+        ],
+        "clues": [
+          "Person named as recipient on a check"
+        ],
+        "expression": "payee"
+      }
+    ]
+  },
+  {
+    "answer": "PAYER",
+    "senses": [
+      {
+        "meaning": "payment maker",
+        "topics": [
+          "finance"
+        ],
+        "clues": [
+          "Person responsible for settling a bill"
+        ],
+        "expression": "payer"
+      }
+    ]
+  },
+  {
+    "answer": "PEARS",
+    "senses": [
+      {
+        "meaning": "fruits",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Fruits with narrow necks and rounded bases"
+        ],
+        "expression": "pears"
+      }
+    ]
+  },
+  {
+    "answer": "PECK",
+    "senses": [
+      {
+        "meaning": "bird bite",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Quick jab with a bird's beak"
+        ],
+        "expression": "peck"
+      }
+    ]
+  },
+  {
+    "answer": "PECKS",
+    "senses": [
+      {
+        "meaning": "bird bites",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Jabs at seed with a beak"
+        ],
+        "expression": "pecks"
+      }
+    ]
+  },
+  {
+    "answer": "PEEKS",
+    "senses": [
+      {
+        "meaning": "quick looks",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Steals quick glances"
+        ],
+        "expression": "peeks"
+      }
+    ]
+  },
+  {
+    "answer": "PEELS",
+    "senses": [
+      {
+        "meaning": "removes skin",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Removes the rind of an orange"
+        ],
+        "expression": "peels"
+      }
+    ]
+  },
+  {
+    "answer": "PEEVE",
+    "senses": [
+      {
+        "meaning": "annoyance",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Personal irritation (pet ___)"
+        ],
+        "expression": "peeve"
+      }
+    ]
+  },
+  {
+    "answer": "PENAL",
+    "senses": [
+      {
+        "meaning": "punishment related",
+        "topics": [
+          "law"
+        ],
+        "clues": [
+          "Relating to legal punishment"
+        ],
+        "expression": "penal"
+      }
+    ]
+  },
+  {
+    "answer": "PEONS",
+    "senses": [
+      {
+        "meaning": "low-ranking workers",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "People assigned lowly tasks, disparagingly"
+        ],
+        "expression": "peons"
+      }
+    ]
+  },
+  {
+    "answer": "PEONY",
+    "senses": [
+      {
+        "meaning": "flower",
+        "topics": [
+          "garden"
+        ],
+        "clues": [
+          "Garden plant with large, often ruffled blooms"
+        ],
+        "expression": "peony"
+      }
+    ]
+  },
+  {
+    "answer": "PEPPY",
+    "senses": [
+      {
+        "meaning": "energetic",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Full of bounce and energy, informally"
+        ],
+        "expression": "peppy"
+      }
+    ]
+  },
+  {
+    "answer": "PERKS",
+    "senses": [
+      {
+        "meaning": "benefits",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Extras that come with a job"
+        ],
+        "expression": "perks"
+      }
+    ]
+  },
+  {
+    "answer": "PERM",
+    "senses": [
+      {
+        "meaning": "hair treatment",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Salon treatment for lasting curls"
+        ],
+        "expression": "perm"
+      }
+    ]
+  },
+  {
+    "answer": "PERMS",
+    "senses": [
+      {
+        "meaning": "hair treatments",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Salon treatments that make curls last"
+        ],
+        "expression": "perms"
+      }
+    ]
+  },
+  {
+    "answer": "PESKY",
+    "senses": [
+      {
+        "meaning": "annoying",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Annoying, like a persistent mosquito"
+        ],
+        "expression": "pesky"
+      }
+    ]
+  },
+  {
+    "answer": "PESOS",
+    "senses": [
+      {
+        "meaning": "currency units",
+        "topics": [
+          "finance"
+        ],
+        "clues": [
+          "Units of Mexican currency"
+        ],
+        "expression": "pesos"
+      }
+    ]
+  },
+  {
+    "answer": "PESTS",
+    "senses": [
+      {
+        "meaning": "nuisances",
+        "topics": [
+          "garden"
+        ],
+        "clues": [
+          "Unwelcome creatures in a vegetable garden"
+        ],
+        "expression": "pests"
+      }
+    ]
+  },
+  {
+    "answer": "PETER",
+    "senses": [
+      {
+        "meaning": "dwindle",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Gradually dwindle (___ out)"
+        ],
+        "expression": "peter"
+      }
+    ]
+  },
+  {
+    "answer": "PETIT",
+    "senses": [
+      {
+        "meaning": "small",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Small, in French"
+        ],
+        "expression": "petit"
+      }
+    ]
+  },
+  {
+    "answer": "PETS",
+    "senses": [
+      {
+        "meaning": "domestic companions",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Companion animals in the home"
+        ],
+        "expression": "pets"
+      }
+    ]
+  },
+  {
+    "answer": "PEWIT",
+    "senses": [
+      {
+        "meaning": "lapwing",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Alternative name for a lapwing"
+        ],
+        "expression": "pewit"
+      }
+    ]
+  },
+  {
+    "answer": "PEWS",
+    "senses": [
+      {
+        "meaning": "church benches",
+        "topics": [
+          "religion"
+        ],
+        "clues": [
+          "Benches facing a church altar"
+        ],
+        "expression": "pews"
+      }
+    ]
+  },
+  {
+    "answer": "PHAGE",
+    "senses": [
+      {
+        "meaning": "bacteria infecting virus",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Virus that infects bacteria, for short"
+        ],
+        "expression": "phage"
+      }
+    ]
+  },
+  {
+    "answer": "PHIAL",
+    "senses": [
+      {
+        "meaning": "small bottle",
+        "topics": [
+          "objects"
+        ],
+        "clues": [
+          "Little glass bottle, in an alternative spelling"
+        ],
+        "expression": "phial"
+      }
+    ]
+  },
+  {
+    "answer": "PHLOX",
+    "senses": [
+      {
+        "meaning": "flower",
+        "topics": [
+          "garden"
+        ],
+        "clues": [
+          "Garden plant with clusters of five-lobed flowers"
+        ],
+        "expression": "phlox"
+      }
+    ]
+  },
+  {
+    "answer": "PHONY",
+    "senses": [
+      {
+        "meaning": "fake",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Not genuine, informally"
+        ],
+        "expression": "phony"
+      }
+    ]
+  },
+  {
+    "answer": "PHYLA",
+    "senses": [
+      {
+        "meaning": "taxonomic groups",
+        "topics": [
+          "biology"
+        ],
+        "clues": [
+          "Biological groups ranked immediately below kingdoms"
+        ],
+        "expression": "phyla"
+      }
+    ]
+  },
+  {
+    "answer": "PICAS",
+    "senses": [
+      {
+        "meaning": "printing units",
+        "topics": [
+          "writing"
+        ],
+        "clues": [
+          "Printing units of twelve points each"
+        ],
+        "expression": "picas"
+      }
+    ]
+  },
+  {
+    "answer": "PICKY",
+    "senses": [
+      {
+        "meaning": "hard to please",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Particular about what one eats, perhaps"
+        ],
+        "expression": "picky"
+      }
+    ]
+  },
+  {
+    "answer": "PIERS",
+    "senses": [
+      {
+        "meaning": "waterside structures",
+        "topics": [
+          "architecture"
+        ],
+        "clues": [
+          "Structures projecting from shore into water"
+        ],
+        "expression": "piers"
+      }
+    ]
+  },
+  {
+    "answer": "PIGGY",
+    "senses": [
+      {
+        "meaning": "greedy",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Greedy at mealtimes, in childish usage"
+        ],
+        "expression": "piggy"
+      }
+    ]
+  },
+  {
+    "answer": "PIKES",
+    "senses": [
+      {
+        "meaning": "fish",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Long-snouted predatory freshwater fish"
+        ],
+        "expression": "pikes"
+      }
+    ]
+  },
+  {
+    "answer": "PILAF",
+    "senses": [
+      {
+        "meaning": "rice dish",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Seasoned rice dish often cooked in broth"
+        ],
+        "expression": "pilaf"
+      }
+    ]
+  },
+  {
+    "answer": "PINED",
+    "senses": [
+      {
+        "meaning": "yearned",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Longed for someone absent"
+        ],
+        "expression": "pined"
+      }
+    ]
+  },
+  {
+    "answer": "PINES",
+    "senses": [
+      {
+        "meaning": "trees",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Evergreen trees with needles and cones"
+        ],
+        "expression": "pines"
+      }
+    ]
+  },
+  {
+    "answer": "PINEY",
+    "senses": [
+      {
+        "meaning": "pine scented",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Scented like a conifer forest"
+        ],
+        "expression": "piney"
+      }
+    ]
+  },
+  {
+    "answer": "PINKS",
+    "senses": [
+      {
+        "meaning": "flowers",
+        "topics": [
+          "garden"
+        ],
+        "clues": [
+          "Garden flowers related to carnations"
+        ],
+        "expression": "pinks"
+      }
+    ]
+  },
+  {
+    "answer": "PINNY",
+    "senses": [
+      {
+        "meaning": "apron",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Apron, informally in Britain"
+        ],
+        "expression": "pinny"
+      }
+    ]
+  },
+  {
+    "answer": "PINTO",
+    "senses": [
+      {
+        "meaning": "spotted horse",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Horse with patches of white and another color"
+        ],
+        "expression": "pinto"
+      }
+    ]
+  },
+  {
+    "answer": "PIPED",
+    "senses": [
+      {
+        "meaning": "decorated with icing",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Applied icing through a pastry bag"
+        ],
+        "expression": "piped"
+      }
+    ]
+  },
+  {
+    "answer": "PIPER",
+    "senses": [
+      {
+        "meaning": "musician",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Musician who may play at a Scottish wedding"
+        ],
+        "expression": "piper"
+      }
+    ]
+  },
+  {
+    "answer": "PIPIT",
+    "senses": [
+      {
+        "meaning": "bird",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Small ground-dwelling songbird related to wagtails"
+        ],
+        "expression": "pipit"
+      }
+    ]
+  },
+  {
+    "answer": "PIPS",
+    "senses": [
+      {
+        "meaning": "fruit seeds",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Seeds removed from an apple"
+        ],
+        "expression": "pips"
+      }
+    ]
+  },
+  {
+    "answer": "PIQUE",
+    "senses": [
+      {
+        "meaning": "irritation",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Feeling of wounded pride"
+        ],
+        "expression": "pique"
+      }
+    ]
+  },
+  {
+    "answer": "PITAS",
+    "senses": [
+      {
+        "meaning": "flatbreads",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Flatbreads that can be opened into pockets"
+        ],
+        "expression": "pitas"
+      }
+    ]
+  },
+  {
+    "answer": "PITHY",
+    "senses": [
+      {
+        "meaning": "concise",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Brief but packed with meaning"
+        ],
+        "expression": "pithy"
+      }
+    ]
+  },
+  {
+    "answer": "PITON",
+    "senses": [
+      {
+        "meaning": "climbing spike",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Metal spike driven into rock by a climber"
+        ],
+        "expression": "piton"
+      }
+    ]
+  },
+  {
+    "answer": "PITS",
+    "senses": [
+      {
+        "meaning": "fruit stones",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Hard stones inside peaches"
+        ],
+        "expression": "pits"
+      }
+    ]
+  },
+  {
+    "answer": "PITTA",
+    "senses": [
+      {
+        "meaning": "flatbread",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Pocket flatbread, in British spelling"
+        ],
+        "expression": "pitta"
+      }
+    ]
+  },
+  {
+    "answer": "PIXEL",
+    "senses": [
+      {
+        "meaning": "image element",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Tiny picture element on a digital display"
+        ],
+        "expression": "pixel"
+      }
+    ]
+  },
+  {
+    "answer": "PIXIE",
+    "senses": [
+      {
+        "meaning": "fairy",
+        "topics": [
+          "fantasy"
+        ],
+        "clues": [
+          "Small mischievous fairy"
+        ],
+        "expression": "pixie"
+      }
+    ]
+  },
+  {
+    "answer": "PLATS",
+    "senses": [
+      {
+        "meaning": "land maps",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Maps showing individual parcels of land"
+        ],
+        "expression": "plats"
+      }
+    ]
+  },
+  {
+    "answer": "PLEAS",
+    "senses": [
+      {
+        "meaning": "requests",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Earnest requests for help"
+        ],
+        "expression": "pleas"
+      }
+    ]
+  },
+  {
+    "answer": "PLEBE",
+    "senses": [
+      {
+        "meaning": "first year cadet",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "First-year military academy student, informally"
+        ],
+        "expression": "plebe"
+      }
+    ]
+  },
+  {
+    "answer": "PLIED",
+    "senses": [
+      {
+        "meaning": "worked at",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Carried on, as a trade"
+        ],
+        "expression": "plied"
+      }
+    ]
+  },
+  {
+    "answer": "PLIES",
+    "senses": [
+      {
+        "meaning": "layers",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Layers that make up plywood"
+        ],
+        "expression": "plies"
+      }
+    ]
+  },
+  {
+    "answer": "PLINK",
+    "senses": [
+      {
+        "meaning": "light sound",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Light metallic sound from a plucked string"
+        ],
+        "expression": "plink"
+      }
+    ]
+  },
+  {
+    "answer": "PLODS",
+    "senses": [
+      {
+        "meaning": "walks heavily",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Walks with heavy, weary steps"
+        ],
+        "expression": "plods"
+      }
+    ]
+  },
+  {
+    "answer": "PLOPS",
+    "senses": [
+      {
+        "meaning": "drops with sound",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Falls with a soft splash"
+        ],
+        "expression": "plops"
+      }
+    ]
+  },
+  {
+    "answer": "PLOYS",
+    "senses": [
+      {
+        "meaning": "schemes",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Clever schemes for gaining an advantage"
+        ],
+        "expression": "ploys"
+      }
+    ]
+  },
+  {
+    "answer": "PLUCK",
+    "senses": [
+      {
+        "meaning": "courage",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Courage in the face of difficulty"
+        ],
+        "expression": "pluck"
+      }
+    ]
+  },
+  {
+    "answer": "PLUMS",
+    "senses": [
+      {
+        "meaning": "fruits",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Stone fruits that can be dried into prunes"
+        ],
+        "expression": "plums"
+      }
+    ]
+  },
+  {
+    "answer": "PLUNK",
+    "senses": [
+      {
+        "meaning": "drop heavily",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Drop with a heavy, hollow sound"
+        ],
+        "expression": "plunk"
+      }
+    ]
+  },
+  {
+    "answer": "POACH",
+    "senses": [
+      {
+        "meaning": "cook gently",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Cook an egg in gently simmering water"
+        ],
+        "expression": "poach"
+      }
+    ]
+  },
+  {
+    "answer": "POCK",
+    "senses": [
+      {
+        "meaning": "small scar",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Small pit left by a skin lesion"
+        ],
+        "expression": "pock"
+      }
+    ]
+  },
+  {
+    "answer": "POCKS",
+    "senses": [
+      {
+        "meaning": "small scars",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Small pits in the skin"
+        ],
+        "expression": "pocks"
+      }
+    ]
+  },
+  {
+    "answer": "PODGY",
+    "senses": [
+      {
+        "meaning": "plump",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Rather plump, in informal British usage"
+        ],
+        "expression": "podgy"
+      }
+    ]
+  },
+  {
+    "answer": "PODIA",
+    "senses": [
+      {
+        "meaning": "platforms",
+        "topics": [
+          "architecture"
+        ],
+        "clues": [
+          "Raised platforms, in an alternative plural"
+        ],
+        "expression": "podia"
+      }
+    ]
+  },
+  {
+    "answer": "PODS",
+    "senses": [
+      {
+        "meaning": "seed cases",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Cases in which peas grow"
+        ],
+        "expression": "pods"
+      }
+    ]
+  },
+  {
+    "answer": "POESY",
+    "senses": [
+      {
+        "meaning": "poetry",
+        "topics": [
+          "literature"
+        ],
+        "clues": [
+          "Poetry, in archaic usage"
+        ],
+        "expression": "poesy"
+      }
+    ]
+  },
+  {
+    "answer": "POGO",
+    "senses": [
+      {
+        "meaning": "jumping action",
+        "topics": [
+          "dance"
+        ],
+        "clues": [
+          "Jump up and down, as in a punk dance"
+        ],
+        "expression": "pogo"
+      }
+    ]
+  },
+  {
+    "answer": "POKED",
+    "senses": [
+      {
+        "meaning": "prodded",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Prodded with a finger"
+        ],
+        "expression": "poked"
+      }
+    ]
+  },
+  {
+    "answer": "POKER",
+    "senses": [
+      {
+        "meaning": "card game",
+        "topics": [
+          "games"
+        ],
+        "clues": [
+          "Card game involving bets and bluffs"
+        ],
+        "expression": "poker"
+      }
+    ]
+  },
+  {
+    "answer": "POKES",
+    "senses": [
+      {
+        "meaning": "prods",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Prods with a stick"
+        ],
+        "expression": "pokes"
+      }
+    ]
+  },
+  {
+    "answer": "POLIO",
+    "senses": [
+      {
+        "meaning": "viral disease",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Viral disease that can cause paralysis"
+        ],
+        "expression": "polio"
+      }
+    ]
+  },
+  {
+    "answer": "POLIS",
+    "senses": [
+      {
+        "meaning": "city state",
+        "topics": [
+          "history"
+        ],
+        "clues": [
+          "City-state of ancient Greece"
+        ],
+        "expression": "polis"
+      }
+    ]
+  },
+  {
+    "answer": "POMES",
+    "senses": [
+      {
+        "meaning": "fruit types",
+        "topics": [
+          "biology"
+        ],
+        "clues": [
+          "Fruits of the type represented by apples and pears"
+        ],
+        "expression": "pomes"
+      }
+    ]
+  },
+  {
+    "answer": "PONDS",
+    "senses": [
+      {
+        "meaning": "small bodies of water",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Small bodies of still water"
+        ],
+        "expression": "ponds"
+      }
+    ]
+  },
+  {
+    "answer": "PONES",
+    "senses": [
+      {
+        "meaning": "corn breads",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Cakes of cornmeal, in Southern U.S. cooking"
+        ],
+        "expression": "pones"
+      }
+    ]
+  },
+  {
+    "answer": "PONG",
+    "senses": [
+      {
+        "meaning": "unpleasant smell",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Unpleasant smell, in informal British usage"
+        ],
+        "expression": "pong"
+      }
+    ]
+  },
+  {
+    "answer": "PONGS",
+    "senses": [
+      {
+        "meaning": "smells unpleasant",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Smells bad, in British slang"
+        ],
+        "expression": "pongs"
+      }
+    ]
+  },
+  {
+    "answer": "POOLS",
+    "senses": [
+      {
+        "meaning": "swimming facilities",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Places to swim laps"
+        ],
+        "expression": "pools"
+      }
+    ]
+  },
+  {
+    "answer": "POPES",
+    "senses": [
+      {
+        "meaning": "religious leaders",
+        "topics": [
+          "religion"
+        ],
+        "clues": [
+          "Successive bishops of Rome"
+        ],
+        "expression": "popes"
+      }
+    ]
+  },
+  {
+    "answer": "POPPY",
+    "senses": [
+      {
+        "meaning": "flower",
+        "topics": [
+          "garden"
+        ],
+        "clues": [
+          "Flower often worn in remembrance of war dead"
+        ],
+        "expression": "poppy"
+      }
+    ]
+  },
+  {
+    "answer": "PORES",
+    "senses": [
+      {
+        "meaning": "tiny openings",
+        "topics": [
+          "biology"
+        ],
+        "clues": [
+          "Tiny openings in the skin"
+        ],
+        "expression": "pores"
+      }
+    ]
+  },
+  {
+    "answer": "POSER",
+    "senses": [
+      {
+        "meaning": "puzzling question",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Tricky question that stumps someone"
+        ],
+        "expression": "poser"
+      }
+    ]
+  },
+  {
+    "answer": "POSIT",
+    "senses": [
+      {
+        "meaning": "propose",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Put forward as a premise"
+        ],
+        "expression": "posit"
+      }
+    ]
+  },
+  {
+    "answer": "POSSE",
+    "senses": [
+      {
+        "meaning": "group",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Group rounded up by a sheriff"
+        ],
+        "expression": "posse"
+      }
+    ]
+  },
+  {
+    "answer": "POTS",
+    "senses": [
+      {
+        "meaning": "cooking vessels",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Vessels for simmering soup"
+        ],
+        "expression": "pots"
+      }
+    ]
+  },
+  {
+    "answer": "POTTY",
+    "senses": [
+      {
+        "meaning": "toilet",
+        "topics": [
+          "family"
+        ],
+        "clues": [
+          "Small toilet used by a toddler"
+        ],
+        "expression": "potty"
+      }
+    ]
+  },
+  {
+    "answer": "POUCH",
+    "senses": [
+      {
+        "meaning": "small bag",
+        "topics": [
+          "objects"
+        ],
+        "clues": [
+          "Small bag with a drawstring, perhaps"
+        ],
+        "expression": "pouch"
+      }
+    ]
+  },
+  {
+    "answer": "POUT",
+    "senses": [
+      {
+        "meaning": "sulky expression",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Sulky expression with protruding lips"
+        ],
+        "expression": "pout"
+      }
+    ]
+  },
+  {
+    "answer": "POUTS",
+    "senses": [
+      {
+        "meaning": "sulks",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Pushes out the lips in displeasure"
+        ],
+        "expression": "pouts"
+      }
+    ]
+  },
+  {
+    "answer": "PRAMS",
+    "senses": [
+      {
+        "meaning": "baby carriages",
+        "topics": [
+          "family"
+        ],
+        "clues": [
+          "Baby carriages, to British parents"
+        ],
+        "expression": "prams"
+      }
+    ]
+  },
+  {
+    "answer": "PRATE",
+    "senses": [
+      {
+        "meaning": "talk tediously",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Talk at tedious length"
+        ],
+        "expression": "prate"
+      }
+    ]
+  },
+  {
+    "answer": "PRAWN",
+    "senses": [
+      {
+        "meaning": "crustacean",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Shrimp-like crustacean served in cocktails"
+        ],
+        "expression": "prawn"
+      }
+    ]
+  },
+  {
+    "answer": "PREEN",
+    "senses": [
+      {
+        "meaning": "groom feathers",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Arrange feathers with the beak"
+        ],
+        "expression": "preen"
+      }
+    ]
+  },
+  {
+    "answer": "PREPS",
+    "senses": [
+      {
+        "meaning": "prepares",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Gets ready, informally"
+        ],
+        "expression": "preps"
+      }
+    ]
+  },
+  {
+    "answer": "PREYS",
+    "senses": [
+      {
+        "meaning": "hunts as food",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Targets as food (___ on)"
+        ],
+        "expression": "preys"
+      }
+    ]
+  },
+  {
+    "answer": "PRIED",
+    "senses": [
+      {
+        "meaning": "levered",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Forced open with a crowbar"
+        ],
+        "expression": "pried"
+      }
+    ]
+  },
+  {
+    "answer": "PRIES",
+    "senses": [
+      {
+        "meaning": "intrudes",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Asks nosy questions"
+        ],
+        "expression": "pries"
+      }
+    ]
+  },
+  {
+    "answer": "PRIG",
+    "senses": [
+      {
+        "meaning": "self-righteous person",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Smugly moralistic person"
+        ],
+        "expression": "prig"
+      }
+    ]
+  },
+  {
+    "answer": "PRIGS",
+    "senses": [
+      {
+        "meaning": "self-righteous people",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Smugly moralistic people"
+        ],
+        "expression": "prigs"
+      }
+    ]
+  },
+  {
+    "answer": "PRION",
+    "senses": [
+      {
+        "meaning": "infectious protein",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Misfolded protein associated with certain infectious diseases"
+        ],
+        "expression": "prion"
+      }
+    ]
+  },
+  {
+    "answer": "PRISE",
+    "senses": [
+      {
+        "meaning": "lever open",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Lever open, in British spelling"
+        ],
+        "expression": "prise"
+      }
+    ]
+  },
+  {
+    "answer": "PRIVY",
+    "senses": [
+      {
+        "meaning": "informed",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Aware of confidential information (___ to)"
+        ],
+        "expression": "privy"
+      }
+    ]
+  },
+  {
+    "answer": "PRODS",
+    "senses": [
+      {
+        "meaning": "pokes",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Pokes with a pointed object"
+        ],
+        "expression": "prods"
+      }
+    ]
+  },
+  {
+    "answer": "PROFS",
+    "senses": [
+      {
+        "meaning": "professors",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "University teachers, informally"
+        ],
+        "expression": "profs"
+      }
+    ]
+  },
+  {
+    "answer": "PROMS",
+    "senses": [
+      {
+        "meaning": "school dances",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Formal school dances"
+        ],
+        "expression": "proms"
+      }
+    ]
+  },
+  {
+    "answer": "PROPS",
+    "senses": [
+      {
+        "meaning": "stage objects",
+        "topics": [
+          "theater"
+        ],
+        "clues": [
+          "Objects handled by actors onstage"
+        ],
+        "expression": "props"
+      }
+    ]
+  },
+  {
+    "answer": "PROSY",
+    "senses": [
+      {
+        "meaning": "dull",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Dull and unimaginative in expression"
+        ],
+        "expression": "prosy"
+      }
+    ]
+  },
+  {
+    "answer": "PROWS",
+    "senses": [
+      {
+        "meaning": "ship fronts",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Forward ends of ships"
+        ],
+        "expression": "prows"
+      }
+    ]
+  },
+  {
+    "answer": "PUCKS",
+    "senses": [
+      {
+        "meaning": "hockey discs",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Discs struck with hockey sticks"
+        ],
+        "expression": "pucks"
+      }
+    ]
+  },
+  {
+    "answer": "PUDGY",
+    "senses": [
+      {
+        "meaning": "plump",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Somewhat plump, informally"
+        ],
+        "expression": "pudgy"
+      }
+    ]
+  },
+  {
+    "answer": "PUDS",
+    "senses": [
+      {
+        "meaning": "desserts",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Desserts, informally in Britain"
+        ],
+        "expression": "puds"
+      }
+    ]
+  },
+  {
+    "answer": "PUFF",
+    "senses": [
+      {
+        "meaning": "small burst of air",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Short burst of air"
+        ],
+        "expression": "puff"
+      }
+    ]
+  },
+  {
+    "answer": "PUFFS",
+    "senses": [
+      {
+        "meaning": "small bursts",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Small bursts of smoke"
+        ],
+        "expression": "puffs"
+      }
+    ]
+  },
+  {
+    "answer": "PUFFY",
+    "senses": [
+      {
+        "meaning": "swollen",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Swollen, like eyes after crying"
+        ],
+        "expression": "puffy"
+      }
+    ]
+  },
+  {
+    "answer": "PUGS",
+    "senses": [
+      {
+        "meaning": "dogs",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Small dogs with wrinkled faces and curled tails"
+        ],
+        "expression": "pugs"
+      }
+    ]
+  },
+  {
+    "answer": "PUKED",
+    "senses": [
+      {
+        "meaning": "vomited",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Vomited, informally"
+        ],
+        "expression": "puked"
+      }
+    ]
+  },
+  {
+    "answer": "PUKES",
+    "senses": [
+      {
+        "meaning": "vomits",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Vomits, informally"
+        ],
+        "expression": "pukes"
+      }
+    ]
+  },
+  {
+    "answer": "PULPY",
+    "senses": [
+      {
+        "meaning": "with pulp",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Like unstrained orange juice"
+        ],
+        "expression": "pulpy"
+      }
+    ]
+  },
+  {
+    "answer": "PUMAS",
+    "senses": [
+      {
+        "meaning": "cats",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Large American cats also known as cougars"
+        ],
+        "expression": "pumas"
+      }
+    ]
+  },
+  {
+    "answer": "PUNNY",
+    "senses": [
+      {
+        "meaning": "wordplay related",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Full of plays on words, informally"
+        ],
+        "expression": "punny"
+      }
+    ]
+  },
+  {
+    "answer": "PUNY",
+    "senses": [
+      {
+        "meaning": "small and weak",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Small and feeble"
+        ],
+        "expression": "puny"
+      }
+    ]
+  },
+  {
+    "answer": "PUPAE",
+    "senses": [
+      {
+        "meaning": "insect stages",
+        "topics": [
+          "biology"
+        ],
+        "clues": [
+          "Stages between caterpillars and adult butterflies"
+        ],
+        "expression": "pupae"
+      }
+    ]
+  },
+  {
+    "answer": "PUPAL",
+    "senses": [
+      {
+        "meaning": "development stage",
+        "topics": [
+          "biology"
+        ],
+        "clues": [
+          "Relating to an insect's transformation stage"
+        ],
+        "expression": "pupal"
+      }
+    ]
+  },
+  {
+    "answer": "PUPAS",
+    "senses": [
+      {
+        "meaning": "insect stages",
+        "topics": [
+          "biology"
+        ],
+        "clues": [
+          "Insect stages between larvae and adults, in an alternative plural"
+        ],
+        "expression": "pupas"
+      }
+    ]
+  },
+  {
+    "answer": "PUPS",
+    "senses": [
+      {
+        "meaning": "young animals",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Young seals or dogs"
+        ],
+        "expression": "pups"
+      }
+    ]
+  },
+  {
+    "answer": "PUREE",
+    "senses": [
+      {
+        "meaning": "blended food",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Food blended to a smooth consistency"
+        ],
+        "expression": "puree"
+      }
+    ]
+  },
+  {
+    "answer": "PURER",
+    "senses": [
+      {
+        "meaning": "less mixed",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Less contaminated"
+        ],
+        "expression": "purer"
+      }
+    ]
+  },
+  {
+    "answer": "PURLS",
+    "senses": [
+      {
+        "meaning": "knitting stitches",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Stitches worked in the reverse of the usual knit stitch"
+        ],
+        "expression": "purls"
+      }
+    ]
+  },
+  {
+    "answer": "PURR",
+    "senses": [
+      {
+        "meaning": "cat sound",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Contented sound of a cat"
+        ],
+        "expression": "purr"
+      }
+    ]
+  },
+  {
+    "answer": "PURRS",
+    "senses": [
+      {
+        "meaning": "cat sounds",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Contented sounds from a cat"
+        ],
+        "expression": "purrs"
+      }
+    ]
+  },
+  {
+    "answer": "PURSE",
+    "senses": [
+      {
+        "meaning": "bag",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Small bag for carrying money"
+        ],
+        "expression": "purse"
+      }
+    ]
+  },
+  {
+    "answer": "PUSHY",
+    "senses": [
+      {
+        "meaning": "overassertive",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Overly aggressive in making demands"
+        ],
+        "expression": "pushy"
+      }
+    ]
+  },
+  {
+    "answer": "PUTUP",
+    "senses": [
+      {
+        "meaning": "provide lodging",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Give a guest a place to stay (2 wds.)"
+        ],
+        "expression": "put up"
+      }
+    ]
+  },
+  {
+    "answer": "PYRES",
+    "senses": [
+      {
+        "meaning": "funeral fires",
+        "topics": [
+          "history"
+        ],
+        "clues": [
+          "Piles of wood for ceremonial cremations"
+        ],
+        "expression": "pyres"
+      }
+    ]
+  },
+  {
+    "answer": "PYX",
+    "senses": [
+      {
+        "meaning": "communion vessel",
+        "topics": [
+          "religion"
+        ],
+        "clues": [
+          "Small container for consecrated Communion wafers"
+        ],
+        "expression": "pyx"
+      }
+    ]
+  }
+]
