@@ -107,7 +107,18 @@
           "everyday"
         ],
         "clues": [
-          "Do the opposite of subtract"
+          "Do the opposite of subtract",
+          "Total up the items on a receipt"
+        ],
+        "expression": "add"
+      },
+      {
+        "meaning": "contribute to something",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Contribute further information to a discussion"
         ],
         "expression": "add"
       }
@@ -152,8 +163,19 @@
           "human experience"
         ],
         "clues": [
-          "Number of years since birth"
+          "Number of years since birth",
+          "Number that increases on one's birthday"
         ]
+      },
+      {
+        "meaning": "grow older",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Become less young"
+        ],
+        "expression": "age"
       }
     ]
   },
@@ -222,7 +244,8 @@
           "language"
         ],
         "clues": [
-          "Before now, as in two days ___"
+          "Before now, as in two days ___",
+          "Long ___ and far away"
         ]
       }
     ]
@@ -295,7 +318,8 @@
           "everyday"
         ],
         "clues": [
-          "What a first responder provides"
+          "What a first responder provides",
+          "Assistance offered after a disaster"
         ],
         "expression": "aid"
       }
@@ -310,7 +334,8 @@
           "everyday"
         ],
         "clues": [
-          "Line up a shot"
+          "Line up a shot",
+          "Point an arrow toward the bull's-eye"
         ],
         "expression": "aim"
       }
@@ -341,7 +366,8 @@
           "science"
         ],
         "clues": [
-          "Mixture of gases we breathe"
+          "Mixture of gases we breathe",
+          "What fills an inflated balloon"
         ]
       },
       {
@@ -352,6 +378,16 @@
         "clues": [
           "Transmit a program on television"
         ]
+      },
+      {
+        "meaning": "express publicly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Voice one's grievances"
+        ],
+        "expression": "air"
       }
     ]
   },
@@ -578,7 +614,8 @@
           "language"
         ],
         "clues": [
-          "One or another without restriction"
+          "One or another without restriction",
+          "Choose whichever you like: ___ will do"
         ]
       }
     ]
@@ -592,7 +629,8 @@
           "language"
         ],
         "clues": [
-          "Well suited to the occasion"
+          "Well suited to the occasion",
+          "Particularly fitting, as a comparison"
         ]
       }
     ]
@@ -621,7 +659,8 @@
           "language"
         ],
         "clues": [
-          "Verb in They ___ ready"
+          "Verb in They ___ ready",
+          "We ___ family"
         ]
       }
     ]
@@ -692,7 +731,8 @@
           "arts"
         ],
         "clues": [
-          "Creative work such as painting"
+          "Creative work such as painting",
+          "Creative expression through sculpture or drawing"
         ]
       }
     ]
@@ -793,7 +833,8 @@
           "everyday"
         ],
         "clues": [
-          "Finished one's lunch, say"
+          "Finished one's lunch, say",
+          "Had dinner, perhaps"
         ],
         "expression": "ate"
       }
@@ -869,7 +910,8 @@
           "everyday"
         ],
         "clues": [
-          "Far from satisfactory"
+          "Far from satisfactory",
+          "Like a disappointing report card grade"
         ],
         "expression": "bad"
       }
@@ -1006,7 +1048,8 @@
           "everyday"
         ],
         "clues": [
-          "Put off limits"
+          "Put off limits",
+          "Make an activity against the rules"
         ],
         "expression": "ban"
       }
@@ -1021,7 +1064,28 @@
           "everyday"
         ],
         "clues": [
-          "Where a bartender works"
+          "Where a bartender works",
+          "Where one might order a cocktail"
+        ],
+        "expression": "bar"
+      },
+      {
+        "meaning": "solid rectangular piece",
+        "topics": [
+          "objects"
+        ],
+        "clues": [
+          "A block of chocolate, perhaps"
+        ],
+        "expression": "bar"
+      },
+      {
+        "meaning": "obstruct passage",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Prevent someone from entering"
         ],
         "expression": "bar"
       }
@@ -1152,7 +1216,8 @@
           "home"
         ],
         "clues": [
-          "Furniture for sleeping"
+          "Furniture for sleeping",
+          "Place to turn in for the night"
         ]
       },
       {
@@ -1163,6 +1228,16 @@
         "clues": [
           "Plot prepared for flowers"
         ]
+      },
+      {
+        "meaning": "river bottom",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Ground over which a river flows"
+        ],
+        "expression": "bed"
       }
     ]
   },
@@ -1268,7 +1343,8 @@
           "language"
         ],
         "clues": [
-          "Opposite of small"
+          "Opposite of small",
+          "Like an oversized parcel"
         ]
       }
     ]
@@ -1327,7 +1403,28 @@
           "everyday"
         ],
         "clues": [
-          "A tiny portion"
+          "A tiny portion",
+          "Just a tiny scrap"
+        ],
+        "expression": "bit"
+      },
+      {
+        "meaning": "binary digit",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "A zero or one in computing"
+        ],
+        "expression": "bit"
+      },
+      {
+        "meaning": "drilling attachment",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Interchangeable part fitted into a drill"
         ],
         "expression": "bit"
       }
@@ -1505,9 +1602,20 @@
           "informal language"
         ],
         "clues": [
-          "What an unhappy audience may shout"
+          "What an unhappy audience may shout",
+          "Heckler's shout"
         ],
         "expression": "Boo"
+      },
+      {
+        "meaning": "startling exclamation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Ghost's stereotypical greeting"
+        ],
+        "expression": "boo"
       }
     ]
   },
@@ -1669,7 +1777,8 @@
           "transport"
         ],
         "clues": [
-          "Large road vehicle for passengers"
+          "Large road vehicle for passengers",
+          "Vehicle that may have a stop at every block"
         ]
       }
     ]
@@ -1698,7 +1807,8 @@
           "everyday"
         ],
         "clues": [
-          "Acquire for a price"
+          "Acquire for a price",
+          "Trade money for merchandise"
         ],
         "expression": "buy"
       }
@@ -1713,7 +1823,8 @@
           "informal language"
         ],
         "clues": [
-          "See you later!"
+          "See you later!",
+          "Parting word on the phone"
         ],
         "expression": "Bye"
       }
@@ -1759,8 +1870,19 @@
           "transport"
         ],
         "clues": [
-          "Taxi"
+          "Taxi",
+          "Ride summoned with a raised hand, perhaps"
         ]
+      },
+      {
+        "meaning": "driver compartment",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Where a truck driver sits"
+        ],
+        "expression": "cab"
       }
     ]
   },
@@ -1847,6 +1969,26 @@
         "clues": [
           "Ceiling on spending, perhaps"
         ]
+      },
+      {
+        "meaning": "bottle cover",
+        "topics": [
+          "objects"
+        ],
+        "clues": [
+          "Twist-off closure on a drink bottle"
+        ],
+        "expression": "cap"
+      },
+      {
+        "meaning": "limit as a verb",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Set an upper limit on"
+        ],
+        "expression": "cap"
       }
     ]
   },
@@ -1948,7 +2090,8 @@
           "animals"
         ],
         "clues": [
-          "Crow's call"
+          "Crow's call",
+          "Sound from a flock of crows"
         ]
       }
     ]
@@ -2489,7 +2632,8 @@
           "everyday"
         ],
         "clues": [
-          "Respond to a tearjerker"
+          "Respond to a tearjerker",
+          "Weep at a sad ending"
         ],
         "expression": "cry"
       }
@@ -2581,7 +2725,28 @@
           "everyday"
         ],
         "clues": [
-          "What scissors do"
+          "What scissors do",
+          "Slice a loaf into portions"
+        ],
+        "expression": "cut"
+      },
+      {
+        "meaning": "omit from a work",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Remove a scene from a film"
+        ],
+        "expression": "cut"
+      },
+      {
+        "meaning": "share of proceeds",
+        "topics": [
+          "finance"
+        ],
+        "clues": [
+          "A participant's portion of the profits"
         ],
         "expression": "cut"
       }
@@ -2611,7 +2776,8 @@
           "everyday"
         ],
         "clues": [
-          "A little spot of paint"
+          "A little spot of paint",
+          "Little dollop of ointment"
         ],
         "expression": "dab"
       }
@@ -2641,7 +2807,8 @@
           "nature"
         ],
         "clues": [
-          "Structure behind a reservoir"
+          "Structure behind a reservoir",
+          "Barrier a beaver might build"
         ],
         "expression": "dam"
       }
@@ -2730,7 +2897,8 @@
           "everyday"
         ],
         "clues": [
-          "A calendar square, perhaps"
+          "A calendar square, perhaps",
+          "One seventh of a week"
         ],
         "expression": "day"
       }
@@ -2948,7 +3116,18 @@
           "everyday"
         ],
         "clues": [
-          "Make a hole with a shovel"
+          "Make a hole with a shovel",
+          "Make room for a planting bulb"
+        ],
+        "expression": "dig"
+      },
+      {
+        "meaning": "appreciate informally",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Really like, in slang"
         ],
         "expression": "dig"
       }
@@ -2978,7 +3157,8 @@
           "everyday"
         ],
         "clues": [
-          "Like a theater just before the film"
+          "Like a theater just before the film",
+          "Like the light of a nearly spent candle"
         ],
         "expression": "dim"
       }
@@ -3022,7 +3202,28 @@
           "everyday"
         ],
         "clues": [
-          "Give a chip a quick bath in salsa"
+          "Give a chip a quick bath in salsa",
+          "Immerse a strawberry in melted chocolate"
+        ],
+        "expression": "dip"
+      },
+      {
+        "meaning": "brief decline",
+        "topics": [
+          "finance"
+        ],
+        "clues": [
+          "Temporary downward movement on a graph"
+        ],
+        "expression": "dip"
+      },
+      {
+        "meaning": "thick sauce for dipping",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Something served in a bowl beside tortilla chips"
         ],
         "expression": "dip"
       }
@@ -3229,7 +3430,28 @@
           "everyday"
         ],
         "clues": [
-          "Ready to come off the clothesline"
+          "Ready to come off the clothesline",
+          "Like a towel after hours in the sun"
+        ],
+        "expression": "dry"
+      },
+      {
+        "meaning": "not sweet",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Like a wine with little residual sugar"
+        ],
+        "expression": "dry"
+      },
+      {
+        "meaning": "understated humor",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Like humor delivered with a straight face"
         ],
         "expression": "dry"
       }
@@ -3244,7 +3466,8 @@
           "language"
         ],
         "clues": [
-          "Give a nickname to"
+          "Give a nickname to",
+          "Bestow a nickname on"
         ]
       }
     ]
@@ -3273,7 +3496,8 @@
           "everyday"
         ],
         "clues": [
-          "Something that fails to live up to its hype"
+          "Something that fails to live up to its hype",
+          "A flop at the box office, informally"
         ],
         "expression": "dud"
       }
@@ -3426,8 +3650,19 @@
           "clothing"
         ],
         "clues": [
-          "Substance used to color fabric"
+          "Substance used to color fabric",
+          "Substance that imparts color to a textile"
         ]
+      },
+      {
+        "meaning": "color with pigment",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Change the color of fabric"
+        ],
+        "expression": "dye"
       }
     ]
   },
@@ -3484,7 +3719,8 @@
           "everyday"
         ],
         "clues": [
-          "Do what a fork is for"
+          "Do what a fork is for",
+          "Consume what is on one's plate"
         ],
         "expression": "eat"
       }
@@ -3556,7 +3792,8 @@
           "everyday"
         ],
         "clues": [
-          "What the tide does as the beach reappears"
+          "What the tide does as the beach reappears",
+          "Flow away from the shore"
         ],
         "expression": "ebb"
       }
@@ -3617,7 +3854,8 @@
           "everyday"
         ],
         "clues": [
-          "What a compliment may inflate"
+          "What a compliment may inflate",
+          "Self-importance that may get in the way of an apology"
         ],
         "expression": "ego"
       }
@@ -3661,7 +3899,8 @@
           "mythology"
         ],
         "clues": [
-          "Small magical being of folklore"
+          "Small magical being of folklore",
+          "Pointy-eared figure in fantasy tales"
         ]
       }
     ]
@@ -3750,7 +3989,8 @@
           "animals"
         ],
         "clues": [
-          "Flightless bird of Australia"
+          "Flightless bird of Australia",
+          "Tall Australian cousin of the cassowary"
         ],
         "expression": "emu"
       }
@@ -3765,7 +4005,8 @@
           "language"
         ],
         "clues": [
-          "Final part"
+          "Final part",
+          "Where a story concludes"
         ]
       }
     ]
@@ -3794,7 +4035,8 @@
           "history"
         ],
         "clues": [
-          "Distinct period in history"
+          "Distinct period in history",
+          "The Victorian or Elizabethan age"
         ]
       }
     ]
@@ -3853,7 +4095,8 @@
           "actions"
         ],
         "clues": [
-          "Make a mistake"
+          "Make a mistake",
+          "Get it wrong"
         ]
       }
     ]
@@ -3956,7 +4199,8 @@
           "animals"
         ],
         "clues": [
-          "Female sheep"
+          "Female sheep",
+          "Mother of a lamb"
         ]
       }
     ]
@@ -3996,6 +4240,16 @@
         "clues": [
           "Opening that thread passes through"
         ]
+      },
+      {
+        "meaning": "center of a storm",
+        "topics": [
+          "weather"
+        ],
+        "clues": [
+          "Calm center of a tropical cyclone"
+        ],
+        "expression": "eye"
       }
     ]
   },
@@ -4138,7 +4392,8 @@
           "everyday"
         ],
         "clues": [
-          "Filled the dog's bowl for"
+          "Filled the dog's bowl for",
+          "Provided a meal for"
         ],
         "expression": "fed"
       }
@@ -4153,7 +4408,8 @@
           "money"
         ],
         "clues": [
-          "Charge for a service"
+          "Charge for a service",
+          "Charge for an expert's time"
         ]
       }
     ]
@@ -4213,7 +4469,8 @@
           "everyday"
         ],
         "clues": [
-          "Not many"
+          "Not many",
+          "Only a handful"
         ],
         "expression": "few"
       }
@@ -4288,7 +4545,8 @@
           "animals"
         ],
         "clues": [
-          "A fish's steering aid"
+          "A fish's steering aid",
+          "Part of a shark that may break the surface"
         ],
         "expression": "fin"
       }
@@ -4333,8 +4591,29 @@
           "clothing"
         ],
         "clues": [
-          "Be the right size"
+          "Be the right size",
+          "Suit the wearer's measurements"
         ]
+      },
+      {
+        "meaning": "in good physical condition",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "In good shape from exercise"
+        ],
+        "expression": "fit"
+      },
+      {
+        "meaning": "sudden outburst",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "A sudden spell of anger"
+        ],
+        "expression": "fit"
       }
     ]
   },
@@ -4347,7 +4626,18 @@
           "everyday"
         ],
         "clues": [
-          "Make work again"
+          "Make work again",
+          "Restore to working order"
+        ],
+        "expression": "fix"
+      },
+      {
+        "meaning": "difficult situation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "A tricky predicament, informally"
         ],
         "expression": "fix"
       }
@@ -4432,7 +4722,8 @@
           "society"
         ],
         "clues": [
-          "Enemy"
+          "Enemy",
+          "Opposite of an ally"
         ]
       }
     ]
@@ -4615,7 +4906,8 @@
           "food"
         ],
         "clues": [
-          "Cook in hot oil"
+          "Cook in hot oil",
+          "Sizzle potatoes in hot fat"
         ]
       }
     ]
@@ -4644,7 +4936,8 @@
           "everyday"
         ],
         "clues": [
-          "What a good game provides"
+          "What a good game provides",
+          "What makes play worth repeating"
         ],
         "expression": "fun"
       }
@@ -4689,7 +4982,18 @@
           "everyday"
         ],
         "clues": [
-          "A comic's bit"
+          "A comic's bit",
+          "A joke in a comedy sketch"
+        ],
+        "expression": "gag"
+      },
+      {
+        "meaning": "prevent speech",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Silence someone by covering their mouth"
         ],
         "expression": "gag"
       }
@@ -4749,7 +5053,8 @@
           "science"
         ],
         "clues": [
-          "State of matter that fills its container"
+          "State of matter that fills its container",
+          "Phase of matter in which particles spread to fill a vessel"
         ]
       },
       {
@@ -4893,8 +5198,19 @@
           "actions"
         ],
         "clues": [
-          "Obtain or receive"
+          "Obtain or receive",
+          "Come into possession of"
         ]
+      },
+      {
+        "meaning": "understand",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Understand, as the point of a joke"
+        ],
+        "expression": "get"
       }
     ]
   },
@@ -4938,7 +5254,18 @@
           "everyday"
         ],
         "clues": [
-          "A band's booking"
+          "A band's booking",
+          "One night's work for a musician"
+        ],
+        "expression": "gig"
+      },
+      {
+        "meaning": "temporary job",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Short-term paid assignment, informally"
         ],
         "expression": "gig"
       }
@@ -5465,7 +5792,18 @@
           "food"
         ],
         "clues": [
-          "Meat often paired with Swiss cheese"
+          "Meat often paired with Swiss cheese",
+          "Sandwich meat traditionally cut from a pig's hind leg"
+        ],
+        "expression": "ham"
+      },
+      {
+        "meaning": "overacting performer",
+        "topics": [
+          "performing arts"
+        ],
+        "clues": [
+          "Actor who exaggerates for effect"
         ],
         "expression": "ham"
       }
@@ -5540,7 +5878,8 @@
           "language"
         ],
         "clues": [
-          "Possesses"
+          "Possesses",
+          "Owns"
         ]
       }
     ]
@@ -5569,7 +5908,8 @@
           "everyday"
         ],
         "clues": [
-          "Feed for horses in a barn"
+          "Feed for horses in a barn",
+          "A bale's contents on many farms"
         ],
         "expression": "hay"
       }
@@ -5764,7 +6104,18 @@
           "everyday"
         ],
         "clues": [
-          "Where a leg meets the torso"
+          "Where a leg meets the torso",
+          "Joint replaced in some orthopedic operations"
+        ],
+        "expression": "hip"
+      },
+      {
+        "meaning": "fashionable",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Up-to-date with current styles, informally"
         ],
         "expression": "hip"
       }
@@ -5809,7 +6160,8 @@
           "animals"
         ],
         "clues": [
-          "Farm animal with a snout"
+          "Farm animal with a snout",
+          "Animal raised for pork"
         ],
         "expression": "hog"
       }
@@ -6005,7 +6357,8 @@
           "everyday"
         ],
         "clues": [
-          "Too warm to touch safely"
+          "Too warm to touch safely",
+          "Like freshly boiled water"
         ],
         "expression": "hot"
       }
@@ -6035,7 +6388,8 @@
           "everyday"
         ],
         "clues": [
-          "Question word for a method"
+          "Question word for a method",
+          "Question word answered by instructions"
         ],
         "expression": "how"
       }
@@ -6065,7 +6419,8 @@
           "everyday"
         ],
         "clues": [
-          "Where spokes meet"
+          "Where spokes meet",
+          "Central airport in a route network, for example"
         ],
         "expression": "hub"
       }
@@ -6096,7 +6451,8 @@
           "everyday"
         ],
         "clues": [
-          "Carry a tune with closed lips"
+          "Carry a tune with closed lips",
+          "Sing with one's mouth closed"
         ],
         "expression": "hum"
       }
@@ -6126,7 +6482,8 @@
           "everyday"
         ],
         "clues": [
-          "A simple cabin on a beach"
+          "A simple cabin on a beach",
+          "Simple dwelling of sticks or mud, perhaps"
         ],
         "expression": "hut"
       }
@@ -6216,7 +6573,8 @@
           "everyday"
         ],
         "clues": [
-          "Like a slippery winter sidewalk"
+          "Like a slippery winter sidewalk",
+          "Like a road after freezing rain"
         ],
         "expression": "icy"
       }
@@ -6305,7 +6663,8 @@
           "everyday"
         ],
         "clues": [
-          "Under the weather"
+          "Under the weather",
+          "Not feeling oneself"
         ],
         "expression": "ill"
       }
@@ -6395,7 +6754,8 @@
           "everyday"
         ],
         "clues": [
-          "Place to stay for the night"
+          "Place to stay for the night",
+          "Overnight stop for a weary traveler"
         ],
         "expression": "inn"
       }
@@ -6529,7 +6889,8 @@
           "human experience"
         ],
         "clues": [
-          "Anger or wrath"
+          "Anger or wrath",
+          "Fury provoked by an insult"
         ]
       }
     ]
@@ -6558,7 +6919,8 @@
           "human experience"
         ],
         "clues": [
-          "Annoy or irritate"
+          "Annoy or irritate",
+          "Rub the wrong way"
         ]
       }
     ]
@@ -6693,7 +7055,8 @@
           "everyday"
         ],
         "clues": [
-          "A boxer's quick straight blow"
+          "A boxer's quick straight blow",
+          "Boxer's probing blow"
         ],
         "expression": "jab"
       }
@@ -6869,7 +7232,8 @@
           "work"
         ],
         "clues": [
-          "Paid position"
+          "Paid position",
+          "What a résumé might help someone land"
         ]
       }
     ]
@@ -6898,7 +7262,18 @@
           "everyday"
         ],
         "clues": [
-          "Go for a gentle run"
+          "Go for a gentle run",
+          "Run slowly for exercise"
+        ],
+        "expression": "jog"
+      },
+      {
+        "meaning": "nudge the memory",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Give someone's memory a little nudge"
         ],
         "expression": "jog"
       }
@@ -6972,7 +7347,8 @@
           "everyday"
         ],
         "clues": [
-          "Put down a quick note"
+          "Put down a quick note",
+          "Scribble a reminder"
         ],
         "expression": "jot"
       }
@@ -7212,7 +7588,8 @@
           "everyday"
         ],
         "clues": [
-          "What might contain first-aid supplies"
+          "What might contain first-aid supplies",
+          "Tools packaged for a particular task"
         ],
         "expression": "kit"
       }
@@ -7420,7 +7797,8 @@
           "everyday"
         ],
         "clues": [
-          "Trail the pack"
+          "Trail the pack",
+          "Fail to keep pace"
         ],
         "expression": "lag"
       }
@@ -7526,7 +7904,28 @@
           "everyday"
         ],
         "clues": [
-          "One trip around an oval"
+          "One trip around an oval",
+          "Distance covered between successive crossings of a race's starting line"
+        ],
+        "expression": "lap"
+      },
+      {
+        "meaning": "upper legs when seated",
+        "topics": [
+          "body"
+        ],
+        "clues": [
+          "Place where a seated reader rests a book"
+        ],
+        "expression": "lap"
+      },
+      {
+        "meaning": "drink by licking",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Drink water the way a cat does"
         ],
         "expression": "lap"
       }
@@ -7601,7 +8000,18 @@
           "everyday"
         ],
         "clues": [
-          "Place a book flat on a table"
+          "Place a book flat on a table",
+          "Place gently on a surface"
+        ],
+        "expression": "lay"
+      },
+      {
+        "meaning": "produce eggs",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Do what a nesting hen does"
         ],
         "expression": "lay"
       }
@@ -7646,9 +8056,20 @@
           "everyday"
         ],
         "clues": [
-          "Showed the way"
+          "Showed the way",
+          "Went ahead to show the route"
         ],
         "expression": "led"
+      },
+      {
+        "meaning": "light-emitting diode initialism",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Light-emitting component in a digital display, for short"
+        ],
+        "expression": "LED"
       }
     ]
   },
@@ -7676,7 +8097,27 @@
           "everyday"
         ],
         "clues": [
-          "One of a stool's supports, perhaps"
+          "Limb extending from hip to foot"
+        ],
+        "expression": "leg"
+      },
+      {
+        "meaning": "support of furniture",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "One of a table's four supports, typically"
+        ],
+        "expression": "leg"
+      },
+      {
+        "meaning": "stage of a journey",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Segment of a trip between two stops"
         ],
         "expression": "leg"
       }
@@ -7752,7 +8193,18 @@
           "everyday"
         ],
         "clues": [
-          "Give permission to"
+          "Give permission to",
+          "Give the go-ahead to"
+        ],
+        "expression": "let"
+      },
+      {
+        "meaning": "rent out",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Make a property available to a tenant"
         ],
         "expression": "let"
       }
@@ -7812,7 +8264,28 @@
           "everyday"
         ],
         "clues": [
-          "Something a fibber tells"
+          "Something a fibber tells",
+          "Deliberate untruth"
+        ],
+        "expression": "lie"
+      },
+      {
+        "meaning": "recline",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Rest horizontally"
+        ],
+        "expression": "lie"
+      },
+      {
+        "meaning": "be situated",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Be located, as a village in a valley"
         ],
         "expression": "lie"
       }
@@ -8020,6 +8493,16 @@
         "clues": [
           "Literature, in a course title, for short"
         ]
+      },
+      {
+        "meaning": "exciting in slang",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Exciting or excellent, in modern slang"
+        ],
+        "expression": "lit"
       }
     ]
   },
@@ -8241,7 +8724,28 @@
           "everyday"
         ],
         "clues": [
-          "Near the floor, in height"
+          "Near the floor, in height",
+          "Like the bottom shelf in a bookcase"
+        ],
+        "expression": "low"
+      },
+      {
+        "meaning": "depressed",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Feeling down"
+        ],
+        "expression": "low"
+      },
+      {
+        "meaning": "sound of cattle",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Moo, as a cow does"
         ],
         "expression": "low"
       }
@@ -8331,7 +8835,8 @@
           "everyday"
         ],
         "clues": [
-          "Seeing red"
+          "Seeing red",
+          "Fuming with annoyance"
         ],
         "expression": "mad"
       }
@@ -8543,6 +9048,16 @@
           "___ I come in?"
         ],
         "expression": "may"
+      },
+      {
+        "meaning": "month",
+        "topics": [
+          "time"
+        ],
+        "clues": [
+          "Month between April and June"
+        ],
+        "expression": "May"
       }
     ]
   },
@@ -8783,7 +9298,8 @@
           "society"
         ],
         "clues": [
-          "Encountered for the first time, perhaps"
+          "Encountered for the first time, perhaps",
+          "Made the acquaintance of"
         ]
       }
     ]
@@ -9315,6 +9831,16 @@
         "clues": [
           "Face, in informal speech"
         ]
+      },
+      {
+        "meaning": "rob in public",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Attack and rob someone in the street"
+        ],
+        "expression": "mug"
       }
     ]
   },
@@ -9587,6 +10113,16 @@
           "What a tennis ball must clear"
         ],
         "expression": "net"
+      },
+      {
+        "meaning": "remaining after deductions",
+        "topics": [
+          "finance"
+        ],
+        "clues": [
+          "Like income after taxes"
+        ],
+        "expression": "net"
       }
     ]
   },
@@ -9735,7 +10271,8 @@
           "actions"
         ],
         "clues": [
-          "Dip of the head in agreement"
+          "Dip of the head in agreement",
+          "Silent signal of assent"
         ]
       }
     ]
@@ -9856,7 +10393,8 @@
           "language"
         ],
         "clues": [
-          "Partner of neither"
+          "Partner of neither",
+          "Neither this ___ that"
         ]
       }
     ]
@@ -9899,7 +10437,8 @@
           "everyday"
         ],
         "clues": [
-          "Do ___ disturb"
+          "Do ___ disturb",
+          "Word reversing an affirmation"
         ],
         "expression": "not"
       }
@@ -9943,7 +10482,8 @@
           "everyday"
         ],
         "clues": [
-          "At this very moment"
+          "At this very moment",
+          "As opposed to later"
         ],
         "expression": "now"
       }
@@ -10003,7 +10543,28 @@
           "everyday"
         ],
         "clues": [
-          "Like a number ending in 7"
+          "Like a number ending in 7",
+          "Like any integer ending in 1"
+        ],
+        "expression": "odd"
+      },
+      {
+        "meaning": "unusual",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Strange or peculiar"
+        ],
+        "expression": "odd"
+      },
+      {
+        "meaning": "unmatched",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Like a sock without its partner"
         ],
         "expression": "odd"
       }
@@ -10048,7 +10609,18 @@
           "everyday"
         ],
         "clues": [
-          "Like a lamp with its switch turned down"
+          "Like a lamp with its switch turned down",
+          "In the opposite state from on"
+        ],
+        "expression": "off"
+      },
+      {
+        "meaning": "away from a place",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Away on a journey (be ___)"
         ],
         "expression": "off"
       }
@@ -10154,7 +10726,18 @@
           "everyday"
         ],
         "clues": [
-          "What helps an engine's moving parts glide"
+          "What helps an engine's moving parts glide",
+          "What reduces friction between gears"
+        ],
+        "expression": "oil"
+      },
+      {
+        "meaning": "medium for painting",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Paint medium often associated with canvas"
         ],
         "expression": "oil"
       }
@@ -10259,7 +10842,18 @@
           "everyday"
         ],
         "clues": [
-          "Number of moons Earth has"
+          "Number of moons Earth has",
+          "Number represented by a single tally mark"
+        ],
+        "expression": "one"
+      },
+      {
+        "meaning": "indefinite pronoun",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Word for a person in a general statement: ___ never knows"
         ],
         "expression": "one"
       }
@@ -10571,7 +11165,28 @@
           "everyday"
         ],
         "clues": [
-          "The opposite of in"
+          "The opposite of in",
+          "Beyond the door rather than within"
+        ],
+        "expression": "out"
+      },
+      {
+        "meaning": "dismissed from play",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Like a batter after three strikes"
+        ],
+        "expression": "out"
+      },
+      {
+        "meaning": "not fashionable",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "No longer in style"
         ],
         "expression": "out"
       }
@@ -10616,7 +11231,8 @@
           "money"
         ],
         "clues": [
-          "Be in debt"
+          "Be in debt",
+          "Have a bill yet to settle"
         ]
       }
     ]
@@ -10705,6 +11321,16 @@
           "Soft layer under a rug"
         ],
         "expression": "pad"
+      },
+      {
+        "meaning": "writing sheets",
+        "topics": [
+          "objects"
+        ],
+        "clues": [
+          "Stack of paper bound at one edge"
+        ],
+        "expression": "pad"
       }
     ]
   },
@@ -10762,7 +11388,8 @@
           "everyday"
         ],
         "clues": [
-          "A buddy"
+          "A buddy",
+          "A chum"
         ],
         "expression": "pal"
       }
@@ -10788,8 +11415,19 @@
           "writing"
         ],
         "clues": [
-          "Give a harsh review to"
+          "Give a harsh review to",
+          "Give a movie a scathing review"
         ]
+      },
+      {
+        "meaning": "move camera horizontally",
+        "topics": [
+          "film"
+        ],
+        "clues": [
+          "Sweep a camera across a scene"
+        ],
+        "expression": "pan"
       }
     ]
   },
@@ -10916,6 +11554,16 @@
           "A reassuring touch on the shoulder"
         ],
         "expression": "pat"
+      },
+      {
+        "meaning": "tap gently",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Give a dog's head a gentle tap"
+        ],
+        "expression": "pat"
       }
     ]
   },
@@ -10943,7 +11591,8 @@
           "everyday"
         ],
         "clues": [
-          "Hand over the agreed wages"
+          "Hand over the agreed wages",
+          "Remunerate"
         ],
         "expression": "pay"
       }
@@ -11066,6 +11715,16 @@
           "What a coat might hang from"
         ],
         "expression": "peg"
+      },
+      {
+        "meaning": "estimate or identify",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Identify as a particular type, informally"
+        ],
+        "expression": "peg"
       }
     ]
   },
@@ -11132,7 +11791,8 @@
           "human experience"
         ],
         "clues": [
-          "Energy and enthusiasm"
+          "Energy and enthusiasm",
+          "Spirited energy"
         ]
       }
     ]
@@ -11192,7 +11852,8 @@
           "home"
         ],
         "clues": [
-          "Animal kept for companionship"
+          "Animal kept for companionship",
+          "A cherished household animal"
         ]
       },
       {
@@ -11279,6 +11940,26 @@
           "Small pointed thing in a sewing kit"
         ],
         "expression": "pin"
+      },
+      {
+        "meaning": "personal identification number initialism",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Secret code for an ATM, for short"
+        ],
+        "expression": "PIN"
+      },
+      {
+        "meaning": "hold in place",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Secure a note to a bulletin board"
+        ],
+        "expression": "PIN"
       }
     ]
   },
@@ -11348,7 +12029,18 @@
           "everyday"
         ],
         "clues": [
-          "What to remove from a peach"
+          "What to remove from a peach",
+          "Stone in a cherry"
+        ],
+        "expression": "pit"
+      },
+      {
+        "meaning": "excavated hole",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Deep hole dug in the ground"
         ],
         "expression": "pit"
       }
@@ -11521,7 +12213,28 @@
           "everyday"
         ],
         "clues": [
-          "Peas' home"
+          "Peas' home",
+          "Outer casing opened when shelling peas"
+        ],
+        "expression": "pod"
+      },
+      {
+        "meaning": "group of whales",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Group of dolphins or whales"
+        ],
+        "expression": "pod"
+      },
+      {
+        "meaning": "detachable compartment",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Self-contained capsule-like unit"
         ],
         "expression": "pod"
       }
@@ -11622,6 +12335,16 @@
         "clues": [
           "Genre of catchy radio hits"
         ]
+      },
+      {
+        "meaning": "burst suddenly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Burst like an overinflated balloon"
+        ],
+        "expression": "pop"
       }
     ]
   },
@@ -11649,7 +12372,18 @@
           "everyday"
         ],
         "clues": [
-          "What soup simmers in"
+          "What soup simmers in",
+          "Container for boiling pasta"
+        ],
+        "expression": "pot"
+      },
+      {
+        "meaning": "plant container",
+        "topics": [
+          "garden"
+        ],
+        "clues": [
+          "Container for a houseplant"
         ],
         "expression": "pot"
       }
@@ -12015,9 +12749,30 @@
           "animals"
         ],
         "clues": [
-          "Sheep with curling horns, often"
+          "Sheep with curling horns, often",
+          "Father of a lamb"
         ],
         "expression": "ram"
+      },
+      {
+        "meaning": "strike forcefully",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Crash into with force"
+        ],
+        "expression": "RAM"
+      },
+      {
+        "meaning": "random access memory initialism",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Computer's working memory, for short"
+        ],
+        "expression": "RAM"
       }
     ]
   },
@@ -12092,6 +12847,16 @@
           "A long-tailed rodent"
         ],
         "expression": "rat"
+      },
+      {
+        "meaning": "inform on someone, slang",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Inform on someone, in slang"
+        ],
+        "expression": "rat"
       }
     ]
   },
@@ -12155,7 +12920,18 @@
           "everyday"
         ],
         "clues": [
-          "What breaks through a gap in clouds"
+          "What breaks through a gap in clouds",
+          "Narrow shaft of sunshine"
+        ],
+        "expression": "ray"
+      },
+      {
+        "meaning": "flattened fish",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Flat-bodied fish with broad pectoral fins"
         ],
         "expression": "ray"
       }
@@ -12378,7 +13154,18 @@
           "everyday"
         ],
         "clues": [
-          "One of a cage's bones"
+          "One of a cage's bones",
+          "One of the curved bones protecting the lungs"
+        ],
+        "expression": "rib"
+      },
+      {
+        "meaning": "tease",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Tease in a friendly way"
         ],
         "expression": "rib"
       }
@@ -12423,7 +13210,8 @@
           "everyday"
         ],
         "clues": [
-          "Lip of a drinking glass"
+          "Lip of a drinking glass",
+          "Outer edge of a wheel"
         ],
         "expression": "rim"
       }
@@ -12793,7 +13581,18 @@
           "everyday"
         ],
         "clues": [
-          "What forgotten fruit may do"
+          "What forgotten fruit may do",
+          "Decompose, as fallen fruit"
+        ],
+        "expression": "rot"
+      },
+      {
+        "meaning": "nonsense in informal speech",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Nonsense, in informal British usage"
         ],
         "expression": "rot"
       }
@@ -12823,7 +13622,18 @@
           "everyday"
         ],
         "clues": [
-          "Massage gently"
+          "Massage gently",
+          "Move one's palm back and forth over a surface"
+        ],
+        "expression": "rub"
+      },
+      {
+        "meaning": "difficulty",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Obstacle in a plan (there's the ___)"
         ],
         "expression": "rub"
       }
@@ -12867,7 +13677,18 @@
           "everyday"
         ],
         "clues": [
-          "Track worn by repeated wheel travel"
+          "Track worn by repeated wheel travel",
+          "Deep wheel track on a muddy road"
+        ],
+        "expression": "rut"
+      },
+      {
+        "meaning": "unvarying routine",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Monotonous routine one may feel stuck in"
         ],
         "expression": "rut"
       }
@@ -12882,7 +13703,8 @@
           "food"
         ],
         "clues": [
-          "Grain used in pumpernickel"
+          "Grain used in pumpernickel",
+          "Grain giving some dark breads their characteristic flavor"
         ],
         "expression": "rye"
       }
@@ -12897,7 +13719,8 @@
           "everyday"
         ],
         "clues": [
-          "Feeling blue"
+          "Feeling blue",
+          "Downhearted"
         ],
         "expression": "sad"
       }
@@ -13041,7 +13864,18 @@
           "food"
         ],
         "clues": [
-          "What flows from a tapped maple"
+          "What flows from a tapped maple",
+          "Liquid traveling through a tree"
+        ],
+        "expression": "sap"
+      },
+      {
+        "meaning": "drain energy",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Gradually weaken someone's strength"
         ],
         "expression": "sap"
       }
@@ -13117,7 +13951,8 @@
           "everyday"
         ],
         "clues": [
-          "Tool with teeth but no mouth"
+          "Tool with teeth but no mouth",
+          "Carpenter's toothed blade"
         ],
         "expression": "saw"
       }
@@ -13297,7 +14132,18 @@
           "everyday"
         ],
         "clues": [
-          "Notice with one's eyes"
+          "Notice with one's eyes",
+          "Catch sight of"
+        ],
+        "expression": "see"
+      },
+      {
+        "meaning": "understand",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Grasp the meaning"
         ],
         "expression": "see"
       }
@@ -13382,6 +14228,36 @@
         "clues": [
           "Scenery on a stage"
         ]
+      },
+      {
+        "meaning": "put in position",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Place an object in its intended position"
+        ],
+        "expression": "set"
+      },
+      {
+        "meaning": "become firm",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Become firm, as gelatin in a refrigerator"
+        ],
+        "expression": "set"
+      },
+      {
+        "meaning": "sink below horizon",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Disappear below the horizon, as the sun does"
+        ],
+        "expression": "set"
       }
     ]
   },
@@ -13409,7 +14285,8 @@
           "everyday"
         ],
         "clues": [
-          "Work with needle and thread"
+          "Work with needle and thread",
+          "Repair a seam with thread"
         ],
         "expression": "sew"
       }
@@ -13600,8 +14477,19 @@
           "human experience"
         ],
         "clues": [
-          "Reluctant to approach strangers"
+          "Reluctant to approach strangers",
+          "Bashful around unfamiliar people"
         ]
+      },
+      {
+        "meaning": "short of a target",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "A little short, as in two dollars ___"
+        ],
+        "expression": "shy"
       }
     ]
   },
@@ -13712,7 +14600,18 @@
           "everyday"
         ],
         "clues": [
-          "A tiny taste of tea"
+          "A tiny taste of tea",
+          "Little swallow from a cup"
+        ],
+        "expression": "sip"
+      },
+      {
+        "meaning": "drink in small amounts",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Drink slowly from a steaming mug"
         ],
         "expression": "sip"
       }
@@ -13801,7 +14700,18 @@
           "everyday"
         ],
         "clues": [
-          "Travel downhill on runners"
+          "Travel downhill on runners",
+          "Descend a snowy slope on two runners"
+        ],
+        "expression": "ski"
+      },
+      {
+        "meaning": "snow runner",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "One of a pair of long snow runners"
         ],
         "expression": "ski"
       }
@@ -14177,7 +15087,18 @@
           "nature"
         ],
         "clues": [
-          "Scatter seeds in a garden"
+          "Scatter seeds in a garden",
+          "Scatter grain over a prepared field"
+        ],
+        "expression": "sow"
+      },
+      {
+        "meaning": "adult female pig",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Mother of a litter of piglets"
         ],
         "expression": "sow"
       }
@@ -14668,7 +15589,8 @@
           "everyday"
         ],
         "clues": [
-          "Result of addition"
+          "Result of addition",
+          "What an addition problem asks for"
         ],
         "expression": "sum"
       }
@@ -14683,7 +15605,8 @@
           "nature"
         ],
         "clues": [
-          "The source of daylight"
+          "The source of daylight",
+          "Star that Earth orbits"
         ],
         "expression": "sun"
       }
@@ -14818,7 +15741,28 @@
           "everyday"
         ],
         "clues": [
-          "What a bartender may ask you to settle"
+          "What a bartender may ask you to settle",
+          "Running account at a bar"
+        ],
+        "expression": "tab"
+      },
+      {
+        "meaning": "browser page selector",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Clickable label for another open web page"
+        ],
+        "expression": "tab"
+      },
+      {
+        "meaning": "pulling projection",
+        "topics": [
+          "objects"
+        ],
+        "clues": [
+          "Little projection used to open a package"
         ],
         "expression": "tab"
       }
@@ -14879,7 +15823,18 @@
           "everyday"
         ],
         "clues": [
-          "What dangles from a new shirt"
+          "What dangles from a new shirt",
+          "Marker showing a suitcase's owner"
+        ],
+        "expression": "tag"
+      },
+      {
+        "meaning": "touch in a chasing game",
+        "topics": [
+          "games"
+        ],
+        "clues": [
+          "Touch a runner to make them the next chaser"
         ],
         "expression": "tag"
       }
@@ -14955,6 +15910,26 @@
           "Color of many khaki trousers"
         ],
         "expression": "tan"
+      },
+      {
+        "meaning": "darken skin in sunlight",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Become browner after time in the sun"
+        ],
+        "expression": "tan"
+      },
+      {
+        "meaning": "tangent function abbreviation",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Trigonometric ratio opposite over adjacent, for short"
+        ],
+        "expression": "tan"
       }
     ]
   },
@@ -14967,7 +15942,28 @@
           "everyday"
         ],
         "clues": [
-          "Where water comes out of a sink"
+          "Where water comes out of a sink",
+          "Source of running water at a basin"
+        ],
+        "expression": "tap"
+      },
+      {
+        "meaning": "strike lightly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Knock softly on a window"
+        ],
+        "expression": "tap"
+      },
+      {
+        "meaning": "select for a role",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Choose someone for a position"
         ],
         "expression": "tap"
       }
@@ -15115,7 +16111,8 @@
           "everyday"
         ],
         "clues": [
-          "Fingers on two typical hands, counting thumbs"
+          "Fingers on two typical hands, counting thumbs",
+          "Two times five"
         ],
         "expression": "ten"
       }
@@ -15293,7 +16290,28 @@
           "everyday"
         ],
         "clues": [
-          "A game without a winner"
+          "A game without a winner",
+          "Result when neither side outscores the other"
+        ],
+        "expression": "tie"
+      },
+      {
+        "meaning": "neckwear",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Accessory worn with a collared shirt"
+        ],
+        "expression": "tie"
+      },
+      {
+        "meaning": "fasten with a knot",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Secure a bundle with string"
         ],
         "expression": "tie"
       }
@@ -15368,7 +16386,38 @@
           "everyday"
         ],
         "clues": [
-          "Extra money for good service"
+          "Extra money for good service",
+          "Something left for a server"
+        ],
+        "expression": "tip"
+      },
+      {
+        "meaning": "pointed extremity",
+        "topics": [
+          "objects"
+        ],
+        "clues": [
+          "Very end of a pencil"
+        ],
+        "expression": "tip"
+      },
+      {
+        "meaning": "piece of advice",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Useful suggestion from an experienced person"
+        ],
+        "expression": "tip"
+      },
+      {
+        "meaning": "tilt",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Cause a container to lean to one side"
         ],
         "expression": "tip"
       }
@@ -15427,7 +16476,8 @@
           "anatomy"
         ],
         "clues": [
-          "One of five digits on a foot"
+          "One of five digits on a foot",
+          "Digit at the end of a foot"
         ]
       }
     ]
@@ -15502,7 +16552,28 @@
           "everyday"
         ],
         "clues": [
-          "Opposite of bottom"
+          "Opposite of bottom",
+          "Where a mountain climber hopes to arrive"
+        ],
+        "expression": "top"
+      },
+      {
+        "meaning": "spinning toy",
+        "topics": [
+          "toys"
+        ],
+        "clues": [
+          "Toy balanced on its point while spinning"
+        ],
+        "expression": "top"
+      },
+      {
+        "meaning": "exceed",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Surpass a previous record"
         ],
         "expression": "top"
       }
@@ -15693,7 +16764,8 @@
           "actions"
         ],
         "clues": [
-          "Make an attempt"
+          "Make an attempt",
+          "Have a go"
         ]
       }
     ]
@@ -16230,6 +17302,26 @@
           "Pet's physician, briefly"
         ],
         "expression": "vet"
+      },
+      {
+        "meaning": "former service member",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Former member of the armed forces, for short"
+        ],
+        "expression": "vet"
+      },
+      {
+        "meaning": "evaluate suitability",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Screen a job applicant carefully"
+        ],
+        "expression": "vet"
       }
     ]
   },
@@ -16303,7 +17395,8 @@
           "everyday"
         ],
         "clues": [
-          "Promise at an altar"
+          "Promise at an altar",
+          "Pledge to keep one's word"
         ],
         "expression": "vow"
       }
@@ -16497,7 +17590,18 @@
           "everyday"
         ],
         "clues": [
-          "What a candle is often made of"
+          "What a candle is often made of",
+          "Substance melted to seal an envelope, traditionally"
+        ],
+        "expression": "wax"
+      },
+      {
+        "meaning": "increase in size",
+        "topics": [
+          "astronomy"
+        ],
+        "clues": [
+          "Grow fuller, as the moon does"
         ],
         "expression": "wax"
       }
@@ -16512,7 +17616,18 @@
           "everyday"
         ],
         "clues": [
-          "A means of doing something"
+          "A means of doing something",
+          "Manner of proceeding"
+        ],
+        "expression": "way"
+      },
+      {
+        "meaning": "route",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Path to a destination"
         ],
         "expression": "way"
       }
@@ -16556,7 +17671,18 @@
           "everyday"
         ],
         "clues": [
-          "A spider's handiwork"
+          "A spider's handiwork",
+          "Silken trap for unsuspecting flies"
+        ],
+        "expression": "web"
+      },
+      {
+        "meaning": "world wide web",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Part of the internet browsed via linked pages"
         ],
         "expression": "web"
       }
@@ -16658,7 +17784,8 @@
           "nature"
         ],
         "clues": [
-          "Covered with liquid"
+          "Covered with liquid",
+          "Like clothes soaked by rain"
         ]
       }
     ]
@@ -16853,7 +17980,8 @@
           "everyday"
         ],
         "clues": [
-          "Come out on top"
+          "Come out on top",
+          "Take first place"
         ],
         "expression": "win"
       }
@@ -16970,7 +18098,18 @@
           "everyday"
         ],
         "clues": [
-          "What a clever comeback displays"
+          "What a clever comeback displays",
+          "Cleverness that makes a conversational exchange sparkle"
+        ],
+        "expression": "wit"
+      },
+      {
+        "meaning": "witty person",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Person known for clever remarks"
         ],
         "expression": "wit"
       }
@@ -17149,7 +18288,8 @@
           "animals"
         ],
         "clues": [
-          "Shaggy Himalayan bovine"
+          "Shaggy Himalayan bovine",
+          "Long-haired bovine prized for its milk and fiber on the Tibetan Plateau"
         ],
         "expression": "yak"
       }
@@ -17272,7 +18412,10 @@
           "language"
         ],
         "clues": [
-          "Answer of agreement"
+          "Answer of agreement",
+          "Reply from someone accepting an invitation",
+          "Answer opposite to no",
+          "Response granting permission"
         ]
       }
     ]
@@ -17573,7 +18716,18 @@
           "everyday"
         ],
         "clues": [
-          "Close a jacket with a sliding fastener"
+          "Close a jacket with a sliding fastener",
+          "Close a jacket using its slider"
+        ],
+        "expression": "zip"
+      },
+      {
+        "meaning": "move rapidly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Dash along at high speed"
         ],
         "expression": "zip"
       }
@@ -17588,7 +18742,8 @@
           "animals"
         ],
         "clues": [
-          "Where to see animals from many continents"
+          "Where to see animals from many continents",
+          "Place with enclosures for viewing wild animals"
         ],
         "expression": "zoo"
       }
