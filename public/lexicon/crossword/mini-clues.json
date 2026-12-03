@@ -50118,6 +50118,62 @@
     ]
   },
   {
+    "answer": "MACE",
+    "senses": [
+      {
+        "meaning": "ceremonial staff",
+        "topics": [
+          "ceremony"
+        ],
+        "clues": [
+          "Ornamental staff carried in some formal processions"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MACES",
+    "senses": [
+      {
+        "meaning": "ceremonial staffs",
+        "topics": [
+          "ceremony"
+        ],
+        "clues": [
+          "Staffs carried as symbols of authority"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MACH",
+    "senses": [
+      {
+        "meaning": "speed ratio",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "___ 1 (the speed of sound)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MACRO",
+    "senses": [
+      {
+        "meaning": "automated command",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Stored sequence of computer commands"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MAD",
     "senses": [
       {
@@ -50127,6 +50183,20 @@
         ],
         "clues": [
           "Seeing red"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MADAM",
+    "senses": [
+      {
+        "meaning": "polite address",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Formal counterpart of sir"
         ]
       }
     ]
@@ -50146,6 +50216,34 @@
     ]
   },
   {
+    "answer": "MADLY",
+    "senses": [
+      {
+        "meaning": "intensely",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "With great passion, as in falling in love"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MAFIA",
+    "senses": [
+      {
+        "meaning": "organized crime group",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Organized crime syndicate"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MAG",
     "senses": [
       {
@@ -50155,6 +50253,20 @@
         ],
         "clues": [
           "Periodical, for short"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MAGES",
+    "senses": [
+      {
+        "meaning": "magicians",
+        "topics": [
+          "fantasy"
+        ],
+        "clues": [
+          "Spellcasters in fantasy tales"
         ]
       }
     ]
@@ -50188,6 +50300,34 @@
     ]
   },
   {
+    "answer": "MAGS",
+    "senses": [
+      {
+        "meaning": "magazines",
+        "topics": [
+          "media"
+        ],
+        "clues": [
+          "Glossy publications, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MAIDS",
+    "senses": [
+      {
+        "meaning": "household workers",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Workers who clean hotel rooms, traditionally"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MAIL",
     "senses": [
       {
@@ -50211,6 +50351,34 @@
         ],
         "clues": [
           "Sends a letter through the postal service"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MAIM",
+    "senses": [
+      {
+        "meaning": "seriously injure",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Cause lasting physical injury to"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MAIMS",
+    "senses": [
+      {
+        "meaning": "seriously injures",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Causes permanent bodily harm to"
         ]
       }
     ]
@@ -50440,6 +50608,62 @@
     ]
   },
   {
+    "answer": "MALTY",
+    "senses": [
+      {
+        "meaning": "malt flavored",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Having the flavor of germinated, dried grain"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MAMBA",
+    "senses": [
+      {
+        "meaning": "venomous snake",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Slender venomous African snake"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MAMBO",
+    "senses": [
+      {
+        "meaning": "dance",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Lively dance of Cuban origin"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MAMMA",
+    "senses": [
+      {
+        "meaning": "mother",
+        "topics": [
+          "family"
+        ],
+        "clues": [
+          "Mom, in an alternative spelling"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MAN",
     "senses": [
       {
@@ -50454,6 +50678,20 @@
     ]
   },
   {
+    "answer": "MANA",
+    "senses": [
+      {
+        "meaning": "spiritual power",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Spiritual power in Polynesian traditions"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MANE",
     "senses": [
       {
@@ -50463,6 +50701,34 @@
         ],
         "clues": [
           "Hair along a horse's neck"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MANED",
+    "senses": [
+      {
+        "meaning": "with a mane",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Like a mature male lion"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MANES",
+    "senses": [
+      {
+        "meaning": "animal hair",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Long hair along horses' necks"
         ]
       }
     ]
@@ -50496,6 +50762,20 @@
     ]
   },
   {
+    "answer": "MANGY",
+    "senses": [
+      {
+        "meaning": "scruffy",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Shabby-coated, as a neglected dog"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MANIA",
     "senses": [
       {
@@ -50505,6 +50785,62 @@
         ],
         "clues": [
           "An overwhelming craze"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MANLY",
+    "senses": [
+      {
+        "meaning": "traditionally masculine",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Traditionally masculine"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MANNA",
+    "senses": [
+      {
+        "meaning": "biblical food",
+        "topics": [
+          "religion"
+        ],
+        "clues": [
+          "Food provided in the wilderness in Exodus"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MANOR",
+    "senses": [
+      {
+        "meaning": "country estate",
+        "topics": [
+          "places"
+        ],
+        "clues": [
+          "Country house with its surrounding estate"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MANS",
+    "senses": [
+      {
+        "meaning": "staffs",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Staffs a reception desk"
         ]
       }
     ]
@@ -50533,6 +50869,20 @@
         ],
         "clues": [
           "A guide to finding your way"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MAPLE",
+    "senses": [
+      {
+        "meaning": "tree",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Tree tapped for pancake syrup"
         ]
       }
     ]
@@ -50594,6 +50944,20 @@
     ]
   },
   {
+    "answer": "MARES",
+    "senses": [
+      {
+        "meaning": "female horses",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Adult female horses"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MARIO",
     "senses": [
       {
@@ -50646,6 +51010,20 @@
     ]
   },
   {
+    "answer": "MARLS",
+    "senses": [
+      {
+        "meaning": "calcareous sediments",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Calcium-rich muds or soils"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MARRY",
     "senses": [
       {
@@ -50669,6 +51047,20 @@
         ],
         "clues": [
           "Wetland with grasses or reeds"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MARTS",
+    "senses": [
+      {
+        "meaning": "markets",
+        "topics": [
+          "commerce"
+        ],
+        "clues": [
+          "Places for buying and selling"
         ]
       }
     ]
@@ -50702,6 +51094,20 @@
     ]
   },
   {
+    "answer": "MASKS",
+    "senses": [
+      {
+        "meaning": "face coverings",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Disguises worn over the face"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MASON",
     "senses": [
       {
@@ -50725,6 +51131,20 @@
         ],
         "clues": [
           "Quantity measured in kilograms"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MASTS",
+    "senses": [
+      {
+        "meaning": "ship poles",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Vertical supports for a sailing ship's sails"
         ]
       }
     ]
@@ -50772,6 +51192,118 @@
     ]
   },
   {
+    "answer": "MATED",
+    "senses": [
+      {
+        "meaning": "paired",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Paired for breeding"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MATES",
+    "senses": [
+      {
+        "meaning": "companions",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Friends, in British usage"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MATEY",
+    "senses": [
+      {
+        "meaning": "friendly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Chummy, in British usage"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MATHS",
+    "senses": [
+      {
+        "meaning": "mathematics",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Arithmetic and algebra, in British shorthand"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MATS",
+    "senses": [
+      {
+        "meaning": "floor coverings",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Small rugs placed by entrances"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MATTE",
+    "senses": [
+      {
+        "meaning": "non-glossy finish",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Finish that doesn't shine"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MAUL",
+    "senses": [
+      {
+        "meaning": "roughly attack",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Attack roughly, as a bear might"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MAULS",
+    "senses": [
+      {
+        "meaning": "attacks roughly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Attacks with teeth and claws"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MAUVE",
     "senses": [
       {
@@ -50814,6 +51346,20 @@
     ]
   },
   {
+    "answer": "MAXED",
+    "senses": [
+      {
+        "meaning": "reached limit",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Reached the limit (___ out)"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MAXI",
     "senses": [
       {
@@ -50823,6 +51369,20 @@
         ],
         "clues": [
           "Ankle-length skirt style"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MAXIM",
+    "senses": [
+      {
+        "meaning": "saying",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Concise statement of a general principle"
         ]
       }
     ]
@@ -50899,6 +51459,20 @@
     ]
   },
   {
+    "answer": "MAZES",
+    "senses": [
+      {
+        "meaning": "labyrinths",
+        "topics": [
+          "games"
+        ],
+        "clues": [
+          "Puzzles with winding paths and dead ends"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MBA",
     "senses": [
       {
@@ -50927,6 +51501,20 @@
     ]
   },
   {
+    "answer": "MEADS",
+    "senses": [
+      {
+        "meaning": "honey wines",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Fermented honey drinks"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MEAL",
     "senses": [
       {
@@ -50950,6 +51538,20 @@
         ],
         "clues": [
           "Breakfast, lunch and dinner"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MEALY",
+    "senses": [
+      {
+        "meaning": "grainy texture",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Having a dry, crumbly texture, as a poor apple"
         ]
       }
     ]
@@ -50997,6 +51599,20 @@
     ]
   },
   {
+    "answer": "MEANY",
+    "senses": [
+      {
+        "meaning": "unkind person",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Unkind person, in an informal spelling"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MEAT",
     "senses": [
       {
@@ -51006,6 +51622,20 @@
         ],
         "clues": [
           "Food eaten by a carnivore"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MEATS",
+    "senses": [
+      {
+        "meaning": "animal flesh",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Cuts sold by a butcher"
         ]
       }
     ]
@@ -51039,6 +51669,20 @@
     ]
   },
   {
+    "answer": "MEDAL",
+    "senses": [
+      {
+        "meaning": "award",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Prize hung around an athlete's neck"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MEDIA",
     "senses": [
       {
@@ -51048,6 +51692,20 @@
         ],
         "clues": [
           "Television, radio and newspapers collectively"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MEDIC",
+    "senses": [
+      {
+        "meaning": "medical worker",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Person providing battlefield first aid"
         ]
       }
     ]
@@ -51110,6 +51768,34 @@
     ]
   },
   {
+    "answer": "MELDS",
+    "senses": [
+      {
+        "meaning": "combines",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Blends into a unified whole"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MELON",
+    "senses": [
+      {
+        "meaning": "fruit",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Fruit with a rind and sweet juicy flesh"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MELT",
     "senses": [
       {
@@ -51119,6 +51805,20 @@
         ],
         "clues": [
           "Become liquid under heat"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MELTS",
+    "senses": [
+      {
+        "meaning": "liquefies",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Turns from solid to liquid"
         ]
       }
     ]
@@ -51134,6 +51834,34 @@
         "clues": [
           "Image or joke that spreads online",
           "Online joke that often has many variants"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MEMES",
+    "senses": [
+      {
+        "meaning": "internet jokes",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Widely shared online jokes or images"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MEMOS",
+    "senses": [
+      {
+        "meaning": "brief written messages",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Short internal office messages"
         ]
       }
     ]
@@ -51219,6 +51947,20 @@
     ]
   },
   {
+    "answer": "MEOW",
+    "senses": [
+      {
+        "meaning": "cat sound",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "A kitten's request for attention, perhaps"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MERCY",
     "senses": [
       {
@@ -51242,6 +51984,20 @@
         ],
         "clues": [
           "Nothing more than"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MERES",
+    "senses": [
+      {
+        "meaning": "lakes",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Lakes, in some English place names"
         ]
       }
     ]
@@ -51373,6 +52129,20 @@
     ]
   },
   {
+    "answer": "METED",
+    "senses": [
+      {
+        "meaning": "apportioned",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Apportioned, as punishment (___ out)"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "METER",
     "senses": [
       {
@@ -51431,6 +52201,48 @@
     ]
   },
   {
+    "answer": "MEWED",
+    "senses": [
+      {
+        "meaning": "cried like cat",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Made a soft kitten-like cry"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MEWL",
+    "senses": [
+      {
+        "meaning": "whimper",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Cry weakly, like a newborn"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MEWLS",
+    "senses": [
+      {
+        "meaning": "whimpers",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Cries feebly"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MEWS",
     "senses": [
       {
@@ -51440,6 +52252,20 @@
         ],
         "clues": [
           "Makes kittenlike cries"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MIAOW",
+    "senses": [
+      {
+        "meaning": "cat call",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Cat's cry, in British spelling"
         ]
       }
     ]
@@ -51544,6 +52370,20 @@
     ]
   },
   {
+    "answer": "MIDST",
+    "senses": [
+      {
+        "meaning": "middle",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Middle (in the ___ of)"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MIEN",
     "senses": [
       {
@@ -51558,6 +52398,20 @@
     ]
   },
   {
+    "answer": "MIENS",
+    "senses": [
+      {
+        "meaning": "demeanors",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "People's visible demeanors"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MIFF",
     "senses": [
       {
@@ -51567,6 +52421,20 @@
         ],
         "clues": [
           "Cause mild irritation"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MIFFS",
+    "senses": [
+      {
+        "meaning": "annoys",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Annoys slightly, informally"
         ]
       }
     ]
@@ -51656,6 +52524,20 @@
     ]
   },
   {
+    "answer": "MILKS",
+    "senses": [
+      {
+        "meaning": "extracts milk",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Draws liquid from a dairy cow"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MILL",
     "senses": [
       {
@@ -51676,6 +52558,48 @@
         ],
         "clues": [
           "Grind grain into flour"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MILLS",
+    "senses": [
+      {
+        "meaning": "grinds",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Grinds grain into flour"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MILS",
+    "senses": [
+      {
+        "meaning": "thousandths of an inch",
+        "topics": [
+          "measurement"
+        ],
+        "clues": [
+          "Thousandths of an inch, in manufacturing"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MIME",
+    "senses": [
+      {
+        "meaning": "silent performer",
+        "topics": [
+          "performing arts"
+        ],
+        "clues": [
+          "Street performer who works without speaking"
         ]
       }
     ]
@@ -51704,6 +52628,20 @@
         ],
         "clues": [
           "60-second unit, for short"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MINCE",
+    "senses": [
+      {
+        "meaning": "chop finely",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Chop garlic into very small pieces"
         ]
       }
     ]
@@ -51765,6 +52703,20 @@
     ]
   },
   {
+    "answer": "MINER",
+    "senses": [
+      {
+        "meaning": "ore worker",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Worker who extracts ore"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MINES",
     "senses": [
       {
@@ -51783,6 +52735,20 @@
         ],
         "clues": [
           "Explosive hazards that may be buried underground"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MINKS",
+    "senses": [
+      {
+        "meaning": "mustelids",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Semiaquatic relatives of weasels"
         ]
       }
     ]
@@ -51830,6 +52796,34 @@
     ]
   },
   {
+    "answer": "MINTS",
+    "senses": [
+      {
+        "meaning": "candies",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Candies offered for fresh breath"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MINTY",
+    "senses": [
+      {
+        "meaning": "mint flavored",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Like the flavor of many toothpastes"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MINUS",
     "senses": [
       {
@@ -51844,6 +52838,20 @@
     ]
   },
   {
+    "answer": "MIRES",
+    "senses": [
+      {
+        "meaning": "bogs",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Boggy stretches of ground"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MIRTH",
     "senses": [
       {
@@ -51853,6 +52861,20 @@
         ],
         "clues": [
           "Cheerful laughter"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MISDO",
+    "senses": [
+      {
+        "meaning": "do wrongly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Perform badly or incorrectly"
         ]
       }
     ]
@@ -51895,6 +52917,20 @@
         ],
         "clues": [
           "Send a shot wide of the target"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MISSY",
+    "senses": [
+      {
+        "meaning": "informal address",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Informal, sometimes patronizing address to a girl"
         ]
       }
     ]
@@ -51956,6 +52992,48 @@
     ]
   },
   {
+    "answer": "MITES",
+    "senses": [
+      {
+        "meaning": "tiny arachnids",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Tiny creatures related to ticks"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MITT",
+    "senses": [
+      {
+        "meaning": "glove",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Catcher's hand protection"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MITTS",
+    "senses": [
+      {
+        "meaning": "gloves",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Padded gloves worn by catchers"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MIX",
     "senses": [
       {
@@ -51979,6 +53057,20 @@
         ],
         "clues": [
           "Blended together"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MIXER",
+    "senses": [
+      {
+        "meaning": "mixing appliance",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Appliance that beats cake batter"
         ]
       }
     ]
@@ -52070,6 +53162,20 @@
     ]
   },
   {
+    "answer": "MOATS",
+    "senses": [
+      {
+        "meaning": "defensive ditches",
+        "topics": [
+          "history"
+        ],
+        "clues": [
+          "Water-filled ditches around castles"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MOB",
     "senses": [
       {
@@ -52079,6 +53185,20 @@
         ],
         "clues": [
           "A disorderly crowd"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MOBS",
+    "senses": [
+      {
+        "meaning": "crowds",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Unruly crowds"
         ]
       }
     ]
@@ -52126,6 +53246,20 @@
     ]
   },
   {
+    "answer": "MOCKS",
+    "senses": [
+      {
+        "meaning": "ridicules",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Makes fun of scornfully"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MOD",
     "senses": [
       {
@@ -52145,6 +53279,20 @@
         ],
         "clues": [
           "1960s British scooter-riding style enthusiast"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MODAL",
+    "senses": [
+      {
+        "meaning": "pertaining to mode",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Like the auxiliary verbs may and must"
         ]
       }
     ]
@@ -52206,6 +53354,48 @@
     ]
   },
   {
+    "answer": "MODS",
+    "senses": [
+      {
+        "meaning": "modifications",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Fan-made game alterations, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MODUS",
+    "senses": [
+      {
+        "meaning": "mode",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "___ operandi"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MOGUL",
+    "senses": [
+      {
+        "meaning": "powerful businessperson",
+        "topics": [
+          "commerce"
+        ],
+        "clues": [
+          "Influential business tycoon"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MOIRE",
     "senses": [
       {
@@ -52262,6 +53452,34 @@
     ]
   },
   {
+    "answer": "MOLDS",
+    "senses": [
+      {
+        "meaning": "shaping forms",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Forms into which liquid plaster is poured"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MOLDY",
+    "senses": [
+      {
+        "meaning": "with mold",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Like bread left damp for too long"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MOLE",
     "senses": [
       {
@@ -52271,6 +53489,20 @@
         ],
         "clues": [
           "Small mammal making tunnels under a lawn"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MOLES",
+    "senses": [
+      {
+        "meaning": "burrowing mammals",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Small mammals that tunnel through gardens"
         ]
       }
     ]
@@ -52290,6 +53522,20 @@
     ]
   },
   {
+    "answer": "MOLTS",
+    "senses": [
+      {
+        "meaning": "sheds",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Sheds feathers or an old outer covering"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MOM",
     "senses": [
       {
@@ -52299,6 +53545,62 @@
         ],
         "clues": [
           "Parent addressed on Mother's Day"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MOMMA",
+    "senses": [
+      {
+        "meaning": "mother",
+        "topics": [
+          "family"
+        ],
+        "clues": [
+          "Mom, affectionately"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MOMMY",
+    "senses": [
+      {
+        "meaning": "mother",
+        "topics": [
+          "family"
+        ],
+        "clues": [
+          "Mother, in a young child's speech"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MOMS",
+    "senses": [
+      {
+        "meaning": "mothers",
+        "topics": [
+          "family"
+        ],
+        "clues": [
+          "Mothers, casually"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MONAD",
+    "senses": [
+      {
+        "meaning": "single unit",
+        "topics": [
+          "philosophy"
+        ],
+        "clues": [
+          "Single indivisible unit, in philosophy"
         ]
       }
     ]
@@ -52333,6 +53635,34 @@
     ]
   },
   {
+    "answer": "MONKS",
+    "senses": [
+      {
+        "meaning": "religious community members",
+        "topics": [
+          "religion"
+        ],
+        "clues": [
+          "Men living under a monastic rule"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MONO",
+    "senses": [
+      {
+        "meaning": "single-channel sound",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Recording format that isn't stereo"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MONTH",
     "senses": [
       {
@@ -52361,6 +53691,20 @@
     ]
   },
   {
+    "answer": "MOOCH",
+    "senses": [
+      {
+        "meaning": "scrounge",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Get things from others without paying, informally"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MOOD",
     "senses": [
       {
@@ -52370,6 +53714,48 @@
         ],
         "clues": [
           "State of mind at a particular moment"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MOODS",
+    "senses": [
+      {
+        "meaning": "emotional states",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Changing emotional states"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MOODY",
+    "senses": [
+      {
+        "meaning": "temperamental",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Prone to changes in temperament"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MOOED",
+    "senses": [
+      {
+        "meaning": "cow call past",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Made a sound like a cow"
         ]
       }
     ]
@@ -52421,6 +53807,62 @@
         ],
         "clues": [
           "Exposes one's backside as a prank"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MOONY",
+    "senses": [
+      {
+        "meaning": "dreamy",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Dreamily sentimental, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MOORS",
+    "senses": [
+      {
+        "meaning": "open uplands",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Open uplands covered with heather"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MOOS",
+    "senses": [
+      {
+        "meaning": "cow calls",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Sounds from a cattle barn"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MOOSE",
+    "senses": [
+      {
+        "meaning": "large deer",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Large deer with broad antlers"
         ]
       }
     ]
@@ -52483,6 +53925,48 @@
     ]
   },
   {
+    "answer": "MOPES",
+    "senses": [
+      {
+        "meaning": "broods",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Broods unhappily"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MOPEY",
+    "senses": [
+      {
+        "meaning": "dejected",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Downcast, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MOPS",
+    "senses": [
+      {
+        "meaning": "floor cleaning tools",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Tools dipped into buckets of soapy water"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MORAL",
     "senses": [
       {
@@ -52539,6 +54023,48 @@
     ]
   },
   {
+    "answer": "MORNS",
+    "senses": [
+      {
+        "meaning": "mornings",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Mornings, poetically"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MORON",
+    "senses": [
+      {
+        "meaning": "insult",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Fool, insultingly"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MORPH",
+    "senses": [
+      {
+        "meaning": "transform",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Change smoothly into another shape"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MOSES",
     "senses": [
       {
@@ -52581,6 +54107,20 @@
     ]
   },
   {
+    "answer": "MOSSY",
+    "senses": [
+      {
+        "meaning": "covered with moss",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Like an old stone wall with green growth"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MOST",
     "senses": [
       {
@@ -52604,6 +54144,34 @@
         ],
         "clues": [
           "Speck seen floating in a sunbeam"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MOTEL",
+    "senses": [
+      {
+        "meaning": "roadside lodging",
+        "topics": [
+          "travel"
+        ],
+        "clues": [
+          "Roadside lodging for motorists"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MOTES",
+    "senses": [
+      {
+        "meaning": "specks",
+        "topics": [
+          "objects"
+        ],
+        "clues": [
+          "Specks of dust floating in a sunbeam"
         ]
       }
     ]
@@ -52637,6 +54205,20 @@
     ]
   },
   {
+    "answer": "MOTHS",
+    "senses": [
+      {
+        "meaning": "insects",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Winged insects that often gather near porch lights"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MOTIF",
     "senses": [
       {
@@ -52665,6 +54247,34 @@
     ]
   },
   {
+    "answer": "MOTS",
+    "senses": [
+      {
+        "meaning": "witty remarks",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Witty remarks, as in bons ___"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MOTTE",
+    "senses": [
+      {
+        "meaning": "castle mound",
+        "topics": [
+          "history"
+        ],
+        "clues": [
+          "Mound supporting some medieval castles"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MOTTO",
     "senses": [
       {
@@ -52674,6 +54284,34 @@
         ],
         "clues": [
           "Short phrase expressing a guiding principle"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MOULD",
+    "senses": [
+      {
+        "meaning": "shaping form",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Form for casting plaster, in British spelling"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MOULT",
+    "senses": [
+      {
+        "meaning": "shed covering",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Shed feathers, in British spelling"
         ]
       }
     ]
@@ -52786,6 +54424,20 @@
     ]
   },
   {
+    "answer": "MOVER",
+    "senses": [
+      {
+        "meaning": "moving worker",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Person hired to carry furniture to a new home"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MOVES",
     "senses": [
       {
@@ -52832,6 +54484,48 @@
         ],
         "clues": [
           "Cut a lawn"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MOWED",
+    "senses": [
+      {
+        "meaning": "cut grass",
+        "topics": [
+          "garden"
+        ],
+        "clues": [
+          "Cut the grass with a machine"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MOWER",
+    "senses": [
+      {
+        "meaning": "grass cutter",
+        "topics": [
+          "garden"
+        ],
+        "clues": [
+          "Machine used to trim a lawn"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MOWS",
+    "senses": [
+      {
+        "meaning": "cuts grass",
+        "topics": [
+          "garden"
+        ],
+        "clues": [
+          "Cuts the lawn"
         ]
       }
     ]
@@ -52921,6 +54615,20 @@
     ]
   },
   {
+    "answer": "MUCUS",
+    "senses": [
+      {
+        "meaning": "bodily secretion",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Slippery secretion that coats the nasal passages"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MUD",
     "senses": [
       {
@@ -52935,6 +54643,20 @@
     ]
   },
   {
+    "answer": "MUDDY",
+    "senses": [
+      {
+        "meaning": "covered in mud",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Like boots after a rainy hike"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MUFF",
     "senses": [
       {
@@ -52944,6 +54666,20 @@
         ],
         "clues": [
           "Furry cylinder for keeping hands warm"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MUFFS",
+    "senses": [
+      {
+        "meaning": "hand warmers",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Tube-shaped coverings that keep hands warm"
         ]
       }
     ]
@@ -52969,6 +54705,20 @@
         ],
         "clues": [
           "Face, in informal speech"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MUGGY",
+    "senses": [
+      {
+        "meaning": "humid",
+        "topics": [
+          "weather"
+        ],
+        "clues": [
+          "Uncomfortably warm and humid"
         ]
       }
     ]
@@ -53011,6 +54761,20 @@
     ]
   },
   {
+    "answer": "MULCH",
+    "senses": [
+      {
+        "meaning": "soil covering",
+        "topics": [
+          "garden"
+        ],
+        "clues": [
+          "Bark chips spread to protect garden soil"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MULE",
     "senses": [
       {
@@ -53020,6 +54784,48 @@
         ],
         "clues": [
           "Offspring of a male donkey and female horse"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MULES",
+    "senses": [
+      {
+        "meaning": "hybrid animals",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Offspring of male donkeys and female horses"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MULLS",
+    "senses": [
+      {
+        "meaning": "ponders",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Considers carefully (___ over)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MULTI",
+    "senses": [
+      {
+        "meaning": "many prefix",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Prefix meaning many"
         ]
       }
     ]
@@ -53057,6 +54863,34 @@
         ],
         "clues": [
           "Mum, affectionately in Britain"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MUMPS",
+    "senses": [
+      {
+        "meaning": "viral illness",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Viral illness often causing swollen salivary glands"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MUMS",
+    "senses": [
+      {
+        "meaning": "chrysanthemums",
+        "topics": [
+          "garden"
+        ],
+        "clues": [
+          "Autumn flowers, for short"
         ]
       }
     ]
@@ -53105,6 +54939,20 @@
     ]
   },
   {
+    "answer": "MURKY",
+    "senses": [
+      {
+        "meaning": "dark and unclear",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Like water too cloudy to see through"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MUSE",
     "senses": [
       {
@@ -53114,6 +54962,34 @@
         ],
         "clues": [
           "Think about something in a dreamy way"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MUSES",
+    "senses": [
+      {
+        "meaning": "ponders",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Reflects thoughtfully"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MUSHY",
+    "senses": [
+      {
+        "meaning": "soft",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Like overcooked peas"
         ]
       }
     ]
@@ -53133,6 +55009,20 @@
     ]
   },
   {
+    "answer": "MUSKY",
+    "senses": [
+      {
+        "meaning": "musklike smell",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Having a strong, earthy scent"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MUSS",
     "senses": [
       {
@@ -53142,6 +55032,20 @@
         ],
         "clues": [
           "Ruffle someone's neatly combed hair"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MUSSY",
+    "senses": [
+      {
+        "meaning": "untidy",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Messy, as tousled hair"
         ]
       }
     ]
@@ -53161,6 +55065,34 @@
     ]
   },
   {
+    "answer": "MUSTS",
+    "senses": [
+      {
+        "meaning": "necessities",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Things that are indispensable"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MUSTY",
+    "senses": [
+      {
+        "meaning": "stale smell",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Like a damp, long-closed basement"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MUTE",
     "senses": [
       {
@@ -53175,6 +55107,20 @@
     ]
   },
   {
+    "answer": "MUTED",
+    "senses": [
+      {
+        "meaning": "softened",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Softened in volume or intensity"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "MUTES",
     "senses": [
       {
@@ -53184,6 +55130,34 @@
         ],
         "clues": [
           "Devices fitted into trumpet bells to alter their sound"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MUTT",
+    "senses": [
+      {
+        "meaning": "mixed breed dog",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Dog of mixed ancestry, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MUTTS",
+    "senses": [
+      {
+        "meaning": "mixed breed dogs",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Mixed-breed dogs, informally"
         ]
       }
     ]
@@ -53227,6 +55201,34 @@
         ],
         "clues": [
           "Starling known for mimicking human speech"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MYNAH",
+    "senses": [
+      {
+        "meaning": "bird",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Talking starling, in an alternative spelling"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MYRRH",
+    "senses": [
+      {
+        "meaning": "aromatic resin",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Fragrant resin used in incense"
         ]
       }
     ]
@@ -53288,6 +55290,62 @@
     ]
   },
   {
+    "answer": "NABOB",
+    "senses": [
+      {
+        "meaning": "wealthy person",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Person of conspicuous wealth, in dated usage"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NABS",
+    "senses": [
+      {
+        "meaning": "catches",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Catches a fleeing thief, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NACHO",
+    "senses": [
+      {
+        "meaning": "tortilla chip snack",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Tortilla chip topped with melted cheese, perhaps"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NACRE",
+    "senses": [
+      {
+        "meaning": "mother of pearl",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Iridescent lining of some shells"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "NADA",
     "senses": [
       {
@@ -53325,6 +55383,34 @@
         ],
         "clues": [
           "Pester with repeated reminders"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NAGGY",
+    "senses": [
+      {
+        "meaning": "persistently critical",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Inclined to pester, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NAGS",
+    "senses": [
+      {
+        "meaning": "pesters",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Keeps pestering about unfinished chores"
         ]
       }
     ]
@@ -53438,6 +55524,20 @@
     ]
   },
   {
+    "answer": "NAMER",
+    "senses": [
+      {
+        "meaning": "one who names",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Person who bestows a name"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "NAMES",
     "senses": [
       {
@@ -53466,6 +55566,20 @@
     ]
   },
   {
+    "answer": "NANNY",
+    "senses": [
+      {
+        "meaning": "childcare worker",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Person employed to care for children"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "NAP",
     "senses": [
       {
@@ -53475,6 +55589,90 @@
         ],
         "clues": [
           "A midday snooze"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NAPES",
+    "senses": [
+      {
+        "meaning": "backs of necks",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Backs of the neck"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NAPPA",
+    "senses": [
+      {
+        "meaning": "leather",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Soft leather often used for gloves"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NAPPY",
+    "senses": [
+      {
+        "meaning": "diaper",
+        "topics": [
+          "family"
+        ],
+        "clues": [
+          "Diaper, to a British parent"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NAPS",
+    "senses": [
+      {
+        "meaning": "short sleeps",
+        "topics": [
+          "daily life"
+        ],
+        "clues": [
+          "Brief afternoon sleeps"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NARCS",
+    "senses": [
+      {
+        "meaning": "drug agents",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Drug enforcement officers, slangily"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NARKS",
+    "senses": [
+      {
+        "meaning": "informs",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Informs on others, in British slang"
         ]
       }
     ]
@@ -53508,6 +55706,20 @@
     ]
   },
   {
+    "answer": "NASAL",
+    "senses": [
+      {
+        "meaning": "pertaining to nose",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Like a spray administered through the nose"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "NASTY",
     "senses": [
       {
@@ -53517,6 +55729,20 @@
         ],
         "clues": [
           "Very disagreeable"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NATAL",
+    "senses": [
+      {
+        "meaning": "birth related",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Pertaining to birth"
         ]
       }
     ]
@@ -53536,6 +55762,20 @@
     ]
   },
   {
+    "answer": "NATTY",
+    "senses": [
+      {
+        "meaning": "smartly dressed",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Neatly and stylishly dressed"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "NAURU",
     "senses": [
       {
@@ -53545,6 +55785,20 @@
         ],
         "clues": [
           "Small Pacific island nation"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NAVAL",
+    "senses": [
+      {
+        "meaning": "navy related",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Like a fleet of warships"
         ]
       }
     ]
@@ -53578,6 +55832,34 @@
     ]
   },
   {
+    "answer": "NAVES",
+    "senses": [
+      {
+        "meaning": "church interiors",
+        "topics": [
+          "architecture"
+        ],
+        "clues": [
+          "Central aisled spaces in churches"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NAVVY",
+    "senses": [
+      {
+        "meaning": "manual worker",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Manual laborer on construction works, in British usage"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "NAY",
     "senses": [
       {
@@ -53587,6 +55869,20 @@
         ],
         "clues": [
           "Vote against a motion"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NAYS",
+    "senses": [
+      {
+        "meaning": "negative votes",
+        "topics": [
+          "civics"
+        ],
+        "clues": [
+          "Votes against a motion"
         ]
       }
     ]
@@ -53620,6 +55916,20 @@
     ]
   },
   {
+    "answer": "NEARS",
+    "senses": [
+      {
+        "meaning": "approaches",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Approaches a destination"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "NEAT",
     "senses": [
       {
@@ -53643,6 +55953,20 @@
         ],
         "clues": [
           "Where a scarf goes"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NECKS",
+    "senses": [
+      {
+        "meaning": "body parts",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Parts connecting heads and torsos"
         ]
       }
     ]
@@ -53690,6 +56014,20 @@
     ]
   },
   {
+    "answer": "NEEDY",
+    "senses": [
+      {
+        "meaning": "in want",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Lacking basic necessities"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "NEEM",
     "senses": [
       {
@@ -53713,6 +56051,20 @@
         ],
         "clues": [
           "Call made by a horse"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NEON",
+    "senses": [
+      {
+        "meaning": "noble gas",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Gas used in some brightly glowing signs"
         ]
       }
     ]
@@ -53746,6 +56098,48 @@
     ]
   },
   {
+    "answer": "NERDS",
+    "senses": [
+      {
+        "meaning": "intellectual enthusiasts",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "People intensely absorbed in scholarly or technical pursuits, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NERDY",
+    "senses": [
+      {
+        "meaning": "nerdlike",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Enthusiastic about geeky subjects, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NERF",
+    "senses": [
+      {
+        "meaning": "weaken in a game",
+        "topics": [
+          "games"
+        ],
+        "clues": [
+          "Reduce a game's overpowered ability, in gamer slang"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "NERO",
     "senses": [
       {
@@ -53769,6 +56163,20 @@
         ],
         "clues": [
           "Bundle of fibers carrying signals through the body"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NESS",
+    "senses": [
+      {
+        "meaning": "headland",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Headland, in some British place names"
         ]
       }
     ]
@@ -53891,6 +56299,20 @@
     ]
   },
   {
+    "answer": "NEWBS",
+    "senses": [
+      {
+        "meaning": "beginners",
+        "topics": [
+          "games"
+        ],
+        "clues": [
+          "Inexperienced players, in gaming slang"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "NEWER",
     "senses": [
       {
@@ -53933,6 +56355,20 @@
     ]
   },
   {
+    "answer": "NEWSY",
+    "senses": [
+      {
+        "meaning": "full of news",
+        "topics": [
+          "media"
+        ],
+        "clues": [
+          "Full of interesting updates"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "NEWT",
     "senses": [
       {
@@ -53947,6 +56383,20 @@
     ]
   },
   {
+    "answer": "NEWTS",
+    "senses": [
+      {
+        "meaning": "amphibians",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Small salamanders often found in ponds"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "NEXT",
     "senses": [
       {
@@ -53956,6 +56406,20 @@
         ],
         "clues": [
           "Immediately after this one"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NEXUS",
+    "senses": [
+      {
+        "meaning": "connection",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Link or central point of connection"
         ]
       }
     ]
@@ -53984,6 +56448,20 @@
         ],
         "clues": [
           "Point of a fountain pen"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NIBS",
+    "senses": [
+      {
+        "meaning": "pen points",
+        "topics": [
+          "writing"
+        ],
+        "clues": [
+          "Writing tips of fountain pens"
         ]
       }
     ]
@@ -54157,6 +56635,20 @@
     ]
   },
   {
+    "answer": "NINES",
+    "senses": [
+      {
+        "meaning": "digits",
+        "topics": [
+          "math"
+        ],
+        "clues": [
+          "The three digits in 999"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "NINJA",
     "senses": [
       {
@@ -54166,6 +56658,34 @@
         ],
         "clues": [
           "Covert operative associated with feudal Japan"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NINNY",
+    "senses": [
+      {
+        "meaning": "fool",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Silly person, in old-fashioned usage"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NINTH",
+    "senses": [
+      {
+        "meaning": "ordinal",
+        "topics": [
+          "math"
+        ],
+        "clues": [
+          "Position immediately after eighth"
         ]
       }
     ]
@@ -54185,6 +56705,48 @@
     ]
   },
   {
+    "answer": "NIPPY",
+    "senses": [
+      {
+        "meaning": "chilly",
+        "topics": [
+          "weather"
+        ],
+        "clues": [
+          "A little chilly, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NIPS",
+    "senses": [
+      {
+        "meaning": "small bites",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Little pinches or bites"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NISEI",
+    "senses": [
+      {
+        "meaning": "second-generation person of Japanese descent",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Second-generation person of Japanese descent, especially in North America"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "NIT",
     "senses": [
       {
@@ -54199,6 +56761,48 @@
     ]
   },
   {
+    "answer": "NITER",
+    "senses": [
+      {
+        "meaning": "potassium nitrate",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Alternative name for saltpeter"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NITRE",
+    "senses": [
+      {
+        "meaning": "potassium nitrate",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Potassium nitrate, in British spelling"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NITS",
+    "senses": [
+      {
+        "meaning": "lice eggs",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Eggs a fine-toothed comb can help remove"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "NIX",
     "senses": [
       {
@@ -54208,6 +56812,34 @@
         ],
         "clues": [
           "Informally, put a stop to a proposal"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NIXED",
+    "senses": [
+      {
+        "meaning": "rejected",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Vetoed, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NIXES",
+    "senses": [
+      {
+        "meaning": "rejects",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Vetoes, informally"
         ]
       }
     ]
@@ -54250,6 +56882,20 @@
         ],
         "clues": [
           "Having admirable moral qualities"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NOBLY",
+    "senses": [
+      {
+        "meaning": "honorably",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "In a manner worthy of admiration"
         ]
       }
     ]
@@ -54326,6 +56972,20 @@
     ]
   },
   {
+    "answer": "NOES",
+    "senses": [
+      {
+        "meaning": "negative votes",
+        "topics": [
+          "civics"
+        ],
+        "clues": [
+          "Opposite of ayes"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "NOG",
     "senses": [
       {
@@ -54350,6 +57010,34 @@
         "clues": [
           "Something that's not proceeding",
           "Plan that has been called off"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NOHOW",
+    "senses": [
+      {
+        "meaning": "in no way",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Not in any way, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NOIRS",
+    "senses": [
+      {
+        "meaning": "dark films",
+        "topics": [
+          "film"
+        ],
+        "clues": [
+          "Dark, crime-centered films, for short"
         ]
       }
     ]
@@ -54411,6 +57099,48 @@
     ]
   },
   {
+    "answer": "NOMAD",
+    "senses": [
+      {
+        "meaning": "wanderer",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Person with no fixed permanent home"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NOMS",
+    "senses": [
+      {
+        "meaning": "food slang",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Tasty bites, in playful internet slang"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NONCE",
+    "senses": [
+      {
+        "meaning": "one occasion",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Present occasion (for the ___)"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "NONE",
     "senses": [
       {
@@ -54453,6 +57183,20 @@
     ]
   },
   {
+    "answer": "NOOKS",
+    "senses": [
+      {
+        "meaning": "small recesses",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Cozy little corners for reading"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "NOON",
     "senses": [
       {
@@ -54463,6 +57207,20 @@
         "clues": [
           "Twelve when the morning ends",
           "Twelve p.m."
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NOONS",
+    "senses": [
+      {
+        "meaning": "middays",
+        "topics": [
+          "time"
+        ],
+        "clues": [
+          "Midday moments"
         ]
       }
     ]
@@ -54525,6 +57283,20 @@
     ]
   },
   {
+    "answer": "NORMS",
+    "senses": [
+      {
+        "meaning": "standards",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Accepted standards of behavior"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "NORTH",
     "senses": [
       {
@@ -54567,6 +57339,20 @@
     ]
   },
   {
+    "answer": "NOSEY",
+    "senses": [
+      {
+        "meaning": "overcurious",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Overly interested in other people's affairs, variant spelling"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "NOSH",
     "senses": [
       {
@@ -54590,6 +57376,20 @@
         ],
         "clues": [
           "Do ___ disturb"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NOTCH",
+    "senses": [
+      {
+        "meaning": "indentation",
+        "topics": [
+          "objects"
+        ],
+        "clues": [
+          "Small V-shaped cut in an edge"
         ]
       }
     ]
@@ -54767,6 +57567,118 @@
     ]
   },
   {
+    "answer": "NUBBY",
+    "senses": [
+      {
+        "meaning": "bumpy texture",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Like fabric with little raised bumps"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NUBS",
+    "senses": [
+      {
+        "meaning": "small lumps",
+        "topics": [
+          "objects"
+        ],
+        "clues": [
+          "Little projecting bumps"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NUDE",
+    "senses": [
+      {
+        "meaning": "unclothed",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Like the subject of a life-drawing class, perhaps"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NUDES",
+    "senses": [
+      {
+        "meaning": "unclothed figures in art",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Artworks depicting unclothed figures"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NUDGE",
+    "senses": [
+      {
+        "meaning": "gentle push",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Gentle push with an elbow"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NUKE",
+    "senses": [
+      {
+        "meaning": "microwave",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Heat in a microwave, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NUKED",
+    "senses": [
+      {
+        "meaning": "microwaved",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Heated in the microwave, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NUKES",
+    "senses": [
+      {
+        "meaning": "nuclear weapons",
+        "topics": [
+          "history"
+        ],
+        "clues": [
+          "Nuclear weapons, informally"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "NULL",
     "senses": [
       {
@@ -54781,6 +57693,20 @@
     ]
   },
   {
+    "answer": "NULLS",
+    "senses": [
+      {
+        "meaning": "nullifies",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Makes legally void"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "NUMB",
     "senses": [
       {
@@ -54790,6 +57716,20 @@
         ],
         "clues": [
           "Like a hand that has fallen asleep"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NUMBS",
+    "senses": [
+      {
+        "meaning": "deadens sensation",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Makes less sensitive to pain"
         ]
       }
     ]
@@ -54860,6 +57800,34 @@
         ],
         "clues": [
           "Wildly irrational, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NUTTY",
+    "senses": [
+      {
+        "meaning": "nutlike flavor",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Like the flavor of toasted almonds"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NYLON",
+    "senses": [
+      {
+        "meaning": "synthetic fiber",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Synthetic fiber used in hosiery"
         ]
       }
     ]
