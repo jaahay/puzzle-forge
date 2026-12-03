@@ -15,7 +15,7 @@ ACCURATE|oewn-accurate__5.00.00.correct.00|precise|language|Free from significan
 ACCUSTOMED|oewn-accustomed__5.00.00.usual.00|habitual|language|Customarily practiced|accustomed
 ACHIEVE|oewn-achieve__2.41.00..|accomplish|language|Successfully reach a goal|achieve
 ACROSTIC|oewn-acrostic__1.10.01..|hidden initial-letter message|literature|Poem whose line beginnings spell a hidden message|acrostic
-ACRYLICPAINT|oewn-acrylic_paint__1.06.00..|art medium|art|Quick-drying artist's pigment based on a synthetic resin|acrylic paint
+ACRYLICPAINT|oewn-acrylic_paint__1.06.00..|art medium|art|Quick-drying artist's pigment based on a synthetic resin (2 wds.)|acrylic paint
 ACTING|oewn-acting__1.04.00..|dramatic performance|language|The craft practiced by someone playing a role onstage|acting
 ADAGIO|oewn-adagio__4.02.00..|slow performance|music|Slowly, according to an Italian musical direction|adagio
 ADMIRE|oewn-admire__2.37.00..|look up to|language|Regard with respect or approval|admire
@@ -26,7 +26,7 @@ AILERON|oewn-aileron__1.06.00..|aircraft roll control|transport|Hinged wing surf
 AIRLINER|oewn-airliner__1.06.00..|commercial passenger aircraft|transport|Airplane designed to carry paying passengers|airliner
 AIRLOCK|oewn-airlock__1.06.00..|pressure transition chamber|space|Chamber allowing astronauts to move between different air pressures|airlock
 AIRSHIP|oewn-airship__1.06.00..|powered lighter-than-air craft|transport|Powered and steerable balloon-like aircraft|airship
-ALKALIMETAL|oewn-alkali_metal__1.27.00..|element family|science|Lithium, sodium or potassium, for instance|alkali metal
+ALKALIMETAL|oewn-alkali_metal__1.27.00..|element family|science|Lithium, sodium or potassium, for instance (2 wds.)|alkali metal
 ALLEGORY|oewn-allegory__1.10.00..|symbolic narrative|literature|Story whose characters or events represent abstract ideas|allegory
 ALLEGRO|oewn-allegro__1.28.00..|brisk tempo|music|Lively, brisk musical tempo|allegro
 ALLITERATION|oewn-alliteration__1.10.00..|repeated initial sounds|literature|Sound pattern in a phrase like Peter Piper picked|alliteration
@@ -72,8 +72,8 @@ ASTONISHED|oewn-astonished__5.00.00.surprised.00|amazed|language|Filled with sur
 ASTONISHMENT|oewn-astonishment__1.12.00..|amazement|language|Feeling of overwhelming surprise|astonishment
 ASTOUNDING|oewn-astounding__5.00.00.impressive.00|astonishing|language|So impressive as to leave one amazed|astounding
 ASTRONAUT|oewn-astronaut__1.18.00..|space traveler|space|Person trained to travel beyond Earth's atmosphere|astronaut
-ASTRONOMICALUNIT|oewn-astronomical_unit__1.23.00..|solar-system distance unit|space|Distance unit approximately equal to the Earth-Sun separation|Astronomical Unit
-ATOMICNUMBER|oewn-atomic_number__1.23.00..|proton count|science|Number of protons that identifies a chemical element|atomic number
+ASTRONOMICALUNIT|oewn-astronomical_unit__1.23.00..|solar-system distance unit|space|Distance unit approximately equal to the Earth-Sun separation (2 wds.)|Astronomical Unit
+ATOMICNUMBER|oewn-atomic_number__1.23.00..|proton count|science|Number of protons that identifies a chemical element (2 wds.)|atomic number
 ATTENTIVE|oewn-attentive__3.00.04..|paying attention|language|Listening closely rather than letting one's mind wander|attentive
 AUTOBIOGRAPHY|oewn-autobiography__1.10.00..|self-written life account|literature|Book in which the author recounts their own life|autobiography
 AVALANCHE|oewn-avalanche__1.11.00..|snow slide|geography|Mass of snow cascading down a mountain slope|avalanche
@@ -88,7 +88,7 @@ BANJO|oewn-banjo__1.06.00..|string instrument|music|Stringed instrument with a r
 BARITONE|oewn-baritone__1.10.00..|male vocal range|music|Singing range below tenor and above bass|baritone
 BARLEY|oewn-barley__1.13.00..|cereal grain|food|Grain commonly malted for brewing and added to hearty soups|barley
 BAROMETER|oewn-barometer__1.06.00..|air pressure gauge|science|Weather instrument whose reading often falls before a storm|barometer
-BARRIERISLAND|oewn-barrier_island__1.17.00..|coastal protective island|geography|Long narrow island lying roughly parallel to a mainland coast|barrier island
+BARRIERISLAND|oewn-barrier_island__1.17.00..|coastal protective island|geography|Long narrow island lying roughly parallel to a mainland coast (2 wds.)|barrier island
 BASALT|oewn-basalt__1.27.00..|volcanic rock|geography|Dark volcanic rock forming much of the ocean floor|basalt
 BASSOON|oewn-bassoon__1.06.00..|double-reed instrument|music|Low woodwind with a folded wooden bore|bassoon
 BATIK|oewn-batik__1.06.00..|wax-resist textile|art|Patterned fabric dyed using wax to protect selected areas|batik
@@ -104,8 +104,8 @@ BICYCLE|oewn-bicycle__1.06.00..|two-wheeled pedal vehicle|transport|Two-wheeled 
 BINOCULARS|oewn-binoculars__1.06.00..|two-eye optics|science|Optical aid carried by many birdwatchers|binoculars
 BIOGRAPHY|oewn-biography__1.10.00..|life account|literature|Book recounting the life of another person|biography
 BIRYANI|oewn-biryani__1.13.00..|seasoned rice dish|food|South Asian dish of spiced rice layered with meat or other ingredients|biryani
-BLACKHOLE|oewn-black_hole__1.17.00..|gravitational region|space|Region from which even light cannot escape past its event horizon|black hole
-BLANKVERSE|oewn-blank_verse__1.10.00..|unrhymed metrical verse|literature|Unrhymed poetry in a regular meter, as in much of Shakespeare|blank verse
+BLACKHOLE|oewn-black_hole__1.17.00..|gravitational region|space|Region from which even light cannot escape past its event horizon (2 wds.)|black hole
+BLANKVERSE|oewn-blank_verse__1.10.00..|unrhymed metrical verse|literature|Unrhymed poetry in a regular meter, as in much of Shakespeare (2 wds.)|blank verse
 BOBBIN|oewn-bobbin__1.06.00..|thread spool|art|Little spool of thread in a sewing machine|bobbin
 BOLERO|oewn-bolero__1.04.00..|Spanish dance|music|Spanish dance traditionally accompanied by guitar and clacking castanets|bolero
 BOLLARD|oewn-bollard__1.06.00..|mooring post|transport|Stout post on a dock to which a boat's lines can be secured|bollard
@@ -115,7 +115,7 @@ BOOKPLATE|oewn-bookplate__1.10.00..|ownership label|literature|Label pasted insi
 BOWSPRIT|oewn-bowsprit__1.06.00..|forward projecting spar|transport|Spar extending out over the bow of a sailing ship|bowsprit
 BOXCAR|oewn-boxcar__1.06.00..|enclosed freight car|transport|Enclosed freight wagon with sliding doors|boxcar
 BRACKET|oewn-bracket__1.10.00..|square punctuation mark|literature|Square punctuation mark used around an editorial insertion|bracket
-BRASSINSTRUMENT|oewn-brass_instrument__1.06.00..|musical instrument class|music|Trumpet or tuba, for instance|brass instrument
+BRASSINSTRUMENT|oewn-brass_instrument__1.06.00..|musical instrument class|music|Trumpet or tuba, for instance (2 wds.)|brass instrument
 BRATWURST|oewn-bratwurst__1.13.00..|German sausage|food|German sausage often grilled and served on a roll|bratwurst
 BRIEFLY|oewn-briefly__4.02.03..|in short|language|In just a few words|briefly
 BRIOCHE|oewn-brioche__1.13.00..|enriched bread|food|Rich soft French bread made with eggs and butter|brioche
@@ -125,7 +125,7 @@ BUOYANCY|oewn-buoyancy__1.07.02..|floating tendency|science|Tendency of a submer
 BURETTE|oewn-burette__1.06.00..|titration tube|science|Graduated laboratory tube with a stopcock at its lower end|burette
 BUST|oewn-bust__1.06.00..|head and shoulders sculpture|art|Statue consisting of just the head and upper torso|bust
 BUTTE|oewn-butte__1.17.00..|isolated steep hill|geography|Isolated steep-sided hill with a relatively small summit|butte
-CABLECAR|oewn-cable_car__1.06.00..|cable-powered transport|transport|San Francisco conveyance pulled by a moving underground cable|cable car
+CABLECAR|oewn-cable_car__1.06.00..|cable-powered transport|transport|San Francisco conveyance pulled by a moving underground cable (2 wds.)|cable car
 CABOOSE|oewn-caboose__1.06.00..|train crew car|transport|Traditional crew car at the back of a freight train|caboose
 CADENCE|oewn-cadence__1.10.00..|musical conclusion|music|Harmonic punctuation at the end of a musical phrase|cadence
 CALDERA|oewn-caldera__1.17.00..|volcanic collapse depression|geography|Large basin formed after a major volcanic eruption or collapse|caldera
@@ -158,13 +158,13 @@ CHERISHED|oewn-cherished__5.00.00.loved.00|dearly loved|language|Held dear|cheri
 CHIEFLY|oewn-chiefly__4.02.00..|mainly|language|For the greatest part|chiefly
 CHORIZO|oewn-chorizo__1.13.00..|spiced pork sausage|food|Seasoned pork sausage associated with Spanish cuisine|chorizo
 CHORUS|oewn-chorus__1.14.00..|singing group|music|Group that performs a song together|chorus
-CIRCUITBREAKER|oewn-circuit_breaker__1.06.00..|overcurrent protection|science|Resettable device that interrupts an overloaded electrical circuit|circuit breaker
+CIRCUITBREAKER|oewn-circuit_breaker__1.06.00..|overcurrent protection|science|Resettable device that interrupts an overloaded electrical circuit (2 wds.)|circuit breaker
 CLARINET|oewn-clarinet__1.06.00..|single-reed instrument|music|Black woodwind that commonly uses one reed and a straight cylindrical tube|clarinet
 CLIFFHANGER|oewn-cliffhanger__1.10.00..|suspenseful ending|literature|Episode ending just as its central mystery is about to be resolved|cliffhanger
 CLIMAX|oewn-climax__1.10.00..|dramatic high point|literature|Decisive turning point toward which a novel builds|climax
 CLIPPER|oewn-clipper__1.06.02..|fast historical sailing ship|transport|Fast sailing ship associated with nineteenth-century tea trade|clipper
 CLOTH|oewn-cloth__1.06.00..|fabric|language|Material that might be woven from cotton|cloth
-COALSEAM|oewn-coal_seam__1.15.00..|coal layer|geography|Underground layer of coal that a mine may follow|coal seam
+COALSEAM|oewn-coal_seam__1.15.00..|coal layer|geography|Underground layer of coal that a mine may follow (2 wds.)|coal seam
 COCKPIT|oewn-cockpit__1.06.00..|pilot compartment|transport|Compartment containing an aircraft's flight controls|cockpit
 COLLAGE|oewn-collage__1.06.00..|assembled paper artwork|art|Picture assembled by gluing paper fragments or photographs onto a surface|collage
 COLLECTED|oewn-collected__3.44.00..|gathered|language|Brought into one place|collected
@@ -189,7 +189,7 @@ CONTRABASS|oewn-contrabass__1.06.00..|double bass|music|Tallest, lowest-pitched 
 CONTRALTO|oewn-contralto__1.10.00..|low female vocal range|music|Lowest standard female singing range|contralto
 CONVICTION|oewn-conviction__1.09.00..|strong belief|language|Firmly held belief|conviction
 CONVINCE|oewn-convince__2.32.00..|persuade|language|Win someone over to a point of view|convince
-CORALREEF|oewn-coral_reef__1.17.00..|marine reef|geography|Marine structure built over time by tiny colonial animals|coral reef
+CORALREEF|oewn-coral_reef__1.17.00..|marine reef|geography|Marine structure built over time by tiny colonial animals (2 wds.)|coral reef
 CORDIALLY|oewn-cordially__4.02.00..|warmly|language|In a warmly friendly manner|cordially
 CORONA|oewn-corona__1.19.00..|outer solar atmosphere|space|Sun's outer atmosphere seen as a luminous halo during totality|corona
 COUNTERPOINT|oewn-counterpoint__1.10.00..|simultaneous independent melodies|music|Musical technique in which separate melodic lines fit together|counterpoint
@@ -197,13 +197,13 @@ COUNTLESS|oewn-countless__5.00.00.incalculable.00|innumerable|language|Too numer
 COUPLET|oewn-couplet__1.10.00..|two-line stanza|literature|Pair of consecutive poetic lines, often rhyming|couplet
 COURIER|oewn-courier__1.18.00..|messenger|language|Person who delivers documents or parcels|courier
 COUSCOUS|oewn-couscous__1.13.00..|semolina food|food|Tiny grains of prepared semolina associated with North African cuisine|couscous
-COVALENTBOND|oewn-covalent_bond__1.19.00..|shared-electron bond|science|Chemical link involving atoms sharing electrons|covalent bond
+COVALENTBOND|oewn-covalent_bond__1.19.00..|shared-electron bond|science|Chemical link involving atoms sharing electrons (2 wds.)|covalent bond
 COVETED|oewn-coveted__5.00.00.desirable.00|sought after|language|Much desired|coveted
-CREMEBRULEE|oewn-creme_brulee__1.13.00..|caramelized custard dessert|food|Custard beneath a hard layer of caramelized sugar|creme brulee
+CREMEBRULEE|oewn-creme_brulee__1.13.00..|caramelized custard dessert|food|Custard beneath a hard layer of caramelized sugar (2 wds.)|creme brulee
 CRESCENDO|oewn-crescendo__1.07.00..|increase in loudness|music|Musical swell from soft to loud|crescendo
 CREVASSE|oewn-crevasse__1.17.00..|deep fissure|geography|Deep crack in a glacier|crevasse
 CROCHET|oewn-crochet__1.06.00..|hooked needlework|art|Yarn craft made using a hook rather than two needles|crochet
-CROSSSTITCH|oewn-cross--stitch__1.06.00..|embroidery technique|art|Needlework whose stitches form a repeating pattern of little X's|cross-stitch
+CROSSSTITCH|oewn-cross--stitch__1.06.00..|embroidery technique|art|Needlework whose stitches form a repeating pattern of little X's (hyph.)|cross-stitch
 CRUCIBLE|oewn-crucible__1.06.00..|heat-resistant vessel|science|Container that withstands the heat needed to melt or react materials|crucible
 CRUMPET|oewn-crumpet__1.13.00..|griddle cake|food|Round British griddle cake with little holes for melted butter|crumpet
 CUSTARD|oewn-custard__1.13.00..|egg-thickened dessert|food|Sweet milk mixture thickened with eggs|custard
@@ -220,7 +220,7 @@ DEPICTED|oewn-depicted__5.00.00.delineated.00|pictured|language|Shown in a drawi
 DESERTED|oewn-deserted__5.00.00.uninhabited.00|abandoned|language|Like a village whose residents have departed|deserted
 DIFFER|oewn-differ__2.32.00..|disagree|language|Hold opposing views|differ
 DIFFRACTION|oewn-diffraction__1.19.00..|wave spreading|science|Spreading of waves at an edge or through a narrow opening|diffraction
-DIMSUM|oewn-dim_sum__1.13.00..|Cantonese small dishes|food|Assortment of small dishes traditionally enjoyed with tea|dim sum
+DIMSUM|oewn-dim_sum__1.13.00..|Cantonese small dishes|food|Assortment of small dishes traditionally enjoyed with tea (2 wds.)|dim sum
 DIODE|oewn-diode__1.06.00..|rectifying component|science|Electronic component that ordinarily allows current to flow primarily one way|diode
 DIPTYCH|oewn-diptych__1.06.00..|two-panel artwork|art|Artwork arranged across two paired panels|diptych
 DISAPPOINT|oewn-disappoint__2.37.00..|let down|language|Fail to meet someone's hopes or expectations|disappoint
@@ -236,8 +236,8 @@ DOCTRINE|oewn-doctrine__1.09.00..|authoritative belief|language|Principle or bod
 DOORWAY|oewn-doorway__1.06.00..|room entrance|language|Opening through which one enters a room|doorway
 DOUBTLESS|oewn-doubtless__4.02.00..|undoubtedly|language|With little room for doubt|doubtless
 DOWNSTAIRS|oewn-downstairs__4.02.00..|on lower floor|language|To the floor below|downstairs
-DRAINAGEBASIN|oewn-drainage_basin__1.15.01..|river catchment|geography|Land area collecting water for the same river and its tributaries|drainage basin
-DUSTJACKET|oewn-dust_jacket__1.10.00..|removable book cover|literature|Removable paper wrapping around a hardback|dust jacket
+DRAINAGEBASIN|oewn-drainage_basin__1.15.01..|river catchment|geography|Land area collecting water for the same river and its tributaries (2 wds.)|drainage basin
+DUSTJACKET|oewn-dust_jacket__1.10.00..|removable book cover|literature|Removable paper wrapping around a hardback (2 wds.)|dust jacket
 EARNESTLY|oewn-earnestly__4.02.02..|seriously|language|With genuine sincerity|earnestly
 EARNINGS|oewn-earnings__1.21.00..|pay|language|Money earned from one's work|earnings
 EARTHENWARE|oewn-earthenware__1.06.00..|low-fired ceramic|art|Porous pottery fired at relatively low temperatures|earthenware
@@ -246,7 +246,7 @@ EASEL|oewn-easel__1.06.00..|artist's support|art|Stand that holds a painter's ca
 ECLAIR|oewn-eclair__1.13.00..|filled oblong pastry|food|Long cream-filled pastry usually topped with icing|eclair
 ECLIPTIC|oewn-ecliptic__1.15.00..|apparent solar path|space|Apparent annual path of the Sun among the stars|ecliptic
 ECSTATIC|oewn-ecstatic__5.00.00.joyous.00|overjoyed|language|Overwhelmingly happy|ecstatic
-EGGROLL|oewn-egg_roll__1.13.00..|filled fried appetizer|food|Thick-wrapped fried appetizer often served in American Chinese restaurants|egg roll
+EGGROLL|oewn-egg_roll__1.13.00..|filled fried appetizer|food|Thick-wrapped fried appetizer often served in American Chinese restaurants (2 wds.)|egg roll
 EIGHTEEN|oewn-eighteen__5.00.00.cardinal.00|cardinal number|language|Number of holes on a standard full golf course|eighteen
 ELECTROLYSIS|oewn-electrolysis__1.22.00..|current-driven chemical reaction|science|Using electric current to drive a chemical change, such as splitting water|electrolysis
 ELECTROLYTE|oewn-electrolyte__1.27.00..|conductive solution|science|Ion-containing solution through which an electric current can pass|electrolyte
@@ -270,7 +270,7 @@ ENTERTAINED|oewn-entertained__5.00.00.pleased.00|amused|language|Kept pleasantly
 ENTERTAINMENT|oewn-entertainment__1.04.00..|amusement|language|Activity intended to amuse an audience|entertainment
 ENTIRELY|oewn-entirely__4.02.02..|exclusively|language|To the exclusion of everything else|entirely
 ENVIOUS|oewn-envious__5.00.00.desirous.00|jealous|language|Wishing one had what another person possesses|envious
-EPICPOEM|oewn-epic_poem__1.10.00..|heroic narrative poem|literature|Long poem relating a hero's adventures|epic poem
+EPICPOEM|oewn-epic_poem__1.10.00..|heroic narrative poem|literature|Long poem relating a hero's adventures (2 wds.)|epic poem
 EPILOGUE|oewn-epilogue__1.10.00..|closing passage|literature|Closing section that may explain what became of a novel's characters|epilogue
 EQUALLY|oewn-equally__4.02.01..|to same degree|language|To exactly the same extent|equally
 EQUINOX|oewn-equinox__1.28.00..|seasonal astronomical event|space|March or September event when day and night are nearly equal in length|equinox
@@ -297,7 +297,7 @@ FALSETTO|oewn-falsetto__1.07.00..|high vocal register|music|High light register 
 FAMOUS|oewn-famous__5.00.00.known.00|renowned|language|Known to a great many people|famous
 FANDANGO|oewn-fandango__1.04.00..|Spanish dance|music|Lively Spanish dance for a couple, often with castanets|fandango
 FASCINATING|oewn-fascinating__5.00.00.attractive.01|captivating|language|Compelling one's interest|fascinating
-FAULTLINE|oewn-fault_line__1.15.00..|geological fault trace|geography|Surface trace of a break along which Earth's crust has moved|fault line
+FAULTLINE|oewn-fault_line__1.15.00..|geological fault trace|geography|Surface trace of a break along which Earth's crust has moved (2 wds.)|fault line
 FERMENTATION|oewn-fermentation__1.22.00..|metabolic breakdown|science|Process by which yeast causes dough to rise|fermentation
 FERRYBOAT|oewn-ferryboat__1.06.00..|cross-water transport|transport|Boat carrying passengers or vehicles from one shore to another|ferryboat
 FIGUREHEAD|oewn-figurehead__1.06.00..|ship bow ornament|transport|Carved figure decorating the bow of an old sailing ship|figurehead
@@ -318,8 +318,8 @@ FOREWORD|oewn-foreword__1.10.00..|introductory essay|literature|Introductory pie
 FORMERLY|oewn-formerly__4.02.00..|previously|language|In earlier times|formerly
 FORTNIGHT|oewn-fortnight__1.28.00..|two-week period|language|Fourteen days, in common British usage|fortnight
 FOSSIL|oewn-fossil__1.17.00..|preserved ancient remains|geography|Preserved remains or impression of an ancient organism|fossil
-FREEVERSE|oewn-free_verse__1.10.00..|unmetered verse|literature|Poetry unconstrained by a regular meter or rhyme scheme|free verse
-FREIGHTTRAIN|oewn-freight_train__1.06.00..|cargo train|transport|Railway train hauling goods rather than passengers|freight train
+FREEVERSE|oewn-free_verse__1.10.00..|unmetered verse|literature|Poetry unconstrained by a regular meter or rhyme scheme (2 wds.)|free verse
+FREIGHTTRAIN|oewn-freight_train__1.06.00..|cargo train|transport|Railway train hauling goods rather than passengers (2 wds.)|freight train
 FRENZY|oewn-frenzy__1.26.00..|delirious excitement|language|State of uncontrolled excitement|frenzy
 FREQUENCY|oewn-frequency__1.28.00..|cycle rate|science|Physical quantity measured in cycles per second|frequency
 FRESCO|oewn-fresco__1.06.00..|wall painting|art|Artwork whose pigments are applied to wet plaster|fresco
@@ -328,7 +328,7 @@ FRICTION|oewn-friction__1.19.00..|contact resistance|science|Force that opposes 
 FRIGHTENED|oewn-frightened__5.00.00.afraid.00|scared|language|Given a scare|frightened
 FRONTISPIECE|oewn-frontispiece__1.06.00..|opening book illustration|literature|Illustration facing a book's title page|frontispiece
 FRUITCAKE|oewn-fruitcake__1.13.00..|dried fruit cake|food|Dense cake studded with dried fruit and often served at Christmas|fruitcake
-FULLMOON|oewn-full_moon__1.28.00..|lunar phase|space|Phase in which the Moon appears as a fully illuminated disk|full moon
+FULLMOON|oewn-full_moon__1.28.00..|lunar phase|space|Phase in which the Moon appears as a fully illuminated disk (2 wds.)|full moon
 FUNDING|oewn-funding__1.21.00..|financial support|language|Money supplied to make a project possible|funding
 FUNDS|oewn-funds__1.21.00..|finances|language|Money set aside for a purpose|funds
 FUNICULAR|oewn-funicular__1.06.00..|cable railway on incline|transport|Cable-powered railway designed for a steep slope|funicular
@@ -336,9 +336,9 @@ FUNNEL|oewn-funnel__1.06.01..|liquid transfer utensil|science|Cone-shaped utensi
 FURTHERMORE|oewn-furthermore__4.02.00..|moreover|language|In addition to the foregoing|furthermore
 FUSELAGE|oewn-fuselage__1.06.00..|aircraft main body|transport|Main body of an airplane to which the wings are attached|fuselage
 FUTILE|oewn-futile__5.00.00.unproductive.00|unproductive|language|Unlikely to achieve anything useful|futile
-GAMMARAY|oewn-gamma_ray__1.19.00..|high-energy radiation|science|Very high-energy electromagnetic radiation emitted in some nuclear decays|gamma ray
+GAMMARAY|oewn-gamma_ray__1.19.00..|high-energy radiation|science|Very high-energy electromagnetic radiation emitted in some nuclear decays (2 wds.)|gamma ray
 GANGPLANK|oewn-gangplank__1.06.00..|boarding bridge|transport|Temporary walkway between a ship and the dock|gangplank
-GASGIANT|oewn-gas_giant__1.17.00..|large gaseous planet|space|Jupiter or Saturn, for instance|gas giant
+GASGIANT|oewn-gas_giant__1.17.00..|large gaseous planet|space|Jupiter or Saturn, for instance (2 wds.)|gas giant
 GATHERED|oewn-gathered__3.44.00..|collected|language|Brought together|gathered
 GEYSER|oewn-geyser__1.17.00..|erupting hot spring|geography|Natural fountain that periodically sends up hot water and steam|geyser
 GINGERBREAD|oewn-gingerbread__1.13.00..|spiced cake|food|Spiced baked treat often shaped into little people|gingerbread
@@ -360,7 +360,7 @@ GYRO|oewn-gyro__1.13.00..|Greek sandwich|food|Greek pita sandwich filled with me
 HABITUAL|oewn-habitual__5.00.00.usual.00|customary|language|Part of one's usual routine|habitual
 HALOGEN|oewn-halogen__1.27.00..|element family|science|Element belonging to the same family as fluorine and chlorine|halogen
 HANGAR|oewn-hangar__1.06.00..|aircraft shelter|transport|Large building used to shelter aircraft|hangar
-HANGGLIDER|oewn-hang_glider__1.06.00..|kite-like aircraft|transport|Unpowered aircraft beneath whose wing the pilot hangs|hang glider
+HANGGLIDER|oewn-hang_glider__1.06.00..|kite-like aircraft|transport|Unpowered aircraft beneath whose wing the pilot hangs (2 wds.)|hang glider
 HAPPILY|oewn-happily__4.02.01..|cheerfully|language|In a cheerful manner|happily
 HARDBACK|oewn-hardback__1.06.00..|hardcover book|literature|Book bound between rigid covers|hardback
 HARMONICA|oewn-harmonica__1.06.00..|free-reed instrument|music|Pocket-sized instrument played by drawing and blowing air through holes|harmonica
@@ -375,13 +375,13 @@ HELPING|oewn-helping__1.13.00..|food portion|language|One person's portion at a 
 HEREDITARY|oewn-hereditary__5.00.01.inheritable.00|inherited|language|Passed from generation to generation|hereditary
 HERTZ|oewn-hertz__1.28.00..|frequency unit|science|SI unit equivalent to one cycle per second|hertz
 HITHERTO|oewn-hitherto__4.02.00..|until now|language|Up to this point, in formal usage|hitherto
-HOTAIRBALLOON|oewn-hot--air_balloon__1.06.00..|heated-air aircraft|transport|Aircraft that carries passengers in a basket beneath heated air|hot-air balloon
-HOTSPRING|oewn-hot_spring__1.17.00..|thermal spring|geography|Natural source of geothermally warmed water|hot spring
+HOTAIRBALLOON|oewn-hot--air_balloon__1.06.00..|heated-air aircraft|transport|Aircraft that carries passengers in a basket beneath heated air (2 wds., hyph.)|hot-air balloon
+HOTSPRING|oewn-hot_spring__1.17.00..|thermal spring|geography|Natural source of geothermally warmed water (2 wds.)|hot spring
 HOUSEBOAT|oewn-houseboat__1.06.00..|floating dwelling|transport|Vessel equipped to serve as someone's home|houseboat
 HOVERCRAFT|oewn-hovercraft__1.06.00..|air-cushion vehicle|transport|Vehicle that travels on a cushion of air above land or water|hovercraft
 HURRIEDLY|oewn-hurriedly__4.02.00..|hastily|language|With little time to spare|hurriedly
 HUSBAND|oewn-husband__1.18.00..|married man|language|Male spouse|husband
-HYDROGENBOND|oewn-hydrogen_bond__1.19.00..|intermolecular interaction|science|Attraction helping neighboring water molecules stick together|hydrogen bond
+HYDROGENBOND|oewn-hydrogen_bond__1.19.00..|intermolecular interaction|science|Attraction helping neighboring water molecules stick together (2 wds.)|hydrogen bond
 HYGROMETER|oewn-hygrometer__1.06.00..|humidity gauge|science|Instrument that tells how moist the air is|hygrometer
 HYPERBOLE|oewn-hyperbole__1.10.00..|deliberate exaggeration|literature|Figure of speech at work in I've told you a million times|hyperbole
 HYPHEN|oewn-hyphen__1.10.00..|joining punctuation mark|literature|Little dash linking the words in a compound adjective|hyphen
@@ -404,19 +404,19 @@ INEVITABLY|oewn-inevitably__4.02.00..|unavoidably|language|In a way that cannot 
 INFRARED|oewn-infrared__1.19.00..|longwave radiation|science|Invisible radiation detected by many thermal cameras|infrared
 INHERITED|oewn-inherited__5.00.00.inheritable.00|hereditary|language|Passed down through one's family|inherited
 INLAY|oewn-inlay__1.06.00..|embedded decoration|art|Decoration made of contrasting pieces fitted into a surface|inlay
-INLINESKATE|oewn-in--line_skate__1.06.00..|wheeled shoe with single row|transport|Skating boot whose wheels form a single row|in-line skate
+INLINESKATE|oewn-in--line_skate__1.06.00..|wheeled shoe with single row|transport|Skating boot whose wheels form a single row (2 wds., hyph.)|in-line skate
 INQUISITIVE|oewn-inquisitive__5.00.00.curious.00|curious|language|Eager to ask questions and learn|inquisitive
 INSTANTLY|oewn-instantly__4.02.00..|immediately|language|With no waiting whatsoever|instantly
 INSTEAD|oewn-instead__4.02.00..|alternative|language|As an alternative to that|instead
 INSULATOR|oewn-insulator__1.27.00..|poorly conducting material|science|Material such as glass used to keep electric current from flowing|insulator
 INTERFERE|oewn-interfere__2.41.00..|get involved|language|Intrude in another person's affairs|interfere
 INVARIABLY|oewn-invariably__4.02.00..|without exception|language|Without fail|invariably
-IONICBOND|oewn-ionic_bond__1.19.00..|electrostatic chemical bond|science|Chemical link arising from attraction between oppositely charged ions|ionic bond
+IONICBOND|oewn-ionic_bond__1.19.00..|electrostatic chemical bond|science|Chemical link arising from attraction between oppositely charged ions (2 wds.)|ionic bond
 IRONY|oewn-irony__1.10.00..|contrast between words and meaning|literature|Device at work when someone calls a disaster a wonderful success|irony
 ISOMER|oewn-isomer__1.27.00..|structural variant|science|Compound sharing a molecular formula with another but differing in structure|isomer
 ISOTOPE|oewn-isotope__1.27.00..|atomic variant|science|Form of an element differing from another in neutron count|isotope
 ISTHMUS|oewn-isthmus__1.17.00..|land bridge|geography|Narrow strip of land linking two larger land areas|isthmus
-JETENGINE|oewn-jet_engine__1.06.00..|reaction aircraft engine|transport|Aircraft engine that develops thrust from a high-speed exhaust stream|jet engine
+JETENGINE|oewn-jet_engine__1.06.00..|reaction aircraft engine|transport|Aircraft engine that develops thrust from a high-speed exhaust stream (2 wds.)|jet engine
 JOKING|oewn-joking__5.00.00.humorous.00|jesting|language|Not meant seriously|joking
 JOULE|oewn-joule__1.23.00..|energy unit|science|SI energy unit equivalent to one watt-second|joule
 JOYOUSLY|oewn-joyously__4.02.00..|joyfully|language|With great happiness|joyously
@@ -430,7 +430,7 @@ KNITTING|oewn-knitting__1.04.00..|looped yarn craft|art|Craft used to make sweat
 LACKING|oewn-lacking__5.00.00.nonexistent.00|missing|language|Not present where needed|lacking
 LACQUER|oewn-lacquer__1.06.00..|glossy protective coating|art|Hard shiny finish on decorated furniture|lacquer
 LAGOON|oewn-lagoon__1.17.00..|separated coastal water|geography|Shallow body of water sheltered behind a reef or barrier|lagoon
-LANDINGGEAR|oewn-landing_gear__1.06.00..|aircraft undercarriage|transport|Aircraft wheels or other supports extended before touchdown|landing gear
+LANDINGGEAR|oewn-landing_gear__1.06.00..|aircraft undercarriage|transport|Aircraft wheels or other supports extended before touchdown (2 wds.)|landing gear
 LANDOWNER|oewn-landowner__1.18.00..|property owner|language|Person who holds title to a piece of land|landowner
 LANDSCAPE|oewn-landscape__1.06.01..|painting of scenery|art|Painting of mountains, fields or other natural scenery|landscape
 LANDSLIDE|oewn-landslide__1.11.00..|slope failure|geography|Sudden downhill movement of a mass of rock and soil|landslide
@@ -438,25 +438,25 @@ LARGELY|oewn-largely__4.02.00..|mostly|language|To a great extent|largely
 LARYNX|oewn-larynx__1.08.00..|voice box|language|Part of the throat housing the vocal cords|larynx
 LASTLY|oewn-lastly__4.02.00..|finally|language|As the final item in a series|lastly
 LATELY|oewn-lately__4.02.00..|recently|language|Of late|lately
-LAUNCHPAD|oewn-launch_pad__1.06.00..|launch platform|space|Platform from which a rocket lifts off|launch pad
+LAUNCHPAD|oewn-launch_pad__1.06.00..|launch platform|space|Platform from which a rocket lifts off (2 wds.)|launch pad
 LEGATO|oewn-legato__3.00.00..|connected articulation|music|Smoothly joined, as notes in a musical passage|legato
 LEGISLATURE|oewn-legislature__1.14.00..|lawmaking body|language|Assembly responsible for passing laws|legislature
-LEVELCROSSING|oewn-level_crossing__1.06.00..|at-grade railway intersection|transport|Place where a road crosses railway tracks without a bridge, in Britain|level crossing
+LEVELCROSSING|oewn-level_crossing__1.06.00..|at-grade railway intersection|transport|Place where a road crosses railway tracks without a bridge, in Britain (2 wds.)|level crossing
 LIBERATED|oewn-liberated__5.00.00.free.00|freed|language|Released from oppressive restraint|liberated
 LIBRETTO|oewn-libretto__1.10.00..|opera text|music|Words sung or spoken in an opera|libretto
 LIFEBOAT|oewn-lifeboat__1.06.00..|rescue boat|transport|Boat carried or launched to rescue people at sea|lifeboat
-LIFEJACKET|oewn-life_jacket__1.06.00..|flotation vest|transport|Buoyant vest worn to help someone stay afloat|life jacket
-LIFEPRESERVER|oewn-life_preserver__1.06.00..|personal flotation device|transport|Buoyant rescue device worn or thrown to help someone stay afloat|life preserver
-LIGHTYEAR|oewn-light_year__1.23.00..|astronomical distance unit|space|Distance a beam of light travels through vacuum in one year|light year
+LIFEJACKET|oewn-life_jacket__1.06.00..|flotation vest|transport|Buoyant vest worn to help someone stay afloat (2 wds.)|life jacket
+LIFEPRESERVER|oewn-life_preserver__1.06.00..|personal flotation device|transport|Buoyant rescue device worn or thrown to help someone stay afloat (2 wds.)|life preserver
+LIGHTYEAR|oewn-light_year__1.23.00..|astronomical distance unit|space|Distance a beam of light travels through vacuum in one year (2 wds.)|light year
 LIMERICK|oewn-limerick__1.10.00..|five-line humorous verse|literature|Humorous five-line poem with an AABBA rhyme pattern|limerick
 LIMESTONE|oewn-limestone__1.27.00..|carbonate rock|geography|Calcium-carbonate rock often dissolved to form caves|limestone
 LINOCUT|oewn-linocut__1.06.01..|relief print|art|Print made from a carved piece of linoleum|linocut
-LITMUSPAPER|oewn-litmus_paper__1.27.00..|acid-base test material|science|Paper strip whose color indicates acidity or alkalinity|litmus paper
+LITMUSPAPER|oewn-litmus_paper__1.27.00..|acid-base test material|science|Paper strip whose color indicates acidity or alkalinity (2 wds.)|litmus paper
 LOCALITY|oewn-locality__1.15.00..|vicinity|language|Particular nearby area|locality
 LOCATED|oewn-located__5.00.00.settled.01|situated|language|Situated in a particular spot|located
 LOCOMOTIVE|oewn-locomotive__1.06.00..|rail traction vehicle|transport|Powered vehicle that pulls or pushes a train|locomotive
 LOOM|oewn-loom__1.06.00..|weaving device|art|Machine that holds threads in place for making cloth|loom
-LUNARECLIPSE|oewn-lunar_eclipse__1.11.00..|Moon obscuration|space|Event in which the Moon passes through Earth's shadow|lunar eclipse
+LUNARECLIPSE|oewn-lunar_eclipse__1.11.00..|Moon obscuration|space|Event in which the Moon passes through Earth's shadow (2 wds.)|lunar eclipse
 LYRICIST|oewn-lyricist__1.18.00..|song text writer|music|Person who supplies a song's words|lyricist
 MACAROON|oewn-macaroon__1.13.00..|almond or coconut cookie|food|Chewy little cookie, often made with almonds or coconut|macaroon
 MACRAME|oewn-macrame__1.06.00..|knotted cord craft|art|Decorative craft used for many knotted plant hangers|macrame
@@ -470,7 +470,7 @@ MARBLE|oewn-marble__1.27.00..|metamorphic carbonate rock|geography|Metamorphic r
 MARIMBA|oewn-marimba__1.06.00..|mallet instrument|music|Large wooden-bar percussion instrument with resonators below the bars|marimba
 MARSHLAND|oewn-marshland__1.17.00..|grassy wet ground|geography|Waterlogged lowland dominated by grasses and reeds|marshland
 MARZIPAN|oewn-marzipan__1.13.00..|almond confection|food|Sweet almond paste used to mold decorative edible figures|marzipan
-MASSNUMBER|oewn-mass_number__1.23.00..|nucleon count|science|Total of protons and neutrons in an atomic nucleus|mass number
+MASSNUMBER|oewn-mass_number__1.23.00..|nucleon count|science|Total of protons and neutrons in an atomic nucleus (2 wds.)|mass number
 MAZURKA|oewn-mazurka__1.04.00..|Polish dance|music|Polish folk dance in three beats to the bar|mazurka
 MEANINGLESS|oewn-meaningless__5.00.00.useless.00|futile|language|Serving no useful purpose|meaningless
 MELODY|oewn-melody__1.10.00..|tune|music|Sequence of notes you might hum after hearing a song|melody
@@ -523,11 +523,11 @@ NEGOTIATE|oewn-negotiate__2.32.00..|discuss terms|language|Discuss terms in an a
 NEGOTIATION|oewn-negotiation__1.10.00..|talks|language|Discussion aimed at reaching an agreement|negotiation
 NEUTRINO|oewn-neutrino__1.17.00..|light neutral particle|science|Nearly massless uncharged particle that rarely interacts with matter|neutrino
 NEUTRON|oewn-neutron__1.17.00..|uncharged subatomic particle|science|Uncharged particle present in most atomic nuclei|neutron
-NEUTRONSTAR|oewn-neutron_star__1.17.00..|compact stellar remnant|space|Extremely dense stellar remnant made largely of neutrons|neutron star
+NEUTRONSTAR|oewn-neutron_star__1.17.00..|compact stellar remnant|space|Extremely dense stellar remnant made largely of neutrons (2 wds.)|neutron star
 NEVERTHELESS|oewn-nevertheless__4.02.00..|despite that|language|Even so|nevertheless
 NEWLY|oewn-newly__4.02.00..|recently|language|Only a short time ago|newly
 NEWTON|oewn-newton__1.23.00..|force unit|science|SI unit of force|newton
-NOBLEGAS|oewn-noble_gas__1.27.00..|element family|science|Neon or argon, for instance|noble gas
+NOBLEGAS|oewn-noble_gas__1.27.00..|element family|science|Neon or argon, for instance (2 wds.)|noble gas
 NOCTURNE|oewn-nocturne__1.10.00..|lyrical musical piece|music|Dreamy piano piece evoking the night|nocturne
 NORMALLY|oewn-normally__4.02.00..|usually|language|Under ordinary conditions|normally
 NOTABLY|oewn-notably__4.02.01..|remarkably|language|To a particularly noteworthy extent|notably
@@ -544,7 +544,7 @@ OCCASIONALLY|oewn-occasionally__4.02.00..|sometimes|language|Every now and then|
 OCCURRENCE|oewn-occurrence__1.11.00..|event|language|Something that happens|occurrence
 OCTET|oewn-octet__1.14.02..|eight performers|music|Musical group with eight members|octet
 OFFENDED|oewn-offended__5.00.00.displeased.00|emotionally hurt|language|Hurt by an insulting remark|offended
-OILPAINTING|oewn-oil_painting__1.06.00..|painted work|art|Canvas artwork made with pigment suspended in oil|oil painting
+OILPAINTING|oewn-oil_painting__1.06.00..|painted work|art|Canvas artwork made with pigment suspended in oil (2 wds.)|oil painting
 OMINOUS|oewn-ominous__5.00.00.alarming.00|threatening|language|Suggestive of approaching trouble|ominous
 ONOMATOPOEIA|oewn-onomatopoeia__1.10.00..|sound imitation|literature|Word formation exemplified by buzz and hiss|onomatopoeia
 OPERETTA|oewn-operetta__1.10.00..|light opera|music|Shorter, lighter stage work in the operatic tradition|operetta
@@ -557,7 +557,7 @@ OUTCOME|oewn-outcome__1.11.00..|result|language|What finally comes of an experim
 OUTRIGGER|oewn-outrigger__1.06.00..|canoe stabilizer|transport|Float attached to a canoe by lateral arms to prevent tipping|outrigger
 OUTSET|oewn-outset__1.28.00..|beginning|language|Very beginning of an undertaking|outset
 OVERCOAT|oewn-overcoat__1.06.00..|outer coat|language|Heavy coat worn over one's other clothing|overcoat
-OXBOWLAKE|oewn-oxbow_lake__1.17.00..|cutoff river bend|geography|Crescent-shaped lake left when a river cuts across a meander|oxbow lake
+OXBOWLAKE|oewn-oxbow_lake__1.17.00..|cutoff river bend|geography|Crescent-shaped lake left when a river cuts across a meander (2 wds.)|oxbow lake
 OXIDATION|oewn-oxidation__1.22.00..|electron loss|science|Electron-loss half of a redox reaction|oxidation
 OXYMORON|oewn-oxymoron__1.10.00..|contradictory expression|literature|Figure of speech exemplified by deafening silence|oxymoron
 PADDLEWHEEL|oewn-paddlewheel__1.06.00..|water propulsion wheel|transport|Wheel with projecting blades that propels some riverboats|paddlewheel
@@ -566,7 +566,7 @@ PALETTE|oewn-palette__1.06.00..|paint mixing board|art|Board on which an artist 
 PALINDROME|oewn-palindrome__1.10.00..|reversible expression|literature|Word such as level or racecar|palindrome
 PANPIPE|oewn-panpipe__1.06.00..|multi-tube flute|music|Instrument made of a row of tubes of different lengths|panpipe
 PAPERBACK|oewn-paperback__1.06.00..|softcover book|literature|Book with flexible rather than rigid covers|paperback
-PAPIERMACHE|oewn-papier--mache__1.27.00..|moldable paper material|art|Paper-based material shaped while wet and painted after drying|papier-mache
+PAPIERMACHE|oewn-papier--mache__1.27.00..|moldable paper material|art|Paper-based material shaped while wet and painted after drying (hyph.)|papier-mache
 PARACHUTE|oewn-parachute__1.06.00..|descent device|transport|Canopy that slows someone's fall through the air|parachute
 PARADOX|oewn-paradox__1.10.00..|apparent contradiction|literature|Statement that seems contradictory but may reveal a truth|paradox
 PARAGRAPH|oewn-paragraph__1.10.00..|text subdivision|literature|Group of sentences often beginning on a new line|paragraph
@@ -579,11 +579,11 @@ PARTIALLY|oewn-partially__4.02.00..|in part|language|Not fully|partially
 PARTING|oewn-parting__1.04.00..|farewell|language|Act of saying goodbye and going separate ways|parting
 PARTLY|oewn-partly__4.02.00..|in part|language|To some extent but not entirely|partly
 PASCAL|oewn-pascal__1.23.00..|pressure unit|science|SI pressure unit equal to one newton per square meter|pascal
-PASSENGERTRAIN|oewn-passenger_train__1.06.00..|passenger rail service|transport|Train whose cars are fitted to carry travelers|passenger train
+PASSENGERTRAIN|oewn-passenger_train__1.06.00..|passenger rail service|transport|Train whose cars are fitted to carry travelers (2 wds.)|passenger train
 PASTEL|oewn-pastel__5.00.00.light.05|pale color|art|Like the soft pink or pale blue of many nursery walls|pastel
 PATCHWORK|oewn-patchwork__1.06.00..|pieced fabric|art|Decorative arrangement made by joining pieces of fabric|patchwork
 PATINA|oewn-patina__1.06.00..|aged metal surface|art|Surface coating that develops as metal ages|patina
-PEATBOG|oewn-peat_bog__1.17.00..|organic wetland|geography|Spongy wetland where partially decomposed vegetation accumulates|peat bog
+PEATBOG|oewn-peat_bog__1.17.00..|organic wetland|geography|Spongy wetland where partially decomposed vegetation accumulates (2 wds.)|peat bog
 PEDESTAL|oewn-pedestal__1.06.01..|support for artwork|art|Base on which a statue stands|pedestal
 PENINSULA|oewn-peninsula__1.17.00..|projecting landmass|geography|Landform surrounded by water on most sides but connected to mainland|peninsula
 PENTAMETER|oewn-pentameter__1.10.00..|five-foot verse line|literature|Poetic meter with five feet to the line|pentameter
@@ -592,14 +592,14 @@ PERCUSSION|oewn-percussion__1.14.00..|orchestral section|music|Orchestra section
 PERFECTLY|oewn-perfectly__4.02.00..|utterly|language|Completely and absolutely|perfectly
 PERFORATED|oewn-perforated__5.00.02.cut.01|punctured|language|Pierced with holes|perforated
 PERHAPS|oewn-perhaps__4.02.00..|possibly|language|Maybe, in a more formal expression|perhaps
-PERIODICTABLE|oewn-periodic_table__1.14.00..|element chart|science|Chemistry classroom chart arranging elements by atomic number|periodic table
+PERIODICTABLE|oewn-periodic_table__1.14.00..|element chart|science|Chemistry classroom chart arranging elements by atomic number (2 wds.)|periodic table
 PERMAFROST|oewn-permafrost__1.17.00..|perennially frozen ground|geography|Ground that remains frozen from year to year|permafrost
 PERMANENTLY|oewn-permanently__4.02.00..|for good|language|For all time|permanently
 PERPETUAL|oewn-perpetual__5.00.00.continuous.01|incessant|language|Continuing without interruption|perpetual
 PERSONIFICATION|oewn-personification__1.10.00..|human traits for abstractions|literature|Literary device that lets the wind whisper|personification
 PERSPIRATION|oewn-perspiration__1.22.00..|sweating|language|Moisture produced by the skin on a hot day|perspiration
 PERTURBED|oewn-perturbed__5.00.00.discomposed.00|unsettled|language|Troubled or mentally unsettled|perturbed
-PETRIDISH|oewn-petri_dish__1.06.00..|culture vessel|science|Shallow lidded container for growing a bacterial culture|Petri dish
+PETRIDISH|oewn-petri_dish__1.06.00..|culture vessel|science|Shallow lidded container for growing a bacterial culture (2 wds.)|Petri dish
 PHOTON|oewn-photon__1.17.00..|quantum of light|science|Single quantum of electromagnetic radiation|photon
 PHOTOSPHERE|oewn-photosphere__1.17.00..|visible stellar surface|space|Visible light-emitting surface of the Sun|photosphere
 PICCOLO|oewn-piccolo__1.06.00..|small flute|music|Little flute that sounds an octave higher than its larger relative|piccolo
@@ -618,7 +618,7 @@ PORTHOLE|oewn-porthole__1.06.00..|ship window|transport|Window in a ship's hull,
 PORTRAIT|oewn-portrait__1.06.00..|likeness of a person|art|Picture in which a person's likeness is the main subject|portrait
 POSITRON|oewn-positron__1.17.00..|electron antiparticle|science|Positively charged antimatter counterpart of an electron|positron
 POSSIBLY|oewn-possibly__4.02.00..|perhaps|language|Maybe|possibly
-POUNDCAKE|oewn-pound_cake__1.13.00..|rich loaf cake|food|Rich cake traditionally made with equal weights of four main ingredients|pound cake
+POUNDCAKE|oewn-pound_cake__1.13.00..|rich loaf cake|food|Rich cake traditionally made with equal weights of four main ingredients (2 wds.)|pound cake
 PRAIRIE|oewn-prairie__1.15.00..|temperate grassland|geography|Broad grassy plain typical of parts of North America|prairie
 PRECIPITATE|oewn-precipitate__1.27.00..|solid from solution|science|Solid that appears when a chemical reaction makes a substance insoluble|precipitate
 PRECISE|oewn-precise__5.00.00.correct.00|accurate|language|Exact and carefully specified|precise
@@ -660,10 +660,10 @@ QUATRAIN|oewn-quatrain__1.10.00..|four-line stanza|literature|Unit of poetry con
 QUICKSAND|oewn-quicksand__1.17.00..|waterlogged loose sand|geography|Water-saturated sand in which a person's feet may sink|quicksand
 QUINTET|oewn-quintet__1.14.02..|five performers|music|Musical group with five members|quintet
 QUIVERING|oewn-quivering__1.26.00..|shaking motion|language|Tremulous movement|quivering
-QUOTATIONMARK|oewn-quotation_mark__1.10.00..|punctuation mark|literature|Punctuation mark that helps distinguish someone's spoken words from surrounding text|quotation mark
-RADIOWAVE|oewn-radio_wave__1.19.00..|electromagnetic signal|science|Electromagnetic wave that can carry a broadcast signal|radio wave
-RAILROADCAR|oewn-railroad_car__1.06.00..|railway vehicle|transport|Individual wheeled vehicle coupled into a train|railroad car
-RAILWAYSTATION|oewn-railway_station__1.06.00..|train stop facility|transport|Place where travelers board or leave trains|railway station
+QUOTATIONMARK|oewn-quotation_mark__1.10.00..|punctuation mark|literature|Punctuation mark that helps distinguish someone's spoken words from surrounding text (2 wds.)|quotation mark
+RADIOWAVE|oewn-radio_wave__1.19.00..|electromagnetic signal|science|Electromagnetic wave that can carry a broadcast signal (2 wds.)|radio wave
+RAILROADCAR|oewn-railroad_car__1.06.00..|railway vehicle|transport|Individual wheeled vehicle coupled into a train (2 wds.)|railroad car
+RAILWAYSTATION|oewn-railway_station__1.06.00..|train stop facility|transport|Place where travelers board or leave trains (2 wds.)|railway station
 RAPIDLY|oewn-rapidly__4.02.00..|quickly|language|At considerable speed|rapidly
 RARELY|oewn-rarely__4.02.00..|seldom|language|Only once in a great while|rarely
 RAVINE|oewn-ravine__1.17.00..|narrow valley|geography|Deep narrow valley with steep sides|ravine
@@ -677,9 +677,9 @@ RECORDER|oewn-recorder__1.06.00..|wind instrument|music|Simple flute frequently 
 RECOVERED|oewn-recovered__5.00.00.well.01|healed|language|Well again after an illness|recovered
 RECURRENT|oewn-recurrent__5.00.00.continual.00|repeated|language|Happening again at intervals|recurrent
 REDDISH|oewn-reddish__5.00.00.chromatic.00|somewhat red|language|Tinged with red|reddish
-REDGIANT|oewn-red_giant__1.17.00..|expanded evolved star|space|Expanded star of a type the Sun will become late in its life|red giant
+REDGIANT|oewn-red_giant__1.17.00..|expanded evolved star|space|Expanded star of a type the Sun will become late in its life (2 wds.)|red giant
 REDUCTION|oewn-reduction__1.22.00..|electron gain|science|Electron-gain half of a redox reaction|reduction
-REEDINSTRUMENT|oewn-reed_instrument__1.06.00..|musical instrument class|music|Clarinet or oboe, for instance|reed instrument
+REEDINSTRUMENT|oewn-reed_instrument__1.06.00..|musical instrument class|music|Clarinet or oboe, for instance (2 wds.)|reed instrument
 REFLECTION|oewn-reflection__1.06.00..|mirror image|science|What you see of yourself in a mirror|reflection
 REFRACTION|oewn-refraction__1.19.00..|wave bending|science|Effect that makes a straw look bent in a glass of water|refraction
 REFRAIN|oewn-refrain__1.10.00..|recurring song section|music|Repeated part of a song that listeners can join in singing|refrain
@@ -697,8 +697,8 @@ REVENUE|oewn-revenue__1.21.02..|tax income|language|Money collected by a governm
 RHAPSODY|oewn-rhapsody__1.10.01..|free-form musical work|music|Expansive instrumental work with a free, expressive structure|rhapsody
 RHYTHM|oewn-rhythm__1.10.01..|musical beat pattern|music|Pattern of musical beats to which dancers move|rhythm
 RIGGING|oewn-rigging__1.06.00..|ship ropes and supports|transport|Network of ropes supporting a sailing ship's masts and sails|rigging
-ROCKETENGINE|oewn-rocket_engine__1.06.00..|reaction propulsion engine|space|Propulsion device carrying its own propellant for operation in space|rocket engine
-ROLLERSKATE|oewn-roller_skate__1.06.00..|wheeled shoe|transport|Boot or shoe with wheels arranged beneath its sole|roller skate
+ROCKETENGINE|oewn-rocket_engine__1.06.00..|reaction propulsion engine|space|Propulsion device carrying its own propellant for operation in space (2 wds.)|rocket engine
+ROLLERSKATE|oewn-roller_skate__1.06.00..|wheeled shoe|transport|Boot or shoe with wheels arranged beneath its sole (2 wds.)|roller skate
 ROUNDHOUSE|oewn-roundhouse__1.06.00..|locomotive building|transport|Circular building where locomotives can be housed or serviced|roundhouse
 ROWBOAT|oewn-rowboat__1.06.00..|oar-powered boat|transport|Small boat propelled by someone pulling a pair of oars|rowboat
 RUDDER|oewn-rudder__1.06.00..|ship steering device|transport|Hinged steering surface at the stern of a ship|rudder
@@ -710,7 +710,7 @@ SALARY|oewn-salary__1.21.00..|regular pay|language|Regular compensation for one'
 SAMOSA|oewn-samosa__1.13.00..|filled pastry|food|Triangular savory pastry often stuffed with spiced potatoes|samosa
 SANDBAR|oewn-sandbar__1.17.00..|sand ridge|geography|Submerged or exposed sandy ridge that may strand a boat|sandbar
 SANDSTONE|oewn-sandstone__1.27.00..|sedimentary rock|geography|Rock made of cemented sand-sized grains|sandstone
-SANSSERIF|oewn-sans_serif__1.10.00..|unornamented typeface|art|Typeface style without decorative strokes at letter terminals|sans serif
+SANSSERIF|oewn-sans_serif__1.10.00..|unornamented typeface|art|Typeface style without decorative strokes at letter terminals (2 wds.)|sans serif
 SASHIMI|oewn-sashimi__1.13.00..|raw sliced seafood|food|Japanese preparation of thinly sliced raw fish without rice|sashimi
 SATELLITE|oewn-satellite__1.06.00..|artificial orbiter|space|Human-made object placed in orbit around a planet|satellite
 SATIRE|oewn-satire__1.10.00..|critical humor|literature|Humor used to expose folly or criticize society|satire
@@ -728,7 +728,7 @@ SEDIMENT|oewn-sediment__1.17.00..|deposited material|geography|Particles settlin
 SEEMINGLY|oewn-seemingly__4.02.00..|apparently|language|Judging only by appearances|seemingly
 SEISMOGRAPH|oewn-seismograph__1.06.00..|ground motion recorder|science|Instrument that traces the shaking of the ground during an earthquake|seismograph
 SELDOM|oewn-seldom__4.02.00..|rarely|language|Not very often|seldom
-SELFPORTRAIT|oewn-self--portrait__1.06.00..|artist's own likeness|art|Picture in which the artist is also the subject|self-portrait
+SELFPORTRAIT|oewn-self--portrait__1.06.00..|artist's own likeness|art|Picture in which the artist is also the subject (hyph.)|self-portrait
 SEMAPHORE|oewn-semaphore__1.06.00..|visual signaling device|transport|Railway signal apparatus using a movable arm|semaphore
 SEMICOLON|oewn-semicolon__1.10.00..|punctuation mark|literature|Punctuation mark combining a dot above a comma|semicolon
 SEMICONDUCTOR|oewn-semiconductor__1.27.00..|electronic material|science|Silicon's material category in electronics|semiconductor
@@ -745,10 +745,10 @@ SHARED|oewn-shared__5.00.00.distributed.00|divided up|language|Distributed among
 SHERBET|oewn-sherbet__1.13.00..|frozen fruit dessert|food|Fruit-flavored frozen dessert that may contain a little dairy|sherbet
 SHORTBREAD|oewn-shortbread__1.13.00..|buttery biscuit|food|Crumbly buttery biscuit associated with Scotland|shortbread
 SHORTCAKE|oewn-shortcake__1.13.00..|rich biscuit base|food|Rich biscuit often split and filled with strawberries|shortcake
-SHORTSTORY|oewn-short_story__1.10.00..|brief prose fiction|literature|Brief work of fiction often read in a single sitting|short story
+SHORTSTORY|oewn-short_story__1.10.00..|brief prose fiction|literature|Brief work of fiction often read in a single sitting (2 wds.)|short story
 SHYLY|oewn-shyly__4.02.00..|timidly|language|With evident hesitation around others|shyly
 SIDECAR|oewn-sidecar__1.06.00..|motorcycle passenger carrier|transport|Passenger compartment mounted beside a motorcycle|sidecar
-SIGNALBOX|oewn-signal_box__1.06.00..|railway signaling facility|transport|Building from which a railway's signals and points may be controlled|signal box
+SIGNALBOX|oewn-signal_box__1.06.00..|railway signaling facility|transport|Building from which a railway's signals and points may be controlled (2 wds.)|signal box
 SILHOUETTE|oewn-silhouette__1.06.00..|filled outline image|art|Dark profile of a person against a lighter background|silhouette
 SIMILE|oewn-simile__1.10.00..|explicit comparison|literature|Figure of speech used in as light as a feather|simile
 SINKHOLE|oewn-sinkhole__1.17.00..|ground depression|geography|Ground depression that may develop when an underground cavity collapses|sinkhole
@@ -756,13 +756,13 @@ SITAR|oewn-sitar__1.06.00..|Indian string instrument|music|Indian long-necked in
 SITUATED|oewn-situated__5.00.00.settled.01|located|language|Placed in a particular spot|situated
 SKATEBOARD|oewn-skateboard__1.06.00..|wheeled board|transport|Short wheeled board used for tricks at a skate park|skateboard
 SKETCHBOOK|oewn-sketchbook__1.06.00..|drawing notebook|art|Book in which an artist records preliminary drawings|sketchbook
-SKILIFT|oewn-ski_lift__1.06.00..|uphill ski transport|transport|Powered conveyance that saves skiers the climb back uphill|ski lift
+SKILIFT|oewn-ski_lift__1.06.00..|uphill ski transport|transport|Powered conveyance that saves skiers the climb back uphill (2 wds.)|ski lift
 SLIGHTLY|oewn-slightly__4.02.01..|somewhat|language|To a small extent|slightly
 SNOWMOBILE|oewn-snowmobile__1.06.00..|motorized snow vehicle|transport|Motorized winter vehicle with a track and steering skis|snowmobile
 SNOWPLOW|oewn-snowplow__1.06.00..|road snow clearing vehicle|transport|Vehicle that clears a road after a snowstorm|snowplow
 SNOWSHOE|oewn-snowshoe__1.06.00..|snow walking device|transport|Footwear that spreads a walker's weight across deep snow|snowshoe
-SOLARECLIPSE|oewn-solar_eclipse__1.11.00..|Sun obscuration|space|Event in which the Moon passes in front of the Sun as seen from Earth|solar eclipse
-SOLARFLARE|oewn-solar_flare__1.19.00..|solar radiation eruption|space|Sudden intense burst of radiation from the Sun|solar flare
+SOLARECLIPSE|oewn-solar_eclipse__1.11.00..|Sun obscuration|space|Event in which the Moon passes in front of the Sun as seen from Earth (2 wds.)|solar eclipse
+SOLARFLARE|oewn-solar_flare__1.19.00..|solar radiation eruption|space|Sudden intense burst of radiation from the Sun (2 wds.)|solar flare
 SOLELY|oewn-solely__4.02.00..|only|language|Exclusively|solely
 SOLENOID|oewn-solenoid__1.06.00..|electromagnetic coil|science|Coil whose magnetic field can move an iron plunger|solenoid
 SOLOIST|oewn-soloist__1.18.00..|featured individual performer|music|Musician who takes the spotlight alone|soloist
@@ -777,16 +777,16 @@ SORBET|oewn-sorbet__1.13.00..|frozen dairy-free dessert|food|Frozen fruit desser
 SOUFFLE|oewn-souffle__1.13.00..|airy baked dish|food|Airy baked dish that gets its lift from whipped egg whites|souffle
 SOUNDBOARD|oewn-soundboard__1.06.00..|instrument resonator|music|Vibrating wooden panel that helps amplify a piano's strings|soundboard
 SPACECRAFT|oewn-spacecraft__1.06.00..|space-travel vehicle|space|Vehicle designed for travel beyond Earth's atmosphere|spacecraft
-SPACESHUTTLE|oewn-space_shuttle__1.06.00..|winged reusable spacecraft|space|Reusable winged spacecraft that lands on a runway|space shuttle
-SPACESTATION|oewn-space_station__1.06.00..|orbital research facility|space|Orbital facility where astronauts can live and conduct research|space station
+SPACESHUTTLE|oewn-space_shuttle__1.06.00..|winged reusable spacecraft|space|Reusable winged spacecraft that lands on a runway (2 wds.)|space shuttle
+SPACESTATION|oewn-space_station__1.06.00..|orbital research facility|space|Orbital facility where astronauts can live and conduct research (2 wds.)|space station
 SPACESUIT|oewn-spacesuit__1.06.00..|astronaut protective clothing|space|Pressurized garment worn by a spacewalker|spacesuit
 SPECTACLES|oewn-spectacles__1.06.00..|eyeglasses|language|Pair of corrective lenses in a frame|spectacles
 SPECTROSCOPE|oewn-spectroscope__1.06.00..|spectrum viewing instrument|science|Instrument that separates light into its component wavelengths for analysis|spectroscope
 SPECTRUM|oewn-spectrum__1.19.00..|ordered wave components|science|Band of colors produced when white light passes through a prism|spectrum
 SPEEDBOAT|oewn-speedboat__1.06.00..|fast motorboat|transport|Motorboat built for rapid travel over water|speedboat
 SPINDLE|oewn-spindle__1.06.00..|spinning tool|art|Rotating rod that twists fiber into yarn|spindle
-SPONGECAKE|oewn-sponge_cake__1.13.00..|light cake|food|Light airy cake whose structure comes largely from beaten eggs|sponge cake
-SPRINGROLL|oewn-spring_roll__1.13.00..|filled wrapped appetizer|food|Wrapped appetizer that can contain shredded vegetables and be fried|spring roll
+SPONGECAKE|oewn-sponge_cake__1.13.00..|light cake|food|Light airy cake whose structure comes largely from beaten eggs (2 wds.)|sponge cake
+SPRINGROLL|oewn-spring_roll__1.13.00..|filled wrapped appetizer|food|Wrapped appetizer that can contain shredded vegetables and be fried (2 wds.)|spring roll
 STACCATO|oewn-staccato__3.00.00..|detached articulation|music|Short and detached, as notes with dots above them|staccato
 STAGGERING|oewn-staggering__5.00.00.impressive.00|astounding|language|So impressive as to be almost unbelievable|staggering
 STALACTITE|oewn-stalactite__1.17.00..|hanging cave formation|geography|Mineral formation dangling from a cave ceiling|stalactite
@@ -795,10 +795,10 @@ STANDPOINT|oewn-standpoint__1.09.00..|viewpoint|language|Position from which one
 STANZA|oewn-stanza__1.10.00..|poetic unit|literature|Group of lines set apart within a poem|stanza
 STARBOARD|oewn-starboard__1.06.00..|right side aboard|transport|Side of a ship on your right when facing the bow|starboard
 STATUE|oewn-statue__1.06.00..|figurative sculpture|art|Three-dimensional likeness standing on a plinth, perhaps|statue
-STEAMENGINE|oewn-steam_engine__1.06.00..|steam-powered machine|transport|Machine powered by the expansion of steam|steam engine
+STEAMENGINE|oewn-steam_engine__1.06.00..|steam-powered machine|transport|Machine powered by the expansion of steam (2 wds.)|steam engine
 STENCIL|oewn-stencil__1.06.00..|pattern template|art|Cutout template used to paint the same design repeatedly|stencil
 STEPPE|oewn-steppe__1.17.00..|treeless plain|geography|Vast treeless grassland of Central Asia, for example|steppe
-STILLLIFE|oewn-still_life__1.06.00..|inanimate subject painting|art|Painting of a bowl of fruit or a vase of flowers|still life
+STILLLIFE|oewn-still_life__1.06.00..|inanimate subject painting|art|Painting of a bowl of fruit or a vase of flowers (2 wds.)|still life
 STONEWARE|oewn-stoneware__1.06.00..|high-fired ceramic|art|Dense high-fired pottery commonly used for mugs|stoneware
 STRAIT|oewn-strait__1.17.00..|narrow sea passage|geography|Narrow water passage such as the one between Alaska and Russia|strait
 STRATOSPHERE|oewn-stratosphere__1.17.00..|atmospheric layer|space|Atmospheric layer containing most of the ozone layer|stratosphere
@@ -819,7 +819,7 @@ SYLLABUS|oewn-syllabus__1.10.00..|course outline|language|Document outlining a c
 SYMPHONY|oewn-symphony__1.10.00..|large orchestral work|music|A substantial orchestral composition, often in several movements|symphony
 SYNCOPATION|oewn-syncopation__1.10.00..|rhythmic accent displacement|music|Emphasizing the offbeat in music|syncopation
 TAMBOURINE|oewn-tambourine__1.06.00..|jingling percussion instrument|music|Handheld percussion instrument with little jingling disks|tambourine
-TANDEMBICYCLE|oewn-tandem_bicycle__1.06.00..|two-rider cycle|transport|Pedal-powered two-wheeler with two seats in a row|tandem bicycle
+TANDEMBICYCLE|oewn-tandem_bicycle__1.06.00..|two-rider cycle|transport|Pedal-powered two-wheeler with two seats in a row (2 wds.)|tandem bicycle
 TARANTELLA|oewn-tarantella__1.04.00..|Italian dance|music|Rapid whirling Italian folk dance|tarantella
 TAXIWAY|oewn-taxiway__1.06.00..|aircraft ground route|transport|Airport strip used to move aircraft between apron and runway|taxiway
 TELESCOPE|oewn-telescope__1.06.00..|distant-viewing instrument|science|Instrument used to bring faraway celestial objects into view|telescope
@@ -828,17 +828,17 @@ TEMPURA|oewn-tempura__1.13.00..|Japanese battered food|food|Japanese dish of lig
 TERIYAKI|oewn-teriyaki__1.13.00..|glazed Japanese preparation|food|Japanese dish with a sweet-savory soy-based glaze|teriyaki
 TERMINAL|oewn-terminal__1.06.00..|transport station|transport|Airport building from which passengers board flights|terminal
 TERRACOTTA|oewn-terracotta__1.06.00..|reddish ceramic|art|Reddish fired clay often used for flowerpots|terracotta
-TERRESTRIALPLANET|oewn-terrestrial_planet__1.17.00..|rocky planet|space|Mercury, Venus, Earth or Mars, for example|terrestrial planet
+TERRESTRIALPLANET|oewn-terrestrial_planet__1.17.00..|rocky planet|space|Mercury, Venus, Earth or Mars, for example (2 wds.)|terrestrial planet
 TERRIFIED|oewn-terrified__5.00.00.afraid.00|very frightened|language|Filled with intense fear|terrified
 TESLA|oewn-tesla__1.23.00..|magnetic flux density unit|science|SI unit of magnetic flux density|tesla
-TESTTUBE|oewn-test_tube__1.06.00..|sample vessel|science|Small glass laboratory tube rounded and closed at one end|test tube
+TESTTUBE|oewn-test_tube__1.06.00..|sample vessel|science|Small glass laboratory tube rounded and closed at one end (2 wds.)|test tube
 TEXTILE|oewn-textile__1.06.00..|cloth|language|Fabric produced by weaving or other fiber processes|textile
 THEREFORE|oewn-therefore__4.02.01..|consequently|language|For that reason|therefore
 THERMOMETER|oewn-thermometer__1.06.00..|temperature gauge|science|Instrument used to check for a fever|thermometer
 THIMBLE|oewn-thimble__1.06.00..|sewing finger guard|art|Small cap worn to protect a finger from a sewing needle|thimble
 THINKING|oewn-thinking__1.09.00..|mental consideration|language|Mental activity needed to work through a problem|thinking
 THIRTEEN|oewn-thirteen__5.00.00.cardinal.00|cardinal number|language|Number in a baker's dozen|thirteen
-TIEDYE|oewn-tie--dye__2.30.00..|resist dye technique|art|Color a shirt by binding parts of it before dipping it in dye|tie-dye
+TIEDYE|oewn-tie--dye__2.30.00..|resist dye technique|art|Color a shirt by binding parts of it before dipping it in dye (hyph.)|tie-dye
 TIMIDLY|oewn-timidly__4.02.00..|shyly|language|In a hesitant, shy manner|timidly
 TIMPANI|oewn-timpani__1.06.00..|tuned orchestral drums|music|Orchestral drums with adjustable pitch|timpani
 TIRAMISU|oewn-tiramisu__1.13.00..|Italian dessert|food|Italian layered dessert flavored with coffee and cocoa|tiramisu
@@ -861,7 +861,7 @@ TROPOSPHERE|oewn-troposphere__1.17.00..|lowest atmospheric layer|space|Atmospher
 TSUNAMI|oewn-tsunami__1.11.00..|destructive sea wave event|geography|Destructive series of ocean waves that may follow an undersea earthquake|tsunami
 TUGBOAT|oewn-tugboat__1.06.00..|ship assistance boat|transport|Small powerful boat that maneuvers larger ships in a harbor|tugboat
 TUNDRA|oewn-tundra__1.17.00..|cold treeless plain|geography|Treeless Arctic landscape with low-growing plants|tundra
-TUNINGFORK|oewn-tuning_fork__1.06.00..|pitch reference|music|Two-pronged tool that rings at a reference pitch|tuning fork
+TUNINGFORK|oewn-tuning_fork__1.06.00..|pitch reference|music|Two-pronged tool that rings at a reference pitch (2 wds.)|tuning fork
 TURBOPROP|oewn-turboprop__1.06.00..|propeller-driven turbine aircraft|transport|Aircraft whose propeller is driven by a gas turbine|turboprop
 TURNTABLE|oewn-turntable__1.06.01..|rail rotating platform|transport|Circular track platform used to turn a locomotive|turntable
 TWELVE|oewn-twelve__5.00.00.cardinal.00|cardinal number|language|Number of months in a year|twelve
@@ -909,7 +909,7 @@ WATT|oewn-watt__1.23.00..|power unit|science|SI unit equal to one joule per seco
 WAVELENGTH|oewn-wavelength__1.07.00..|wave cycle length|science|Distance from one wave crest to the next|wavelength
 WEAVING|oewn-weaving__1.04.00..|fabric production|art|Making cloth by interlacing warp and weft|weaving
 WETLAND|oewn-wetland__1.17.00..|water-saturated land|geography|Area where water saturation shapes the vegetation and soil|wetland
-WHITEDWARF|oewn-white_dwarf__1.17.00..|compact stellar remnant|space|Dense stellar remnant that a Sun-like star may eventually become|white dwarf
+WHITEDWARF|oewn-white_dwarf__1.17.00..|compact stellar remnant|space|Dense stellar remnant that a Sun-like star may eventually become (2 wds.)|white dwarf
 WHODUNIT|oewn-whodunit__1.10.00..|mystery story|literature|Story inviting readers to work out the culprit's identity|whodunit
 WHOLLY|oewn-wholly__4.02.00..|completely|language|In its entirety|wholly
 WINDLASS|oewn-windlass__1.06.00..|horizontal winding device|transport|Horizontal winch used to haul a heavy chain or rope|windlass

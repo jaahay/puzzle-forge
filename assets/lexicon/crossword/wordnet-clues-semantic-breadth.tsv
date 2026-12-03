@@ -8,14 +8,14 @@ BASKETBALLHOOP|oewn-basketball_hoop__1.06.00..|target in a court game|sports|Rim
 BASSWOOD|oewn-basswood__1.20.02..|linden timber|craft|Soft pale timber from a linden, favored by carvers|basswood
 BEHAVIOURISM|oewn-behaviourism__1.09.00..|psychological approach|science|Psychological school emphasizing observable actions, in British spelling|behaviourism
 BENEFACTOR|oewn-benefactor__1.18.00..|patron or donor|society|Person whose generosity helps an institution|benefactor
-BLACKEYEDPEA|oewn-black--eyed_pea__1.20.02..|cowpea seed|food|Legume traditionally eaten for luck on New Year's Day in the U.S. South|black-eyed pea
+BLACKEYEDPEA|oewn-black--eyed_pea__1.20.02..|cowpea seed|food|Legume traditionally eaten for luck on New Year's Day in the U.S. South (2 wds., hyph.)|black-eyed pea
 BRUSHWOOD|oewn-brushwood__1.27.00..|small branches|nature|Twigs and small boughs gathered for fuel|brushwood
 BUTCHER|oewn-butcher__1.18.00..|meat preparer|work|Worker who prepares cuts of meat for sale|butcher
 CANONIST|oewn-canonist__1.18.00..|canon law specialist|religion|Expert in ecclesiastical law|canonist
 CAPTIVATION|oewn-captivation__1.12.00..|strong fascination|emotion|State of being utterly charmed by something|captivation
 CAROLER|oewn-caroler__1.18.00..|carol singer|music|Singer who might visit doorsteps in December|caroler
 CASTOROIL|oewn-castor_oil__1.06.00..|oil from castor seeds|materials|Seed oil traditionally used in varnishes and as a laxative (2 wds.)|castor oil
-CHACHACHA|oewn-cha--cha--cha__1.04.00..|Latin ballroom dance|dance|Ballroom dance with a triplet in its characteristic step pattern|cha-cha-cha
+CHACHACHA|oewn-cha--cha--cha__1.04.00..|Latin ballroom dance|dance|Ballroom dance with a triplet in its characteristic step pattern (hyph.)|cha-cha-cha
 CHARLOTTE|oewn-charlotte__1.13.00..|molded dessert|food|Molded dessert often lined with ladyfingers|charlotte
 CHEESESPREAD|oewn-cheese_spread__1.13.00..|spreadable cheese mixture|food|Savory topping for crackers made with a dairy base (2 wds.)|cheese spread
 CHICORYROOT|oewn-chicory_root__1.20.00..|coffee substitute root|food|Plant root roasted as a coffee substitute (2 wds.)|chicory root
@@ -56,7 +56,7 @@ EXPRESSIVENESS|oewn-expressiveness__1.07.00..|expressive quality|language|Capaci
 FEATUREFILM|oewn-feature_film__1.10.00..|full-length principal movie|film|Main full-length movie on a cinema program (2 wds.)|feature film
 FIELDGLASSES|oewn-field_glasses__1.06.00..|binoculars|optics|Binoculars for a birdwatcher (2 wds.)|field glasses
 FLEDGLING|oewn-fledgling__1.05.00..|young newly flying bird|animals|Young bird just learning to fly|fledgling
-FORTEPIANO|oewn-forte--piano__1.06.00..|early piano|music|Early hammer-action keyboard instrument|forte-piano
+FORTEPIANO|oewn-forte--piano__1.06.00..|early piano|music|Early hammer-action keyboard instrument (hyph.)|forte-piano
 FRUITWOOD|oewn-fruitwood__1.20.00..|fruit tree timber|craft|Cabinetmaking timber from cherry, apple or pear trees|fruitwood
 GIGGLER|oewn-giggler__1.18.00..|nervous laugher|language|Person who keeps letting out little nervous laughs|giggler
 GLASSLESS|oewn-glassless__3.00.00..|without glass|architecture|Like a window frame awaiting glazing|glassless
@@ -72,7 +72,7 @@ HORNPIPE|oewn-hornpipe__1.10.00..|traditional dance music|music|Traditional tune
 HORSEBEAN|oewn-horsebean__1.20.02..|broad bean seed|food|Broad bean, by another name|horsebean
 HORSEWOMAN|oewn-horsewoman__1.18.01..|woman who tends horses|animals|Woman who breeds or cares for horses|horsewoman
 HOUSELIGHTS|oewn-houselights__1.06.00..|auditorium illumination|theater|Lamps switched off in the audience area before a play|houselights
-HURDYGURDY|oewn-hurdy--gurdy__1.06.00..|wheel-bowed instrument|music|Stringed instrument sounded by turning a crank|hurdy-gurdy
+HURDYGURDY|oewn-hurdy--gurdy__1.06.00..|wheel-bowed instrument|music|Stringed instrument sounded by turning a crank (hyph.)|hurdy-gurdy
 ICINGSYRINGE|oewn-icing_syringe__1.06.01..|cake decoration tool|food|Plunger-operated utensil for applying frosting (2 wds.)|icing syringe
 IMITATOR|oewn-imitator__1.18.00..|one who copies|language|Person who copies another's mannerisms|imitator
 INDIVIDUALIST|oewn-individualist__1.18.00..|independently minded person|society|Person determined to think and act for themselves|individualist
@@ -95,7 +95,7 @@ MOUNTER|oewn-mounter__1.18.01..|mounting craft worker|craft|Craft worker who set
 MUSKMELON|oewn-muskmelon__1.20.00..|netted-rind melon plant|nature|Vine that bears a sweet, aromatic melon|muskmelon
 NETTING|oewn-netting__1.06.00..|open weave fabric|craft|Mesh material used for some veils|netting
 NONCONDUCTOR|oewn-nonconductor__1.27.00..|insulating material|science|Material that does not readily transmit heat or electricity|nonconductor
-NOSEEUM|oewn-no--see--um__1.05.00..|tiny biting fly|animals|Biting midge whose tiny size makes it hard to spot|no-see-um
+NOSEEUM|oewn-no--see--um__1.05.00..|tiny biting fly|animals|Biting midge whose tiny size makes it hard to spot (hyph.)|no-see-um
 ODDMENT|oewn-oddment__1.06.00..|fabric remnant|craft|Small leftover piece of fabric|oddment
 OPPONENT|oewn-opponent__1.18.00..|adversary|games|Person on the other side of a contest|opponent
 ORATOR|oewn-orator__1.18.00..|public speaker|language|Speaker delivering a formal address|orator
@@ -155,6 +155,6 @@ WHITENESS|oewn-whiteness__1.07.00..|white color quality|art|Quality of being the
 WINTRINESS|oewn-wintriness__1.07.01..|winterlike quality|weather|Quality of a cold, bleak midwinter day|wintriness
 WIREWOMAN|oewn-wirewoman__1.18.00..|female wiring worker|work|Woman who installs electrical wiring|wirewoman
 WONDERMENT|oewn-wonderment__1.12.00..|sense of amazement|emotion|Feeling inspired by something marvelously unexpected|wonderment
-WOODFIRED|oewn-wood--fired__5.00.00.fueled.00|fueled by timber|food|Like a pizza oven fueled by logs|wood-fired
+WOODFIRED|oewn-wood--fired__5.00.00.fueled.00|fueled by timber|food|Like a pizza oven fueled by logs (hyph.)|wood-fired
 WOODGRAIN|oewn-woodgrain__1.07.00..|pattern of wood fibers|craft|Natural pattern visible beneath a clear furniture finish|woodgrain
 YELLOWTURNIP|oewn-yellow_turnip__1.13.00..|rutabaga root|food|Rutabaga, by another name (2 wds.)|yellow turnip
