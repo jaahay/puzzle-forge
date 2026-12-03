@@ -3,7 +3,7 @@ ARC|oewn-arc__1.25.00..|part of a circle|mathematics|A curved portion of a circl
 AXE|oewn-axe__1.06.00..|chopping tool|tools|Tool a lumberjack swings
 BAG|oewn-bag__1.06.00..|flexible container|home|Something to carry groceries in
 BAT|oewn-bat__1.05.00..|flying mammal|animals|A nocturnal mammal with wings
-BAY|oewn-bay__1.17.00..|coastal inlet|geography|Inlet larger than a cove
+BAY|oewn-bay__1.17.00..|coastal inlet|geography|Coastal inlet partly enclosed by land
 BOW|oewn-bow__1.06.03..|looped knot|crafts|A ribbon tied into two loops
 BOW|oewn-bow__1.06.00..|string instrument implement|music|What a violinist draws across the strings
 BOX|oewn-box__1.06.00..|container|home|A container that might be made of cardboard
@@ -22,14 +22,14 @@ DOT|oewn-dot__1.25.00..|small circular mark|writing|The mark above a lowercase i
 EAR|oewn-ear__1.08.00..|hearing organ|anatomy|Where an earring may hang
 EGG|oewn-egg__1.13.00..|food|food|Breakfast item that can be poached
 ELM|oewn-elm__1.20.00..|tree|garden|A shade tree of the genus Ulmus
-FAN|oewn-fan__1.06.00..|air moving device|home|A device with spinning blades that cools a room
+FAN|oewn-fan__1.06.00..|air moving device|home|Device with spinning blades that circulates air
 FAN|oewn-fan__1.18.01..|sports devotee|sports|Someone cheering from the stands
 FLY|oewn-fly__1.05.00..|winged insect|animals|A common insect with two wings
 FOG|oewn-fog__1.19.00..|low suspended droplets|weather|Weather that obscures a road near ground level
 FUR|oewn-fur__1.05.00..|animal coat|animals|A cat's soft coat
 GAP|oewn-gap__1.17.00..|empty space|language|Space between two objects
 GUM|oewn-gum__1.13.00..|chewing confection|food|Candy you chew rather than swallow
-GYM|oewn-gym__1.06.00..|exercise facility|sports|Where you might lift weights
+GYM|oewn-gym__1.06.00..|exercise facility|sports|Place for a workout, for short
 HAT|oewn-hat__1.06.00..|headwear|clothing|Something you might take off indoors
 HEN|oewn-hen__1.05.01..|female chicken|animals|A chicken that lays eggs
 HUE|oewn-hue__1.07.00..|color quality|arts|A shade of color
@@ -40,10 +40,10 @@ JAM|oewn-jam__1.13.00..|fruit preserve|food|A sweet spread for toast
 JAM|oewn-jam__1.26.00..|difficult situation|language|A predicament, informally
 JAR|oewn-jar__1.06.00..|storage vessel|home|Container for a batch of preserves
 JAW|oewn-jaw__1.08.00..|part of skull|anatomy|Part of the face that holds the teeth
-JET|oewn-jet__1.06.00..|aircraft|transport|Plane powered by jet engines
+JET|oewn-jet__1.06.00..|aircraft|transport|Aircraft propelled by a high-speed stream of exhaust
 JOY|oewn-joy__1.12.00..|happiness|human experience|A feeling of great delight
 KEY|oewn-key__1.06.00..|lock opener|home|Something that opens a lock
-LAB|oewn-lab__1.06.00..|research workplace|science|Where a scientist may conduct experiments
+LAB|oewn-lab__1.06.00..|research workplace|science|Place for scientific experiments, for short
 LID|oewn-lid__1.06.00..|container cover|home|Top of a jar or pot
 LIP|oewn-lip__1.08.00..|mouth tissue|anatomy|One of the two fleshy borders of the mouth
 LOG|oewn-log__1.27.01..|tree trunk segment|nature|A piece of wood for the fireplace
