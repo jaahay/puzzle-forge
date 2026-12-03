@@ -32219,6 +32219,20 @@
     ]
   },
   {
+    "answer": "GABS",
+    "senses": [
+      {
+        "meaning": "talks idly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Chats away about this and that"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GAD",
     "senses": [
       {
@@ -32247,6 +32261,20 @@
     ]
   },
   {
+    "answer": "GAFFE",
+    "senses": [
+      {
+        "meaning": "social blunder",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Embarrassing breach of etiquette"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GAG",
     "senses": [
       {
@@ -32256,6 +32284,20 @@
         ],
         "clues": [
           "A comic's bit"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GAGA",
+    "senses": [
+      {
+        "meaning": "overenthusiastic",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Wildly enthusiastic, informally (___ over)"
         ]
       }
     ]
@@ -32318,6 +32360,20 @@
     ]
   },
   {
+    "answer": "GAITS",
+    "senses": [
+      {
+        "meaning": "manners of locomotion",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Different ways in which horses move"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GAL",
     "senses": [
       {
@@ -32332,6 +32388,34 @@
     ]
   },
   {
+    "answer": "GALA",
+    "senses": [
+      {
+        "meaning": "festive event",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Dressy celebration that may raise funds"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GALAS",
+    "senses": [
+      {
+        "meaning": "festive events",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Lavish festive gatherings"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GALE",
     "senses": [
       {
@@ -32341,6 +32425,48 @@
         ],
         "clues": [
           "A very strong wind at sea"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GALES",
+    "senses": [
+      {
+        "meaning": "strong winds",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Strong winds that may disrupt ferry service"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GALL",
+    "senses": [
+      {
+        "meaning": "audacity",
+        "topics": [
+          "personality"
+        ],
+        "clues": [
+          "Outrageous nerve"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GALS",
+    "senses": [
+      {
+        "meaning": "women",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Ladies, informally"
         ]
       }
     ]
@@ -32416,6 +32542,20 @@
     ]
   },
   {
+    "answer": "GANGS",
+    "senses": [
+      {
+        "meaning": "groups",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Groups of friends hanging out together"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GAOL",
     "senses": [
       {
@@ -32439,6 +32579,48 @@
         ],
         "clues": [
           "Space between two objects"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GAPE",
+    "senses": [
+      {
+        "meaning": "stare open-mouthed",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Stare in open-mouthed astonishment"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GAPED",
+    "senses": [
+      {
+        "meaning": "stared open-mouthed",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Stared with mouth agape"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GAPES",
+    "senses": [
+      {
+        "meaning": "stares open-mouthed",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Stares with mouth wide open"
         ]
       }
     ]
@@ -32509,6 +32691,20 @@
     ]
   },
   {
+    "answer": "GASH",
+    "senses": [
+      {
+        "meaning": "deep cut",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Deep, jagged cut"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GASP",
     "senses": [
       {
@@ -32523,6 +32719,34 @@
     ]
   },
   {
+    "answer": "GASPS",
+    "senses": [
+      {
+        "meaning": "sudden inhalations",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Sharp intakes of breath"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GASSY",
+    "senses": [
+      {
+        "meaning": "full of intestinal gas",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Experiencing a lot of intestinal gas"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GATE",
     "senses": [
       {
@@ -32532,6 +32756,20 @@
         ],
         "clues": [
           "Movable barrier in a fence"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GATED",
+    "senses": [
+      {
+        "meaning": "controlled by gates",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Like a residential community with restricted entry"
         ]
       }
     ]
@@ -32555,6 +32793,48 @@
         ],
         "clues": [
           "Basic digital circuit elements such as AND and OR"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GAUDY",
+    "senses": [
+      {
+        "meaning": "excessively showy",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Flashy to the point of tastelessness"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GAUGE",
+    "senses": [
+      {
+        "meaning": "measuring instrument",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Instrument for checking tire pressure"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GAUNT",
+    "senses": [
+      {
+        "meaning": "very thin",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Thin and drawn in the face"
         ]
       }
     ]
@@ -32616,6 +32896,34 @@
     ]
   },
   {
+    "answer": "GAWKS",
+    "senses": [
+      {
+        "meaning": "stares rudely",
+        "topics": [
+          "personality"
+        ],
+        "clues": [
+          "Stares rudely, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GAWKY",
+    "senses": [
+      {
+        "meaning": "awkward",
+        "topics": [
+          "personality"
+        ],
+        "clues": [
+          "Awkward and lacking grace"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GAY",
     "senses": [
       {
@@ -32625,6 +32933,62 @@
         ],
         "clues": [
           "Attracted to people of one's own gender, as an orientation"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GAZE",
+    "senses": [
+      {
+        "meaning": "look steadily",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Look steadily at the stars"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GAZED",
+    "senses": [
+      {
+        "meaning": "looked steadily",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Looked fixedly into the distance"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GAZER",
+    "senses": [
+      {
+        "meaning": "one who gazes",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Person looking intently, perhaps at the stars"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GAZES",
+    "senses": [
+      {
+        "meaning": "steady looks",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Long, fixed looks"
         ]
       }
     ]
@@ -32742,6 +33106,48 @@
     ]
   },
   {
+    "answer": "GEEKS",
+    "senses": [
+      {
+        "meaning": "enthusiasts",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "People deeply absorbed in technical hobbies, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GEEKY",
+    "senses": [
+      {
+        "meaning": "enthusiastically technical",
+        "topics": [
+          "personality"
+        ],
+        "clues": [
+          "Enthusiastically nerdy, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GEESE",
+    "senses": [
+      {
+        "meaning": "waterfowl",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Honking waterfowl that often fly in a V"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GEL",
     "senses": [
       {
@@ -32760,6 +33166,20 @@
         ],
         "clues": [
           "Come together as a team, figuratively"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GELS",
+    "senses": [
+      {
+        "meaning": "sets into jelly",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Sets into a semisolid mass"
         ]
       }
     ]
@@ -32785,6 +33205,20 @@
         ],
         "clues": [
           "An especially delightful discovery"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GEMS",
+    "senses": [
+      {
+        "meaning": "precious stones",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Stones in a jeweled crown"
         ]
       }
     ]
@@ -32846,6 +33280,76 @@
     ]
   },
   {
+    "answer": "GENT",
+    "senses": [
+      {
+        "meaning": "gentleman",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Polite fellow, in brief"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GENTS",
+    "senses": [
+      {
+        "meaning": "men",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Men, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GENUS",
+    "senses": [
+      {
+        "meaning": "taxonomic rank",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Biological classification immediately above species"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GERM",
+    "senses": [
+      {
+        "meaning": "microorganism",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Disease-causing microbe, in everyday language"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GERMS",
+    "senses": [
+      {
+        "meaning": "microorganisms",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Microbes you try to wash off your hands"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GESSO",
     "senses": [
       {
@@ -32883,6 +33387,20 @@
         ],
         "clues": [
           "Comes into possession of"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GETUP",
+    "senses": [
+      {
+        "meaning": "outfit",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Striking outfit, informally"
         ]
       }
     ]
@@ -32926,6 +33444,20 @@
         "clues": [
           "Suddenly stop replying to someone, in modern slang",
           "Stop communicating without an explanation, slangily"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GHOUL",
+    "senses": [
+      {
+        "meaning": "macabre creature",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Graveyard-haunting creature of folklore"
         ]
       }
     ]
@@ -33029,6 +33561,20 @@
     ]
   },
   {
+    "answer": "GIGS",
+    "senses": [
+      {
+        "meaning": "performances",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Musicians' paid engagements"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GILD",
     "senses": [
       {
@@ -33052,6 +33598,34 @@
         ],
         "clues": [
           "Applies a thin coating of gold"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GILL",
+    "senses": [
+      {
+        "meaning": "respiratory organ",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Organ a fish uses to breathe"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GILLS",
+    "senses": [
+      {
+        "meaning": "respiratory organs",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Fish organs for extracting oxygen from water"
         ]
       }
     ]
@@ -33197,6 +33771,20 @@
     ]
   },
   {
+    "answer": "GIVER",
+    "senses": [
+      {
+        "meaning": "donor",
+        "topics": [
+          "relationships"
+        ],
+        "clues": [
+          "Person presenting a gift"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GIVES",
     "senses": [
       {
@@ -33254,6 +33842,62 @@
     ]
   },
   {
+    "answer": "GLADE",
+    "senses": [
+      {
+        "meaning": "woodland clearing",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Sunny clearing among trees"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GLAM",
+    "senses": [
+      {
+        "meaning": "glamorous",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Glamorous, in fashion slang"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GLAND",
+    "senses": [
+      {
+        "meaning": "secreting organ",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Organ that secretes hormones or other substances"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GLARE",
+    "senses": [
+      {
+        "meaning": "dazzling light",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Harsh light reflected off a windshield"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GLASS",
     "senses": [
       {
@@ -33282,6 +33926,20 @@
     ]
   },
   {
+    "answer": "GLEAM",
+    "senses": [
+      {
+        "meaning": "brief light",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Small flash of reflected light"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GLEAN",
     "senses": [
       {
@@ -33291,6 +33949,48 @@
         ],
         "clues": [
           "Gather bits of information"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GLEE",
+    "senses": [
+      {
+        "meaning": "joyful delight",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Delight at a happy surprise"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GLEN",
+    "senses": [
+      {
+        "meaning": "valley",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Narrow valley, especially in Scotland"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GLENS",
+    "senses": [
+      {
+        "meaning": "valleys",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Scottish valleys"
         ]
       }
     ]
@@ -33324,6 +34024,104 @@
     ]
   },
   {
+    "answer": "GLIDE",
+    "senses": [
+      {
+        "meaning": "move smoothly",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Move smoothly across an ice rink"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GLINT",
+    "senses": [
+      {
+        "meaning": "tiny flash",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Small flash from a polished surface"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GLITZ",
+    "senses": [
+      {
+        "meaning": "showy glamour",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Flashy glamour of a red-carpet event"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GLOAT",
+    "senses": [
+      {
+        "meaning": "take smug pleasure",
+        "topics": [
+          "personality"
+        ],
+        "clues": [
+          "Revel smugly in one's success"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GLOB",
+    "senses": [
+      {
+        "meaning": "lump",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Shapeless dollop of something sticky"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GLOBE",
+    "senses": [
+      {
+        "meaning": "spherical model",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Spherical model of the Earth"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GLOBS",
+    "senses": [
+      {
+        "meaning": "shapeless lumps",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Dollops of thick paste"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GLOM",
     "senses": [
       {
@@ -33333,6 +34131,20 @@
         ],
         "clues": [
           "Latch onto something, informally (___ onto)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GLOOM",
+    "senses": [
+      {
+        "meaning": "sadness",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Heavy feeling of despondency"
         ]
       }
     ]
@@ -33361,6 +34173,20 @@
         ],
         "clues": [
           "Great renown earned through achievement"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GLOSS",
+    "senses": [
+      {
+        "meaning": "surface sheen",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Shiny finish on painted wood"
         ]
       }
     ]
@@ -33422,6 +34248,34 @@
     ]
   },
   {
+    "answer": "GLUED",
+    "senses": [
+      {
+        "meaning": "attached with adhesive",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Fastened with an adhesive"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GLUES",
+    "senses": [
+      {
+        "meaning": "adhesives",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Substances used to stick things together"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GLUG",
     "senses": [
       {
@@ -33464,6 +34318,48 @@
     ]
   },
   {
+    "answer": "GLUTS",
+    "senses": [
+      {
+        "meaning": "oversupplies",
+        "topics": [
+          "finance"
+        ],
+        "clues": [
+          "Surpluses that may drive prices down"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GLYPH",
+    "senses": [
+      {
+        "meaning": "written symbol",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Carved or written symbol"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GNASH",
+    "senses": [
+      {
+        "meaning": "grind teeth",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Grind one's teeth in anger"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GNAT",
     "senses": [
       {
@@ -33473,6 +34369,34 @@
         ],
         "clues": [
           "Tiny insect around fruit or water"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GNATS",
+    "senses": [
+      {
+        "meaning": "tiny flies",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Tiny flies that often hover in clouds"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GNAWS",
+    "senses": [
+      {
+        "meaning": "chews persistently",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Chews repeatedly, as a mouse on wood"
         ]
       }
     ]
@@ -33506,6 +34430,20 @@
     ]
   },
   {
+    "answer": "GNUS",
+    "senses": [
+      {
+        "meaning": "wildebeests",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "African antelopes also called wildebeests"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GOA",
     "senses": [
       {
@@ -33529,6 +34467,20 @@
         ],
         "clues": [
           "Provoke someone into action"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GOADS",
+    "senses": [
+      {
+        "meaning": "provokes",
+        "topics": [
+          "personality"
+        ],
+        "clues": [
+          "Urges into action through persistent provocation"
         ]
       }
     ]
@@ -33585,6 +34537,20 @@
     ]
   },
   {
+    "answer": "GOATS",
+    "senses": [
+      {
+        "meaning": "caprine animals",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Animals that often have horns and beards"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GOB",
     "senses": [
       {
@@ -33613,6 +34579,20 @@
     ]
   },
   {
+    "answer": "GOBS",
+    "senses": [
+      {
+        "meaning": "large amounts",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Lots and lots, informally (___ of)"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GOBY",
     "senses": [
       {
@@ -33636,6 +34616,20 @@
         ],
         "clues": [
           "Divine being in a religious tradition"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GODLY",
+    "senses": [
+      {
+        "meaning": "devout",
+        "topics": [
+          "religion"
+        ],
+        "clues": [
+          "Devoutly religious"
         ]
       }
     ]
@@ -33678,6 +34672,20 @@
         ],
         "clues": [
           "Travels from one place to another"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GOFER",
+    "senses": [
+      {
+        "meaning": "errand runner",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Person employed to run errands, informally"
         ]
       }
     ]
@@ -33726,6 +34734,20 @@
     ]
   },
   {
+    "answer": "GOLDS",
+    "senses": [
+      {
+        "meaning": "first-place medals",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Top medals at the Olympics"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GOLF",
     "senses": [
       {
@@ -33749,6 +34771,34 @@
         ],
         "clues": [
           "No longer here"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GONER",
+    "senses": [
+      {
+        "meaning": "doomed person or thing",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Someone or something beyond rescue, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GONG",
+    "senses": [
+      {
+        "meaning": "percussion instrument",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Metal disk struck with a mallet"
         ]
       }
     ]
@@ -33824,6 +34874,20 @@
     ]
   },
   {
+    "answer": "GOOEY",
+    "senses": [
+      {
+        "meaning": "soft and sticky",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Like warm melted cheese"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GOOF",
     "senses": [
       {
@@ -33833,6 +34897,20 @@
         ],
         "clues": [
           "Blunder, casually"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GOOFS",
+    "senses": [
+      {
+        "meaning": "blunders",
+        "topics": [
+          "humor"
+        ],
+        "clues": [
+          "Makes silly mistakes, informally"
         ]
       }
     ]
@@ -33866,6 +34944,20 @@
     ]
   },
   {
+    "answer": "GOONS",
+    "senses": [
+      {
+        "meaning": "thugs",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Hired toughs, informally"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GOOP",
     "senses": [
       {
@@ -33880,6 +34972,20 @@
     ]
   },
   {
+    "answer": "GOOSE",
+    "senses": [
+      {
+        "meaning": "waterfowl",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Bird that may hiss when approached"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GORGE",
     "senses": [
       {
@@ -33889,6 +34995,20 @@
         ],
         "clues": [
           "Deep narrow valley with rocky sides"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GORSE",
+    "senses": [
+      {
+        "meaning": "spiny shrub",
+        "topics": [
+          "plants"
+        ],
+        "clues": [
+          "Spiny shrub with bright yellow flowers"
         ]
       }
     ]
@@ -34016,6 +35136,20 @@
         ],
         "clues": [
           "Graduation attire"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GOWNS",
+    "senses": [
+      {
+        "meaning": "formal dresses",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Long dresses worn at some balls"
         ]
       }
     ]
@@ -34151,6 +35285,20 @@
     ]
   },
   {
+    "answer": "GRADS",
+    "senses": [
+      {
+        "meaning": "graduates",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "People who have finished a degree, in brief"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GRAFT",
     "senses": [
       {
@@ -34193,6 +35341,34 @@
     ]
   },
   {
+    "answer": "GRAM",
+    "senses": [
+      {
+        "meaning": "metric mass unit",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "One thousandth of a kilogram"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GRAMS",
+    "senses": [
+      {
+        "meaning": "metric mass units",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Metric units often used to weigh flour"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GRAN",
     "senses": [
       {
@@ -34230,6 +35406,20 @@
         ],
         "clues": [
           "Money awarded to fund a project"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GRAPE",
+    "senses": [
+      {
+        "meaning": "fruit",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Fruit that becomes a raisin when dried"
         ]
       }
     ]
@@ -34342,6 +35532,34 @@
     ]
   },
   {
+    "answer": "GRAYS",
+    "senses": [
+      {
+        "meaning": "gray shades",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Shades between black and white, in U.S. spelling"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GRAZE",
+    "senses": [
+      {
+        "meaning": "feed on grass",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Feed on pasture"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GREAT",
     "senses": [
       {
@@ -34384,6 +35602,20 @@
     ]
   },
   {
+    "answer": "GREET",
+    "senses": [
+      {
+        "meaning": "welcome",
+        "topics": [
+          "relationships"
+        ],
+        "clues": [
+          "Say hello to a visitor"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GREW",
     "senses": [
       {
@@ -34398,6 +35630,34 @@
     ]
   },
   {
+    "answer": "GREY",
+    "senses": [
+      {
+        "meaning": "gray",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Color of an overcast sky, in British spelling"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GREYS",
+    "senses": [
+      {
+        "meaning": "gray shades",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Shades of an overcast sky, in British spelling"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GRID",
     "senses": [
       {
@@ -34407,6 +35667,20 @@
         ],
         "clues": [
           "Pattern of evenly spaced horizontal and vertical lines"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GRIDS",
+    "senses": [
+      {
+        "meaning": "networks of intersecting lines",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Networks of crossing horizontal and vertical lines"
         ]
       }
     ]
@@ -34468,6 +35742,20 @@
     ]
   },
   {
+    "answer": "GRIMY",
+    "senses": [
+      {
+        "meaning": "dirty",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Covered in ingrained dirt"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GRIN",
     "senses": [
       {
@@ -34496,6 +35784,20 @@
     ]
   },
   {
+    "answer": "GRINS",
+    "senses": [
+      {
+        "meaning": "broad smiles",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Broad, toothy smiles"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GRIP",
     "senses": [
       {
@@ -34506,6 +35808,20 @@
         "clues": [
           "What a slippery handle lacks",
           "What climbers rely on when holding a ledge"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GRIPE",
+    "senses": [
+      {
+        "meaning": "complain",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Complain about a minor annoyance"
         ]
       }
     ]
@@ -34529,6 +35845,34 @@
         ],
         "clues": [
           "Rubber handles on bicycle handlebars"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GRIST",
+    "senses": [
+      {
+        "meaning": "grain for milling",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Grain destined for a mill"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GRIT",
+    "senses": [
+      {
+        "meaning": "determination",
+        "topics": [
+          "personality"
+        ],
+        "clues": [
+          "Perseverance despite difficulties"
         ]
       }
     ]
@@ -34632,6 +35976,20 @@
     ]
   },
   {
+    "answer": "GROVE",
+    "senses": [
+      {
+        "meaning": "group of trees",
+        "topics": [
+          "plants"
+        ],
+        "clues": [
+          "Small stand of trees"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GROW",
     "senses": [
       {
@@ -34641,6 +35999,20 @@
         ],
         "clues": [
           "Get taller, as a child"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GROWL",
+    "senses": [
+      {
+        "meaning": "low threatening sound",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Low, rumbling warning from a dog"
         ]
       }
     ]
@@ -34702,6 +36074,34 @@
     ]
   },
   {
+    "answer": "GRUBS",
+    "senses": [
+      {
+        "meaning": "larvae",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Soft-bodied insect larvae found in soil"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GRUEL",
+    "senses": [
+      {
+        "meaning": "thin porridge",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Thin porridge made by boiling grain in liquid"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GRUFF",
     "senses": [
       {
@@ -34716,6 +36116,34 @@
     ]
   },
   {
+    "answer": "GRUMP",
+    "senses": [
+      {
+        "meaning": "habitually irritable person",
+        "topics": [
+          "personality"
+        ],
+        "clues": [
+          "Habitual grouch"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GRUNT",
+    "senses": [
+      {
+        "meaning": "short low sound",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Short sound of effort when lifting a heavy box"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GUAM",
     "senses": [
       {
@@ -34725,6 +36153,20 @@
         ],
         "clues": [
           "US territory in the western Pacific"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GUANO",
+    "senses": [
+      {
+        "meaning": "bird or bat droppings",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Seabird droppings collected for fertilizer"
         ]
       }
     ]
@@ -34842,6 +36284,20 @@
     ]
   },
   {
+    "answer": "GUILE",
+    "senses": [
+      {
+        "meaning": "cunning deceit",
+        "topics": [
+          "personality"
+        ],
+        "clues": [
+          "Sly craftiness"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GUILT",
     "senses": [
       {
@@ -34898,6 +36354,20 @@
     ]
   },
   {
+    "answer": "GULFS",
+    "senses": [
+      {
+        "meaning": "large bays",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Large inlets of sea partly enclosed by land"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GULL",
     "senses": [
       {
@@ -34912,6 +36382,62 @@
     ]
   },
   {
+    "answer": "GULLS",
+    "senses": [
+      {
+        "meaning": "seabirds",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Seabirds commonly seen scavenging near piers"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GULLY",
+    "senses": [
+      {
+        "meaning": "small ravine",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Small ravine cut by running water"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GULP",
+    "senses": [
+      {
+        "meaning": "swallow hastily",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Swallow a mouthful in one go"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GULPS",
+    "senses": [
+      {
+        "meaning": "swallows hastily",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Swallows in great mouthfuls"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GUM",
     "senses": [
       {
@@ -34921,6 +36447,48 @@
         ],
         "clues": [
           "Candy you chew rather than swallow"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GUMBO",
+    "senses": [
+      {
+        "meaning": "stew",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Louisiana stew often served over rice"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GUMMY",
+    "senses": [
+      {
+        "meaning": "sticky",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Sticky or tacky to the touch"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GUMS",
+    "senses": [
+      {
+        "meaning": "gingival tissue",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Tissue surrounding the bases of the teeth"
         ]
       }
     ]
@@ -34982,6 +36550,34 @@
     ]
   },
   {
+    "answer": "GURUS",
+    "senses": [
+      {
+        "meaning": "experts",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Experts whom others turn to for guidance"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GUSH",
+    "senses": [
+      {
+        "meaning": "flow copiously",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Pour out in a sudden rush"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "GUST",
     "senses": [
       {
@@ -34991,6 +36587,48 @@
         ],
         "clues": [
           "Sudden strong rush of air"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GUSTO",
+    "senses": [
+      {
+        "meaning": "enthusiasm",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Hearty enthusiasm (with ___)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GUSTS",
+    "senses": [
+      {
+        "meaning": "wind bursts",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Sudden bursts of wind"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GUSTY",
+    "senses": [
+      {
+        "meaning": "windy",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Marked by sudden bursts of wind"
         ]
       }
     ]
@@ -35020,6 +36658,20 @@
         "clues": [
           "Nerve to do something daring",
           "What it takes to face a daunting challenge, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GUTSY",
+    "senses": [
+      {
+        "meaning": "courageous",
+        "topics": [
+          "personality"
+        ],
+        "clues": [
+          "Plucky, informally"
         ]
       }
     ]
@@ -35062,6 +36714,20 @@
         ],
         "clues": [
           "Where you might lift weights"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GYMS",
+    "senses": [
+      {
+        "meaning": "exercise facilities",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Places to work out on treadmills"
         ]
       }
     ]
@@ -35230,6 +36896,20 @@
     ]
   },
   {
+    "answer": "HAILS",
+    "senses": [
+      {
+        "meaning": "greets",
+        "topics": [
+          "relationships"
+        ],
+        "clues": [
+          "Calls out to in greeting"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HAIR",
     "senses": [
       {
@@ -35300,6 +36980,34 @@
     ]
   },
   {
+    "answer": "HALAL",
+    "senses": [
+      {
+        "meaning": "permitted under Islamic law",
+        "topics": [
+          "religion"
+        ],
+        "clues": [
+          "Permitted under Islamic dietary law"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HALE",
+    "senses": [
+      {
+        "meaning": "healthy",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Sound in health (___ and hearty)"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HALF",
     "senses": [
       {
@@ -35337,6 +37045,34 @@
         ],
         "clues": [
           "Large rooms used for gatherings"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HALO",
+    "senses": [
+      {
+        "meaning": "ring of light",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Ring of light around a saint's head in art"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HALOS",
+    "senses": [
+      {
+        "meaning": "rings of light",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Rings around bright lights seen through mist"
         ]
       }
     ]
@@ -35393,6 +37129,34 @@
         ],
         "clues": [
           "Meat often paired with Swiss cheese"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HAMMY",
+    "senses": [
+      {
+        "meaning": "overacted",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Excessively theatrical, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HAMS",
+    "senses": [
+      {
+        "meaning": "overacting performers",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Actors who overplay their parts, informally"
         ]
       }
     ]
@@ -35491,6 +37255,34 @@
     ]
   },
   {
+    "answer": "HANKS",
+    "senses": [
+      {
+        "meaning": "coils of yarn",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Coiled lengths of yarn"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HANKY",
+    "senses": [
+      {
+        "meaning": "handkerchief",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Handkerchief, informally"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HANOI",
     "senses": [
       {
@@ -35561,6 +37353,20 @@
     ]
   },
   {
+    "answer": "HARES",
+    "senses": [
+      {
+        "meaning": "long-eared mammals",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Long-eared runners resembling rabbits"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HARK",
     "senses": [
       {
@@ -35590,6 +37396,20 @@
     ]
   },
   {
+    "answer": "HARMS",
+    "senses": [
+      {
+        "meaning": "injures",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Does damage to"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HARP",
     "senses": [
       {
@@ -35599,6 +37419,20 @@
         ],
         "clues": [
           "Instrument with a large triangular frame and plucked strings"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HARPS",
+    "senses": [
+      {
+        "meaning": "stringed instruments",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Instruments with strings stretched across triangular frames"
         ]
       }
     ]
@@ -35674,6 +37508,34 @@
     ]
   },
   {
+    "answer": "HASPS",
+    "senses": [
+      {
+        "meaning": "hinged fasteners",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Hinged fasteners secured by padlocks"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HASTE",
+    "senses": [
+      {
+        "meaning": "speedy action",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Undue hurry"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HASTY",
     "senses": [
       {
@@ -35697,6 +37559,20 @@
         ],
         "clues": [
           "Something you might take off indoors"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HATCH",
+    "senses": [
+      {
+        "meaning": "emerge from egg",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Break out of an eggshell"
         ]
       }
     ]
@@ -35730,6 +37606,20 @@
     ]
   },
   {
+    "answer": "HATER",
+    "senses": [
+      {
+        "meaning": "hostile detractor",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Habitual hostile critic, informally"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HATES",
     "senses": [
       {
@@ -35758,6 +37648,48 @@
     ]
   },
   {
+    "answer": "HAUL",
+    "senses": [
+      {
+        "meaning": "pull with effort",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Drag a heavy load"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HAULS",
+    "senses": [
+      {
+        "meaning": "pulls with effort",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Drags a heavy load"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HAUNT",
+    "senses": [
+      {
+        "meaning": "frequently visited place",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Place one visits regularly"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HAVE",
     "senses": [
       {
@@ -35767,6 +37699,20 @@
         ],
         "clues": [
           "Be in possession of"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HAVEN",
+    "senses": [
+      {
+        "meaning": "safe refuge",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Safe place of refuge"
         ]
       }
     ]
@@ -35800,6 +37746,20 @@
     ]
   },
   {
+    "answer": "HAWKS",
+    "senses": [
+      {
+        "meaning": "sells goods",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Peddles goods in the street"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HAY",
     "senses": [
       {
@@ -35823,6 +37783,20 @@
         ],
         "clues": [
           "What makes a distant skyline indistinct"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HAZEL",
+    "senses": [
+      {
+        "meaning": "tree",
+        "topics": [
+          "plants"
+        ],
+        "clues": [
+          "Tree bearing nuts also called filberts"
         ]
       }
     ]
@@ -35879,6 +37853,48 @@
     ]
   },
   {
+    "answer": "HEADY",
+    "senses": [
+      {
+        "meaning": "intoxicating",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Intoxicating, as a powerful perfume"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HEAL",
+    "senses": [
+      {
+        "meaning": "recover from injury",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Recover, as a wound"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HEALS",
+    "senses": [
+      {
+        "meaning": "recovers",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Recovers from injury"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HEAP",
     "senses": [
       {
@@ -35888,6 +37904,20 @@
         ],
         "clues": [
           "Untidy stack"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HEAPS",
+    "senses": [
+      {
+        "meaning": "piles",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Untidy piles of laundry"
         ]
       }
     ]
@@ -36028,6 +38058,62 @@
     ]
   },
   {
+    "answer": "HECK",
+    "senses": [
+      {
+        "meaning": "mild exclamation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Mild exclamation of annoyance"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HEDGE",
+    "senses": [
+      {
+        "meaning": "living barrier",
+        "topics": [
+          "plants"
+        ],
+        "clues": [
+          "Row of shrubs forming a boundary"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HEED",
+    "senses": [
+      {
+        "meaning": "pay attention to",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Take notice of a warning"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HEEDS",
+    "senses": [
+      {
+        "meaning": "pays attention to",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Pays attention to advice"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HEEL",
     "senses": [
       {
@@ -36065,6 +38151,34 @@
     ]
   },
   {
+    "answer": "HEFT",
+    "senses": [
+      {
+        "meaning": "weight",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Weight felt when lifting something"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HEFTS",
+    "senses": [
+      {
+        "meaning": "lifts to assess weight",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Lifts to judge the weight of"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HEFTY",
     "senses": [
       {
@@ -36074,6 +38188,34 @@
         ],
         "clues": [
           "Considerable in weight or size"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HEIR",
+    "senses": [
+      {
+        "meaning": "inheritor",
+        "topics": [
+          "law"
+        ],
+        "clues": [
+          "Person next in line to inherit a title"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HEIRS",
+    "senses": [
+      {
+        "meaning": "inheritors",
+        "topics": [
+          "law"
+        ],
+        "clues": [
+          "Those entitled to inherit property"
         ]
       }
     ]
@@ -36164,6 +38306,34 @@
     ]
   },
   {
+    "answer": "HELM",
+    "senses": [
+      {
+        "meaning": "steering control",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Steering position on a ship"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HELMS",
+    "senses": [
+      {
+        "meaning": "steering controls",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Steering positions on boats"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HELP",
     "senses": [
       {
@@ -36220,6 +38390,20 @@
     ]
   },
   {
+    "answer": "HEMP",
+    "senses": [
+      {
+        "meaning": "fiber plant",
+        "topics": [
+          "plants"
+        ],
+        "clues": [
+          "Plant whose fibers can be made into rope"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HEMS",
     "senses": [
       {
@@ -36257,6 +38441,20 @@
         ],
         "clues": [
           "For this reason"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HENS",
+    "senses": [
+      {
+        "meaning": "female chickens",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Egg-laying chickens"
         ]
       }
     ]
@@ -36305,6 +38503,20 @@
     ]
   },
   {
+    "answer": "HERBS",
+    "senses": [
+      {
+        "meaning": "aromatic plants",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Plants grown for seasoning dishes"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HERD",
     "senses": [
       {
@@ -36314,6 +38526,20 @@
         ],
         "clues": [
           "Group of cattle grazing together"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HERDS",
+    "senses": [
+      {
+        "meaning": "groups of animals",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Groups of cattle or bison"
         ]
       }
     ]
@@ -36361,6 +38587,20 @@
     ]
   },
   {
+    "answer": "HERS",
+    "senses": [
+      {
+        "meaning": "possessive pronoun",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Belonging to her"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HERTZ",
     "senses": [
       {
@@ -36389,6 +38629,20 @@
     ]
   },
   {
+    "answer": "HEWED",
+    "senses": [
+      {
+        "meaning": "cut with a tool",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Chopped with an axe"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HEWN",
     "senses": [
       {
@@ -36398,6 +38652,20 @@
         ],
         "clues": [
           "Like a log shaped with an axe"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HEWS",
+    "senses": [
+      {
+        "meaning": "cuts with an axe",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Cuts with an axe"
         ]
       }
     ]
@@ -36524,6 +38792,76 @@
     ]
   },
   {
+    "answer": "HIGHS",
+    "senses": [
+      {
+        "meaning": "peak values",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Peak readings on a chart"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HIKE",
+    "senses": [
+      {
+        "meaning": "long walk",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Long walk on a woodland trail"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HIKED",
+    "senses": [
+      {
+        "meaning": "walked on a trail",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Walked a mountain trail"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HIKER",
+    "senses": [
+      {
+        "meaning": "walker",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Person exploring a trail on foot"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HIKES",
+    "senses": [
+      {
+        "meaning": "long walks",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Long walks through the countryside"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HILL",
     "senses": [
       {
@@ -36552,6 +38890,20 @@
     ]
   },
   {
+    "answer": "HILLY",
+    "senses": [
+      {
+        "meaning": "full of hills",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Like terrain with many rises and dips"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HILT",
     "senses": [
       {
@@ -36566,6 +38918,20 @@
     ]
   },
   {
+    "answer": "HILTS",
+    "senses": [
+      {
+        "meaning": "handles of swords",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Handles of swords"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HIM",
     "senses": [
       {
@@ -36575,6 +38941,34 @@
         ],
         "clues": [
           "Pronoun for the recipient in Give ___ a chance"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HIND",
+    "senses": [
+      {
+        "meaning": "at the rear",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "At the rear, as an animal's legs"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HINGE",
+    "senses": [
+      {
+        "meaning": "pivoting joint",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Joint that lets a door swing"
         ]
       }
     ]
@@ -36618,6 +39012,34 @@
         ],
         "clues": [
           "Where a leg meets the torso"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HIPPO",
+    "senses": [
+      {
+        "meaning": "hippopotamus",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Large semiaquatic African mammal, in brief"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HIPS",
+    "senses": [
+      {
+        "meaning": "pelvic areas",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Areas of the body where the thighs meet the pelvis"
         ]
       }
     ]
@@ -36679,6 +39101,20 @@
     ]
   },
   {
+    "answer": "HISS",
+    "senses": [
+      {
+        "meaning": "sibilant sound",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Sound from air escaping a punctured tire"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HIT",
     "senses": [
       {
@@ -36697,6 +39133,20 @@
         ],
         "clues": [
           "A song that becomes widely popular"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HITCH",
+    "senses": [
+      {
+        "meaning": "temporary obstacle",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Minor snag in a plan"
         ]
       }
     ]
@@ -36740,6 +39190,20 @@
     ]
   },
   {
+    "answer": "HIVES",
+    "senses": [
+      {
+        "meaning": "raised itchy welts",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Itchy raised welts on the skin"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HMM",
     "senses": [
       {
@@ -36754,6 +39218,20 @@
     ]
   },
   {
+    "answer": "HOAR",
+    "senses": [
+      {
+        "meaning": "frost",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "White frost, in literary usage"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HOARD",
     "senses": [
       {
@@ -36763,6 +39241,34 @@
         ],
         "clues": [
           "Keep a large private stockpile"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOARY",
+    "senses": [
+      {
+        "meaning": "white with age",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "White or gray with age"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOAX",
+    "senses": [
+      {
+        "meaning": "deceptive trick",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Deception designed to be taken as genuine"
         ]
       }
     ]
@@ -36810,6 +39316,20 @@
     ]
   },
   {
+    "answer": "HOCKS",
+    "senses": [
+      {
+        "meaning": "pawns",
+        "topics": [
+          "finance"
+        ],
+        "clues": [
+          "Pawns valuables, informally"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HOD",
     "senses": [
       {
@@ -36838,6 +39358,34 @@
     ]
   },
   {
+    "answer": "HOED",
+    "senses": [
+      {
+        "meaning": "cultivated with hoe",
+        "topics": [
+          "plants"
+        ],
+        "clues": [
+          "Removed weeds with a garden tool"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOES",
+    "senses": [
+      {
+        "meaning": "garden implements",
+        "topics": [
+          "plants"
+        ],
+        "clues": [
+          "Long-handled tools for breaking up soil"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HOG",
     "senses": [
       {
@@ -36852,6 +39400,20 @@
     ]
   },
   {
+    "answer": "HOGS",
+    "senses": [
+      {
+        "meaning": "pigs",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Farm swine"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HOIST",
     "senses": [
       {
@@ -36861,6 +39423,20 @@
         ],
         "clues": [
           "Raise a flag up a pole"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOKEY",
+    "senses": [
+      {
+        "meaning": "contrived",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Corny and unconvincing, informally"
         ]
       }
     ]
@@ -36917,6 +39493,20 @@
     ]
   },
   {
+    "answer": "HOLED",
+    "senses": [
+      {
+        "meaning": "made a hole in",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Punctured, as a ship's hull"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HOLES",
     "senses": [
       {
@@ -36926,6 +39516,20 @@
         ],
         "clues": [
           "Openings left by a drill"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOLEY",
+    "senses": [
+      {
+        "meaning": "full of holes",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Full of holes, like worn-out socks"
         ]
       }
     ]
@@ -37002,6 +39606,34 @@
     ]
   },
   {
+    "answer": "HOMEY",
+    "senses": [
+      {
+        "meaning": "comfortable and homelike",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Comfortably informal, like a cozy room"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOMIE",
+    "senses": [
+      {
+        "meaning": "close friend",
+        "topics": [
+          "relationships"
+        ],
+        "clues": [
+          "Close friend, in slang"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HON",
     "senses": [
       {
@@ -37044,6 +39676,20 @@
     ]
   },
   {
+    "answer": "HONED",
+    "senses": [
+      {
+        "meaning": "sharpened",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Sharpened to a fine edge"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HONES",
     "senses": [
       {
@@ -37073,6 +39719,34 @@
     ]
   },
   {
+    "answer": "HONK",
+    "senses": [
+      {
+        "meaning": "horn sound",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Blast of a car horn"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HONKS",
+    "senses": [
+      {
+        "meaning": "horn sounds",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Blasts from car horns"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HONOR",
     "senses": [
       {
@@ -37087,6 +39761,20 @@
     ]
   },
   {
+    "answer": "HOOCH",
+    "senses": [
+      {
+        "meaning": "liquor",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Alcoholic liquor, in slang"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HOOD",
     "senses": [
       {
@@ -37096,6 +39784,20 @@
         ],
         "clues": [
           "Part of a sweatshirt pulled over the head"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOODS",
+    "senses": [
+      {
+        "meaning": "head coverings",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Head coverings attached to coats"
         ]
       }
     ]
@@ -37153,6 +39855,76 @@
     ]
   },
   {
+    "answer": "HOOKY",
+    "senses": [
+      {
+        "meaning": "truancy",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Truancy (play ___)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOOP",
+    "senses": [
+      {
+        "meaning": "ring",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Ring through which a basketball passes"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOOPS",
+    "senses": [
+      {
+        "meaning": "rings",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Rings used for shooting baskets"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOOT",
+    "senses": [
+      {
+        "meaning": "owl call",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Nocturnal call from an owl"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOOTS",
+    "senses": [
+      {
+        "meaning": "owl calls",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Calls from an owl"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HOP",
     "senses": [
       {
@@ -37204,6 +39976,20 @@
         ],
         "clues": [
           "Wishes that a desired outcome will occur"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOPS",
+    "senses": [
+      {
+        "meaning": "brewing flowers",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Flowers added to beer for flavor and bitterness"
         ]
       }
     ]
@@ -37293,6 +40079,34 @@
     ]
   },
   {
+    "answer": "HOSED",
+    "senses": [
+      {
+        "meaning": "sprayed with water",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Sprayed with water from a flexible tube"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOSES",
+    "senses": [
+      {
+        "meaning": "flexible tubes",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Flexible tubes used to water a garden"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HOST",
     "senses": [
       {
@@ -37358,6 +40172,34 @@
     ]
   },
   {
+    "answer": "HOTLY",
+    "senses": [
+      {
+        "meaning": "heatedly",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "With great vehemence, as in a dispute"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOUND",
+    "senses": [
+      {
+        "meaning": "pursue relentlessly",
+        "topics": [
+          "relationships"
+        ],
+        "clues": [
+          "Pester without letting up"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HOUR",
     "senses": [
       {
@@ -37414,6 +40256,20 @@
     ]
   },
   {
+    "answer": "HOVER",
+    "senses": [
+      {
+        "meaning": "remain suspended",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Stay aloft in one spot, as a helicopter"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HOW",
     "senses": [
       {
@@ -37428,6 +40284,20 @@
     ]
   },
   {
+    "answer": "HOWDY",
+    "senses": [
+      {
+        "meaning": "greeting",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Informal greeting associated with the American West"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HOWL",
     "senses": [
       {
@@ -37437,6 +40307,20 @@
         ],
         "clues": [
           "Wolf's call"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HOWLS",
+    "senses": [
+      {
+        "meaning": "long loud cries",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Long cries from a wolf"
         ]
       }
     ]
@@ -37484,6 +40368,34 @@
     ]
   },
   {
+    "answer": "HUBBY",
+    "senses": [
+      {
+        "meaning": "husband",
+        "topics": [
+          "family"
+        ],
+        "clues": [
+          "Husband, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HUBS",
+    "senses": [
+      {
+        "meaning": "central parts",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Central parts of wheels"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HUE",
     "senses": [
       {
@@ -37498,6 +40410,34 @@
     ]
   },
   {
+    "answer": "HUED",
+    "senses": [
+      {
+        "meaning": "colored",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Colored in a specified shade (golden-___)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HUES",
+    "senses": [
+      {
+        "meaning": "colors",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Tints of a sunset"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HUFF",
     "senses": [
       {
@@ -37507,6 +40447,34 @@
         ],
         "clues": [
           "Fit of offended annoyance"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HUFFS",
+    "senses": [
+      {
+        "meaning": "exhales sharply",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Breathes out sharply in annoyance"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HUFFY",
+    "senses": [
+      {
+        "meaning": "easily offended",
+        "topics": [
+          "personality"
+        ],
+        "clues": [
+          "Petulantly offended, informally"
         ]
       }
     ]
@@ -37555,6 +40523,20 @@
     ]
   },
   {
+    "answer": "HUGS",
+    "senses": [
+      {
+        "meaning": "embraces",
+        "topics": [
+          "relationships"
+        ],
+        "clues": [
+          "Warm embraces"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HUH",
     "senses": [
       {
@@ -37564,6 +40546,20 @@
         ],
         "clues": [
           "What you might say when you didn't catch that"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HULA",
+    "senses": [
+      {
+        "meaning": "Hawaiian dance",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Traditional Hawaiian dance with expressive hand gestures"
         ]
       }
     ]
@@ -37597,6 +40593,20 @@
     ]
   },
   {
+    "answer": "HULLS",
+    "senses": [
+      {
+        "meaning": "ship bodies",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Main bodies of ships"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HUM",
     "senses": [
       {
@@ -37625,6 +40635,20 @@
     ]
   },
   {
+    "answer": "HUMID",
+    "senses": [
+      {
+        "meaning": "moist",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Like air heavy with water vapor"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HUMOR",
     "senses": [
       {
@@ -37634,6 +40658,76 @@
         ],
         "clues": [
           "Quality that makes something funny, in American spelling"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HUMP",
+    "senses": [
+      {
+        "meaning": "rounded projection",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Rounded rise on a camel's back"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HUMPH",
+    "senses": [
+      {
+        "meaning": "expression of disapproval",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Sound expressing skepticism or displeasure"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HUMPS",
+    "senses": [
+      {
+        "meaning": "rounded projections",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Rounded rises on a Bactrian camel"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HUMUS",
+    "senses": [
+      {
+        "meaning": "organic soil material",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Decomposed organic material in soil"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HUNCH",
+    "senses": [
+      {
+        "meaning": "intuition",
+        "topics": [
+          "psychology"
+        ],
+        "clues": [
+          "Feeling that something is true without clear evidence"
         ]
       }
     ]
@@ -37662,6 +40756,20 @@
         ],
         "clues": [
           "Big chunk of bread, for instance"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HUNKS",
+    "senses": [
+      {
+        "meaning": "large pieces",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Large chunks of cheese"
         ]
       }
     ]
@@ -37704,6 +40812,20 @@
         ],
         "clues": [
           "Throw with great force"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HURLS",
+    "senses": [
+      {
+        "meaning": "throws forcefully",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Throws with great force"
         ]
       }
     ]
@@ -37765,6 +40887,34 @@
     ]
   },
   {
+    "answer": "HUSK",
+    "senses": [
+      {
+        "meaning": "outer covering",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Outer covering peeled from an ear of corn"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HUSKS",
+    "senses": [
+      {
+        "meaning": "outer coverings",
+        "topics": [
+          "plants"
+        ],
+        "clues": [
+          "Dry outer coverings of corn ears"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HUT",
     "senses": [
       {
@@ -37774,6 +40924,34 @@
         ],
         "clues": [
           "A simple cabin on a beach"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HUTCH",
+    "senses": [
+      {
+        "meaning": "small animal enclosure",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Cage-like enclosure for a pet rabbit"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HUTS",
+    "senses": [
+      {
+        "meaning": "small shelters",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Simple small shelters"
         ]
       }
     ]
@@ -37793,6 +40971,20 @@
     ]
   },
   {
+    "answer": "HYENA",
+    "senses": [
+      {
+        "meaning": "carnivore",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "African carnivore known for its cackling call"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "HYMN",
     "senses": [
       {
@@ -37802,6 +40994,20 @@
         ],
         "clues": [
           "Song sung during worship"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HYMNS",
+    "senses": [
+      {
+        "meaning": "religious songs",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Songs sung in worship"
         ]
       }
     ]
@@ -37914,6 +41120,34 @@
         ],
         "clues": [
           "What melts in a cold drink"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ICED",
+    "senses": [
+      {
+        "meaning": "chilled with ice",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Chilled, as a summer coffee"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ICES",
+    "senses": [
+      {
+        "meaning": "covers with frosting",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Puts a sweet coating on a cake"
         ]
       }
     ]
@@ -38180,6 +41414,20 @@
     ]
   },
   {
+    "answer": "IDLY",
+    "senses": [
+      {
+        "meaning": "without purpose",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Without any particular purpose"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "IDO",
     "senses": [
       {
@@ -38190,6 +41438,20 @@
         "clues": [
           "Two words at a wedding altar",
           "Wedding response to the officiant"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "IDOL",
+    "senses": [
+      {
+        "meaning": "object of adoration",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Person admired to the point of devotion"
         ]
       }
     ]
@@ -38209,6 +41471,20 @@
     ]
   },
   {
+    "answer": "IDYL",
+    "senses": [
+      {
+        "meaning": "peaceful scene",
+        "topics": [
+          "literature"
+        ],
+        "clues": [
+          "Peaceful pastoral scene, in an alternative spelling"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "IFFY",
     "senses": [
       {
@@ -38218,6 +41494,34 @@
         ],
         "clues": [
           "Far from guaranteed, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "IGLOO",
+    "senses": [
+      {
+        "meaning": "snow dwelling",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Dome-shaped shelter built from blocks of snow"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ILEUM",
+    "senses": [
+      {
+        "meaning": "intestinal segment",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Final section of the small intestine"
         ]
       }
     ]
@@ -38274,6 +41578,20 @@
         ],
         "clues": [
           "Leader of prayers at a mosque"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "IMBUE",
+    "senses": [
+      {
+        "meaning": "permeate with feeling",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Fill with a particular spirit or quality"
         ]
       }
     ]
@@ -38363,6 +41681,34 @@
     ]
   },
   {
+    "answer": "INAPT",
+    "senses": [
+      {
+        "meaning": "unsuitable",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Ill-suited to the occasion"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INBOX",
+    "senses": [
+      {
+        "meaning": "message receptacle",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Folder where new email arrives"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "INCH",
     "senses": [
       {
@@ -38420,6 +41766,20 @@
     ]
   },
   {
+    "answer": "INDIE",
+    "senses": [
+      {
+        "meaning": "independent production",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Film made outside the major studio system, informally"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "INERT",
     "senses": [
       {
@@ -38462,6 +41822,20 @@
     ]
   },
   {
+    "answer": "INGOT",
+    "senses": [
+      {
+        "meaning": "cast metal mass",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Cast block of metal"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "ININK",
     "senses": [
       {
@@ -38485,6 +41859,34 @@
         ],
         "clues": [
           "What a fountain pen holds"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INKED",
+    "senses": [
+      {
+        "meaning": "signed",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Signed, as a deal, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INKER",
+    "senses": [
+      {
+        "meaning": "comic artist",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Comic artist who finishes a penciled drawing with ink"
         ]
       }
     ]
@@ -38644,6 +42046,20 @@
     ]
   },
   {
+    "answer": "INTRO",
+    "senses": [
+      {
+        "meaning": "introduction",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Opening section of a song, in brief"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "INTWO",
     "senses": [
       {
@@ -38673,6 +42089,20 @@
     ]
   },
   {
+    "answer": "IONIC",
+    "senses": [
+      {
+        "meaning": "relating to ions",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Like a bond formed by attraction between oppositely charged ions"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "IOTA",
     "senses": [
       {
@@ -38682,6 +42112,20 @@
         ],
         "clues": [
           "Tiny amount (not one ___)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "IOTAS",
+    "senses": [
+      {
+        "meaning": "tiny amounts",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Minuscule amounts"
         ]
       }
     ]
@@ -38836,6 +42280,20 @@
         ],
         "clues": [
           "Annoy or irritate"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "IRKED",
+    "senses": [
+      {
+        "meaning": "annoyed",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Mildly irritated"
         ]
       }
     ]
@@ -39024,6 +42482,20 @@
     ]
   },
   {
+    "answer": "ITCHY",
+    "senses": [
+      {
+        "meaning": "causing an itch",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Making one want to scratch"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "ITEM",
     "senses": [
       {
@@ -39061,6 +42533,34 @@
         ],
         "clues": [
           "The cat chased ___ tail"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "IVIES",
+    "senses": [
+      {
+        "meaning": "climbing plants",
+        "topics": [
+          "plants"
+        ],
+        "clues": [
+          "Climbing plants that may cling to brick walls"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "IVORY",
+    "senses": [
+      {
+        "meaning": "tusk material",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Hard material forming an elephant's tusks"
         ]
       }
     ]
@@ -39108,6 +42608,20 @@
     ]
   },
   {
+    "answer": "JABOT",
+    "senses": [
+      {
+        "meaning": "frilled neckwear",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Decorative frill worn at the front of a shirt"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "JACK",
     "senses": [
       {
@@ -39122,6 +42636,20 @@
     ]
   },
   {
+    "answer": "JACKS",
+    "senses": [
+      {
+        "meaning": "lifting devices",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Devices used to lift cars for tire changes"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "JADE",
     "senses": [
       {
@@ -39131,6 +42659,20 @@
         ],
         "clues": [
           "Green gemstone, often carved"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "JADED",
+    "senses": [
+      {
+        "meaning": "weary from excess",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Bored through overexposure"
         ]
       }
     ]
@@ -39173,6 +42715,20 @@
         ],
         "clues": [
           "Place where a person may be held before trial"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "JAILS",
+    "senses": [
+      {
+        "meaning": "detention facilities",
+        "topics": [
+          "law"
+        ],
+        "clues": [
+          "Places where people may be held awaiting trial"
         ]
       }
     ]
@@ -39229,6 +42785,20 @@
     ]
   },
   {
+    "answer": "JAMMY",
+    "senses": [
+      {
+        "meaning": "like jam",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Thick and fruit-rich, as a filling"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "JAMS",
     "senses": [
       {
@@ -39280,6 +42850,20 @@
     ]
   },
   {
+    "answer": "JARS",
+    "senses": [
+      {
+        "meaning": "glass containers",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Containers for jam or preserves"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "JAUNT",
     "senses": [
       {
@@ -39322,6 +42906,20 @@
     ]
   },
   {
+    "answer": "JAWS",
+    "senses": [
+      {
+        "meaning": "mouth structures",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Structures containing the teeth"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "JAY",
     "senses": [
       {
@@ -39336,6 +42934,20 @@
     ]
   },
   {
+    "answer": "JAYS",
+    "senses": [
+      {
+        "meaning": "corvid birds",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Colorful birds related to crows"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "JAZZ",
     "senses": [
       {
@@ -39345,6 +42957,20 @@
         ],
         "clues": [
           "Music associated with swing and improvisation"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "JAZZY",
+    "senses": [
+      {
+        "meaning": "lively showy",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Lively and showy, informally"
         ]
       }
     ]
@@ -39393,6 +43019,48 @@
     ]
   },
   {
+    "answer": "JEEPS",
+    "senses": [
+      {
+        "meaning": "utility vehicles",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Rugged military-style vehicles"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "JEER",
+    "senses": [
+      {
+        "meaning": "mocking cry",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Derisive shout from a crowd"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "JEERS",
+    "senses": [
+      {
+        "meaning": "mocking cries",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Derisive shouts from spectators"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "JEEZ",
     "senses": [
       {
@@ -39416,6 +43084,20 @@
         ],
         "clues": [
           "Firm up, like gelatin as it cools"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "JELLS",
+    "senses": [
+      {
+        "meaning": "solidifies",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Sets into a jellylike consistency"
         ]
       }
     ]
@@ -39473,6 +43155,34 @@
     ]
   },
   {
+    "answer": "JERKS",
+    "senses": [
+      {
+        "meaning": "sudden movements",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Abrupt tugs"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "JERKY",
+    "senses": [
+      {
+        "meaning": "dried meat",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Dried strips of meat"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "JEST",
     "senses": [
       {
@@ -39487,6 +43197,20 @@
     ]
   },
   {
+    "answer": "JESTS",
+    "senses": [
+      {
+        "meaning": "jokes",
+        "topics": [
+          "humor"
+        ],
+        "clues": [
+          "Remarks made in fun"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "JET",
     "senses": [
       {
@@ -39496,6 +43220,34 @@
         ],
         "clues": [
           "Plane powered by jet engines"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "JETS",
+    "senses": [
+      {
+        "meaning": "aircraft",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Aircraft powered by turbines producing thrust"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "JETTY",
+    "senses": [
+      {
+        "meaning": "structure extending into water",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Structure projecting from the shore into water"
         ]
       }
     ]
@@ -39538,6 +43290,34 @@
         ],
         "clues": [
           "Be consistent (___ with)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "JIBED",
+    "senses": [
+      {
+        "meaning": "agreed",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Was in accord (___ with)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "JIBES",
+    "senses": [
+      {
+        "meaning": "agrees",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Is consistent (___ with)"
         ]
       }
     ]
@@ -39613,6 +43393,20 @@
     ]
   },
   {
+    "answer": "JILTS",
+    "senses": [
+      {
+        "meaning": "abandons lover",
+        "topics": [
+          "relationships"
+        ],
+        "clues": [
+          "Suddenly abandons a romantic partner"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "JINX",
     "senses": [
       {
@@ -39637,6 +43431,20 @@
         ],
         "clues": [
           "Lively dance associated with swing music"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "JIVED",
+    "senses": [
+      {
+        "meaning": "danced to swing",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Danced energetically to swing music"
         ]
       }
     ]
@@ -39684,6 +43492,20 @@
     ]
   },
   {
+    "answer": "JOCKS",
+    "senses": [
+      {
+        "meaning": "athletic people",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Sports enthusiasts, informally"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "JOE",
     "senses": [
       {
@@ -39707,6 +43529,20 @@
         ],
         "clues": [
           "Go for a gentle run"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "JOGS",
+    "senses": [
+      {
+        "meaning": "runs lightly",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Runs at a gentle pace"
         ]
       }
     ]
@@ -39796,6 +43632,20 @@
     ]
   },
   {
+    "answer": "JOKER",
+    "senses": [
+      {
+        "meaning": "wild card",
+        "topics": [
+          "games"
+        ],
+        "clues": [
+          "Playing card often used as a wild card"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "JOKES",
     "senses": [
       {
@@ -39834,6 +43684,34 @@
         "clues": [
           "Merry and cheerful",
           "Like a Santa with a hearty laugh"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "JOLT",
+    "senses": [
+      {
+        "meaning": "sudden shock",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Sudden bump felt when a vehicle hits a pothole"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "JOLTS",
+    "senses": [
+      {
+        "meaning": "sudden shocks",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Sudden shocks or abrupt movements"
         ]
       }
     ]
@@ -39895,6 +43773,20 @@
     ]
   },
   {
+    "answer": "JOTS",
+    "senses": [
+      {
+        "meaning": "writes briefly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Writes quickly (___ down)"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "JOULE",
     "senses": [
       {
@@ -39937,6 +43829,20 @@
     ]
   },
   {
+    "answer": "JOWLS",
+    "senses": [
+      {
+        "meaning": "lower cheeks",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Fleshy lower cheeks"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "JOY",
     "senses": [
       {
@@ -39946,6 +43852,20 @@
         ],
         "clues": [
           "A feeling of great delight"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "JOYS",
+    "senses": [
+      {
+        "meaning": "delights",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Sources of happiness"
         ]
       }
     ]
@@ -39993,6 +43913,20 @@
     ]
   },
   {
+    "answer": "JUGS",
+    "senses": [
+      {
+        "meaning": "pouring vessels",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Handled vessels with pouring lips"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "JUICE",
     "senses": [
       {
@@ -40007,6 +43941,20 @@
     ]
   },
   {
+    "answer": "JUICY",
+    "senses": [
+      {
+        "meaning": "full of juice",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Like a perfectly ripe peach"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "JUJU",
     "senses": [
       {
@@ -40016,6 +43964,20 @@
         ],
         "clues": [
           "Magical influence, as in bad ___"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "JUMBO",
+    "senses": [
+      {
+        "meaning": "very large",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Extra-large, as a family-size bag of popcorn"
         ]
       }
     ]
@@ -40049,6 +44011,20 @@
     ]
   },
   {
+    "answer": "JUMPY",
+    "senses": [
+      {
+        "meaning": "nervous",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Easily startled"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "JUNK",
     "senses": [
       {
@@ -40072,6 +44048,34 @@
         ],
         "clues": [
           "Roman counterpart of Hera"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "JUNTA",
+    "senses": [
+      {
+        "meaning": "military government",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Group ruling a country after a military takeover"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "JUROR",
+    "senses": [
+      {
+        "meaning": "jury member",
+        "topics": [
+          "law"
+        ],
+        "clues": [
+          "Person selected to hear evidence at a trial"
         ]
       }
     ]
@@ -40133,6 +44137,20 @@
     ]
   },
   {
+    "answer": "KABOB",
+    "senses": [
+      {
+        "meaning": "skewered food",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Grilled food on a skewer, alternative U.S. spelling"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "KABUL",
     "senses": [
       {
@@ -40170,6 +44188,34 @@
         ],
         "clues": [
           "Mexican painter known for her self-portraits"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "KAPPA",
+    "senses": [
+      {
+        "meaning": "Greek letter",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Greek letter after iota"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "KARAT",
+    "senses": [
+      {
+        "meaning": "gold purity unit",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Unit for expressing gold purity"
         ]
       }
     ]
@@ -40273,6 +44319,20 @@
     ]
   },
   {
+    "answer": "KEELS",
+    "senses": [
+      {
+        "meaning": "ship structural members",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Longitudinal structural members along ship bottoms"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "KEEN",
     "senses": [
       {
@@ -40282,6 +44342,20 @@
         ],
         "clues": [
           "Very eager to participate"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "KEENS",
+    "senses": [
+      {
+        "meaning": "wails",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Wails in grief"
         ]
       }
     ]
@@ -40343,6 +44417,20 @@
     ]
   },
   {
+    "answer": "KEMPT",
+    "senses": [
+      {
+        "meaning": "neatly maintained",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Neat and well-groomed"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "KEN",
     "senses": [
       {
@@ -40352,6 +44440,20 @@
         ],
         "clues": [
           "Beyond one's ___: outside one's knowledge"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "KENDO",
+    "senses": [
+      {
+        "meaning": "Japanese martial art",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Japanese martial art practiced with bamboo swords"
         ]
       }
     ]
@@ -40380,6 +44482,20 @@
         ],
         "clues": [
           "Held on to instead of giving away"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "KERBS",
+    "senses": [
+      {
+        "meaning": "raised roadside edges",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Raised roadside edges, in British spelling"
         ]
       }
     ]
@@ -40436,6 +44552,20 @@
         ],
         "clues": [
           "The black and white parts of a piano"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "KHAKI",
+    "senses": [
+      {
+        "meaning": "dusty tan color",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Dusty tan shade of many uniforms"
         ]
       }
     ]
@@ -40506,6 +44636,20 @@
     ]
   },
   {
+    "answer": "KIDDO",
+    "senses": [
+      {
+        "meaning": "affectionate address",
+        "topics": [
+          "family"
+        ],
+        "clues": [
+          "Affectionate way to address a youngster"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "KIDS",
     "senses": [
       {
@@ -40566,6 +44710,34 @@
         ],
         "clues": [
           "High-temperature ovens used to fire clay"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "KILOS",
+    "senses": [
+      {
+        "meaning": "kilograms",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Units a metric bathroom scale may show, in brief"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "KILTS",
+    "senses": [
+      {
+        "meaning": "pleated garments",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Pleated garments associated with Scottish dress"
         ]
       }
     ]
@@ -40664,6 +44836,34 @@
     ]
   },
   {
+    "answer": "KINKS",
+    "senses": [
+      {
+        "meaning": "sharp bends",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Sharp bends in a flexible tube"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "KINKY",
+    "senses": [
+      {
+        "meaning": "tightly curled",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Tightly curled, as hair"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "KIOSK",
     "senses": [
       {
@@ -40749,6 +44949,20 @@
     ]
   },
   {
+    "answer": "KITES",
+    "senses": [
+      {
+        "meaning": "windborne toys",
+        "topics": [
+          "games"
+        ],
+        "clues": [
+          "Tethered toys flown in the wind"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "KITH",
     "senses": [
       {
@@ -40777,6 +44991,20 @@
     ]
   },
   {
+    "answer": "KITTY",
+    "senses": [
+      {
+        "meaning": "shared fund",
+        "topics": [
+          "finance"
+        ],
+        "clues": [
+          "Shared pot of money, informally"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "KIWI",
     "senses": [
       {
@@ -40787,6 +45015,20 @@
         "clues": [
           "Fuzzy brown fruit with green flesh",
           "Fruit often scooped from its skin with a spoon"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "KIWIS",
+    "senses": [
+      {
+        "meaning": "New Zealand flightless birds",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Flightless birds native to New Zealand"
         ]
       }
     ]
@@ -40862,6 +45104,20 @@
     ]
   },
   {
+    "answer": "KNEEL",
+    "senses": [
+      {
+        "meaning": "rest on knees",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Get down on one's knees"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "KNEES",
     "senses": [
       {
@@ -40890,6 +45146,20 @@
     ]
   },
   {
+    "answer": "KNELT",
+    "senses": [
+      {
+        "meaning": "rested on knees",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Went down on one's knees"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "KNEW",
     "senses": [
       {
@@ -40913,6 +45183,34 @@
         ],
         "clues": [
           "Utensil with a blade for cutting food"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "KNITS",
+    "senses": [
+      {
+        "meaning": "creates fabric with needles",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Makes fabric with a pair of needles"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "KNOBS",
+    "senses": [
+      {
+        "meaning": "rounded handles",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Rounded handles on cabinet doors"
         ]
       }
     ]
@@ -41100,6 +45398,34 @@
     ]
   },
   {
+    "answer": "KOOKS",
+    "senses": [
+      {
+        "meaning": "eccentric people",
+        "topics": [
+          "personality"
+        ],
+        "clues": [
+          "Eccentrics, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "KOOKY",
+    "senses": [
+      {
+        "meaning": "eccentric",
+        "topics": [
+          "personality"
+        ],
+        "clues": [
+          "Amusingly eccentric, informally"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "KOREA",
     "senses": [
       {
@@ -41114,6 +45440,20 @@
     ]
   },
   {
+    "answer": "KORMA",
+    "senses": [
+      {
+        "meaning": "South Asian dish",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "South Asian dish often made with a mild creamy sauce"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "KOTO",
     "senses": [
       {
@@ -41123,6 +45463,20 @@
         ],
         "clues": [
           "Japanese instrument played by plucking strings on a long wooden body"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "KRILL",
+    "senses": [
+      {
+        "meaning": "small crustaceans",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Tiny shrimp-like creatures eaten by many whales"
         ]
       }
     ]
@@ -41227,6 +45581,20 @@
     ]
   },
   {
+    "answer": "LACED",
+    "senses": [
+      {
+        "meaning": "threaded with laces",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Threaded through eyelets"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LACES",
     "senses": [
       {
@@ -41278,6 +45646,20 @@
         ],
         "clues": [
           "Young fellow"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LADEN",
+    "senses": [
+      {
+        "meaning": "heavily loaded",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Weighed down with cargo"
         ]
       }
     ]
@@ -41395,6 +45777,48 @@
     ]
   },
   {
+    "answer": "LAIRD",
+    "senses": [
+      {
+        "meaning": "Scottish landowner",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Scottish landed proprietor"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LAIRS",
+    "senses": [
+      {
+        "meaning": "animal dens",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Wild animals' hiding places"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LAITY",
+    "senses": [
+      {
+        "meaning": "non-clergy members",
+        "topics": [
+          "religion"
+        ],
+        "clues": [
+          "Members of a religious community who are not clergy"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LAKE",
     "senses": [
       {
@@ -41404,6 +45828,20 @@
         ],
         "clues": [
           "Body of water surrounded by land"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LAKES",
+    "senses": [
+      {
+        "meaning": "inland water bodies",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Bodies of water surrounded by land"
         ]
       }
     ]
@@ -41437,6 +45875,20 @@
     ]
   },
   {
+    "answer": "LAMAS",
+    "senses": [
+      {
+        "meaning": "Tibetan Buddhist teachers",
+        "topics": [
+          "religion"
+        ],
+        "clues": [
+          "Spiritual teachers in Tibetan Buddhism"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LAMB",
     "senses": [
       {
@@ -41447,6 +45899,20 @@
         "clues": [
           "Mary's little companion",
           "A ewe's offspring"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LAMBS",
+    "senses": [
+      {
+        "meaning": "young sheep",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Young sheep in a spring pasture"
         ]
       }
     ]
@@ -41466,6 +45932,20 @@
     ]
   },
   {
+    "answer": "LAMPS",
+    "senses": [
+      {
+        "meaning": "lighting devices",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Lights placed on bedside tables"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LAN",
     "senses": [
       {
@@ -41475,6 +45955,20 @@
         ],
         "clues": [
           "Network connecting computers within an office, for short"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LANCE",
+    "senses": [
+      {
+        "meaning": "long spear",
+        "topics": [
+          "history"
+        ],
+        "clues": [
+          "Long spear used by mounted knights"
         ]
       }
     ]
@@ -41531,6 +46025,20 @@
     ]
   },
   {
+    "answer": "LANES",
+    "senses": [
+      {
+        "meaning": "narrow roads",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Narrow country roads"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LANKY",
     "senses": [
       {
@@ -41573,6 +46081,34 @@
     ]
   },
   {
+    "answer": "LAPEL",
+    "senses": [
+      {
+        "meaning": "jacket fold",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Fold of a jacket below the collar"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LAPSE",
+    "senses": [
+      {
+        "meaning": "temporary failure",
+        "topics": [
+          "psychology"
+        ],
+        "clues": [
+          "Momentary failure of concentration"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LARA",
     "senses": [
       {
@@ -41596,6 +46132,20 @@
         ],
         "clues": [
           "Conifer that sheds its needles in autumn"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LARDS",
+    "senses": [
+      {
+        "meaning": "adds fat to meat",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Inserts strips of fat into lean meat"
         ]
       }
     ]
@@ -41629,6 +46179,20 @@
     ]
   },
   {
+    "answer": "LARKS",
+    "senses": [
+      {
+        "meaning": "songbirds",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Songbirds that may sing while ascending in flight"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LASER",
     "senses": [
       {
@@ -41652,6 +46216,20 @@
         ],
         "clues": [
           "Hair along the eyelid"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LASSO",
+    "senses": [
+      {
+        "meaning": "rope loop",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Rope loop used to catch cattle"
         ]
       }
     ]
@@ -41727,6 +46305,20 @@
     ]
   },
   {
+    "answer": "LATEX",
+    "senses": [
+      {
+        "meaning": "milky plant fluid",
+        "topics": [
+          "plants"
+        ],
+        "clues": [
+          "Milky fluid tapped from rubber trees"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LATH",
     "senses": [
       {
@@ -41764,6 +46356,34 @@
         ],
         "clues": [
           "Thin strips that traditionally support plaster"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LATTE",
+    "senses": [
+      {
+        "meaning": "coffee drink",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Coffee drink made with espresso and steamed milk"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LAUDS",
+    "senses": [
+      {
+        "meaning": "praises",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Praises highly"
         ]
       }
     ]
@@ -41841,6 +46461,20 @@
     ]
   },
   {
+    "answer": "LAWNS",
+    "senses": [
+      {
+        "meaning": "grassy areas",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Grassy areas around houses"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LAWS",
     "senses": [
       {
@@ -41864,6 +46498,34 @@
         ],
         "clues": [
           "Not enforcing rules very firmly"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LAXER",
+    "senses": [
+      {
+        "meaning": "less strict",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Less rigorous about enforcing rules"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LAXLY",
+    "senses": [
+      {
+        "meaning": "without strictness",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Without much strictness"
         ]
       }
     ]
@@ -41906,6 +46568,20 @@
         ],
         "clues": [
           "Places a book flat on a table"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LAYUP",
+    "senses": [
+      {
+        "meaning": "basketball shot",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Close-range basketball shot taken while moving toward the basket"
         ]
       }
     ]
@@ -42032,6 +46708,20 @@
     ]
   },
   {
+    "answer": "LEAFY",
+    "senses": [
+      {
+        "meaning": "covered in leaves",
+        "topics": [
+          "plants"
+        ],
+        "clues": [
+          "Like a tree with abundant foliage"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LEAK",
     "senses": [
       {
@@ -42041,6 +46731,34 @@
         ],
         "clues": [
           "What a punctured hose does"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LEAKS",
+    "senses": [
+      {
+        "meaning": "allows liquid to escape",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Lets water escape through a crack"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LEAKY",
+    "senses": [
+      {
+        "meaning": "allowing escape",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Like a faucet that won't stop dripping"
         ]
       }
     ]
@@ -42074,6 +46792,20 @@
     ]
   },
   {
+    "answer": "LEANT",
+    "senses": [
+      {
+        "meaning": "inclined",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Inclined against a wall, in British spelling"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LEAP",
     "senses": [
       {
@@ -42088,6 +46820,34 @@
     ]
   },
   {
+    "answer": "LEAPS",
+    "senses": [
+      {
+        "meaning": "jumps",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Springs into the air"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LEAPT",
+    "senses": [
+      {
+        "meaning": "jumped",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Sprang across a stream"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LEARN",
     "senses": [
       {
@@ -42097,6 +46857,34 @@
         ],
         "clues": [
           "Acquire knowledge of a subject"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LEASE",
+    "senses": [
+      {
+        "meaning": "rental contract",
+        "topics": [
+          "law"
+        ],
+        "clues": [
+          "Contract for renting an apartment"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LEASH",
+    "senses": [
+      {
+        "meaning": "animal restraint",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Strap used to restrain a dog on a walk"
         ]
       }
     ]
@@ -42200,6 +46988,34 @@
     ]
   },
   {
+    "answer": "LEEKS",
+    "senses": [
+      {
+        "meaning": "allium vegetables",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Long-stemmed onion relatives used in soup"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LEERS",
+    "senses": [
+      {
+        "meaning": "unpleasant looks",
+        "topics": [
+          "relationships"
+        ],
+        "clues": [
+          "Unpleasant, suggestive looks"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LEERY",
     "senses": [
       {
@@ -42242,6 +47058,34 @@
     ]
   },
   {
+    "answer": "LEFTS",
+    "senses": [
+      {
+        "meaning": "left turns",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Turns opposite rights"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LEFTY",
+    "senses": [
+      {
+        "meaning": "left-handed person",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Person who writes with the left hand, informally"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LEG",
     "senses": [
       {
@@ -42265,6 +47109,20 @@
         ],
         "clues": [
           "Permitted by law"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LEGGY",
+    "senses": [
+      {
+        "meaning": "long-legged",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Having unusually long legs"
         ]
       }
     ]
@@ -42322,6 +47180,20 @@
     ]
   },
   {
+    "answer": "LEMMA",
+    "senses": [
+      {
+        "meaning": "auxiliary theorem",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Proposition proved in aid of a larger theorem"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LEMON",
     "senses": [
       {
@@ -42331,6 +47203,20 @@
         ],
         "clues": [
           "Yellow citrus fruit"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LEMUR",
+    "senses": [
+      {
+        "meaning": "primate",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Primate native to Madagascar"
         ]
       }
     ]
@@ -42387,6 +47273,20 @@
         ],
         "clues": [
           "Allowed someone to borrow"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LENTO",
+    "senses": [
+      {
+        "meaning": "slow tempo",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Slowly, in musical directions"
         ]
       }
     ]
@@ -42490,6 +47390,34 @@
     ]
   },
   {
+    "answer": "LETUP",
+    "senses": [
+      {
+        "meaning": "relaxation",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Pause or easing in persistent rain"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LEVEE",
+    "senses": [
+      {
+        "meaning": "flood embankment",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Raised embankment that protects against river flooding"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LEVEL",
     "senses": [
       {
@@ -42499,6 +47427,20 @@
         ],
         "clues": [
           "Like a surface on which a marble won't roll"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LEVER",
+    "senses": [
+      {
+        "meaning": "simple machine",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Rigid bar that pivots on a fulcrum"
         ]
       }
     ]
@@ -42532,6 +47474,20 @@
     ]
   },
   {
+    "answer": "LIANA",
+    "senses": [
+      {
+        "meaning": "woody climbing vine",
+        "topics": [
+          "plants"
+        ],
+        "clues": [
+          "Woody vine climbing through a tropical forest"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LIAR",
     "senses": [
       {
@@ -42541,6 +47497,20 @@
         ],
         "clues": [
           "Someone who knowingly tells falsehoods"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LIARS",
+    "senses": [
+      {
+        "meaning": "untruthful people",
+        "topics": [
+          "personality"
+        ],
+        "clues": [
+          "People who deliberately tell untruths"
         ]
       }
     ]
@@ -42569,6 +47539,20 @@
         ],
         "clues": [
           "Tiny insects a fine-tooth comb may remove"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LICKS",
+    "senses": [
+      {
+        "meaning": "passes tongue over",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Passes the tongue over an ice cream cone"
         ]
       }
     ]
@@ -42616,6 +47600,20 @@
     ]
   },
   {
+    "answer": "LIEGE",
+    "senses": [
+      {
+        "meaning": "feudal superior",
+        "topics": [
+          "history"
+        ],
+        "clues": [
+          "Lord owed feudal allegiance"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LIEIN",
     "senses": [
       {
@@ -42639,6 +47637,20 @@
         ],
         "clues": [
           "Claim against property as security for a debt"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LIENS",
+    "senses": [
+      {
+        "meaning": "legal claims",
+        "topics": [
+          "law"
+        ],
+        "clues": [
+          "Legal claims on property securing debts"
         ]
       }
     ]
@@ -42690,6 +47702,20 @@
         ],
         "clues": [
           "What begins at birth and ends at death"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LIFER",
+    "senses": [
+      {
+        "meaning": "life sentence prisoner",
+        "topics": [
+          "law"
+        ],
+        "clues": [
+          "Prisoner serving a life sentence, informally"
         ]
       }
     ]
@@ -42802,6 +47828,20 @@
     ]
   },
   {
+    "answer": "LILAC",
+    "senses": [
+      {
+        "meaning": "flowering shrub",
+        "topics": [
+          "plants"
+        ],
+        "clues": [
+          "Fragrant shrub that bears clusters of pale purple flowers"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LILT",
     "senses": [
       {
@@ -42900,6 +47940,34 @@
     ]
   },
   {
+    "answer": "LIMED",
+    "senses": [
+      {
+        "meaning": "treated with lime",
+        "topics": [
+          "plants"
+        ],
+        "clues": [
+          "Treated acidic soil with an alkaline mineral"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LIMES",
+    "senses": [
+      {
+        "meaning": "citrus fruits",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Green citrus fruits often squeezed over tacos"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LIMIT",
     "senses": [
       {
@@ -42910,6 +47978,34 @@
         ],
         "clues": [
           "Maximum permitted amount"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LIMOS",
+    "senses": [
+      {
+        "meaning": "limousines",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Long luxury cars, in brief"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LIMPS",
+    "senses": [
+      {
+        "meaning": "walks unevenly",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Walks unevenly because of a sore leg"
         ]
       }
     ]
@@ -42961,6 +48057,20 @@
         ],
         "clues": [
           "Fabric woven from flax fibers"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LINER",
+    "senses": [
+      {
+        "meaning": "lining",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Protective inner layer of a jacket"
         ]
       }
     ]
@@ -43064,6 +48174,20 @@
         ],
         "clues": [
           "Big cat whose males often have manes"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LIONS",
+    "senses": [
+      {
+        "meaning": "large cats",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Big cats that live in prides"
         ]
       }
     ]
@@ -43200,6 +48324,34 @@
     ]
   },
   {
+    "answer": "LITHE",
+    "senses": [
+      {
+        "meaning": "supple",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Supple and graceful in movement"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LITRE",
+    "senses": [
+      {
+        "meaning": "volume unit",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Metric volume unit, in British spelling"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LIVE",
     "senses": [
       {
@@ -43228,6 +48380,20 @@
     ]
   },
   {
+    "answer": "LIVEN",
+    "senses": [
+      {
+        "meaning": "make lively",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Make more animated (___ up)"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LIVER",
     "senses": [
       {
@@ -43251,6 +48417,34 @@
         ],
         "clues": [
           "What a cat is proverbially said to have nine of"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LIVID",
+    "senses": [
+      {
+        "meaning": "furious",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Extremely angry"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LLAMA",
+    "senses": [
+      {
+        "meaning": "South American camelid",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "South American pack animal related to the camel"
         ]
       }
     ]
@@ -43312,6 +48506,20 @@
     ]
   },
   {
+    "answer": "LOAMY",
+    "senses": [
+      {
+        "meaning": "rich in loam",
+        "topics": [
+          "plants"
+        ],
+        "clues": [
+          "Like fertile, crumbly garden soil"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LOAN",
     "senses": [
       {
@@ -43340,6 +48548,20 @@
     ]
   },
   {
+    "answer": "LOATH",
+    "senses": [
+      {
+        "meaning": "reluctant",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Very reluctant (___ to admit)"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LOB",
     "senses": [
       {
@@ -43363,6 +48585,34 @@
         ],
         "clues": [
           "Hotel area where guests check in"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LOBED",
+    "senses": [
+      {
+        "meaning": "divided into lobes",
+        "topics": [
+          "plants"
+        ],
+        "clues": [
+          "Like an oak leaf with rounded divisions"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LOBES",
+    "senses": [
+      {
+        "meaning": "rounded divisions",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Rounded divisions of the brain"
         ]
       }
     ]
@@ -43433,6 +48683,20 @@
     ]
   },
   {
+    "answer": "LOCUS",
+    "senses": [
+      {
+        "meaning": "location",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Position or place, in formal usage"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LODE",
     "senses": [
       {
@@ -43475,6 +48739,20 @@
     ]
   },
   {
+    "answer": "LOFTS",
+    "senses": [
+      {
+        "meaning": "upper storage spaces",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Spaces above the main floor of a barn"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LOFTY",
     "senses": [
       {
@@ -43512,6 +48790,20 @@
         ],
         "clues": [
           "Theater seating box"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LOGES",
+    "senses": [
+      {
+        "meaning": "theater boxes",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Small theater seating boxes"
         ]
       }
     ]
@@ -43574,6 +48866,20 @@
     ]
   },
   {
+    "answer": "LOGOS",
+    "senses": [
+      {
+        "meaning": "identifying symbols",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Distinctive symbols identifying companies"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LOGS",
     "senses": [
       {
@@ -43597,6 +48903,20 @@
         ],
         "clues": [
           "Cut of meat from the area along the back"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LOINS",
+    "senses": [
+      {
+        "meaning": "body regions",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Parts of the body near the lower back"
         ]
       }
     ]
@@ -43645,6 +48965,34 @@
     ]
   },
   {
+    "answer": "LOLLS",
+    "senses": [
+      {
+        "meaning": "reclines lazily",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Lounges in a relaxed posture"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LONER",
+    "senses": [
+      {
+        "meaning": "solitary person",
+        "topics": [
+          "personality"
+        ],
+        "clues": [
+          "Person who generally prefers their own company"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LONG",
     "senses": [
       {
@@ -43654,6 +49002,20 @@
         ],
         "clues": [
           "Not short in duration or distance"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LONGS",
+    "senses": [
+      {
+        "meaning": "yearns",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Yearns (___ for)"
         ]
       }
     ]
@@ -43729,6 +49091,20 @@
     ]
   },
   {
+    "answer": "LOONS",
+    "senses": [
+      {
+        "meaning": "diving birds",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Waterbirds known for haunting calls on northern lakes"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LOOP",
     "senses": [
       {
@@ -43766,6 +49142,20 @@
     ]
   },
   {
+    "answer": "LOOPY",
+    "senses": [
+      {
+        "meaning": "eccentric",
+        "topics": [
+          "personality"
+        ],
+        "clues": [
+          "A little eccentric, informally"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LOOSE",
     "senses": [
       {
@@ -43789,6 +49179,34 @@
         ],
         "clues": [
           "Cut off a tree branch (___ off)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LOPED",
+    "senses": [
+      {
+        "meaning": "moved in long strides",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Ran with long, bounding strides"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LOPES",
+    "senses": [
+      {
+        "meaning": "moves in long strides",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Runs with easy, bounding strides"
         ]
       }
     ]
@@ -43836,6 +49254,20 @@
     ]
   },
   {
+    "answer": "LORIS",
+    "senses": [
+      {
+        "meaning": "primate",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Small nocturnal primate of South or Southeast Asia"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LORRY",
     "senses": [
       {
@@ -43864,6 +49296,20 @@
     ]
   },
   {
+    "answer": "LOSER",
+    "senses": [
+      {
+        "meaning": "one who loses",
+        "topics": [
+          "games"
+        ],
+        "clues": [
+          "Competitor who doesn't win"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LOSES",
     "senses": [
       {
@@ -43887,6 +49333,20 @@
         ],
         "clues": [
           "Opposite of a gain"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LOSSY",
+    "senses": [
+      {
+        "meaning": "losing information",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Like image compression that discards some data"
         ]
       }
     ]
@@ -43934,6 +49394,20 @@
     ]
   },
   {
+    "answer": "LOTUS",
+    "senses": [
+      {
+        "meaning": "aquatic plant",
+        "topics": [
+          "plants"
+        ],
+        "clues": [
+          "Aquatic plant with large flowers and round leaves"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LOUD",
     "senses": [
       {
@@ -43971,6 +49445,20 @@
         ],
         "clues": [
           "Of very poor quality, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LOUTS",
+    "senses": [
+      {
+        "meaning": "uncouth people",
+        "topics": [
+          "personality"
+        ],
+        "clues": [
+          "Boorish individuals"
         ]
       }
     ]
@@ -44158,6 +49646,20 @@
     ]
   },
   {
+    "answer": "LUCRE",
+    "senses": [
+      {
+        "meaning": "money",
+        "topics": [
+          "finance"
+        ],
+        "clues": [
+          "Money, especially when regarded as sordid"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LUG",
     "senses": [
       {
@@ -44167,6 +49669,20 @@
         ],
         "clues": [
           "Carry with effort"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LULLS",
+    "senses": [
+      {
+        "meaning": "periods of calm",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Quiet intervals in otherwise busy activity"
         ]
       }
     ]
@@ -44214,6 +49730,20 @@
     ]
   },
   {
+    "answer": "LUMPY",
+    "senses": [
+      {
+        "meaning": "containing lumps",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Like gravy that hasn't been whisked smooth"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LUNA",
     "senses": [
       {
@@ -44224,6 +49754,20 @@
         "clues": [
           "Roman personification of the Moon",
           "Roman counterpart of Selene"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LUNAR",
+    "senses": [
+      {
+        "meaning": "relating to moon",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Pertaining to the moon"
         ]
       }
     ]
@@ -44257,6 +49801,20 @@
     ]
   },
   {
+    "answer": "LUNGE",
+    "senses": [
+      {
+        "meaning": "forward thrust",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Sudden forward movement in fencing"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "LUNGS",
     "senses": [
       {
@@ -44266,6 +49824,62 @@
         ],
         "clues": [
           "Organs that take in oxygen from inhaled air"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LURCH",
+    "senses": [
+      {
+        "meaning": "stagger",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Move with a sudden unsteady motion"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LURED",
+    "senses": [
+      {
+        "meaning": "enticed",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Enticed by an attractive offer"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LURES",
+    "senses": [
+      {
+        "meaning": "bait",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Artificial baits used by anglers"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LURID",
+    "senses": [
+      {
+        "meaning": "sensational",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Shockingly sensational, as a tabloid account"
         ]
       }
     ]
@@ -44387,6 +50001,20 @@
         ],
         "clues": [
           "Deliberately saying something untrue"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LYMPH",
+    "senses": [
+      {
+        "meaning": "bodily fluid",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Fluid carried in vessels of part of the immune system"
         ]
       }
     ]
