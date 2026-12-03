@@ -1,0 +1,3272 @@
+[
+  {
+    "answer": "DAMNED",
+    "senses": [
+      {
+        "meaning": "condemned",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Doomed to punishment"
+        ],
+        "expression": "damned"
+      }
+    ]
+  },
+  {
+    "answer": "DAMNING",
+    "senses": [
+      {
+        "meaning": "strongly incriminating",
+        "topics": [
+          "law"
+        ],
+        "clues": [
+          "Like evidence that leaves little room for acquittal"
+        ],
+        "expression": "damning"
+      }
+    ]
+  },
+  {
+    "answer": "DANCED",
+    "senses": [
+      {
+        "meaning": "moved rhythmically",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Moved to the beat at a wedding"
+        ],
+        "expression": "danced"
+      }
+    ]
+  },
+  {
+    "answer": "DANCES",
+    "senses": [
+      {
+        "meaning": "social dancing events",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Balls and similar gatherings"
+        ],
+        "expression": "dances"
+      }
+    ]
+  },
+  {
+    "answer": "DANCING",
+    "senses": [
+      {
+        "meaning": "rhythmic movement",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Activity on a ballroom floor"
+        ],
+        "expression": "dancing"
+      }
+    ]
+  },
+  {
+    "answer": "DANGERS",
+    "senses": [
+      {
+        "meaning": "sources of risk",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Things a warning sign might alert you to"
+        ],
+        "expression": "dangers"
+      }
+    ]
+  },
+  {
+    "answer": "DARING",
+    "senses": [
+      {
+        "meaning": "bold",
+        "topics": [
+          "personality"
+        ],
+        "clues": [
+          "Willing to take a considerable risk"
+        ],
+        "expression": "daring"
+      }
+    ]
+  },
+  {
+    "answer": "DARLING",
+    "senses": [
+      {
+        "meaning": "beloved person",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Term of affection for a loved one"
+        ],
+        "expression": "darling"
+      }
+    ]
+  },
+  {
+    "answer": "DASHED",
+    "senses": [
+      {
+        "meaning": "ran swiftly",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Raced out the door"
+        ],
+        "expression": "dashed"
+      }
+    ]
+  },
+  {
+    "answer": "DASHES",
+    "senses": [
+      {
+        "meaning": "punctuation marks",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Horizontal punctuation marks longer than hyphens"
+        ],
+        "expression": "dashes"
+      }
+    ]
+  },
+  {
+    "answer": "DASHING",
+    "senses": [
+      {
+        "meaning": "stylishly attractive",
+        "topics": [
+          "personality"
+        ],
+        "clues": [
+          "Handsome in a rather adventurous way"
+        ],
+        "expression": "dashing"
+      }
+    ]
+  },
+  {
+    "answer": "DAYTIME",
+    "senses": [
+      {
+        "meaning": "hours of daylight",
+        "topics": [
+          "time"
+        ],
+        "clues": [
+          "Part of the day when the sun is generally up"
+        ],
+        "expression": "daytime"
+      }
+    ]
+  },
+  {
+    "answer": "DEADLY",
+    "senses": [
+      {
+        "meaning": "liable to cause death",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Potentially fatal"
+        ],
+        "expression": "deadly"
+      }
+    ]
+  },
+  {
+    "answer": "DEALER",
+    "senses": [
+      {
+        "meaning": "card distributor",
+        "topics": [
+          "games"
+        ],
+        "clues": [
+          "Person handing out cards at a poker table"
+        ],
+        "expression": "dealer"
+      }
+    ]
+  },
+  {
+    "answer": "DEALERS",
+    "senses": [
+      {
+        "meaning": "merchants",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "People trading in antiques, perhaps"
+        ],
+        "expression": "dealers"
+      }
+    ]
+  },
+  {
+    "answer": "DEATHS",
+    "senses": [
+      {
+        "meaning": "instances of dying",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Events recorded in mortality statistics"
+        ],
+        "expression": "deaths"
+      }
+    ]
+  },
+  {
+    "answer": "DEBATED",
+    "senses": [
+      {
+        "meaning": "argued opposing positions",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Exchanged arguments on an issue"
+        ],
+        "expression": "debated"
+      }
+    ]
+  },
+  {
+    "answer": "DEBATES",
+    "senses": [
+      {
+        "meaning": "formal arguments",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Contests of opposing arguments"
+        ],
+        "expression": "debates"
+      }
+    ]
+  },
+  {
+    "answer": "DEBUGS",
+    "senses": [
+      {
+        "meaning": "removes software faults",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Tracks down and fixes software errors"
+        ],
+        "expression": "debugs"
+      }
+    ]
+  },
+  {
+    "answer": "DECIMAL",
+    "senses": [
+      {
+        "meaning": "base-ten notation",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Like a number system based on ten"
+        ],
+        "expression": "decimal"
+      }
+    ]
+  },
+  {
+    "answer": "DECLINE",
+    "senses": [
+      {
+        "meaning": "refuse politely",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Say no to an invitation"
+        ],
+        "expression": "decline"
+      }
+    ]
+  },
+  {
+    "answer": "DECODE",
+    "senses": [
+      {
+        "meaning": "interpret coded information",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Turn ciphertext into readable text"
+        ],
+        "expression": "decode"
+      }
+    ]
+  },
+  {
+    "answer": "DECODED",
+    "senses": [
+      {
+        "meaning": "interpreted coded information",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Made sense of a secret message"
+        ],
+        "expression": "decoded"
+      }
+    ]
+  },
+  {
+    "answer": "DECODES",
+    "senses": [
+      {
+        "meaning": "interprets coded information",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Translates a coded message into plain text"
+        ],
+        "expression": "decodes"
+      }
+    ]
+  },
+  {
+    "answer": "DEDUCED",
+    "senses": [
+      {
+        "meaning": "inferred",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Arrived at by logical inference"
+        ],
+        "expression": "deduced"
+      }
+    ]
+  },
+  {
+    "answer": "DEDUCES",
+    "senses": [
+      {
+        "meaning": "infers",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Draws a conclusion from the evidence"
+        ],
+        "expression": "deduces"
+      }
+    ]
+  },
+  {
+    "answer": "DEEPER",
+    "senses": [
+      {
+        "meaning": "more profound",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "More penetrating, as an analysis"
+        ],
+        "expression": "deeper"
+      }
+    ]
+  },
+  {
+    "answer": "DEEPEST",
+    "senses": [
+      {
+        "meaning": "farthest below surface",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Like the bottommost part of an ocean trench"
+        ],
+        "expression": "deepest"
+      }
+    ]
+  },
+  {
+    "answer": "DEFEAT",
+    "senses": [
+      {
+        "meaning": "overcome an opponent",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Prevail against an opponent"
+        ],
+        "expression": "defeat"
+      }
+    ]
+  },
+  {
+    "answer": "DEFECT",
+    "senses": [
+      {
+        "meaning": "flaw",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Imperfection that may warrant a product recall"
+        ],
+        "expression": "defect"
+      }
+    ]
+  },
+  {
+    "answer": "DEFECTS",
+    "senses": [
+      {
+        "meaning": "flaws",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Manufacturing flaws"
+        ],
+        "expression": "defects"
+      }
+    ]
+  },
+  {
+    "answer": "DEFEND",
+    "senses": [
+      {
+        "meaning": "protect against attack",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Stand up for a teammate under criticism"
+        ],
+        "expression": "defend"
+      }
+    ]
+  },
+  {
+    "answer": "DEFENDS",
+    "senses": [
+      {
+        "meaning": "protects against attack",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Guards against an assault"
+        ],
+        "expression": "defends"
+      }
+    ]
+  },
+  {
+    "answer": "DEGRADE",
+    "senses": [
+      {
+        "meaning": "reduce quality",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Diminish the quality of"
+        ],
+        "expression": "degrade"
+      }
+    ]
+  },
+  {
+    "answer": "DELAYED",
+    "senses": [
+      {
+        "meaning": "postponed",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Made to happen later than planned"
+        ],
+        "expression": "delayed"
+      }
+    ]
+  },
+  {
+    "answer": "DELAYS",
+    "senses": [
+      {
+        "meaning": "postponements",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Holdups at an airport"
+        ],
+        "expression": "delays"
+      }
+    ]
+  },
+  {
+    "answer": "DELIGHT",
+    "senses": [
+      {
+        "meaning": "great pleasure",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Intense enjoyment"
+        ],
+        "expression": "delight"
+      }
+    ]
+  },
+  {
+    "answer": "DEMISE",
+    "senses": [
+      {
+        "meaning": "end of existence",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "End of an enterprise, perhaps"
+        ],
+        "expression": "demise"
+      }
+    ]
+  },
+  {
+    "answer": "DENIED",
+    "senses": [
+      {
+        "meaning": "refused to grant",
+        "topics": [
+          "law"
+        ],
+        "clues": [
+          "Refused an application for"
+        ],
+        "expression": "denied"
+      }
+    ]
+  },
+  {
+    "answer": "DENIES",
+    "senses": [
+      {
+        "meaning": "contradicts a claim",
+        "topics": [
+          "law"
+        ],
+        "clues": [
+          "Says an allegation is false"
+        ],
+        "expression": "denies"
+      }
+    ]
+  },
+  {
+    "answer": "DENOTE",
+    "senses": [
+      {
+        "meaning": "signify",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Stand for, as a symbol"
+        ],
+        "expression": "denote"
+      }
+    ]
+  },
+  {
+    "answer": "DENOTES",
+    "senses": [
+      {
+        "meaning": "signifies",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Indicates the meaning of"
+        ],
+        "expression": "denotes"
+      }
+    ]
+  },
+  {
+    "answer": "DENTIST",
+    "senses": [
+      {
+        "meaning": "oral health professional",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Professional who fills cavities"
+        ],
+        "expression": "dentist"
+      }
+    ]
+  },
+  {
+    "answer": "DENYING",
+    "senses": [
+      {
+        "meaning": "asserting that a claim is false",
+        "topics": [
+          "law"
+        ],
+        "clues": [
+          "Maintaining that a claim is false"
+        ],
+        "expression": "denying"
+      }
+    ]
+  },
+  {
+    "answer": "DEPOSIT",
+    "senses": [
+      {
+        "meaning": "initial payment",
+        "topics": [
+          "finance"
+        ],
+        "clues": [
+          "Money put down to secure a reservation"
+        ],
+        "expression": "deposit"
+      }
+    ]
+  },
+  {
+    "answer": "DEPRESS",
+    "senses": [
+      {
+        "meaning": "push downward",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Press down on, as a pedal"
+        ],
+        "expression": "depress"
+      }
+    ]
+  },
+  {
+    "answer": "DEPRIVE",
+    "senses": [
+      {
+        "meaning": "withhold something needed",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Leave someone without something essential"
+        ],
+        "expression": "deprive"
+      }
+    ]
+  },
+  {
+    "answer": "DEPTHS",
+    "senses": [
+      {
+        "meaning": "deep regions",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Remote regions beneath the ocean's surface"
+        ],
+        "expression": "depths"
+      }
+    ]
+  },
+  {
+    "answer": "DEPUTY",
+    "senses": [
+      {
+        "meaning": "second in authority",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Official who can act in a superior's place"
+        ],
+        "expression": "deputy"
+      }
+    ]
+  },
+  {
+    "answer": "DESCEND",
+    "senses": [
+      {
+        "meaning": "move downward",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Go down a staircase"
+        ],
+        "expression": "descend"
+      }
+    ]
+  },
+  {
+    "answer": "DESERT",
+    "senses": [
+      {
+        "meaning": "abandon",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Leave one's post without permission"
+        ],
+        "expression": "desert"
+      }
+    ]
+  },
+  {
+    "answer": "DESERTS",
+    "senses": [
+      {
+        "meaning": "arid regions",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Landscapes with very little rainfall"
+        ],
+        "expression": "deserts"
+      }
+    ]
+  },
+  {
+    "answer": "DESERVE",
+    "senses": [
+      {
+        "meaning": "be worthy of",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Merit, as praise or punishment"
+        ],
+        "expression": "deserve"
+      }
+    ]
+  },
+  {
+    "answer": "DESKTOP",
+    "senses": [
+      {
+        "meaning": "computer interface surface",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Main screen behind a computer's open windows"
+        ],
+        "expression": "desktop"
+      }
+    ]
+  },
+  {
+    "answer": "DESPAIR",
+    "senses": [
+      {
+        "meaning": "loss of hope",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Complete loss of hope"
+        ],
+        "expression": "despair"
+      }
+    ]
+  },
+  {
+    "answer": "DESPISE",
+    "senses": [
+      {
+        "meaning": "regard with contempt",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Feel utter contempt for"
+        ],
+        "expression": "despise"
+      }
+    ]
+  },
+  {
+    "answer": "DESTINE",
+    "senses": [
+      {
+        "meaning": "ordain beforehand",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Set on a predetermined course"
+        ],
+        "expression": "destine"
+      }
+    ]
+  },
+  {
+    "answer": "DETACH",
+    "senses": [
+      {
+        "meaning": "separate",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Unclip from something"
+        ],
+        "expression": "detach"
+      }
+    ]
+  },
+  {
+    "answer": "DETRACT",
+    "senses": [
+      {
+        "meaning": "diminish value",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Take away from the merit of something"
+        ],
+        "expression": "detract"
+      }
+    ]
+  },
+  {
+    "answer": "DEVIOUS",
+    "senses": [
+      {
+        "meaning": "underhanded",
+        "topics": [
+          "personality"
+        ],
+        "clues": [
+          "Using clever but dishonest means"
+        ],
+        "expression": "devious"
+      }
+    ]
+  },
+  {
+    "answer": "DEVISE",
+    "senses": [
+      {
+        "meaning": "invent",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Come up with a clever scheme"
+        ],
+        "expression": "devise"
+      }
+    ]
+  },
+  {
+    "answer": "DEVISED",
+    "senses": [
+      {
+        "meaning": "invented",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Came up with a new method"
+        ],
+        "expression": "devised"
+      }
+    ]
+  },
+  {
+    "answer": "DEVISES",
+    "senses": [
+      {
+        "meaning": "invents",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Thinks up an ingenious plan"
+        ],
+        "expression": "devises"
+      }
+    ]
+  },
+  {
+    "answer": "DEVOID",
+    "senses": [
+      {
+        "meaning": "entirely lacking",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Completely without (___ of)"
+        ],
+        "expression": "devoid"
+      }
+    ]
+  },
+  {
+    "answer": "DIAGRAM",
+    "senses": [
+      {
+        "meaning": "explanatory drawing",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Drawing that shows how parts relate"
+        ],
+        "expression": "diagram"
+      }
+    ]
+  },
+  {
+    "answer": "DIALECT",
+    "senses": [
+      {
+        "meaning": "regional speech variety",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Regional variety of a language"
+        ],
+        "expression": "dialect"
+      }
+    ]
+  },
+  {
+    "answer": "DIALED",
+    "senses": [
+      {
+        "meaning": "entered a phone number",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Entered a number on a telephone, in U.S. spelling"
+        ],
+        "expression": "dialed"
+      }
+    ]
+  },
+  {
+    "answer": "DIALING",
+    "senses": [
+      {
+        "meaning": "entering a phone number",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Entering a number to place a call, in U.S. spelling"
+        ],
+        "expression": "dialing"
+      }
+    ]
+  },
+  {
+    "answer": "DIALOG",
+    "senses": [
+      {
+        "meaning": "conversation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Exchange of speech, in an alternative spelling"
+        ],
+        "expression": "dialog"
+      }
+    ]
+  },
+  {
+    "answer": "DICTATE",
+    "senses": [
+      {
+        "meaning": "speak for transcription",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Read aloud for someone to transcribe"
+        ],
+        "expression": "dictate"
+      }
+    ]
+  },
+  {
+    "answer": "DIESEL",
+    "senses": [
+      {
+        "meaning": "engine fuel",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Fuel often used by heavy trucks"
+        ],
+        "expression": "diesel"
+      }
+    ]
+  },
+  {
+    "answer": "DIFFERS",
+    "senses": [
+      {
+        "meaning": "is unlike",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Is not the same as"
+        ],
+        "expression": "differs"
+      }
+    ]
+  },
+  {
+    "answer": "DIGEST",
+    "senses": [
+      {
+        "meaning": "process food",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Break down food after eating"
+        ],
+        "expression": "digest"
+      }
+    ]
+  },
+  {
+    "answer": "DIGGING",
+    "senses": [
+      {
+        "meaning": "excavating",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Making a hole with a shovel"
+        ],
+        "expression": "digging"
+      }
+    ]
+  },
+  {
+    "answer": "DIGNITY",
+    "senses": [
+      {
+        "meaning": "self-respect",
+        "topics": [
+          "personality"
+        ],
+        "clues": [
+          "Quiet sense of one's own worth"
+        ],
+        "expression": "dignity"
+      }
+    ]
+  },
+  {
+    "answer": "DILEMMA",
+    "senses": [
+      {
+        "meaning": "difficult choice",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Situation with two unwelcome alternatives"
+        ],
+        "expression": "dilemma"
+      }
+    ]
+  },
+  {
+    "answer": "DINING",
+    "senses": [
+      {
+        "meaning": "eating a meal",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Having a meal, perhaps at a restaurant"
+        ],
+        "expression": "dining"
+      }
+    ]
+  },
+  {
+    "answer": "DISABLE",
+    "senses": [
+      {
+        "meaning": "make inoperative",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Turn off a software feature"
+        ],
+        "expression": "disable"
+      }
+    ]
+  },
+  {
+    "answer": "DISCARD",
+    "senses": [
+      {
+        "meaning": "throw away",
+        "topics": [
+          "games"
+        ],
+        "clues": [
+          "Get rid of a card one no longer needs"
+        ],
+        "expression": "discard"
+      }
+    ]
+  },
+  {
+    "answer": "DISEASE",
+    "senses": [
+      {
+        "meaning": "illness",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Condition that impairs normal bodily function"
+        ],
+        "expression": "disease"
+      }
+    ]
+  },
+  {
+    "answer": "DISGUST",
+    "senses": [
+      {
+        "meaning": "strong revulsion",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Feeling evoked by something revolting"
+        ],
+        "expression": "disgust"
+      }
+    ]
+  },
+  {
+    "answer": "DISHES",
+    "senses": [
+      {
+        "meaning": "plates and bowls",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Things piled up by the sink after dinner"
+        ],
+        "expression": "dishes"
+      }
+    ]
+  },
+  {
+    "answer": "DISMAL",
+    "senses": [
+      {
+        "meaning": "gloomy",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Bleak and cheerless"
+        ],
+        "expression": "dismal"
+      }
+    ]
+  },
+  {
+    "answer": "DISMISS",
+    "senses": [
+      {
+        "meaning": "send away",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Allow a class to leave"
+        ],
+        "expression": "dismiss"
+      }
+    ]
+  },
+  {
+    "answer": "DISPOSE",
+    "senses": [
+      {
+        "meaning": "get rid of",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Get rid (___ of)"
+        ],
+        "expression": "dispose"
+      }
+    ]
+  },
+  {
+    "answer": "DISPUTE",
+    "senses": [
+      {
+        "meaning": "disagreement",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Contention over a boundary, perhaps"
+        ],
+        "expression": "dispute"
+      }
+    ]
+  },
+  {
+    "answer": "DISRUPT",
+    "senses": [
+      {
+        "meaning": "interrupt normal operation",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Throw the usual routine into disorder"
+        ],
+        "expression": "disrupt"
+      }
+    ]
+  },
+  {
+    "answer": "DISTORT",
+    "senses": [
+      {
+        "meaning": "twist out of shape",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Warp an image or misrepresent a fact"
+        ],
+        "expression": "distort"
+      }
+    ]
+  },
+  {
+    "answer": "DIVERSE",
+    "senses": [
+      {
+        "meaning": "varied",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Made up of many different kinds"
+        ],
+        "expression": "diverse"
+      }
+    ]
+  },
+  {
+    "answer": "DIVERT",
+    "senses": [
+      {
+        "meaning": "redirect",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Send traffic along a different route"
+        ],
+        "expression": "divert"
+      }
+    ]
+  },
+  {
+    "answer": "DIVERTS",
+    "senses": [
+      {
+        "meaning": "redirects",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Sends a stream down a different channel"
+        ],
+        "expression": "diverts"
+      }
+    ]
+  },
+  {
+    "answer": "DIVINE",
+    "senses": [
+      {
+        "meaning": "godlike",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Pertaining to a deity"
+        ],
+        "expression": "divine"
+      }
+    ]
+  },
+  {
+    "answer": "DIVING",
+    "senses": [
+      {
+        "meaning": "plunging into water",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Sport involving a springboard and a pool"
+        ],
+        "expression": "diving"
+      }
+    ]
+  },
+  {
+    "answer": "DIVORCE",
+    "senses": [
+      {
+        "meaning": "legal dissolution of marriage",
+        "topics": [
+          "law"
+        ],
+        "clues": [
+          "Legal end to a marriage"
+        ],
+        "expression": "divorce"
+      }
+    ]
+  },
+  {
+    "answer": "DOCTOR",
+    "senses": [
+      {
+        "meaning": "medical practitioner",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Professional patients consult about illness"
+        ],
+        "expression": "doctor"
+      }
+    ]
+  },
+  {
+    "answer": "DOCTORS",
+    "senses": [
+      {
+        "meaning": "medical practitioners",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Physicians on hospital rounds"
+        ],
+        "expression": "doctors"
+      }
+    ]
+  },
+  {
+    "answer": "DOLLARS",
+    "senses": [
+      {
+        "meaning": "currency units",
+        "topics": [
+          "finance"
+        ],
+        "clues": [
+          "Units represented by many U.S. banknotes"
+        ],
+        "expression": "dollars"
+      }
+    ]
+  },
+  {
+    "answer": "DONATE",
+    "senses": [
+      {
+        "meaning": "give to a cause",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Contribute to a charity"
+        ],
+        "expression": "donate"
+      }
+    ]
+  },
+  {
+    "answer": "DONATED",
+    "senses": [
+      {
+        "meaning": "gave to a cause",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Gave to a food bank"
+        ],
+        "expression": "donated"
+      }
+    ]
+  },
+  {
+    "answer": "DONATES",
+    "senses": [
+      {
+        "meaning": "gives to a cause",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Contributes money to a nonprofit"
+        ],
+        "expression": "donates"
+      }
+    ]
+  },
+  {
+    "answer": "DOOMED",
+    "senses": [
+      {
+        "meaning": "fated to fail",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Destined for disaster"
+        ],
+        "expression": "doomed"
+      }
+    ]
+  },
+  {
+    "answer": "DOTTED",
+    "senses": [
+      {
+        "meaning": "covered in dots",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Like a polka-dot fabric"
+        ],
+        "expression": "dotted"
+      }
+    ]
+  },
+  {
+    "answer": "DOTTING",
+    "senses": [
+      {
+        "meaning": "adding small marks",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Adding little marks above lowercase i's"
+        ],
+        "expression": "dotting"
+      }
+    ]
+  },
+  {
+    "answer": "DOUBLED",
+    "senses": [
+      {
+        "meaning": "made twice as large",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Went from five to ten, perhaps"
+        ],
+        "expression": "doubled"
+      }
+    ]
+  },
+  {
+    "answer": "DOUBLES",
+    "senses": [
+      {
+        "meaning": "two-player-per-side competition",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Tennis format with partners"
+        ],
+        "expression": "doubles"
+      }
+    ]
+  },
+  {
+    "answer": "DOUBTS",
+    "senses": [
+      {
+        "meaning": "uncertainties",
+        "topics": [
+          "psychology"
+        ],
+        "clues": [
+          "Reservations about whether something is true"
+        ],
+        "expression": "doubts"
+      }
+    ]
+  },
+  {
+    "answer": "DRAFTED",
+    "senses": [
+      {
+        "meaning": "wrote a preliminary version",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Prepared a first version of"
+        ],
+        "expression": "drafted"
+      }
+    ]
+  },
+  {
+    "answer": "DRAFTS",
+    "senses": [
+      {
+        "meaning": "preliminary versions",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Early versions of a manuscript"
+        ],
+        "expression": "drafts"
+      }
+    ]
+  },
+  {
+    "answer": "DRAGGED",
+    "senses": [
+      {
+        "meaning": "pulled along",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Pulled a heavy object across the ground"
+        ],
+        "expression": "dragged"
+      }
+    ]
+  },
+  {
+    "answer": "DRAGON",
+    "senses": [
+      {
+        "meaning": "mythical creature",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Fire-breathing creature in many legends"
+        ],
+        "expression": "dragon"
+      }
+    ]
+  },
+  {
+    "answer": "DRAINED",
+    "senses": [
+      {
+        "meaning": "emptied of liquid",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Emptied a bathtub"
+        ],
+        "expression": "drained"
+      }
+    ]
+  },
+  {
+    "answer": "DRAINS",
+    "senses": [
+      {
+        "meaning": "water outlets",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Outlets at the bottom of sinks"
+        ],
+        "expression": "drains"
+      }
+    ]
+  },
+  {
+    "answer": "DREADS",
+    "senses": [
+      {
+        "meaning": "fears greatly",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Looks ahead to with apprehension"
+        ],
+        "expression": "dreads"
+      }
+    ]
+  },
+  {
+    "answer": "DREAMED",
+    "senses": [
+      {
+        "meaning": "experienced dreams",
+        "topics": [
+          "psychology"
+        ],
+        "clues": [
+          "Imagined scenes while asleep"
+        ],
+        "expression": "dreamed"
+      }
+    ]
+  },
+  {
+    "answer": "DREAMS",
+    "senses": [
+      {
+        "meaning": "sleep experiences",
+        "topics": [
+          "psychology"
+        ],
+        "clues": [
+          "Mental experiences during sleep"
+        ],
+        "expression": "dreams"
+      }
+    ]
+  },
+  {
+    "answer": "DREARY",
+    "senses": [
+      {
+        "meaning": "depressingly dull",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Gloomy and monotonous"
+        ],
+        "expression": "dreary"
+      }
+    ]
+  },
+  {
+    "answer": "DRESSED",
+    "senses": [
+      {
+        "meaning": "put on clothing",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Got ready by putting on clothes"
+        ],
+        "expression": "dressed"
+      }
+    ]
+  },
+  {
+    "answer": "DRINKS",
+    "senses": [
+      {
+        "meaning": "beverages",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Things served in glasses at a reception"
+        ],
+        "expression": "drinks"
+      }
+    ]
+  },
+  {
+    "answer": "DRIPPED",
+    "senses": [
+      {
+        "meaning": "fell in drops",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Fell from a leaky tap"
+        ],
+        "expression": "dripped"
+      }
+    ]
+  },
+  {
+    "answer": "DRIVEL",
+    "senses": [
+      {
+        "meaning": "silly nonsense",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Worthless, foolish talk"
+        ],
+        "expression": "drivel"
+      }
+    ]
+  },
+  {
+    "answer": "DROWNED",
+    "senses": [
+      {
+        "meaning": "died from submersion",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Died after being submerged and unable to breathe"
+        ],
+        "expression": "drowned"
+      }
+    ]
+  },
+  {
+    "answer": "DRUNKEN",
+    "senses": [
+      {
+        "meaning": "intoxicated",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Showing signs of intoxication"
+        ],
+        "expression": "drunken"
+      }
+    ]
+  },
+  {
+    "answer": "DRYING",
+    "senses": [
+      {
+        "meaning": "losing moisture",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "What laundry on a clothesline is doing"
+        ],
+        "expression": "drying"
+      }
+    ]
+  },
+  {
+    "answer": "DUMPED",
+    "senses": [
+      {
+        "meaning": "discarded",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Threw out unwanted belongings"
+        ],
+        "expression": "dumped"
+      }
+    ]
+  },
+  {
+    "answer": "DUMPING",
+    "senses": [
+      {
+        "meaning": "unloading waste",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Depositing refuse"
+        ],
+        "expression": "dumping"
+      }
+    ]
+  },
+  {
+    "answer": "DUSTBIN",
+    "senses": [
+      {
+        "meaning": "rubbish container",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Rubbish receptacle, in British English"
+        ],
+        "expression": "dustbin"
+      }
+    ]
+  },
+  {
+    "answer": "DUTIES",
+    "senses": [
+      {
+        "meaning": "obligations",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Responsibilities that come with a job"
+        ],
+        "expression": "duties"
+      }
+    ]
+  },
+  {
+    "answer": "DYNAMIC",
+    "senses": [
+      {
+        "meaning": "energetic and active",
+        "topics": [
+          "personality"
+        ],
+        "clues": [
+          "Full of energy and activity"
+        ],
+        "expression": "dynamic"
+      }
+    ]
+  },
+  {
+    "answer": "EAGERLY",
+    "senses": [
+      {
+        "meaning": "with enthusiasm",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "With great enthusiasm"
+        ],
+        "expression": "eagerly"
+      }
+    ]
+  },
+  {
+    "answer": "EARNED",
+    "senses": [
+      {
+        "meaning": "gained through work",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Received in return for work"
+        ],
+        "expression": "earned"
+      }
+    ]
+  },
+  {
+    "answer": "EARNING",
+    "senses": [
+      {
+        "meaning": "gaining through work",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Bringing in a salary"
+        ],
+        "expression": "earning"
+      }
+    ]
+  },
+  {
+    "answer": "EASTERN",
+    "senses": [
+      {
+        "meaning": "situated to the east",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "On the side where the sun rises"
+        ],
+        "expression": "eastern"
+      }
+    ]
+  },
+  {
+    "answer": "ECHOED",
+    "senses": [
+      {
+        "meaning": "reverberated",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Resounded off canyon walls"
+        ],
+        "expression": "echoed"
+      }
+    ]
+  },
+  {
+    "answer": "ECHOES",
+    "senses": [
+      {
+        "meaning": "reflected sounds",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Sounds heard again after reflection"
+        ],
+        "expression": "echoes"
+      }
+    ]
+  },
+  {
+    "answer": "ECHOING",
+    "senses": [
+      {
+        "meaning": "reverberating",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Resounding in a cavern"
+        ],
+        "expression": "echoing"
+      }
+    ]
+  },
+  {
+    "answer": "ECOLOGY",
+    "senses": [
+      {
+        "meaning": "study of organisms and environments",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Study of living things and their environmental relationships"
+        ],
+        "expression": "ecology"
+      }
+    ]
+  },
+  {
+    "answer": "EDUCATE",
+    "senses": [
+      {
+        "meaning": "teach",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Provide instruction to"
+        ],
+        "expression": "educate"
+      }
+    ]
+  },
+  {
+    "answer": "EIGHTH",
+    "senses": [
+      {
+        "meaning": "ordinal position eight",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Position immediately before ninth"
+        ],
+        "expression": "eighth"
+      }
+    ]
+  },
+  {
+    "answer": "ELDERLY",
+    "senses": [
+      {
+        "meaning": "advanced in age",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Well advanced in years"
+        ],
+        "expression": "elderly"
+      }
+    ]
+  },
+  {
+    "answer": "ELEGANT",
+    "senses": [
+      {
+        "meaning": "gracefully refined",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Tastefully graceful"
+        ],
+        "expression": "elegant"
+      }
+    ]
+  },
+  {
+    "answer": "ELEVEN",
+    "senses": [
+      {
+        "meaning": "integer after ten",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Number of players on a soccer side"
+        ],
+        "expression": "eleven"
+      }
+    ]
+  },
+  {
+    "answer": "ELITIST",
+    "senses": [
+      {
+        "meaning": "favoring a select group",
+        "topics": [
+          "personality"
+        ],
+        "clues": [
+          "Snobbishly favoring a privileged few"
+        ],
+        "expression": "elitist"
+      }
+    ]
+  },
+  {
+    "answer": "EMBEDS",
+    "senses": [
+      {
+        "meaning": "fixes within something",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Sets firmly into another material"
+        ],
+        "expression": "embeds"
+      }
+    ]
+  },
+  {
+    "answer": "EMERGE",
+    "senses": [
+      {
+        "meaning": "come into view",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Appear from behind a curtain"
+        ],
+        "expression": "emerge"
+      }
+    ]
+  },
+  {
+    "answer": "EMERGED",
+    "senses": [
+      {
+        "meaning": "came into view",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Came out of hiding"
+        ],
+        "expression": "emerged"
+      }
+    ]
+  },
+  {
+    "answer": "EMINENT",
+    "senses": [
+      {
+        "meaning": "distinguished",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Highly respected in one's profession"
+        ],
+        "expression": "eminent"
+      }
+    ]
+  },
+  {
+    "answer": "EMOTION",
+    "senses": [
+      {
+        "meaning": "feeling",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Anger or joy, for example"
+        ],
+        "expression": "emotion"
+      }
+    ]
+  },
+  {
+    "answer": "EMPIRE",
+    "senses": [
+      {
+        "meaning": "domain of an emperor",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Territory ruled by an emperor"
+        ],
+        "expression": "empire"
+      }
+    ]
+  },
+  {
+    "answer": "EMPLOY",
+    "senses": [
+      {
+        "meaning": "hire",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Take on as a paid worker"
+        ],
+        "expression": "employ"
+      }
+    ]
+  },
+  {
+    "answer": "EMPLOYS",
+    "senses": [
+      {
+        "meaning": "uses",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Makes use of a particular method"
+        ],
+        "expression": "employs"
+      }
+    ]
+  },
+  {
+    "answer": "EMPTIED",
+    "senses": [
+      {
+        "meaning": "removed contents",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Took everything out of a drawer"
+        ],
+        "expression": "emptied"
+      }
+    ]
+  },
+  {
+    "answer": "EMPTIES",
+    "senses": [
+      {
+        "meaning": "empty containers",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Bottles returned for recycling, informally"
+        ],
+        "expression": "empties"
+      }
+    ]
+  },
+  {
+    "answer": "EMULATE",
+    "senses": [
+      {
+        "meaning": "imitate as a model",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Try to match a role model's achievements"
+        ],
+        "expression": "emulate"
+      }
+    ]
+  },
+  {
+    "answer": "ENABLED",
+    "senses": [
+      {
+        "meaning": "made possible",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Made a task possible"
+        ],
+        "expression": "enabled"
+      }
+    ]
+  },
+  {
+    "answer": "ENCLOSE",
+    "senses": [
+      {
+        "meaning": "surround",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Fence in a garden"
+        ],
+        "expression": "enclose"
+      }
+    ]
+  },
+  {
+    "answer": "ENCODE",
+    "senses": [
+      {
+        "meaning": "represent in code",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Convert information into a coded form"
+        ],
+        "expression": "encode"
+      }
+    ]
+  },
+  {
+    "answer": "ENCODED",
+    "senses": [
+      {
+        "meaning": "represented in code",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Converted to a system of symbols"
+        ],
+        "expression": "encoded"
+      }
+    ]
+  },
+  {
+    "answer": "ENCODES",
+    "senses": [
+      {
+        "meaning": "represents in code",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Represents information in a coded form"
+        ],
+        "expression": "encodes"
+      }
+    ]
+  },
+  {
+    "answer": "ENDINGS",
+    "senses": [
+      {
+        "meaning": "conclusions",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Final parts of stories"
+        ],
+        "expression": "endings"
+      }
+    ]
+  },
+  {
+    "answer": "ENDLESS",
+    "senses": [
+      {
+        "meaning": "without end",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Seemingly going on forever"
+        ],
+        "expression": "endless"
+      }
+    ]
+  },
+  {
+    "answer": "ENEMIES",
+    "senses": [
+      {
+        "meaning": "adversaries",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Hostile opponents"
+        ],
+        "expression": "enemies"
+      }
+    ]
+  },
+  {
+    "answer": "ENERGY",
+    "senses": [
+      {
+        "meaning": "capacity to do work",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Capacity to perform physical work"
+        ],
+        "expression": "energy"
+      }
+    ]
+  },
+  {
+    "answer": "ENFORCE",
+    "senses": [
+      {
+        "meaning": "compel observance",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Make sure a rule is obeyed"
+        ],
+        "expression": "enforce"
+      }
+    ]
+  },
+  {
+    "answer": "ENGAGE",
+    "senses": [
+      {
+        "meaning": "occupy attention",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Hold an audience's attention"
+        ],
+        "expression": "engage"
+      }
+    ]
+  },
+  {
+    "answer": "ENGAGED",
+    "senses": [
+      {
+        "meaning": "promised to marry",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Betrothed"
+        ],
+        "expression": "engaged"
+      }
+    ]
+  },
+  {
+    "answer": "ENGAGES",
+    "senses": [
+      {
+        "meaning": "meshes mechanically",
+        "topics": [
+          "engineering"
+        ],
+        "clues": [
+          "Connects, as one gear with another"
+        ],
+        "expression": "engages"
+      }
+    ]
+  },
+  {
+    "answer": "ENGINE",
+    "senses": [
+      {
+        "meaning": "power-producing machine",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Machine under a car's hood"
+        ],
+        "expression": "engine"
+      }
+    ]
+  },
+  {
+    "answer": "ENGINES",
+    "senses": [
+      {
+        "meaning": "power-producing machines",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Machines that power many vehicles"
+        ],
+        "expression": "engines"
+      }
+    ]
+  },
+  {
+    "answer": "ENHANCE",
+    "senses": [
+      {
+        "meaning": "improve",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Make something more effective"
+        ],
+        "expression": "enhance"
+      }
+    ]
+  },
+  {
+    "answer": "ENJOYED",
+    "senses": [
+      {
+        "meaning": "took pleasure in",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Took pleasure in a performance"
+        ],
+        "expression": "enjoyed"
+      }
+    ]
+  },
+  {
+    "answer": "ENJOYS",
+    "senses": [
+      {
+        "meaning": "takes pleasure in",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Finds pleasure in an activity"
+        ],
+        "expression": "enjoys"
+      }
+    ]
+  },
+  {
+    "answer": "ENLARGE",
+    "senses": [
+      {
+        "meaning": "make bigger",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Increase the size of a photograph"
+        ],
+        "expression": "enlarge"
+      }
+    ]
+  },
+  {
+    "answer": "ENTAIL",
+    "senses": [
+      {
+        "meaning": "involve necessarily",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Necessarily involve"
+        ],
+        "expression": "entail"
+      }
+    ]
+  },
+  {
+    "answer": "ENTAILS",
+    "senses": [
+      {
+        "meaning": "involves necessarily",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Involves as a necessary consequence"
+        ],
+        "expression": "entails"
+      }
+    ]
+  },
+  {
+    "answer": "EPISODE",
+    "senses": [
+      {
+        "meaning": "installment of series",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "One installment of a television series"
+        ],
+        "expression": "episode"
+      }
+    ]
+  },
+  {
+    "answer": "EQUALS",
+    "senses": [
+      {
+        "meaning": "people of same status",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Peers with the same standing"
+        ],
+        "expression": "equals"
+      }
+    ]
+  },
+  {
+    "answer": "EQUATE",
+    "senses": [
+      {
+        "meaning": "treat as equivalent",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Regard two things as equivalent"
+        ],
+        "expression": "equate"
+      }
+    ]
+  },
+  {
+    "answer": "EQUIPS",
+    "senses": [
+      {
+        "meaning": "provides necessary gear",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Supplies with the necessary gear"
+        ],
+        "expression": "equips"
+      }
+    ]
+  },
+  {
+    "answer": "ERASED",
+    "senses": [
+      {
+        "meaning": "removed written marks",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Rubbed pencil marks off paper"
+        ],
+        "expression": "erased"
+      }
+    ]
+  },
+  {
+    "answer": "ERASES",
+    "senses": [
+      {
+        "meaning": "removes written marks",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Removes marks with a rubber"
+        ],
+        "expression": "erases"
+      }
+    ]
+  },
+  {
+    "answer": "ERASING",
+    "senses": [
+      {
+        "meaning": "removing written marks",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Rubbing out a written mistake"
+        ],
+        "expression": "erasing"
+      }
+    ]
+  },
+  {
+    "answer": "ESCAPED",
+    "senses": [
+      {
+        "meaning": "got away",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Broke free from confinement"
+        ],
+        "expression": "escaped"
+      }
+    ]
+  },
+  {
+    "answer": "ESCAPES",
+    "senses": [
+      {
+        "meaning": "gets away",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Gets free of confinement"
+        ],
+        "expression": "escapes"
+      }
+    ]
+  },
+  {
+    "answer": "ESSAYS",
+    "senses": [
+      {
+        "meaning": "short prose compositions",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Short compositions assigned in English class"
+        ],
+        "expression": "essays"
+      }
+    ]
+  },
+  {
+    "answer": "ESSENCE",
+    "senses": [
+      {
+        "meaning": "fundamental nature",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Most fundamental characteristic"
+        ],
+        "expression": "essence"
+      }
+    ]
+  },
+  {
+    "answer": "ESTATE",
+    "senses": [
+      {
+        "meaning": "property holdings",
+        "topics": [
+          "law"
+        ],
+        "clues": [
+          "Assets left behind after someone's death"
+        ],
+        "expression": "estate"
+      }
+    ]
+  },
+  {
+    "answer": "ETHICAL",
+    "senses": [
+      {
+        "meaning": "morally principled",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "In keeping with moral principles"
+        ],
+        "expression": "ethical"
+      }
+    ]
+  },
+  {
+    "answer": "ETHICS",
+    "senses": [
+      {
+        "meaning": "moral principles",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Principles governing right conduct"
+        ],
+        "expression": "ethics"
+      }
+    ]
+  },
+  {
+    "answer": "ETHNIC",
+    "senses": [
+      {
+        "meaning": "relating to cultural ancestry",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Relating to shared cultural ancestry"
+        ],
+        "expression": "ethnic"
+      }
+    ]
+  },
+  {
+    "answer": "EVOLVE",
+    "senses": [
+      {
+        "meaning": "develop gradually",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Change gradually over generations"
+        ],
+        "expression": "evolve"
+      }
+    ]
+  },
+  {
+    "answer": "EVOLVED",
+    "senses": [
+      {
+        "meaning": "developed gradually",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Developed through successive generations"
+        ],
+        "expression": "evolved"
+      }
+    ]
+  },
+  {
+    "answer": "EVOLVES",
+    "senses": [
+      {
+        "meaning": "develops gradually",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Changes over time through successive generations"
+        ],
+        "expression": "evolves"
+      }
+    ]
+  },
+  {
+    "answer": "EXCEED",
+    "senses": [
+      {
+        "meaning": "go beyond",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Go past a stated limit"
+        ],
+        "expression": "exceed"
+      }
+    ]
+  },
+  {
+    "answer": "EXCEEDS",
+    "senses": [
+      {
+        "meaning": "goes beyond",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Surpasses a maximum"
+        ],
+        "expression": "exceeds"
+      }
+    ]
+  },
+  {
+    "answer": "EXCEPTS",
+    "senses": [
+      {
+        "meaning": "excludes",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Leaves out as a special case"
+        ],
+        "expression": "excepts"
+      }
+    ]
+  },
+  {
+    "answer": "EXCITE",
+    "senses": [
+      {
+        "meaning": "arouse enthusiasm",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Stir someone's enthusiasm"
+        ],
+        "expression": "excite"
+      }
+    ]
+  },
+  {
+    "answer": "EXCITED",
+    "senses": [
+      {
+        "meaning": "enthusiastic",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Eagerly looking forward to something"
+        ],
+        "expression": "excited"
+      }
+    ]
+  },
+  {
+    "answer": "EXCITES",
+    "senses": [
+      {
+        "meaning": "arouses enthusiasm",
+        "topics": [
+          "emotions"
+        ],
+        "clues": [
+          "Stirs keen interest in"
+        ],
+        "expression": "excites"
+      }
+    ]
+  },
+  {
+    "answer": "EXCUSES",
+    "senses": [
+      {
+        "meaning": "justifications",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Reasons offered for being late"
+        ],
+        "expression": "excuses"
+      }
+    ]
+  },
+  {
+    "answer": "EXEMPT",
+    "senses": [
+      {
+        "meaning": "free from obligation",
+        "topics": [
+          "law"
+        ],
+        "clues": [
+          "Not subject to a particular requirement"
+        ],
+        "expression": "exempt"
+      }
+    ]
+  },
+  {
+    "answer": "EXHAUST",
+    "senses": [
+      {
+        "meaning": "expelled gases",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Gases leaving a car's tailpipe"
+        ],
+        "expression": "exhaust"
+      }
+    ]
+  },
+  {
+    "answer": "EXHIBIT",
+    "senses": [
+      {
+        "meaning": "public display",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Item or display in a museum"
+        ],
+        "expression": "exhibit"
+      }
+    ]
+  },
+  {
+    "answer": "EXITED",
+    "senses": [
+      {
+        "meaning": "left",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Went out through a doorway"
+        ],
+        "expression": "exited"
+      }
+    ]
+  },
+  {
+    "answer": "EXITING",
+    "senses": [
+      {
+        "meaning": "leaving",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Going out of a building"
+        ],
+        "expression": "exiting"
+      }
+    ]
+  },
+  {
+    "answer": "EXPIRE",
+    "senses": [
+      {
+        "meaning": "cease to be valid",
+        "topics": [
+          "time"
+        ],
+        "clues": [
+          "Reach the end of a subscription period"
+        ],
+        "expression": "expire"
+      }
+    ]
+  },
+  {
+    "answer": "EXPIRED",
+    "senses": [
+      {
+        "meaning": "no longer valid",
+        "topics": [
+          "time"
+        ],
+        "clues": [
+          "No longer valid, as an old passport"
+        ],
+        "expression": "expired"
+      }
+    ]
+  },
+  {
+    "answer": "EXPIRES",
+    "senses": [
+      {
+        "meaning": "ceases to be valid",
+        "topics": [
+          "time"
+        ],
+        "clues": [
+          "Reaches its validity deadline"
+        ],
+        "expression": "expires"
+      }
+    ]
+  },
+  {
+    "answer": "EXPIRY",
+    "senses": [
+      {
+        "meaning": "end of validity",
+        "topics": [
+          "time"
+        ],
+        "clues": [
+          "End of a document's validity, chiefly British"
+        ],
+        "expression": "expiry"
+      }
+    ]
+  },
+  {
+    "answer": "EXPLODE",
+    "senses": [
+      {
+        "meaning": "burst violently",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Burst apart with a bang"
+        ],
+        "expression": "explode"
+      }
+    ]
+  },
+  {
+    "answer": "EXPLOIT",
+    "senses": [
+      {
+        "meaning": "bold achievement",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Daring feat"
+        ],
+        "expression": "exploit"
+      }
+    ]
+  },
+  {
+    "answer": "EXPLORE",
+    "senses": [
+      {
+        "meaning": "investigate unfamiliar territory",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Travel through an unfamiliar place to learn about it"
+        ],
+        "expression": "explore"
+      }
+    ]
+  },
+  {
+    "answer": "EXPORT",
+    "senses": [
+      {
+        "meaning": "send abroad for trade",
+        "topics": [
+          "finance"
+        ],
+        "clues": [
+          "Sell goods to another country"
+        ],
+        "expression": "export"
+      }
+    ]
+  },
+  {
+    "answer": "EXPOSE",
+    "senses": [
+      {
+        "meaning": "uncover",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Bring a hidden wrongdoing to light"
+        ],
+        "expression": "expose"
+      }
+    ]
+  },
+  {
+    "answer": "EXPOSED",
+    "senses": [
+      {
+        "meaning": "unprotected",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Open to the elements"
+        ],
+        "expression": "exposed"
+      }
+    ]
+  },
+  {
+    "answer": "EXPOSES",
+    "senses": [
+      {
+        "meaning": "uncovers",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Reveals a hidden fraud"
+        ],
+        "expression": "exposes"
+      }
+    ]
+  },
+  {
+    "answer": "EXTANT",
+    "senses": [
+      {
+        "meaning": "still in existence",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Surviving to the present day"
+        ],
+        "expression": "extant"
+      }
+    ]
+  },
+  {
+    "answer": "EXTENTS",
+    "senses": [
+      {
+        "meaning": "degrees of reach",
+        "topics": [
+          "everyday"
+        ],
+        "clues": [
+          "Ranges or degrees of coverage"
+        ],
+        "expression": "extents"
+      }
+    ]
+  },
+  {
+    "answer": "EXTRAS",
+    "senses": [
+      {
+        "meaning": "background performers",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Background performers in a film"
+        ],
+        "expression": "extras"
+      }
+    ]
+  }
+]
