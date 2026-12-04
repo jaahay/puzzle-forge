@@ -42,7 +42,7 @@
         ],
         "clues": [
           "Casually unconcerned, even under pressure",
-          "Apparently unfazed by a startling announcement"
+          "Taking a startling announcement in one's stride"
         ]
       }
     ]
@@ -89,8 +89,8 @@
           "language"
         ],
         "clues": [
-          "Lacking features that make it readily distinguishable",
-          "So ordinary in appearance as to be difficult to describe"
+          "Lacking readily distinguishable features",
+          "Unremarkable enough to escape notice in a lineup"
         ]
       }
     ]
@@ -233,7 +233,7 @@
           "language"
         ],
         "clues": [
-          "Excessively eager to flatter or obey",
+          "Excessively submissive or eager to please",
           "Fawning toward a powerful superior"
         ]
       }
@@ -437,7 +437,7 @@
         ],
         "clues": [
           "Exceptionally good in quality",
-          "Standing well above the rest in merit"
+          "Deserving the highest praise, as a superb performance"
         ]
       },
       {
@@ -480,7 +480,7 @@
         ],
         "clues": [
           "Taking precautions beyond what is reasonable",
-          "Unduly reluctant to take even a small risk"
+          "Given to checking the door lock a dozen times before leaving"
         ]
       }
     ]
@@ -656,7 +656,7 @@
         ],
         "clues": [
           "Exerting a damaging influence, often gradually",
-          "Insidiously harmful"
+          "Insidiously harmful, as a habit that erodes one's health"
         ]
       }
     ]
@@ -779,7 +779,7 @@
         ],
         "clues": [
           "Concerned with fundamental questions about knowledge or existence",
-          "Pertaining to inquiry into the nature of reality"
+          "Like a debate over the nature of free will"
         ]
       },
       {
@@ -929,7 +929,7 @@
         ],
         "clues": [
           "Hastily undertaken without sufficient care",
-          "Unduly rushed, as a decision made in panic"
+          "Rash, as a resignation submitted in a moment of anger"
         ]
       }
     ]
@@ -1147,8 +1147,8 @@
           "language"
         ],
         "clues": [
-          "Producing work or offspring abundantly",
-          "Like an author who publishes a remarkable number of books"
+          "Producing works or offspring abundantly",
+          "Descriptive of an author with dozens of books to their credit"
         ]
       }
     ]
@@ -1164,7 +1164,7 @@
         ],
         "clues": [
           "Seeking to keep another from harm",
-          "Watchful over someone's safety"
+          "Like a parent watching closely over a child near traffic"
         ]
       }
     ]
@@ -1398,8 +1398,8 @@
           "mathematics"
         ],
         "clues": [
-          "Number which when multiplied by a given nonzero number yields one",
-          "For one-half, the number two"
+          "Multiplicative inverse of a nonzero number",
+          "What three is to one-third, in mathematics"
         ]
       }
     ]
@@ -1431,7 +1431,7 @@
         ],
         "clues": [
           "Capable of being brought into agreement",
-          "Not fundamentally incompatible, as two differing accounts"
+          "Not irreconcilably at odds, as two differing accounts"
         ]
       }
     ]
@@ -1538,7 +1538,7 @@
         ],
         "clues": [
           "Feeling deep regret for wrongdoing",
-          "Sorry in conscience for harm one has caused"
+          "Troubled by one's conscience after causing harm"
         ]
       }
     ]
@@ -1656,7 +1656,7 @@
         ],
         "clues": [
           "Able to recover its shape after deformation",
-          "Like rubber returning to shape after compression"
+          "Springing back after being compressed, as a foam cushion"
         ]
       }
     ]
@@ -1783,8 +1783,8 @@
           "language"
         ],
         "clues": [
-          "Conforming to moral principles",
-          "Upright in conduct"
+          "Morally upright",
+          "Guided by a strong sense of what is just"
         ]
       }
     ]
@@ -1891,7 +1891,7 @@
         ],
         "clues": [
           "Meticulously attentive to accuracy",
-          "Extremely careful in checking details"
+          "Thorough enough to check every figure against its original source"
         ]
       }
     ]
@@ -2194,7 +2194,7 @@
           "language"
         ],
         "clues": [
-          "Inclined to attribute events to omens or magical associations",
+          "Given to believing in omens or magical associations",
           "Reluctant to walk under a ladder for fear of bad luck"
         ]
       }
@@ -2452,7 +2452,7 @@
         ],
         "clues": [
           "Open and readily understandable rather than concealed",
-          "Like a decision-making process with nothing hidden"
+          "Like a budgeting process whose figures are available for anyone to inspect"
         ]
       }
     ]
@@ -2617,7 +2617,7 @@
     "senses": [
       {
         "expression": "unconcerned",
-        "meaning": "not troubled or interested",
+        "meaning": "not troubled or worried",
         "topics": [
           "language"
         ],
@@ -3001,7 +3001,7 @@
     "senses": [
       {
         "expression": "uproarious",
-        "meaning": "extremely noisy or amusing",
+        "meaning": "characterized by loud exuberance",
         "topics": [
           "language"
         ],
@@ -3146,7 +3146,7 @@
         ],
         "clues": [
           "Readily vaporized under ordinary conditions",
-          "Like a liquid that evaporates easily"
+          "Like acetone left exposed to the air"
         ]
       }
     ]
