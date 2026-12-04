@@ -1,0 +1,1587 @@
+[
+  {
+    "answer": "ANGLEBRACKET",
+    "senses": [
+      {
+        "expression": "angle bracket",
+        "meaning": "paired punctuation mark",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "One of the signs enclosing an HTML tag (2 wds.)",
+          "The greater-than sign, when used as a delimiter (2 wds.)"
+        ]
+      },
+      {
+        "expression": "angle bracket",
+        "meaning": "right-angled support",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "L-shaped hardware supporting a shelf (2 wds.)",
+          "Metal fitting that may reinforce a right-angle corner (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "APPLECORER",
+    "senses": [
+      {
+        "expression": "apple corer",
+        "meaning": "fruit preparation implement",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Utensil that removes the center of a Granny Smith (2 wds.)",
+          "Tool for making a hole down the middle of a piece of fruit (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ARCHSUPPORT",
+    "senses": [
+      {
+        "expression": "arch support",
+        "meaning": "footwear insert",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Shoe insert that cushions the curved part of the sole (2 wds.)",
+          "Orthotic insert for a foot's instep (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AUDIOMIXER",
+    "senses": [
+      {
+        "expression": "audio mixer",
+        "meaning": "sound combining device",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Console with faders for balancing microphone inputs (2 wds.)",
+          "Device that combines several sound signals into one output (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BAGSEALER",
+    "senses": [
+      {
+        "expression": "bag sealer",
+        "meaning": "packaging appliance",
+        "topics": [
+          "household"
+        ],
+        "clues": [
+          "Appliance that closes plastic pouches with heat (2 wds.)",
+          "Kitchen gadget for closing a packet of food before storage (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BALLBEARING",
+    "senses": [
+      {
+        "expression": "ball bearing",
+        "meaning": "rolling bearing",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Wheel component that reduces friction using small metal spheres (2 wds.)",
+          "Assembly that lets a shaft rotate on a ring of rolling elements (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BALLJOINT",
+    "senses": [
+      {
+        "expression": "ball joint",
+        "meaning": "spherical pivot",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Pivot that permits movement in several directions (2 wds.)",
+          "Hip-like connection in a car's suspension (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BALLVALVE",
+    "senses": [
+      {
+        "expression": "ball valve",
+        "meaning": "flow control device",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Flow control device with a rotating hollow sphere (2 wds.)",
+          "Quarter-turn plumbing fitting whose closure has a hole through it (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BARCLAMP",
+    "senses": [
+      {
+        "expression": "bar clamp",
+        "meaning": "adjustable holding tool",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Woodworking tool with jaws that slide along a long beam (2 wds.)",
+          "Tool for squeezing two glued boards together across a wide span (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BASEPLATE",
+    "senses": [
+      {
+        "expression": "base plate",
+        "meaning": "foundation component",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Flat component on which equipment is mounted (2 wds.)",
+          "Part that may anchor a steel column to its foundation (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BEADCURTAIN",
+    "senses": [
+      {
+        "expression": "bead curtain",
+        "meaning": "strung room divider",
+        "topics": [
+          "household"
+        ],
+        "clues": [
+          "Doorway covering made of hanging strands of small ornaments (2 wds.)",
+          "Decorative partition one can walk through without opening a door (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BENCHVISE",
+    "senses": [
+      {
+        "expression": "bench vise",
+        "meaning": "workshop holding device",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Stationary tool with jaws tightened by turning a handle (2 wds.)",
+          "Workshop fixture that holds a piece of wood still for sawing (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BICYCLEPUMP",
+    "senses": [
+      {
+        "expression": "bicycle pump",
+        "meaning": "tire inflation implement",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Cyclist's tool for forcing air into an inner tube (2 wds.)",
+          "Device with a hose that can restore pressure before a bike ride (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BINDINGPOST",
+    "senses": [
+      {
+        "expression": "binding post",
+        "meaning": "electrical terminal",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Screw terminal for attaching a conductor (2 wds.)",
+          "Connection on some speakers that accepts bare wire (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BLOCKPLANE",
+    "senses": [
+      {
+        "expression": "block plane",
+        "meaning": "compact hand planing tool",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Small hand tool for shaving end grain (2 wds.)",
+          "Compact woodworking tool whose blade trims thin curls from an edge (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BOLTCUTTER",
+    "senses": [
+      {
+        "expression": "bolt cutter",
+        "meaning": "heavy cutting tool",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Long-handled tool that can sever a metal chain (2 wds.)",
+          "Heavy-duty snips used on thick steel rods (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BOOKJACKET",
+    "senses": [
+      {
+        "expression": "book jacket",
+        "meaning": "protective printed cover",
+        "topics": [
+          "literature"
+        ],
+        "clues": [
+          "Removable paper covering of a hardback (2 wds.)",
+          "Where a hardcover's synopsis and author biography may appear (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BOTTLEBRUSH",
+    "senses": [
+      {
+        "expression": "bottle brush",
+        "meaning": "cleaning implement",
+        "topics": [
+          "household"
+        ],
+        "clues": [
+          "Long narrow cleaning tool for the inside of a flask (2 wds.)",
+          "Kitchen implement with bristles that reach through a narrow neck (2 wds.)"
+        ]
+      },
+      {
+        "expression": "bottlebrush",
+        "meaning": "flowering plant",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Shrub named for its cylindrical clusters of flowers",
+          "Garden plant with blossoms resembling a red bristly cleaning tool"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BRAKEFLUID",
+    "senses": [
+      {
+        "expression": "brake fluid",
+        "meaning": "hydraulic liquid",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Liquid that transmits pedal pressure to a car's calipers (2 wds.)",
+          "What a mechanic may top up in the hydraulic stopping system (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BREADKNIFE",
+    "senses": [
+      {
+        "expression": "bread knife",
+        "meaning": "serrated cutting implement",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Serrated utensil for slicing a crusty loaf (2 wds.)",
+          "Kitchen tool with a toothed blade for cutting baguettes (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BRICKOVEN",
+    "senses": [
+      {
+        "expression": "brick oven",
+        "meaning": "masonry cooking chamber",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Masonry chamber used by some pizza bakers (2 wds.)",
+          "Traditional baking enclosure that retains heat in its thick walls (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BROILERPAN",
+    "senses": [
+      {
+        "expression": "broiler pan",
+        "meaning": "cooking vessel",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Drip-catching cookware used under an overhead heating element (2 wds.)",
+          "Two-part tray that lets fat drain from meat during high-heat cooking (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BUBBLELEVEL",
+    "senses": [
+      {
+        "expression": "bubble level",
+        "meaning": "alignment tool",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Carpenter's tool with an air pocket in a liquid-filled vial (2 wds.)",
+          "Instrument that checks whether a shelf is horizontal (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BUTTONCELL",
+    "senses": [
+      {
+        "expression": "button cell",
+        "meaning": "small battery",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Coin-shaped battery found in small electronic devices (2 wds.)",
+          "Tiny power source for some watches (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CAKESTAND",
+    "senses": [
+      {
+        "expression": "cake stand",
+        "meaning": "serving pedestal",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Pedestal for displaying a frosted dessert (2 wds.)",
+          "Raised serving dish at an afternoon tea (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CAMERAMOUNT",
+    "senses": [
+      {
+        "expression": "camera mount",
+        "meaning": "photography attachment",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Bracket that secures photographic equipment to a tripod (2 wds.)",
+          "Fitting that holds a recording device in position (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CANDLEWICK",
+    "senses": [
+      {
+        "expression": "candlewick",
+        "meaning": "wax light cord",
+        "topics": [
+          "household"
+        ],
+        "clues": [
+          "Cord that draws melted wax up toward a flame",
+          "Part of a taper that is lit"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CAPILLARYTUBE",
+    "senses": [
+      {
+        "expression": "capillary tube",
+        "meaning": "narrow-bore tubing",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Very narrow glass cylinder that can draw up liquid (2 wds.)",
+          "Laboratory tubing in which a liquid may rise against gravity (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CARGOHOLD",
+    "senses": [
+      {
+        "expression": "cargo hold",
+        "meaning": "freight storage compartment",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Compartment below a ship's deck for freight (2 wds.)",
+          "Part of an aircraft where shipments may travel (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CARRIAGEBOLT",
+    "senses": [
+      {
+        "expression": "carriage bolt",
+        "meaning": "rounded head fastener",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Fastener with a rounded head and square neck (2 wds.)",
+          "Hardware whose square shoulder helps prevent rotation when the nut is tightened (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CASHDRAWER",
+    "senses": [
+      {
+        "expression": "cash drawer",
+        "meaning": "money compartment",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Compartment that pops open at a checkout (2 wds.)",
+          "Where a cashier sorts notes and coins (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CATCHBASIN",
+    "senses": [
+      {
+        "expression": "catch basin",
+        "meaning": "drainage structure",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Recess that collects runoff and traps debris (2 wds.)",
+          "Street drainage chamber beneath a grate (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CHAINDRIVE",
+    "senses": [
+      {
+        "expression": "chain drive",
+        "meaning": "linked mechanical transmission",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Power transmission using linked metal loops and sprockets (2 wds.)",
+          "What carries pedal motion to the rear wheel of many bikes (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CHALKLINE",
+    "senses": [
+      {
+        "expression": "chalk line",
+        "meaning": "marking implement",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Carpenter's cord that snaps a straight powder mark onto a surface (2 wds.)",
+          "Tool for transferring a straight guideline across a sheet of plywood (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CHECKVALVE",
+    "senses": [
+      {
+        "expression": "check valve",
+        "meaning": "one-way flow device",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Plumbing fitting that prevents reverse flow (2 wds.)",
+          "One-way gate for fluid in a pipe (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CHERRYPITTER",
+    "senses": [
+      {
+        "expression": "cherry pitter",
+        "meaning": "fruit preparation utensil",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Gadget that pushes stones out of small red fruits (2 wds.)",
+          "Useful tool before making a Bing fruit pie (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CHESTFREEZER",
+    "senses": [
+      {
+        "expression": "chest freezer",
+        "meaning": "top-opening cold storage appliance",
+        "topics": [
+          "household"
+        ],
+        "clues": [
+          "Top-opening appliance for storing frozen food (2 wds.)",
+          "Deep cold storage unit with a hinged lid (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CHICKENWIRE",
+    "senses": [
+      {
+        "expression": "chicken wire",
+        "meaning": "mesh fencing",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Hexagonal metal mesh used for poultry enclosures (2 wds.)",
+          "Flexible fencing often used as a base for papier-mache sculptures (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CHIMNEYCAP",
+    "senses": [
+      {
+        "expression": "chimney cap",
+        "meaning": "flue covering",
+        "topics": [
+          "household"
+        ],
+        "clues": [
+          "Cover that keeps rain and birds out of a flue (2 wds.)",
+          "Protective fitting at the top of a rooftop smoke passage (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CLAMPMETER",
+    "senses": [
+      {
+        "expression": "clamp meter",
+        "meaning": "electrical measuring device",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Instrument with jaws that measures current around a conductor (2 wds.)",
+          "Ammeter that need not break a circuit to take a reading (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CLAYTABLET",
+    "senses": [
+      {
+        "expression": "clay tablet",
+        "meaning": "ancient writing surface",
+        "topics": [
+          "history"
+        ],
+        "clues": [
+          "Baked earthen surface bearing cuneiform (2 wds.)",
+          "Writing material on which an ancient scribe could press wedge-shaped marks (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CLOTHESPEG",
+    "senses": [
+      {
+        "expression": "clothes peg",
+        "meaning": "laundry clip",
+        "topics": [
+          "household"
+        ],
+        "clues": [
+          "Laundry clip, in British usage (2 wds.)",
+          "What holds a wet shirt to a washing line in Britain (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CLUTCHPLATE",
+    "senses": [
+      {
+        "expression": "clutch plate",
+        "meaning": "friction component",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Friction disc that helps couple an engine to a manual gearbox (2 wds.)",
+          "Part that transmits torque when a driver releases the leftmost pedal (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "COLDCHISEL",
+    "senses": [
+      {
+        "expression": "cold chisel",
+        "meaning": "metal cutting tool",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Steel-cutting tool struck with a hammer (2 wds.)",
+          "Hand tool for cutting unheated metal (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "COLDFRAME",
+    "senses": [
+      {
+        "expression": "cold frame",
+        "meaning": "protective gardening enclosure",
+        "topics": [
+          "garden"
+        ],
+        "clues": [
+          "Low glazed box for protecting plants from chilly weather (2 wds.)",
+          "Miniature shelter that helps gardeners harden off seedlings (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "COLORWHEEL",
+    "senses": [
+      {
+        "expression": "color wheel",
+        "meaning": "arrangement of hues",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Circular chart showing relationships among hues (2 wds.)",
+          "Artist's guide to finding a complementary shade (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "COMPOSTBIN",
+    "senses": [
+      {
+        "expression": "compost bin",
+        "meaning": "organic waste container",
+        "topics": [
+          "garden"
+        ],
+        "clues": [
+          "Container for turning kitchen scraps into soil amendment (2 wds.)",
+          "Garden receptacle where vegetable peelings gradually decompose (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CONTACTPAPER",
+    "senses": [
+      {
+        "expression": "contact paper",
+        "meaning": "adhesive surface covering",
+        "topics": [
+          "household"
+        ],
+        "clues": [
+          "Self-adhesive covering often used to line shelves (2 wds.)",
+          "Peel-and-stick material for refreshing a worn cupboard surface (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CONTROLKNOB",
+    "senses": [
+      {
+        "expression": "control knob",
+        "meaning": "rotary adjustment component",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Dial turned to adjust a device's setting (2 wds.)",
+          "What one might twist to change the temperature on a cooker (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "COOKIESHEET",
+    "senses": [
+      {
+        "expression": "cookie sheet",
+        "meaning": "flat baking tray",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Flat metal tray for baking biscuits (2 wds.)",
+          "What goes beneath rows of chocolate chip dough in the oven (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "COPPERWIRE",
+    "senses": [
+      {
+        "expression": "copper wire",
+        "meaning": "conductive metal strand",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Reddish metal conductor used in electrical circuits (2 wds.)",
+          "Material commonly wound around the core of an electromagnet (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "COUNTERWEIGHT",
+    "senses": [
+      {
+        "expression": "counterweight",
+        "meaning": "balancing mass",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Mass used to offset an opposing load",
+          "What balances an elevator car in many lift systems"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "COUPLINGNUT",
+    "senses": [
+      {
+        "expression": "coupling nut",
+        "meaning": "threaded joining component",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Elongated threaded fitting used to join two rods (2 wds.)",
+          "Hexagonal connector that extends a threaded stud (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CRAFTKNIFE",
+    "senses": [
+      {
+        "expression": "craft knife",
+        "meaning": "precision cutting tool",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Small sharp-bladed tool for cutting card or model parts (2 wds.)",
+          "Implement for trimming a paper stencil precisely (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CRANKHANDLE",
+    "senses": [
+      {
+        "expression": "crank handle",
+        "meaning": "rotary operating lever",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Bent lever for turning a shaft by hand (2 wds.)",
+          "Part one may turn to raise a manual trailer jack (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CROSSBRACE",
+    "senses": [
+      {
+        "expression": "cross brace",
+        "meaning": "diagonal structural support",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Diagonal member that helps prevent a frame from racking (2 wds.)",
+          "Support that may form an X on the side of scaffolding (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CROWNMOLDING",
+    "senses": [
+      {
+        "expression": "crown molding",
+        "meaning": "decorative ceiling trim",
+        "topics": [
+          "household"
+        ],
+        "clues": [
+          "Decorative trim at the junction of wall and ceiling (2 wds.)",
+          "Ornamental strip that finishes the top of a room (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CUTTINGMAT",
+    "senses": [
+      {
+        "expression": "cutting mat",
+        "meaning": "protective work surface",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Protective surface under a rotary blade (2 wds.)",
+          "Gridded work surface that helps quilters trim fabric accurately (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CYLINDERHEAD",
+    "senses": [
+      {
+        "expression": "cylinder head",
+        "meaning": "upper engine component",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Engine part that closes the tops of combustion chambers (2 wds.)",
+          "Component that commonly houses the valves in a four-stroke engine (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DAMPERPEDAL",
+    "senses": [
+      {
+        "expression": "damper pedal",
+        "meaning": "piano sustain control",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Piano control that lets notes continue ringing after keys are released (2 wds.)",
+          "Rightmost foot-operated control on a conventional grand (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DARNINGNEEDLE",
+    "senses": [
+      {
+        "expression": "darning needle",
+        "meaning": "sewing implement",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Large-eyed sewing implement for repairing holes in socks (2 wds.)",
+          "Tool used to weave yarn across a worn patch of fabric (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DATALOGGER",
+    "senses": [
+      {
+        "expression": "data logger",
+        "meaning": "measurement recording device",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Device that records measurements at intervals (2 wds.)",
+          "Instrument that can retain a day of temperature readings unattended (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DIAMONDBIT",
+    "senses": [
+      {
+        "expression": "diamond bit",
+        "meaning": "abrasive drilling tool",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Drill attachment tipped with extremely hard crystals (2 wds.)",
+          "Tool for boring through materials such as ceramic tile using gemstone abrasives (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DICETOWER",
+    "senses": [
+      {
+        "expression": "dice tower",
+        "meaning": "tabletop randomizing accessory",
+        "topics": [
+          "games"
+        ],
+        "clues": [
+          "Chute with internal obstacles for rolling gaming cubes (2 wds.)",
+          "Tabletop accessory that tumbles a d20 before it exits (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DIMMERSWITCH",
+    "senses": [
+      {
+        "expression": "dimmer switch",
+        "meaning": "lighting control",
+        "topics": [
+          "household"
+        ],
+        "clues": [
+          "Control for varying the brightness of a lamp (2 wds.)",
+          "Wall fitting used to turn full illumination down to a soft glow (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DISHDRAINER",
+    "senses": [
+      {
+        "expression": "dish drainer",
+        "meaning": "drying rack",
+        "topics": [
+          "household"
+        ],
+        "clues": [
+          "Rack for letting washed plates dry (2 wds.)",
+          "What a wet dinner service may be placed in beside the sink (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DOORKNOCKER",
+    "senses": [
+      {
+        "expression": "door knocker",
+        "meaning": "entrance signaling fixture",
+        "topics": [
+          "household"
+        ],
+        "clues": [
+          "Hinged metal fitting for announcing a visitor (2 wds.)",
+          "Traditional alternative to a bell at an entrance (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DOORLATCH",
+    "senses": [
+      {
+        "expression": "door latch",
+        "meaning": "closure mechanism",
+        "topics": [
+          "household"
+        ],
+        "clues": [
+          "Catch that keeps an entrance shut (2 wds.)",
+          "Part that retracts when many lever handles are pressed (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DOORVIEWER",
+    "senses": [
+      {
+        "expression": "door viewer",
+        "meaning": "entrance optical device",
+        "topics": [
+          "household"
+        ],
+        "clues": [
+          "Small optical fitting for seeing who's outside an entrance (2 wds.)",
+          "Peephole fitted at eye height (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DOUBLEBASS",
+    "senses": [
+      {
+        "expression": "double bass",
+        "meaning": "large string instrument",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Largest standard bowed string instrument in an orchestra (2 wds.)",
+          "Instrument that a jazz musician may pluck while standing (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DOVETAILJOINT",
+    "senses": [
+      {
+        "expression": "dovetail joint",
+        "meaning": "interlocking wood connection",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Woodworking connection made with flared interlocking projections (2 wds.)",
+          "Traditional way of joining the sides and front of a drawer (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DRIVEBELT",
+    "senses": [
+      {
+        "expression": "drive belt",
+        "meaning": "flexible transmission component",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Flexible loop that carries motion between pulleys (2 wds.)",
+          "What may transfer a motor's rotation to a machine's spindle (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DRUMBRAKE",
+    "senses": [
+      {
+        "expression": "drum brake",
+        "meaning": "friction stopping mechanism",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Stopping mechanism whose shoes press against a rotating cylinder (2 wds.)",
+          "Older-style wheel assembly with curved friction linings inside a metal housing (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DUTCHOVEN",
+    "senses": [
+      {
+        "expression": "Dutch oven",
+        "meaning": "heavy lidded cooking pot",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Heavy lidded pot used for slow-cooked stews (2 wds.)",
+          "Cast-iron vessel suitable for both braising and baking a loaf (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EARDEFENDERS",
+    "senses": [
+      {
+        "expression": "ear defenders",
+        "meaning": "hearing protection",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Protective earmuffs, in British usage (2 wds.)",
+          "What a British worker may put on before using noisy machinery (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EARTHMOVER",
+    "senses": [
+      {
+        "expression": "earth mover",
+        "meaning": "excavating machine",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Heavy machine for shifting soil (2 wds.)",
+          "Construction vehicle used to reshape a landscape (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ELASTICBAND",
+    "senses": [
+      {
+        "expression": "elastic band",
+        "meaning": "stretchable loop",
+        "topics": [
+          "household"
+        ],
+        "clues": [
+          "Stretchy loop for bundling loose objects (2 wds.)",
+          "What may keep a rolled-up poster from unfurling (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ELECTRICKETTLE",
+    "senses": [
+      {
+        "expression": "electric kettle",
+        "meaning": "water heating appliance",
+        "topics": [
+          "household"
+        ],
+        "clues": [
+          "Plug-in appliance for boiling water (2 wds.)",
+          "Countertop device often switched on before brewing tea (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EMERYBOARD",
+    "senses": [
+      {
+        "expression": "emery board",
+        "meaning": "abrasive nail file",
+        "topics": [
+          "household"
+        ],
+        "clues": [
+          "Abrasive strip used to smooth fingernails (2 wds.)",
+          "Manicure tool resembling a narrow strip of sandpaper (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ENGINEBLOCK",
+    "senses": [
+      {
+        "expression": "engine block",
+        "meaning": "main engine casting",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Main casting that contains the bores of a piston motor (2 wds.)",
+          "Large metal component beneath the cylinder head (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FACESHIELD",
+    "senses": [
+      {
+        "expression": "face shield",
+        "meaning": "protective visor",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Transparent protective visor worn during some workshop tasks (2 wds.)",
+          "Barrier that protects the eyes and mouth from flying debris (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FAUCETWASHER",
+    "senses": [
+      {
+        "expression": "faucet washer",
+        "meaning": "tap sealing component",
+        "topics": [
+          "household"
+        ],
+        "clues": [
+          "Small sealing disc inside a traditional tap (2 wds.)",
+          "Part whose replacement can stop a compression-style tap from dripping (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FILTERPAPER",
+    "senses": [
+      {
+        "expression": "filter paper",
+        "meaning": "porous laboratory sheet",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Porous sheet for separating suspended solids from a liquid (2 wds.)",
+          "What a chemist may fold into a funnel before pouring a mixture (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FIREBLANKET",
+    "senses": [
+      {
+        "expression": "fire blanket",
+        "meaning": "smothering safety covering",
+        "topics": [
+          "household"
+        ],
+        "clues": [
+          "Heat-resistant sheet used to smother a small blaze (2 wds.)",
+          "Safety covering commonly stored in a wall-mounted pouch in a kitchen (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FISHTAPE",
+    "senses": [
+      {
+        "expression": "fish tape",
+        "meaning": "wire routing implement",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Flexible tool used to pull electrical wiring through conduit (2 wds.)",
+          "What an electrician may feed into an inaccessible tube before drawing a cable through it (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FLANGENUT",
+    "senses": [
+      {
+        "expression": "flange nut",
+        "meaning": "wide-base threaded fastener",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Threaded fastener with a broad integral bearing surface (2 wds.)",
+          "Hardware resembling a hexagonal fastener with a built-in washer (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FLOORJOIST",
+    "senses": [
+      {
+        "expression": "floor joist",
+        "meaning": "horizontal building member",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Horizontal structural member supporting the boards underfoot (2 wds.)",
+          "Beam that may be visible from an unfinished basement ceiling (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FLOWERPRESS",
+    "senses": [
+      {
+        "expression": "flower press",
+        "meaning": "plant preservation tool",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Device for flattening and drying botanical specimens (2 wds.)",
+          "What a hobbyist may use to preserve petals between sheets of absorbent material (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FLYSCREEN",
+    "senses": [
+      {
+        "expression": "fly screen",
+        "meaning": "insect barrier",
+        "topics": [
+          "household"
+        ],
+        "clues": [
+          "Fine mesh covering for a window, in British usage (2 wds.)",
+          "What keeps insects outside while allowing a breeze through, in Britain (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FOAMROLLER",
+    "senses": [
+      {
+        "expression": "foam roller",
+        "meaning": "exercise massage implement",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Cylindrical exercise aid used for self-massage (2 wds.)",
+          "What an athlete may roll beneath a tight calf (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FOODPROCESSOR",
+    "senses": [
+      {
+        "expression": "food processor",
+        "meaning": "food preparation appliance",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Countertop appliance with interchangeable chopping and slicing blades (2 wds.)",
+          "Kitchen machine that can shred a cabbage or puree chickpeas (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FOOTSWITCH",
+    "senses": [
+      {
+        "expression": "foot switch",
+        "meaning": "pedal-operated control",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Pedal-operated electrical control (2 wds.)",
+          "Device that lets a guitarist activate an effect without using either hand (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FRAMEDRUM",
+    "senses": [
+      {
+        "expression": "frame drum",
+        "meaning": "shallow percussion instrument",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Shallow percussion instrument with a stretched membrane (2 wds.)",
+          "Tambourine's broader family of instruments (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FREEWHEEL",
+    "senses": [
+      {
+        "expression": "freewheel",
+        "meaning": "coast without propulsion",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Coast on a bike without pedaling",
+          "Let momentum carry a bicycle downhill"
+        ]
+      },
+      {
+        "expression": "freewheel",
+        "meaning": "one-way bicycle mechanism",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Ratchet mechanism that permits coasting on a bike",
+          "Component that allows a rear wheel to turn while the pedals stay still"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FROSTLINE",
+    "senses": [
+      {
+        "expression": "frost line",
+        "meaning": "depth of ground freezing",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Maximum expected depth of seasonal ground freezing (2 wds.)",
+          "Boundary that builders consider when determining footing depth in cold climates (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FUELGAUGE",
+    "senses": [
+      {
+        "expression": "fuel gauge",
+        "meaning": "vehicle instrument",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Instrument indicating how much gasoline remains (2 wds.)",
+          "Dashboard dial one checks before a long road trip (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FUSEHOLDER",
+    "senses": [
+      {
+        "expression": "fuse holder",
+        "meaning": "electrical component receptacle",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Socket for a replaceable circuit-protection element (2 wds.)",
+          "Component that secures a sacrificial overcurrent device in an electrical panel (2 wds.)"
+        ]
+      }
+    ]
+  }
+]
