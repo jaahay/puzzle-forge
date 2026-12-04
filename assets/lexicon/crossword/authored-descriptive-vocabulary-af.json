@@ -1,0 +1,1541 @@
+[
+  {
+    "answer": "ABRASIVE",
+    "senses": [
+      {
+        "expression": "abrasive",
+        "meaning": "causing wear by friction",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Capable of wearing a surface away by rubbing",
+          "Hard on a surface when rubbed against it"
+        ]
+      },
+      {
+        "expression": "abrasive",
+        "meaning": "harsh in manner",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Unpleasantly harsh in dealings with others",
+          "Anything but soothing in tone"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ABSENTMINDED",
+    "senses": [
+      {
+        "expression": "absent-minded",
+        "meaning": "habitually forgetful",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Prone to forgetting where one left one's keys (hyph.)",
+          "Apt to set down one's glasses and immediately forget where (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ACCOMMODATING",
+    "senses": [
+      {
+        "expression": "accommodating",
+        "meaning": "willing to adapt to others",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Willing to adjust arrangements to suit others",
+          "Happy to make allowances for someone else's needs"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ACCOUNTABLE",
+    "senses": [
+      {
+        "expression": "accountable",
+        "meaning": "answerable for actions",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Responsible for explaining one's conduct",
+          "Like a manager who must answer for a project's outcome"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ADAPTABLE",
+    "senses": [
+      {
+        "expression": "adaptable",
+        "meaning": "able to adjust",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Able to adjust readily to changed circumstances",
+          "Not thrown off by a change of plans"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ADORABLE",
+    "senses": [
+      {
+        "expression": "adorable",
+        "meaning": "inspiring affection",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Inspiring affection or delight",
+          "Like a puppy with oversized paws and a tiny nose"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AFFECTIONATE",
+    "senses": [
+      {
+        "expression": "affectionate",
+        "meaning": "showing fondness",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Readily expressing fondness for others",
+          "Like a warm embrace from a loved one"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AGREEABLE",
+    "senses": [
+      {
+        "expression": "agreeable",
+        "meaning": "pleasant",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Pleasant or enjoyable",
+          "Like a mild afternoon spent in good company"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AIRBORNE",
+    "senses": [
+      {
+        "expression": "airborne",
+        "meaning": "supported or carried in air",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Carried or suspended in the air",
+          "No longer touching the runway, perhaps"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AMBIVALENT",
+    "senses": [
+      {
+        "expression": "ambivalent",
+        "meaning": "having conflicting feelings",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Experiencing contradictory feelings about something",
+          "Of two minds about a decision"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ANACHRONISTIC",
+    "senses": [
+      {
+        "expression": "anachronistic",
+        "meaning": "out of historical period",
+        "topics": [
+          "history"
+        ],
+        "clues": [
+          "Belonging to a different historical period from its setting",
+          "Historically out of place, as a wristwatch in a Roman epic"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ANIMATED",
+    "senses": [
+      {
+        "expression": "animated",
+        "meaning": "lively in manner",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Full of life and excitement",
+          "Far from subdued, as an excited discussion"
+        ]
+      },
+      {
+        "expression": "animated",
+        "meaning": "made to appear in motion",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Made to appear in motion through a sequence of images",
+          "Like the characters in a hand-drawn cartoon"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ANTAGONISTIC",
+    "senses": [
+      {
+        "expression": "antagonistic",
+        "meaning": "actively hostile",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Expressing hostility or opposition",
+          "More inclined to oppose than cooperate"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "APPREHENSIVE",
+    "senses": [
+      {
+        "expression": "apprehensive",
+        "meaning": "anxious about the future",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Anxious about what might happen",
+          "Like someone awaiting an uncertain verdict"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "APPROACHABLE",
+    "senses": [
+      {
+        "expression": "approachable",
+        "meaning": "easy to speak to",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Friendly enough to make conversation feel easy",
+          "Like a teacher students feel comfortable asking for help"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ARTICULATE",
+    "senses": [
+      {
+        "expression": "articulate",
+        "meaning": "expressing oneself clearly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Able to express thoughts clearly in words",
+          "Eloquent enough to make a difficult idea easy to grasp"
+        ]
+      },
+      {
+        "expression": "articulate",
+        "meaning": "express in words",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Put a thought into clear words",
+          "State one's reasons so others can understand them"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ASSERTIVE",
+    "senses": [
+      {
+        "expression": "assertive",
+        "meaning": "confidently expressing oneself",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Confident in stating one's needs or opinions",
+          "Neither passive nor aggressive when stating one's needs"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ASTONISHING",
+    "senses": [
+      {
+        "expression": "astonishing",
+        "meaning": "causing great surprise",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Causing great surprise or amazement",
+          "Like a result that makes everyone stare in disbelief"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AUDACIOUS",
+    "senses": [
+      {
+        "expression": "audacious",
+        "meaning": "bold or daring",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Remarkably bold in taking risks",
+          "Bold enough to take on a seemingly unbeatable rival"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AUSPICIOUS",
+    "senses": [
+      {
+        "expression": "auspicious",
+        "meaning": "suggesting future success",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Suggesting a favorable outcome",
+          "Like a promising beginning to a new venture"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AUTONOMOUS",
+    "senses": [
+      {
+        "expression": "autonomous",
+        "meaning": "self-governing or independent",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Able to operate or govern itself independently",
+          "Independent of outside direction or control"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AWESTRUCK",
+    "senses": [
+      {
+        "expression": "awestruck",
+        "meaning": "filled with awe",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Overcome with wonder",
+          "Reduced to speechless wonder"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BELLIGERENT",
+    "senses": [
+      {
+        "expression": "belligerent",
+        "meaning": "inclined to fight",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Aggressively inclined to quarrel or fight",
+          "Spoiling for a fight"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BENEVOLENT",
+    "senses": [
+      {
+        "expression": "benevolent",
+        "meaning": "kind and helpful",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Well-disposed toward others and willing to help",
+          "Like a benefactor motivated by kindness"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BITTERSWEET",
+    "senses": [
+      {
+        "expression": "bittersweet",
+        "meaning": "combining pleasure and sadness",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Combining pleasure with sadness",
+          "Joyful yet tinged with regret"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BOISTEROUS",
+    "senses": [
+      {
+        "expression": "boisterous",
+        "meaning": "noisily energetic",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Full of noisy energy",
+          "Anything but quiet, as a rowdy celebration"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BREATHTAKING",
+    "senses": [
+      {
+        "expression": "breathtaking",
+        "meaning": "overwhelmingly impressive",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "So impressive as to inspire wonder",
+          "Capable of stopping a sightseeing conversation in its tracks"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BUMBLING",
+    "senses": [
+      {
+        "expression": "bumbling",
+        "meaning": "clumsy and inept",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Awkward and prone to mistakes",
+          "Like a novice who keeps knocking things over while trying to help"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CAPRICIOUS",
+    "senses": [
+      {
+        "expression": "capricious",
+        "meaning": "unpredictably changeable",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Given to sudden unpredictable changes of mind",
+          "Like a ruler whose favor shifts on a whim"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CAUTIOUS",
+    "senses": [
+      {
+        "expression": "cautious",
+        "meaning": "careful to avoid danger",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Careful to avoid unnecessary risk",
+          "Inclined to check the traffic twice before crossing"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CEREBRAL",
+    "senses": [
+      {
+        "expression": "cerebral",
+        "meaning": "intellectual in character",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Appealing chiefly to the intellect",
+          "More concerned with ideas than feelings"
+        ]
+      },
+      {
+        "expression": "cerebral",
+        "meaning": "relating to the brain",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Relating to the brain's largest region",
+          "Pertaining to the cerebrum"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CHARISMATIC",
+    "senses": [
+      {
+        "expression": "charismatic",
+        "meaning": "personally compelling",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Having a compelling personal charm",
+          "Naturally able to command a room's attention"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CIRCUMSPECT",
+    "senses": [
+      {
+        "expression": "circumspect",
+        "meaning": "carefully considering consequences",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Careful to consider possible consequences before acting",
+          "Inclined to look before leaping"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CLANDESTINE",
+    "senses": [
+      {
+        "expression": "clandestine",
+        "meaning": "kept secret",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Conducted secretly to avoid discovery",
+          "Kept out of public view, as a secret meeting"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "COMBATIVE",
+    "senses": [
+      {
+        "expression": "combative",
+        "meaning": "ready to argue or fight",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Inclined to argue or fight",
+          "Like a debater who treats every disagreement as a contest"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "COMFORTABLE",
+    "senses": [
+      {
+        "expression": "comfortable",
+        "meaning": "providing physical ease",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Providing physical ease and relaxation",
+          "Like a chair one could sit in for hours"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "COMPANIONABLE",
+    "senses": [
+      {
+        "expression": "companionable",
+        "meaning": "pleasant as company",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Pleasant and easy to be with",
+          "Good company, even in silence"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "COMPASSIONATE",
+    "senses": [
+      {
+        "expression": "compassionate",
+        "meaning": "showing concern for suffering",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Showing concern for another's suffering",
+          "Like a caregiver who treats a frightened patient with kindness"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CONCILIATORY",
+    "senses": [
+      {
+        "expression": "conciliatory",
+        "meaning": "seeking reconciliation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Intended to reduce hostility or settle a disagreement",
+          "Intended to smooth over a quarrel"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CONSCIENTIOUS",
+    "senses": [
+      {
+        "expression": "conscientious",
+        "meaning": "careful and responsible",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Careful to fulfill one's duties properly",
+          "Thorough even when no one is checking"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CONSIDERATE",
+    "senses": [
+      {
+        "expression": "considerate",
+        "meaning": "thoughtful of others",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Mindful of other people's needs and feelings",
+          "Mindful of the neighbors when playing music late"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CONSPICUOUS",
+    "senses": [
+      {
+        "expression": "conspicuous",
+        "meaning": "easily noticed",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Readily noticeable",
+          "Like a bright red coat in a crowd dressed in gray"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CONTEMPLATIVE",
+    "senses": [
+      {
+        "expression": "contemplative",
+        "meaning": "given to reflection",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Engaged in or inclined toward deep reflection",
+          "Given to quiet thought rather than activity"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CONTENTIOUS",
+    "senses": [
+      {
+        "expression": "contentious",
+        "meaning": "likely to cause disagreement",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Likely to provoke argument",
+          "Like a proposal that sharply divides a committee"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CONTRARIAN",
+    "senses": [
+      {
+        "expression": "contrarian",
+        "meaning": "opposing prevailing views",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Inclined to oppose prevailing opinions",
+          "Like someone who questions a consensus rather than accepting it automatically"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CONVIVIAL",
+    "senses": [
+      {
+        "expression": "convivial",
+        "meaning": "cheerfully sociable",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Cheerful and friendly in social company",
+          "Merry in good company"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "COURAGEOUS",
+    "senses": [
+      {
+        "expression": "courageous",
+        "meaning": "showing courage",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Willing to face danger or difficulty despite fear",
+          "Like someone who speaks up against injustice at personal risk"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CREDULOUS",
+    "senses": [
+      {
+        "expression": "credulous",
+        "meaning": "too ready to believe",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Too willing to believe what one is told",
+          "Easily taken in by an implausible tale"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CURMUDGEONLY",
+    "senses": [
+      {
+        "expression": "curmudgeonly",
+        "meaning": "bad-tempered or grumpy",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Habitually grumpy and ill-tempered",
+          "Habitually inclined to grumble"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DECISIVE",
+    "senses": [
+      {
+        "expression": "decisive",
+        "meaning": "settling an issue",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Determining an outcome conclusively",
+          "Like the winning point in a closely fought match"
+        ]
+      },
+      {
+        "expression": "decisive",
+        "meaning": "quick and firm in decisions",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Able to make firm decisions without undue hesitation",
+          "Like a leader who promptly chooses a course of action"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DECOROUS",
+    "senses": [
+      {
+        "expression": "decorous",
+        "meaning": "proper in conduct",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Behaving with propriety and good manners",
+          "In keeping with the etiquette of a formal occasion"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DEFERENTIAL",
+    "senses": [
+      {
+        "expression": "deferential",
+        "meaning": "showing respectful submission",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Showing respectful regard for another's judgment or status",
+          "Inclined to yield respectfully to another's wishes"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DEMONSTRATIVE",
+    "senses": [
+      {
+        "expression": "demonstrative",
+        "meaning": "openly expressive of feelings",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Openly expressing one's feelings",
+          "Given to open displays of affection"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DEPENDABLE",
+    "senses": [
+      {
+        "expression": "dependable",
+        "meaning": "worthy of reliance",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Able to be relied upon",
+          "Not likely to let someone down"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DESPONDENT",
+    "senses": [
+      {
+        "expression": "despondent",
+        "meaning": "having lost hope",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Deeply discouraged and without much hope",
+          "Feeling that all hope is lost"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DETACHED",
+    "senses": [
+      {
+        "expression": "detached",
+        "meaning": "physically separate",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Separate rather than joined",
+          "Sharing no adjoining wall, as a freestanding home"
+        ]
+      },
+      {
+        "expression": "detached",
+        "meaning": "emotionally uninvolved",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Emotionally removed from a situation",
+          "Taking an emotionally uninvolved view"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DILIGENT",
+    "senses": [
+      {
+        "expression": "diligent",
+        "meaning": "showing sustained care and effort",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Showing sustained care and effort in one's work",
+          "Like a student who studies regularly and checks every assignment"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DIPLOMATIC",
+    "senses": [
+      {
+        "expression": "diplomatic",
+        "meaning": "tactful",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Tactful in dealing with delicate situations",
+          "Able to smooth over a delicate disagreement tactfully"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DISARMING",
+    "senses": [
+      {
+        "expression": "disarming",
+        "meaning": "overcoming suspicion or hostility",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Causing suspicion or hostility to melt away",
+          "Winning enough to put a wary stranger at ease"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DISCONCERTING",
+    "senses": [
+      {
+        "expression": "disconcerting",
+        "meaning": "causing unease or confusion",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Causing unease or loss of composure",
+          "Unsettling in an unexpected way"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DISCREET",
+    "senses": [
+      {
+        "expression": "discreet",
+        "meaning": "careful to avoid attention or embarrassment",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Tactful and careful not to draw unnecessary attention",
+          "Unlikely to broadcast a friend's private affairs"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DISDAINFUL",
+    "senses": [
+      {
+        "expression": "disdainful",
+        "meaning": "showing contempt",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Expressing contempt or scorn",
+          "Full of scorn rather than respect"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DISHEARTENED",
+    "senses": [
+      {
+        "expression": "disheartened",
+        "meaning": "having lost encouragement",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Discouraged after a setback",
+          "Feeling one's spirits sink after a disappointment"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DISINGENUOUS",
+    "senses": [
+      {
+        "expression": "disingenuous",
+        "meaning": "not candid or sincere",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Not entirely candid or sincere",
+          "Feigning candor or innocence"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DISPASSIONATE",
+    "senses": [
+      {
+        "expression": "dispassionate",
+        "meaning": "free from strong personal emotion",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Not swayed by strong personal feelings",
+          "Objective rather than emotionally charged"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DISSATISFIED",
+    "senses": [
+      {
+        "expression": "dissatisfied",
+        "meaning": "not content",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Not content with an outcome",
+          "Like a customer whose order has not met expectations"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DISTRUSTFUL",
+    "senses": [
+      {
+        "expression": "distrustful",
+        "meaning": "inclined to doubt reliability",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Reluctant to place confidence in someone or something",
+          "Like a buyer who suspects a deal may be too good to be true"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DOGMATIC",
+    "senses": [
+      {
+        "expression": "dogmatic",
+        "meaning": "asserting beliefs without allowing challenge",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Insisting that one's beliefs are unquestionably correct",
+          "Unwilling to reconsider firmly held beliefs"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ECCENTRIC",
+    "senses": [
+      {
+        "expression": "eccentric",
+        "meaning": "unconventional or odd",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Unconventional in behavior or habits",
+          "Departing from convention in rather odd ways"
+        ]
+      },
+      {
+        "expression": "eccentric",
+        "meaning": "off-center",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Having a center that is offset from an axis",
+          "Like a cam whose circular face is mounted off-center"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ECLECTIC",
+    "senses": [
+      {
+        "expression": "eclectic",
+        "meaning": "drawn from varied sources",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Drawing from many different styles or sources",
+          "Like a playlist mixing classical music, jazz and punk"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EFFERVESCENT",
+    "senses": [
+      {
+        "expression": "effervescent",
+        "meaning": "giving off bubbles",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Giving off bubbles of gas",
+          "Fizzy, as a newly opened sparkling drink"
+        ]
+      },
+      {
+        "expression": "effervescent",
+        "meaning": "vivacious in character",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Vivacious and full of enthusiasm",
+          "Bubbling with enthusiasm"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EGOCENTRIC",
+    "senses": [
+      {
+        "expression": "egocentric",
+        "meaning": "centered on oneself",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Viewing things primarily from one's own perspective",
+          "Inclined to see oneself as the center of everything"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ELABORATE",
+    "senses": [
+      {
+        "expression": "elaborate",
+        "meaning": "highly detailed or intricate",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Intricately developed or decorated",
+          "Far from simple in design"
+        ]
+      },
+      {
+        "expression": "elaborate",
+        "meaning": "provide more detail",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Explain something in greater detail",
+          "Expand on an earlier statement"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EMPATHETIC",
+    "senses": [
+      {
+        "expression": "empathetic",
+        "meaning": "understanding others' feelings",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Able to understand another person's feelings",
+          "Sensitive to what another person is experiencing"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ENIGMATIC",
+    "senses": [
+      {
+        "expression": "enigmatic",
+        "meaning": "mysterious or difficult to interpret",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Mysterious and difficult to interpret",
+          "Hard to decipher, as an inscrutable expression"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ENTERPRISING",
+    "senses": [
+      {
+        "expression": "enterprising",
+        "meaning": "showing initiative",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Showing initiative and resourcefulness",
+          "Quick to spot and act upon an opportunity"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ENTHUSIASTIC",
+    "senses": [
+      {
+        "expression": "enthusiastic",
+        "meaning": "showing eager interest",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Showing eager interest or excitement",
+          "Like a volunteer who cannot wait to get started"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EPHEMERAL",
+    "senses": [
+      {
+        "expression": "ephemeral",
+        "meaning": "short-lived",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Lasting for only a short time",
+          "Here for a moment and gone the next"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ETHEREAL",
+    "senses": [
+      {
+        "expression": "ethereal",
+        "meaning": "delicate or otherworldly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Extremely delicate or seemingly otherworldly",
+          "So delicate as to seem unearthly"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EXASPERATED",
+    "senses": [
+      {
+        "expression": "exasperated",
+        "meaning": "intensely annoyed",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Intensely irritated or frustrated",
+          "At the end of one's patience"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EXUBERANT",
+    "senses": [
+      {
+        "expression": "exuberant",
+        "meaning": "overflowing with enthusiasm",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Overflowing with joyful energy",
+          "Like a celebration bursting into cheers and dancing"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FASTIDIOUS",
+    "senses": [
+      {
+        "expression": "fastidious",
+        "meaning": "very attentive to detail",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Extremely attentive to cleanliness or detail",
+          "Unwilling to overlook even a tiny imperfection"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FAULTLESS",
+    "senses": [
+      {
+        "expression": "faultless",
+        "meaning": "without fault",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Without any error or defect",
+          "With no mistakes to point out"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FLAMBOYANT",
+    "senses": [
+      {
+        "expression": "flamboyant",
+        "meaning": "showy and exuberant",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Strikingly showy or colorful",
+          "Anything but understated in style"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FLIPPANT",
+    "senses": [
+      {
+        "expression": "flippant",
+        "meaning": "showing inappropriate lack of seriousness",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Treating a serious matter with inappropriate lightness",
+          "Inappropriately casual about a serious issue"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FLUSTERED",
+    "senses": [
+      {
+        "expression": "flustered",
+        "meaning": "agitated or confused",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Nervously agitated or confused",
+          "Thrown into a state of nervous confusion"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FOOLHARDY",
+    "senses": [
+      {
+        "expression": "foolhardy",
+        "meaning": "recklessly bold",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Bold without regard for obvious danger",
+          "Daring past the point of good judgment"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FORBEARING",
+    "senses": [
+      {
+        "expression": "forbearing",
+        "meaning": "patient and restrained",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Patient and restrained when provoked",
+          "Slow to take offense when provoked"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FORTHRIGHT",
+    "senses": [
+      {
+        "expression": "forthright",
+        "meaning": "direct and candid",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Direct and candid in expression",
+          "Not one to beat around the bush, as a speaker"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FRIVOLOUS",
+    "senses": [
+      {
+        "expression": "frivolous",
+        "meaning": "lacking seriousness or importance",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Lacking serious purpose or importance",
+          "Of little serious consequence"
+        ]
+      }
+    ]
+  }
+]
