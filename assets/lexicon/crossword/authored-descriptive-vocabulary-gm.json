@@ -10,7 +10,7 @@
         ],
         "clues": [
           "Given to talking at great length",
-          "Hard to get a word in edgewise around"
+          "Prone to monopolizing a conversation"
         ]
       }
     ]
@@ -73,7 +73,7 @@
           "language"
         ],
         "clues": [
-          "Impressive on a scale out of proportion to reality",
+          "Extravagantly impressive in scale or ambition",
           "Like plans for a palace on a shoestring budget"
         ]
       }
@@ -145,11 +145,11 @@
         "expression": "harmonious",
         "meaning": "pleasing musical combination",
         "topics": [
-          "language"
+          "music"
         ],
         "clues": [
-          "Pleasing in the combination of notes",
-          "Like voices blending agreeably in a choir"
+          "Pleasing in the combination of musical tones",
+          "Like a choir whose voices blend agreeably"
         ]
       }
     ]
@@ -164,7 +164,7 @@
           "language"
         ],
         "clues": [
-          "Determined to have one's own way despite advice",
+          "Stubbornly determined to have one's own way",
           "Unlikely to be talked out of a chosen course"
         ]
       }
@@ -260,8 +260,8 @@
           "language"
         ],
         "clues": [
-          "Unhappy from longing for familiar surroundings",
-          "Like a camper who misses family"
+          "Unhappy from longing for one's home",
+          "Like a camper who misses familiar family life"
         ]
       }
     ]
@@ -443,7 +443,7 @@
         ],
         "clues": [
           "Completely free of dirt or marks",
-          "Without a speck of dust"
+          "Spotless after a thorough cleaning"
         ]
       }
     ]
@@ -597,7 +597,7 @@
           "language"
         ],
         "clues": [
-          "Acting suddenly without sufficient consideration",
+          "Acting hastily without sufficient consideration",
           "Apt to leap before looking"
         ]
       }
@@ -834,10 +834,10 @@
         "expression": "inflexible",
         "meaning": "resistant to bending",
         "topics": [
-          "language"
+          "science"
         ],
         "clues": [
-          "Unable to bend without breaking",
+          "Resistant to bending",
           "Rigid, as a thick slab of stone"
         ]
       },
@@ -913,7 +913,7 @@
         ],
         "clues": [
           "Introducing original methods or ideas",
-          "Breaking from established practice in a novel way"
+          "Departing from convention with a fresh approach"
         ]
       }
     ]
@@ -1126,13 +1126,13 @@
     "senses": [
       {
         "expression": "intuitive",
-        "meaning": "understood instinctively",
+        "meaning": "understood without conscious reasoning",
         "topics": [
           "language"
         ],
         "clues": [
           "Understood without conscious reasoning",
-          "Easy to grasp without a detailed explanation"
+          "Felt instinctively rather than arrived at by deduction"
         ]
       }
     ]
@@ -1180,7 +1180,7 @@
         ],
         "clues": [
           "Unable to be restrained or subdued",
-          "Impossible to keep down, as high spirits"
+          "Not to be dampened, as buoyant enthusiasm"
         ]
       }
     ]
@@ -1265,13 +1265,13 @@
       },
       {
         "expression": "jaundiced",
-        "meaning": "yellowed by illness",
+        "meaning": "yellowed by jaundice",
         "topics": [
-          "language"
+          "health"
         ],
         "clues": [
-          "Having an unhealthy yellow coloration",
-          "Yellow in appearance, as skin with excess bilirubin"
+          "Having a yellow coloration from excess bilirubin",
+          "Like the skin or whites of the eyes when bilirubin accumulates"
         ]
       }
     ]
@@ -1399,7 +1399,7 @@
         ],
         "clues": [
           "Remarkably brave and resolute",
-          "Fearless in the face of adversity"
+          "Steadfast in the face of danger"
         ]
       }
     ]
@@ -1459,10 +1459,10 @@
         "expression": "luminous",
         "meaning": "emitting light",
         "topics": [
-          "language"
+          "science"
         ],
         "clues": [
-          "Giving off light",
+          "Giving off visible light",
           "Glowing brightly in the dark"
         ]
       }
@@ -1523,11 +1523,11 @@
         "expression": "malleable",
         "meaning": "capable of being shaped",
         "topics": [
-          "language"
+          "science"
         ],
         "clues": [
-          "Capable of being shaped under pressure",
-          "Like a metal that can be hammered into sheets"
+          "Capable of being shaped by hammering or pressure",
+          "Like a metal that can be beaten into sheets"
         ]
       },
       {
@@ -1789,7 +1789,7 @@
         ],
         "clues": [
           "Serving to calm anger or resentment",
-          "Likely to soothe someone who feels affronted"
+          "Pacifying, as a gesture after a heated argument"
         ]
       }
     ]
