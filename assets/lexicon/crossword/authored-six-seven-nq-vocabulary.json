@@ -9,8 +9,8 @@
           "craft"
         ],
         "clues": [
-          "Fastened using slender metal fasteners",
-          "Secured, as boards to a wooden frame"
+          "Secured, as boards to a wooden frame",
+          "Fastened with blows from a hammer, typically"
         ]
       }
     ]
@@ -247,7 +247,7 @@
           "nature"
         ],
         "clues": [
-          "Building a place to lay eggs",
+          "Building or settling into a shelter for eggs",
           "What many birds do in the breeding season"
         ]
       }
@@ -309,7 +309,7 @@
           "astronomy"
         ],
         "clues": [
-          "Lunar phase when the Moon's illuminated side largely faces away from Earth (2 wds.)",
+          "Lunar phase when almost none of the illuminated side is visible from Earth (2 wds.)",
           "Phase marking the beginning of a lunar cycle (2 wds.)"
         ]
       }
@@ -436,7 +436,7 @@
         ],
         "clues": [
           "Periods between evening and morning",
-          "When stars are generally visible"
+          "When most nocturnal creatures emerge"
         ]
       }
     ]
@@ -784,8 +784,8 @@
           "transport"
         ],
         "clues": [
-          "Fitting that holds an oar in position",
-          "Pivot for an oar on the side of a rowboat"
+          "Pivot that supports a rowing implement",
+          "Fitting on the side of a rowboat"
         ]
       }
     ]
@@ -1004,8 +1004,8 @@
           "language"
         ],
         "clues": [
-          "Without preparation or deliberation",
-          "Like a casual remark made without reflection"
+          "Without prior thought or preparation",
+          "Without stopping to consult one's notes, perhaps"
         ]
       }
     ]
@@ -1036,7 +1036,7 @@
           "technology"
         ],
         "clues": [
-          "Not connected to the internet",
+          "Not connected to a network",
           "Like a computer with its network connection disabled"
         ]
       }
@@ -1179,7 +1179,7 @@
         ],
         "clues": [
           "Reflexive form of the pronoun one",
-          "Word after look after when referring to an unspecified individual"
+          "Word in the phrase help ___ to a serving"
         ]
       }
     ]
@@ -1735,12 +1735,12 @@
     "senses": [
       {
         "expression": "outlaw",
-        "meaning": "fugitive from the law",
+        "meaning": "person living outside the law",
         "topics": [
           "society"
         ],
         "clues": [
-          "Person declared outside the protection of the law",
+          "Person living outside the law",
           "Fugitive in many Western stories"
         ]
       }
@@ -2009,8 +2009,7 @@
           "transport"
         ],
         "clues": [
-          "Cart drawn by oxen (2 wds.)",
-          "Traditional wagon pulled by draft cattle (2 wds.)"
+          "Wagon pulled by draft cattle (2 wds.)"
         ]
       }
     ]
@@ -2402,7 +2401,7 @@
     "senses": [
       {
         "expression": "parched",
-        "meaning": "very dry or thirsty",
+        "meaning": "very thirsty",
         "topics": [
           "language"
         ],
@@ -2503,8 +2502,8 @@
           "home"
         ],
         "clues": [
-          "Room for receiving visitors",
-          "Sitting room in an older house"
+          "Room for receiving visitors, in US spelling",
+          "Sitting room in an older house, in US spelling"
         ]
       }
     ]
@@ -2597,8 +2596,7 @@
           "language"
         ],
         "clues": [
-          "Take part in an activity, with in",
-          "Share in an experience, with in"
+          "Participate (followed by in)"
         ]
       }
     ]
@@ -3073,8 +3071,8 @@
           "language"
         ],
         "clues": [
-          "Look at briefly or furtively (2 wds.)",
-          "Steal a quick glance at (2 wds.)"
+          "Steal a quick glance at (2 wds.)",
+          "Look furtively at (2 wds.)"
         ]
       }
     ]
@@ -3105,7 +3103,7 @@
           "language"
         ],
         "clues": [
-          "Look at closely (2 wds.)",
+          "Look at intently, often with difficulty (2 wds.)",
           "Examine with a strained gaze (2 wds.)"
         ]
       }
@@ -3250,7 +3248,7 @@
         ],
         "clues": [
           "Per hundred",
-          "Unit used to express a fraction of a whole"
+          "Word following 50 when describing half of a whole"
         ]
       }
     ]
@@ -3408,7 +3406,7 @@
         ],
         "clues": [
           "Pictures taken with a camera, for short",
-          "Snapshots in a family album"
+          "Family album contents, for short"
         ]
       }
     ]
@@ -3454,8 +3452,8 @@
           "music"
         ],
         "clues": [
-          "Person who plays a piano",
-          "Musician seated at a concert grand"
+          "Musician seated at a concert grand",
+          "Performer of a keyboard recital, perhaps"
         ]
       }
     ]
@@ -3629,8 +3627,8 @@
           "craft"
         ],
         "clues": [
-          "Small rounded end of a pin",
-          "Part of a sewing pin that one grips"
+          "Small rounded end of a sewing implement",
+          "Part opposite the sharp point of a sewing implement"
         ]
       }
     ]
@@ -3645,7 +3643,7 @@
           "craft"
         ],
         "clues": [
-          "Fastening with pins",
+          "Securing fabric with small pointed fasteners",
           "What a tailor may do before stitching a seam"
         ]
       }
@@ -4123,7 +4121,7 @@
           "food"
         ],
         "clues": [
-          "Cooked in gently simmering liquid",
+          "Cooked gently in hot liquid",
           "Like an egg prepared without its shell in hot water"
         ]
       }
@@ -4321,13 +4319,13 @@
     "senses": [
       {
         "expression": "polling",
-        "meaning": "collecting votes",
+        "meaning": "collecting opinions by survey",
         "topics": [
           "society"
         ],
         "clues": [
-          "Collecting votes or opinions",
-          "What an organization does when surveying public sentiment"
+          "Collecting opinions through a survey",
+          "What an organization does when gauging public sentiment"
         ]
       }
     ]
@@ -5587,7 +5585,7 @@
         ],
         "clues": [
           "In proportion, from Latin (2 wds.)",
-          "How a partial month's fee may be calculated (2 wds.)"
+          "Latin phrase describing an allocation proportional to time worked (2 wds.)"
         ]
       }
     ]
@@ -5897,7 +5895,7 @@
         ],
         "clues": [
           "Young dogs",
-          "What a litter of newborn canines contains"
+          "Newborn canines in a litter, for example"
         ]
       }
     ]
@@ -5975,7 +5973,7 @@
           "sports"
         ],
         "clues": [
-          "Exercise performed by raising a prone body with the arms (hyph.)",
+          "Exercise performed by raising and lowering one's body with the arms (hyph.)",
           "Movement often counted in sets during floor workouts (hyph.)"
         ]
       }
@@ -6066,12 +6064,12 @@
     "senses": [
       {
         "expression": "pyramid",
-        "meaning": "solid with triangular sides meeting at an apex",
+        "meaning": "solid with polygonal base and triangular faces meeting at an apex",
         "topics": [
           "mathematics"
         ],
         "clues": [
-          "Solid with triangular sides meeting at an apex",
+          "Solid with a polygonal base and triangular sides meeting at an apex",
           "Shape of many monumental tombs in Egypt"
         ]
       }
@@ -6239,7 +6237,7 @@
           "craft"
         ],
         "clues": [
-          "Stitched in a pattern through layers of padding",
+          "Stitched together through layers, often with padding",
           "Like a bedcover made with layers sewn together"
         ]
       }
