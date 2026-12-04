@@ -167,6 +167,17 @@
           "Leave the ground in flight (2 wds.)",
           "What an airplane does at the start of a flight (2 wds.)"
         ]
+      },
+      {
+        "expression": "takeoff",
+        "meaning": "departure into flight",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Departure from the ground into flight",
+          "Phase of a flight preceding the initial climb"
+        ]
       }
     ]
   },
@@ -283,6 +294,54 @@
     ]
   },
   {
+    "answer": "TARGETS",
+    "senses": [
+      {
+        "expression": "targets",
+        "meaning": "objectives",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Objectives to be achieved",
+          "Goals used to measure progress"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "TASTED",
+    "senses": [
+      {
+        "expression": "tasted",
+        "meaning": "sampled a flavor",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Sampled the flavor of",
+          "Tried a spoonful of, perhaps"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "TASTES",
+    "senses": [
+      {
+        "expression": "tastes",
+        "meaning": "preferences",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Personal preferences",
+          "What may differ between fans of jazz and opera"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "TASTING",
     "senses": [
       {
@@ -358,6 +417,21 @@
         "clues": [
           "Rip into pieces (2 wds.)",
           "Destroy a sheet of paper by pulling it apart (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "TEENAGE",
+    "senses": [
+      {
+        "expression": "teenage",
+        "meaning": "relating to ages thirteen through nineteen",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Relating to ages thirteen through nineteen"
         ]
       }
     ]
@@ -513,6 +587,33 @@
         "clues": [
           "Racket sport played over a net",
           "Sport with a scoring sequence of love, fifteen, thirty and forty"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "TENSION",
+    "senses": [
+      {
+        "expression": "tension",
+        "meaning": "pulling force",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Force transmitted through a taut rope",
+          "Pulling force in a stretched cable"
+        ]
+      },
+      {
+        "expression": "tension",
+        "meaning": "mental strain",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Mental strain or unease",
+          "What may build before a difficult conversation"
         ]
       }
     ]
@@ -940,14 +1041,14 @@
     "answer": "TIMEOUT",
     "senses": [
       {
-        "expression": "time out",
+        "expression": "time-out",
         "meaning": "temporary pause",
         "topics": [
           "sports"
         ],
         "clues": [
-          "Temporary pause in play (2 wds.)",
-          "Break requested by a coach (2 wds.)"
+          "Temporary pause in play (hyph.)",
+          "Break requested by a coach (hyph.)"
         ]
       }
     ]
@@ -1038,6 +1139,22 @@
         ],
         "clues": [
           "Plumbing fixtures used for disposing of bodily waste"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "TOKENS",
+    "senses": [
+      {
+        "expression": "tokens",
+        "meaning": "symbolic substitutes",
+        "topics": [
+          "games"
+        ],
+        "clues": [
+          "Small objects representing something else",
+          "Pieces used as counters in some board games"
         ]
       }
     ]
@@ -1160,7 +1277,7 @@
         ],
         "clues": [
           "Tall structures rising above their surroundings",
-          "What a skyline may contain in great numbers"
+          "Structures that may house bells above a church"
         ]
       }
     ]
@@ -1406,6 +1523,22 @@
     ]
   },
   {
+    "answer": "TRIALS",
+    "senses": [
+      {
+        "expression": "trials",
+        "meaning": "tests",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Tests undertaken to assess performance",
+          "Experiments conducted before adopting a new procedure"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "TRICKS",
     "senses": [
       {
@@ -1448,7 +1581,7 @@
         ],
         "clues": [
           "Series of three related works",
-          "Set of novels with a beginning, middle and concluding volume"
+          "A set of three connected novels, for example"
         ]
       }
     ]
@@ -1556,6 +1689,22 @@
         "clues": [
           "Large sturdy chests for storage",
           "Luggage once commonly carried on long ocean voyages"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "TRUSTY",
+    "senses": [
+      {
+        "expression": "trusty",
+        "meaning": "dependable",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Dependable, in affectionate usage",
+          "Like an old tool that never seems to fail"
         ]
       }
     ]
@@ -1774,7 +1923,7 @@
         ],
         "clues": [
           "Turned or wound into a spiral",
-          "Like strands of rope wound together"
+          "Like strands of fiber wound together to make rope"
         ]
       }
     ]
@@ -2040,7 +2189,7 @@
         ],
         "clues": [
           "Experiencing bad fortune",
-          "Like someone whose coin tosses never go their way"
+          "Like someone who loses every coin toss"
         ]
       }
     ]
@@ -2994,7 +3143,7 @@
           "society"
         ],
         "clues": [
-          "People entitled to cast ballots",
+          "People who cast ballots",
           "Participants in an election"
         ]
       }
@@ -3089,7 +3238,7 @@
         ],
         "clues": [
           "Enter on foot (2 wds.)",
-          "Step inside without driving (2 wds.)"
+          "Step inside a room (2 wds.)"
         ]
       },
       {
@@ -3232,6 +3381,22 @@
     ]
   },
   {
+    "answer": "WARRANT",
+    "senses": [
+      {
+        "expression": "warrant",
+        "meaning": "justify",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Provide sufficient grounds for",
+          "Merit, as a situation may merit further inquiry"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "WARTIME",
     "senses": [
       {
@@ -3306,6 +3471,22 @@
         "clues": [
           "Wash the used dishes, in British usage (2 wds.)",
           "Clean the crockery after dinner, in Britain (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "WAVING",
+    "senses": [
+      {
+        "expression": "waving",
+        "meaning": "gesturing with the hand",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Moving a hand back and forth in greeting",
+          "What someone may do from a departing train"
         ]
       }
     ]
@@ -3527,7 +3708,7 @@
         ],
         "clues": [
           "High-pitched sound produced by blowing",
-          "What a referee may sound to stop play"
+          "Sound a referee makes to stop play"
         ]
       }
     ]
@@ -3987,14 +4168,14 @@
     "answer": "YEAREND",
     "senses": [
       {
-        "expression": "year end",
+        "expression": "year-end",
         "meaning": "end of a year",
         "topics": [
           "time"
         ],
         "clues": [
-          "End of a calendar or accounting year (2 wds.)",
-          "When a company's annual accounts may close (2 wds.)"
+          "End of a calendar or accounting year (hyph.)",
+          "When a company's annual accounts may close (hyph.)"
         ]
       }
     ]
@@ -4026,7 +4207,7 @@
         ],
         "clues": [
           "Produces a result or return",
-          "Provides, as a field does a harvest"
+          "Provides, as a field does crops"
         ]
       }
     ]
