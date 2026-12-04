@@ -1,0 +1,3707 @@
+[
+  {
+    "answer": "RABBIT",
+    "senses": [
+      {
+        "expression": "rabbit",
+        "meaning": "long-eared mammal",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Small burrowing mammal with long ears",
+          "Animal that might nibble a vegetable patch"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RABBITS",
+    "senses": [
+      {
+        "expression": "rabbits",
+        "meaning": "long-eared mammals",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Long-eared mammals that may live in warrens",
+          "Animals sometimes kept in hutches"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RACING",
+    "senses": [
+      {
+        "expression": "racing",
+        "meaning": "competing for speed",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Competing to finish a course first",
+          "What competitors may be doing on a running track"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RACISM",
+    "senses": [
+      {
+        "expression": "racism",
+        "meaning": "racial prejudice or discrimination",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Prejudice or discrimination based on race"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RACKET",
+    "senses": [
+      {
+        "expression": "racket",
+        "meaning": "sports implement",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Strung implement used to strike a tennis ball",
+          "What a player swings at a shuttlecock"
+        ]
+      },
+      {
+        "expression": "racket",
+        "meaning": "loud noise",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Loud, disturbing noise",
+          "Din that might keep the neighbors awake"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RADICAL",
+    "senses": [
+      {
+        "expression": "radical",
+        "meaning": "far-reaching",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Far-reaching rather than incremental",
+          "Like a change that overturns the usual assumptions"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RADIOS",
+    "senses": [
+      {
+        "expression": "radios",
+        "meaning": "broadcast receivers",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Devices that pick up broadcast audio",
+          "What listeners may tune to different frequencies"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RADIUS",
+    "senses": [
+      {
+        "expression": "radius",
+        "meaning": "circle measurement",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Distance from a circle's center to its edge",
+          "Half a circle's diameter"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RAILWAY",
+    "senses": [
+      {
+        "expression": "railway",
+        "meaning": "rail transport system",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Transport system with trains and tracks",
+          "Network that may include stations and signal boxes"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RAINBOW",
+    "senses": [
+      {
+        "expression": "rainbow",
+        "meaning": "colored arc",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Multicolored arc sometimes seen after a shower",
+          "What can appear opposite the Sun when sunlight meets water droplets"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RAINFLY",
+    "senses": [
+      {
+        "expression": "rainfly",
+        "meaning": "tent covering",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Water-resistant outer covering for a tent",
+          "Outer sheet pitched above some camping shelters"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RAINING",
+    "senses": [
+      {
+        "expression": "raining",
+        "meaning": "precipitating water",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Falling in drops from clouds, as water"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RAINOUT",
+    "senses": [
+      {
+        "expression": "rainout",
+        "meaning": "weather cancellation",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Game canceled because of wet weather",
+          "What may occur when a baseball field is too wet for play"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RAMBLE",
+    "senses": [
+      {
+        "expression": "ramble",
+        "meaning": "walk without a fixed route",
+        "topics": [
+          "travel"
+        ],
+        "clues": [
+          "Walk for pleasure without a fixed route",
+          "Wander through the countryside"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RAMPANT",
+    "senses": [
+      {
+        "expression": "rampant",
+        "meaning": "spreading without restraint",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Spreading unchecked",
+          "Like weeds taking over an abandoned garden"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RAMPUP",
+    "senses": [
+      {
+        "expression": "ramp up",
+        "meaning": "increase",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Increase the level or rate of something (2 wds.)",
+          "Step up production as demand rises (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RANGES",
+    "senses": [
+      {
+        "expression": "ranges",
+        "meaning": "mountain chains",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Chains of mountains",
+          "The Alps and the Rockies, for example"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RANKLE",
+    "senses": [
+      {
+        "expression": "rankle",
+        "meaning": "cause resentment",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Cause lingering resentment",
+          "What an unfair remark may continue to do"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RANTED",
+    "senses": [
+      {
+        "expression": "ranted",
+        "meaning": "spoke angrily",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Spoke at length in anger",
+          "Went on an impassioned tirade"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RANTING",
+    "senses": [
+      {
+        "expression": "ranting",
+        "meaning": "speaking angrily",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Speaking at length in anger"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RAREST",
+    "senses": [
+      {
+        "expression": "rarest",
+        "meaning": "least common",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Least common",
+          "Hardest to find among otherwise similar collectibles"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RATCHET",
+    "senses": [
+      {
+        "expression": "ratchet",
+        "meaning": "one-way toothed mechanism",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Toothed mechanism allowing motion in one direction",
+          "Mechanism that clicks on a socket wrench's return stroke"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RATING",
+    "senses": [
+      {
+        "expression": "rating",
+        "meaning": "evaluation on a scale",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Evaluation expressed on a scale",
+          "Number of stars assigned by a reviewer, for example"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RATIOS",
+    "senses": [
+      {
+        "expression": "ratios",
+        "meaning": "relations between quantities",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Comparisons of quantities by division",
+          "Expressions such as 3:2 and 5:1"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RATTLE",
+    "senses": [
+      {
+        "expression": "rattle",
+        "meaning": "make repeated knocking sounds",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Make a series of sharp knocking sounds",
+          "What loose screws might do inside a tin"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RATTLED",
+    "senses": [
+      {
+        "expression": "rattled",
+        "meaning": "made repeated knocking sounds",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Made repeated sharp knocking sounds",
+          "Sounded, as loose hardware in a moving truck"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RATTLES",
+    "senses": [
+      {
+        "expression": "rattles",
+        "meaning": "noise-making objects",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Objects shaken to produce repeated sounds",
+          "Noisy toys given to infants, often"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RAWHIDE",
+    "senses": [
+      {
+        "expression": "rawhide",
+        "meaning": "untanned hide",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Untanned animal hide",
+          "Material sometimes used for traditional drumheads"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REACTED",
+    "senses": [
+      {
+        "expression": "reacted",
+        "meaning": "responded",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Responded to an event or stimulus"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REACTOR",
+    "senses": [
+      {
+        "expression": "reactor",
+        "meaning": "nuclear reaction device",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Device designed to sustain a controlled nuclear reaction",
+          "Source of heat in a nuclear power station"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REACTS",
+    "senses": [
+      {
+        "expression": "reacts",
+        "meaning": "responds",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Responds to a stimulus"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "READOUT",
+    "senses": [
+      {
+        "expression": "readout",
+        "meaning": "display of measured data",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Display of measured data",
+          "Numbers shown on an electronic instrument"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REALMS",
+    "senses": [
+      {
+        "expression": "realms",
+        "meaning": "domains",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Domains or spheres of activity",
+          "Distinct territories in a fantasy world, perhaps"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REBUILD",
+    "senses": [
+      {
+        "expression": "rebuild",
+        "meaning": "build again",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Build again after destruction",
+          "What residents might do to a damaged neighborhood"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REBUILT",
+    "senses": [
+      {
+        "expression": "rebuilt",
+        "meaning": "built again",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Built again after destruction"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RECALLS",
+    "senses": [
+      {
+        "expression": "recalls",
+        "meaning": "remembers",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Brings back to mind",
+          "Remembers details of a past event"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RECEIPT",
+    "senses": [
+      {
+        "expression": "receipt",
+        "meaning": "proof of payment",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Written acknowledgment of a payment",
+          "Slip one may keep in case an item needs returning"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RECIPE",
+    "senses": [
+      {
+        "expression": "recipe",
+        "meaning": "cooking instructions",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Instructions for preparing a dish",
+          "What a cook might follow when trying a new cake"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RECIPES",
+    "senses": [
+      {
+        "expression": "recipes",
+        "meaning": "cooking instructions",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Sets of instructions for preparing dishes",
+          "What fills many pages of a cookbook"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RECKON",
+    "senses": [
+      {
+        "expression": "reckon",
+        "meaning": "suppose",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Suppose or think, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RECKONS",
+    "senses": [
+      {
+        "expression": "reckons",
+        "meaning": "supposes",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Supposes or thinks, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RECLAIM",
+    "senses": [
+      {
+        "expression": "reclaim",
+        "meaning": "recover possession",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Recover possession of something lost",
+          "Take back what was formerly one's own"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RECRUIT",
+    "senses": [
+      {
+        "expression": "recruit",
+        "meaning": "new member",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "New member of an organization",
+          "Person just enlisted in the armed forces, for example"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RECTIFY",
+    "senses": [
+      {
+        "expression": "rectify",
+        "meaning": "correct",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Correct a mistake",
+          "Put right what went wrong"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RECYCLE",
+    "senses": [
+      {
+        "expression": "recycle",
+        "meaning": "process for reuse",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Process discarded material for reuse",
+          "What a municipality might do to collected aluminum cans"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REDEYE",
+    "senses": [
+      {
+        "expression": "red-eye",
+        "meaning": "overnight flight",
+        "topics": [
+          "travel"
+        ],
+        "clues": [
+          "Overnight flight, informally (hyph.)",
+          "Trip by air that may leave travelers short on sleep (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REDHOT",
+    "senses": [
+      {
+        "expression": "red-hot",
+        "meaning": "extremely hot",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Glowing with intense heat (hyph.)",
+          "Like metal fresh from a forge (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REDINK",
+    "senses": [
+      {
+        "expression": "red ink",
+        "meaning": "financial losses",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Figurative sign of financial losses (2 wds.)",
+          "What traditionally marks a financial deficit (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REDMEAT",
+    "senses": [
+      {
+        "expression": "red meat",
+        "meaning": "meat such as beef",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Meat such as beef or lamb (2 wds.)",
+          "What a dietary plan might contrast with poultry (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REDONE",
+    "senses": [
+      {
+        "expression": "redone",
+        "meaning": "done again",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Done again",
+          "Like work repeated to correct an error"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REDRAW",
+    "senses": [
+      {
+        "expression": "redraw",
+        "meaning": "draw again",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Draw again",
+          "Revise the lines of a sketch"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REDRESS",
+    "senses": [
+      {
+        "expression": "redress",
+        "meaning": "set right an injustice",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Set right an injustice",
+          "Remedy a grievance"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REFEREE",
+    "senses": [
+      {
+        "expression": "referee",
+        "meaning": "sports official",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Official who enforces the rules during a match",
+          "Person who may blow a whistle to stop play"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REFILL",
+    "senses": [
+      {
+        "expression": "refill",
+        "meaning": "fill again",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Fill again",
+          "What a server does to an empty coffee cup"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REFINE",
+    "senses": [
+      {
+        "expression": "refine",
+        "meaning": "improve by adjustment",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Improve through careful adjustment",
+          "Polish, as an early draft of an argument"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REFINED",
+    "senses": [
+      {
+        "expression": "refined",
+        "meaning": "improved by adjustment",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Improved through careful adjustments"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REFINES",
+    "senses": [
+      {
+        "expression": "refines",
+        "meaning": "improves by adjustment",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Improves through careful adjustment"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REFLEX",
+    "senses": [
+      {
+        "expression": "reflex",
+        "meaning": "involuntary response",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Automatic response to a stimulus",
+          "What a doctor may test with a small hammer at the knee"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REFORM",
+    "senses": [
+      {
+        "expression": "reform",
+        "meaning": "change for the better",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Change a system to improve it",
+          "Revise institutions to address their shortcomings"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REFORMS",
+    "senses": [
+      {
+        "expression": "reforms",
+        "meaning": "changes for the better",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Measures aimed at correcting institutional problems"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REFRESH",
+    "senses": [
+      {
+        "expression": "refresh",
+        "meaning": "restore freshness",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Restore freshness to",
+          "Renew, as one's memory"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REFUEL",
+    "senses": [
+      {
+        "expression": "refuel",
+        "meaning": "replenish fuel",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Replenish the supply of fuel",
+          "What a driver may do at a service station"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REFUND",
+    "senses": [
+      {
+        "expression": "refund",
+        "meaning": "repayment",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Return of money previously paid",
+          "What a store may issue after accepting a return"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REFUSAL",
+    "senses": [
+      {
+        "expression": "refusal",
+        "meaning": "act of declining",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Act of declining a request",
+          "An answer of no"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REFUTE",
+    "senses": [
+      {
+        "expression": "refute",
+        "meaning": "disprove",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Demonstrate that a claim is false",
+          "Overturn an argument with counterevidence"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REGAIN",
+    "senses": [
+      {
+        "expression": "regain",
+        "meaning": "recover something lost",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Get back something lost",
+          "Recover, as one's balance"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REGALIA",
+    "senses": [
+      {
+        "expression": "regalia",
+        "meaning": "ceremonial clothing and symbols",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Ceremonial garments and symbols of office",
+          "Robes and insignia worn at a formal investiture"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REGIME",
+    "senses": [
+      {
+        "expression": "regime",
+        "meaning": "system of government",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "System of government or administration"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REGIONS",
+    "senses": [
+      {
+        "expression": "regions",
+        "meaning": "areas",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Distinct geographical areas"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REGRETS",
+    "senses": [
+      {
+        "expression": "regrets",
+        "meaning": "sorrow about the past",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Feelings of sorrow about past decisions",
+          "Things one may have about missed opportunities"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REGROW",
+    "senses": [
+      {
+        "expression": "regrow",
+        "meaning": "grow again",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Grow again after loss",
+          "What a plant may do after pruning"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REHANG",
+    "senses": [
+      {
+        "expression": "rehang",
+        "meaning": "hang again",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Hang again",
+          "Put a picture back on the wall after repainting"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REHEAT",
+    "senses": [
+      {
+        "expression": "reheat",
+        "meaning": "heat again",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Heat again",
+          "Warm up last night's leftovers"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REHIRE",
+    "senses": [
+      {
+        "expression": "rehire",
+        "meaning": "employ again",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Employ again",
+          "Take a former worker back onto the payroll"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REISSUE",
+    "senses": [
+      {
+        "expression": "reissue",
+        "meaning": "issue again",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Issue again",
+          "Release an older recording anew"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REJOIN",
+    "senses": [
+      {
+        "expression": "rejoin",
+        "meaning": "join again",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Join again",
+          "Return to a group after stepping away"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RELAXED",
+    "senses": [
+      {
+        "expression": "relaxed",
+        "meaning": "free from tension",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Free from tension or anxiety",
+          "Like someone resting comfortably on vacation"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RELAXES",
+    "senses": [
+      {
+        "expression": "relaxes",
+        "meaning": "becomes less tense",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Becomes less tense"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RELIEF",
+    "senses": [
+      {
+        "expression": "relief",
+        "meaning": "easing of distress",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Easing of anxiety or distress",
+          "Feeling after learning that a missing possession has been found"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RELIEVE",
+    "senses": [
+      {
+        "expression": "relieve",
+        "meaning": "lessen distress",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Lessen pain or distress",
+          "What a cold compress may do for soreness"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REMATCH",
+    "senses": [
+      {
+        "expression": "rematch",
+        "meaning": "second contest",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Second contest between the same opponents",
+          "Game arranged to give a defeated team another chance"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REMEDY",
+    "senses": [
+      {
+        "expression": "remedy",
+        "meaning": "means of alleviating an ailment",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Means of alleviating an ailment",
+          "What someone may seek for a persistent cough"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REMNANT",
+    "senses": [
+      {
+        "expression": "remnant",
+        "meaning": "remaining part",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Small remaining part of something",
+          "Piece of fabric left after cutting out a garment"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REMODEL",
+    "senses": [
+      {
+        "expression": "remodel",
+        "meaning": "alter structure or appearance",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Alter the structure or appearance of",
+          "Give an outdated kitchen a substantial makeover"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REMORSE",
+    "senses": [
+      {
+        "expression": "remorse",
+        "meaning": "deep regret",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Deep regret for wrongdoing",
+          "Feeling that may lead someone to apologize"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REMOUNT",
+    "senses": [
+      {
+        "expression": "remount",
+        "meaning": "mount again",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Mount again",
+          "Get back onto a horse after dismounting"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RENAME",
+    "senses": [
+      {
+        "expression": "rename",
+        "meaning": "give a different name",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Give a different name to",
+          "Change the label under which a file is stored"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RENAMED",
+    "senses": [
+      {
+        "expression": "renamed",
+        "meaning": "given a different name",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Given a different name"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RENAMES",
+    "senses": [
+      {
+        "expression": "renames",
+        "meaning": "gives a different name",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Gives a different name to"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RENDER",
+    "senses": [
+      {
+        "expression": "render",
+        "meaning": "depict",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Represent in a drawing or painting",
+          "What an illustrator does to a scene in a chosen style"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RENDERS",
+    "senses": [
+      {
+        "expression": "renders",
+        "meaning": "depicts",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Represents in a drawing or painting"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RENEWED",
+    "senses": [
+      {
+        "expression": "renewed",
+        "meaning": "made valid again",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Made valid again",
+          "Like a subscription extended for another year"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RENEWS",
+    "senses": [
+      {
+        "expression": "renews",
+        "meaning": "extends validity",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Extends the validity of"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RENTOUT",
+    "senses": [
+      {
+        "expression": "rent out",
+        "meaning": "allow use for payment",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Allow another person to use property for payment (2 wds.)",
+          "What a landlord does with an available apartment (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REOPEN",
+    "senses": [
+      {
+        "expression": "reopen",
+        "meaning": "open again",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Open again after being closed",
+          "What a shop might do after renovations"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REORDER",
+    "senses": [
+      {
+        "expression": "reorder",
+        "meaning": "order another supply",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Order another supply"
+        ]
+      },
+      {
+        "expression": "reorder",
+        "meaning": "arrange differently",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Arrange items in a different sequence",
+          "Change the sequence of songs in a playlist"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REPAINT",
+    "senses": [
+      {
+        "expression": "repaint",
+        "meaning": "paint again",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Apply paint again",
+          "Give a faded door a fresh coat"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REPAIRS",
+    "senses": [
+      {
+        "expression": "repairs",
+        "meaning": "acts of fixing damage",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Acts of fixing damage",
+          "What a mechanic may carry out on a broken vehicle"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REPENT",
+    "senses": [
+      {
+        "expression": "repent",
+        "meaning": "feel remorse",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Feel remorse for wrongdoing"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REPLAY",
+    "senses": [
+      {
+        "expression": "replay",
+        "meaning": "play again",
+        "topics": [
+          "games"
+        ],
+        "clues": [
+          "Play again",
+          "What someone may do to watch a sports highlight a second time"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REPRINT",
+    "senses": [
+      {
+        "expression": "reprint",
+        "meaning": "print again",
+        "topics": [
+          "literature"
+        ],
+        "clues": [
+          "Print again",
+          "What a publisher may do when an edition sells out"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REPROOF",
+    "senses": [
+      {
+        "expression": "reproof",
+        "meaning": "expression of disapproval",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Expression of disapproval",
+          "Rebuke delivered to someone who has misbehaved"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REREAD",
+    "senses": [
+      {
+        "expression": "reread",
+        "meaning": "read again",
+        "topics": [
+          "literature"
+        ],
+        "clues": [
+          "Go through a passage a second time"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REREADS",
+    "senses": [
+      {
+        "expression": "rereads",
+        "meaning": "reads again",
+        "topics": [
+          "literature"
+        ],
+        "clues": [
+          "Goes through a passage a second time"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REROUTE",
+    "senses": [
+      {
+        "expression": "reroute",
+        "meaning": "direct along different path",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Direct along a different path",
+          "What a road closure may oblige traffic planners to do"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RESALE",
+    "senses": [
+      {
+        "expression": "resale",
+        "meaning": "subsequent sale",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Sale of an item by someone who previously bought it"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RESCIND",
+    "senses": [
+      {
+        "expression": "rescind",
+        "meaning": "revoke formally",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Revoke formally",
+          "Cancel an earlier official decision"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RESCUE",
+    "senses": [
+      {
+        "expression": "rescue",
+        "meaning": "save from danger",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Save from danger",
+          "What a lifeguard may do for a swimmer in trouble"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RESEAL",
+    "senses": [
+      {
+        "expression": "reseal",
+        "meaning": "seal again",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Seal again after opening",
+          "What a reusable food bag allows one to do"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RESENT",
+    "senses": [
+      {
+        "expression": "resent",
+        "meaning": "feel bitterness about",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Feel bitterness about",
+          "Take offense at perceived unfairness"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RESETS",
+    "senses": [
+      {
+        "expression": "resets",
+        "meaning": "returns to initial state",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Returns to an initial state"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RESHOOT",
+    "senses": [
+      {
+        "expression": "reshoot",
+        "meaning": "film again",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Film a scene again",
+          "What a director may do if the first take is unusable"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RESIDE",
+    "senses": [
+      {
+        "expression": "reside",
+        "meaning": "live somewhere",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Have one's home in"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RESIDES",
+    "senses": [
+      {
+        "expression": "resides",
+        "meaning": "lives somewhere",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Lives in a particular place"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RESIGN",
+    "senses": [
+      {
+        "expression": "resign",
+        "meaning": "give up an office",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Give up an office or position",
+          "Leave a job voluntarily"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RESIGNS",
+    "senses": [
+      {
+        "expression": "resigns",
+        "meaning": "gives up an office",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Gives up an office voluntarily"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RESIST",
+    "senses": [
+      {
+        "expression": "resist",
+        "meaning": "withstand",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Withstand a force or influence",
+          "Hold out against pressure"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RESOLE",
+    "senses": [
+      {
+        "expression": "resole",
+        "meaning": "replace shoe sole",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Replace the bottom of a worn shoe",
+          "What a cobbler may do to extend a boot's life"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RESOLVE",
+    "senses": [
+      {
+        "expression": "resolve",
+        "meaning": "settle",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Settle a problem or dispute",
+          "Bring a disagreement to a satisfactory conclusion"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RESORTS",
+    "senses": [
+      {
+        "expression": "resorts",
+        "meaning": "vacation destinations",
+        "topics": [
+          "travel"
+        ],
+        "clues": [
+          "Places catering to vacationers",
+          "Destinations with lodging and recreation facilities"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RESTED",
+    "senses": [
+      {
+        "expression": "rested",
+        "meaning": "took a break",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Took a break from exertion"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RESTING",
+    "senses": [
+      {
+        "expression": "resting",
+        "meaning": "taking a break",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Taking a break from exertion"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RESTOCK",
+    "senses": [
+      {
+        "expression": "restock",
+        "meaning": "replenish supplies",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Replenish supplies",
+          "What a grocer does to empty shelves"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RESUME",
+    "senses": [
+      {
+        "expression": "resume",
+        "meaning": "continue after interruption",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Continue after an interruption",
+          "What musicians do after an intermission"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RESUMED",
+    "senses": [
+      {
+        "expression": "resumed",
+        "meaning": "continued after interruption",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Continued after an interruption"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RESUMES",
+    "senses": [
+      {
+        "expression": "resumes",
+        "meaning": "continues after interruption",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Continues after an interruption"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RETAIL",
+    "senses": [
+      {
+        "expression": "retail",
+        "meaning": "sale to consumers",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Sale of goods directly to consumers",
+          "What wholesale is contrasted with"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RETAINS",
+    "senses": [
+      {
+        "expression": "retains",
+        "meaning": "keeps",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Keeps in one's possession"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RETHINK",
+    "senses": [
+      {
+        "expression": "rethink",
+        "meaning": "consider again",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Consider an idea again in light of new information",
+          "Reconsider a plan rather than proceed as intended"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RETIRE",
+    "senses": [
+      {
+        "expression": "retire",
+        "meaning": "leave working life",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Withdraw from one's working life"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RETIRED",
+    "senses": [
+      {
+        "expression": "retired",
+        "meaning": "withdrawn from working life",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "No longer working after leaving one's career"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RETIRES",
+    "senses": [
+      {
+        "expression": "retires",
+        "meaning": "leaves working life",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Leaves working life"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RETOUCH",
+    "senses": [
+      {
+        "expression": "retouch",
+        "meaning": "make small corrections",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Make small corrections to an image",
+          "Improve a photograph by editing minor blemishes"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RETRACT",
+    "senses": [
+      {
+        "expression": "retract",
+        "meaning": "withdraw a statement",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Withdraw a statement",
+          "Take back an earlier assertion"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RETRAIN",
+    "senses": [
+      {
+        "expression": "retrain",
+        "meaning": "train for new skills",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Teach someone a new skill for work",
+          "What a company may do when introducing unfamiliar machinery"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RETRIAL",
+    "senses": [
+      {
+        "expression": "retrial",
+        "meaning": "new trial",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "New trial of a case previously heard",
+          "What a court may order after overturning a verdict"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REVENGE",
+    "senses": [
+      {
+        "expression": "revenge",
+        "meaning": "retaliation",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Retaliation for a perceived wrong",
+          "What someone settling a score may seek"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REVERT",
+    "senses": [
+      {
+        "expression": "revert",
+        "meaning": "return to earlier state",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Return to a previous state",
+          "Go back to the original arrangement"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REVIEWS",
+    "senses": [
+      {
+        "expression": "reviews",
+        "meaning": "evaluations",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Published evaluations of works or products",
+          "What a theater critic may write"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REVISE",
+    "senses": [
+      {
+        "expression": "revise",
+        "meaning": "alter to improve",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Alter a draft to improve it",
+          "What a writer does after receiving feedback"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REVISED",
+    "senses": [
+      {
+        "expression": "revised",
+        "meaning": "altered to improve",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Altered to improve it"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REVISES",
+    "senses": [
+      {
+        "expression": "revises",
+        "meaning": "alters to improve",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Alters a draft to improve it"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REVOLT",
+    "senses": [
+      {
+        "expression": "revolt",
+        "meaning": "uprising",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Uprising against established authority",
+          "Rebellion by people opposing their rulers"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REVOLTS",
+    "senses": [
+      {
+        "expression": "revolts",
+        "meaning": "uprisings",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Uprisings against established authority"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REWARD",
+    "senses": [
+      {
+        "expression": "reward",
+        "meaning": "recognition of achievement",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Something given in recognition of effort or achievement",
+          "What might be offered for finding a lost item"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REWARDS",
+    "senses": [
+      {
+        "expression": "rewards",
+        "meaning": "recognition of achievement",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Things given in recognition of effort or achievement"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REWIND",
+    "senses": [
+      {
+        "expression": "rewind",
+        "meaning": "wind backward",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Wind backward",
+          "What a viewer did to a videotape before watching it again"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REWROTE",
+    "senses": [
+      {
+        "expression": "rewrote",
+        "meaning": "wrote again",
+        "topics": [
+          "literature"
+        ],
+        "clues": [
+          "Wrote again, with changes"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RIBBON",
+    "senses": [
+      {
+        "expression": "ribbon",
+        "meaning": "narrow fabric strip",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Narrow strip of fabric used for decoration",
+          "What might be tied in a bow around a present"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RIBCAGE",
+    "senses": [
+      {
+        "expression": "rib cage",
+        "meaning": "bony chest framework",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Bony framework surrounding the chest (2 wds.)",
+          "Structure protecting the lungs and heart (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RICHER",
+    "senses": [
+      {
+        "expression": "richer",
+        "meaning": "wealthier",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Having greater wealth"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RICHEST",
+    "senses": [
+      {
+        "expression": "richest",
+        "meaning": "wealthiest",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Having the greatest wealth"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RICKETY",
+    "senses": [
+      {
+        "expression": "rickety",
+        "meaning": "unsteady",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Unsteady and likely to collapse",
+          "Like an old chair with loose joints"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RIDDEN",
+    "senses": [
+      {
+        "expression": "ridden",
+        "meaning": "traveled on a mount",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Traveled on the back of a horse, perhaps"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RIDEOUT",
+    "senses": [
+      {
+        "expression": "ride out",
+        "meaning": "endure until over",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Endure something until it passes (2 wds.)",
+          "What a crew might do during a storm (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RIDING",
+    "senses": [
+      {
+        "expression": "riding",
+        "meaning": "traveling on a mount",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Traveling on horseback, perhaps",
+          "Activity for which a saddle is useful"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RIGHTLY",
+    "senses": [
+      {
+        "expression": "rightly",
+        "meaning": "justifiably",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "With good reason"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RIGIDLY",
+    "senses": [
+      {
+        "expression": "rigidly",
+        "meaning": "without flexibility",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Without flexibility",
+          "In a stiff, unyielding manner"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RIMLESS",
+    "senses": [
+      {
+        "expression": "rimless",
+        "meaning": "having no rim",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Having no surrounding rim",
+          "Like spectacles with no frames around the lenses"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RINGED",
+    "senses": [
+      {
+        "expression": "ringed",
+        "meaning": "encircled",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Encircled",
+          "Like a lake surrounded by trees"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RINGING",
+    "senses": [
+      {
+        "expression": "ringing",
+        "meaning": "making a resonant sound",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Making a clear resonant sound",
+          "What a bell does after being struck"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RINGUP",
+    "senses": [
+      {
+        "expression": "ring up",
+        "meaning": "telephone",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Telephone someone, in British usage (2 wds.)",
+          "Give someone a call, in British usage (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RIPOFF",
+    "senses": [
+      {
+        "expression": "rip off",
+        "meaning": "cheat financially",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Overcharge or cheat someone, informally (2 wds.)",
+          "Exploit a customer unfairly, in casual speech (2 wds.)"
+        ]
+      },
+      {
+        "expression": "rip-off",
+        "meaning": "overpriced purchase",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Something grossly overpriced, informally (hyph.)",
+          "What a disappointed customer might call an unfairly costly purchase (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RIPOUT",
+    "senses": [
+      {
+        "expression": "rip out",
+        "meaning": "remove by tearing",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Remove by tearing (2 wds.)",
+          "What one may do to unwanted pages in a notebook (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RIPPED",
+    "senses": [
+      {
+        "expression": "ripped",
+        "meaning": "torn",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Torn apart or open",
+          "Like fabric caught on a sharp nail"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RIPPING",
+    "senses": [
+      {
+        "expression": "ripping",
+        "meaning": "tearing",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Tearing apart or open"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RISEUP",
+    "senses": [
+      {
+        "expression": "rise up",
+        "meaning": "rebel",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Rebel against authority (2 wds.)",
+          "Stand against one's oppressors (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RISING",
+    "senses": [
+      {
+        "expression": "rising",
+        "meaning": "moving upward",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Moving upward",
+          "Like steam drifting above a saucepan"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RISKED",
+    "senses": [
+      {
+        "expression": "risked",
+        "meaning": "exposed to loss",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Exposed to potential loss"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RISKING",
+    "senses": [
+      {
+        "expression": "risking",
+        "meaning": "exposing to loss",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Exposing to potential loss"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RITUAL",
+    "senses": [
+      {
+        "expression": "ritual",
+        "meaning": "ceremonial act",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Act performed according to an established custom"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RITUALS",
+    "senses": [
+      {
+        "expression": "rituals",
+        "meaning": "ceremonial acts",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Acts performed according to established customs"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RIVALS",
+    "senses": [
+      {
+        "expression": "rivals",
+        "meaning": "competitors",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Competitors seeking the same goal",
+          "Teams that regularly challenge each other, perhaps"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RIVERS",
+    "senses": [
+      {
+        "expression": "rivers",
+        "meaning": "watercourses",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Large natural watercourses",
+          "The Amazon and Nile, for example"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROASTED",
+    "senses": [
+      {
+        "expression": "roasted",
+        "meaning": "cooked with dry heat",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Cooked using dry heat",
+          "Like vegetables prepared in a hot oven"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROASTER",
+    "senses": [
+      {
+        "expression": "roaster",
+        "meaning": "roasting vessel",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Vessel used for roasting food",
+          "Pan used to cook a holiday turkey, perhaps"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROBOTS",
+    "senses": [
+      {
+        "expression": "robots",
+        "meaning": "programmable machines",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Programmable machines that can perform tasks automatically",
+          "Mechanical workers on many modern assembly lines"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROBUST",
+    "senses": [
+      {
+        "expression": "robust",
+        "meaning": "resilient",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Strong enough to withstand adverse conditions",
+          "Like a design that functions reliably even under stress"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROCKER",
+    "senses": [
+      {
+        "expression": "rocker",
+        "meaning": "rocking chair",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Chair that moves back and forth on curved supports",
+          "Porch seat with curved runners, perhaps"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROCKET",
+    "senses": [
+      {
+        "expression": "rocket",
+        "meaning": "vehicle propelled by expelled gases",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Vehicle driven by expelling high-speed gases",
+          "What may carry a satellite into orbit"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROCKING",
+    "senses": [
+      {
+        "expression": "rocking",
+        "meaning": "moving back and forth",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Moving gently back and forth",
+          "What a cradle may be doing"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RODENT",
+    "senses": [
+      {
+        "expression": "rodent",
+        "meaning": "gnawing mammal",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Mammal of an order characterized by continuously growing incisors",
+          "Mouse or squirrel, for example"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROLLED",
+    "senses": [
+      {
+        "expression": "rolled",
+        "meaning": "moved by turning over",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Moved by turning over and over",
+          "What a ball did on a sloping floor"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROLLER",
+    "senses": [
+      {
+        "expression": "roller",
+        "meaning": "cylindrical tool",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Cylindrical tool used to apply or flatten material",
+          "What a painter uses to cover a broad wall"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROLLIN",
+    "senses": [
+      {
+        "expression": "roll in",
+        "meaning": "arrive in numbers",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Arrive in large numbers (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROLLING",
+    "senses": [
+      {
+        "expression": "rolling",
+        "meaning": "moving by turning over",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Moving by turning over and over"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROLLOUT",
+    "senses": [
+      {
+        "expression": "roll out",
+        "meaning": "introduce for general use",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Introduce for general use (2 wds.)",
+          "Launch, as a new service for customers (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROLLUP",
+    "senses": [
+      {
+        "expression": "roll up",
+        "meaning": "form into a cylinder",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Form into a cylinder (2 wds.)",
+          "What one may do to a poster for storage (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROMAINE",
+    "senses": [
+      {
+        "expression": "romaine",
+        "meaning": "lettuce variety",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Lettuce with long crisp leaves",
+          "Green traditionally used in Caesar salad"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROMANCE",
+    "senses": [
+      {
+        "expression": "romance",
+        "meaning": "love story",
+        "topics": [
+          "literature"
+        ],
+        "clues": [
+          "Story centered on a love relationship",
+          "Genre often associated with happily-ever-after endings"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROOFER",
+    "senses": [
+      {
+        "expression": "roofer",
+        "meaning": "roof tradesperson",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Worker who installs or repairs roofs",
+          "Tradesperson who may replace shingles"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROOFING",
+    "senses": [
+      {
+        "expression": "roofing",
+        "meaning": "roof covering",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Material used to cover roofs",
+          "Shingles or tiles, collectively"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROOKIE",
+    "senses": [
+      {
+        "expression": "rookie",
+        "meaning": "inexperienced team member",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Inexperienced new member of a team",
+          "Player in a first professional season, for example"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROOTED",
+    "senses": [
+      {
+        "expression": "rooted",
+        "meaning": "anchored by roots",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Anchored in soil by underground growth",
+          "Like a plant that has become established"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROOTING",
+    "senses": [
+      {
+        "expression": "rooting",
+        "meaning": "cheering in support",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Cheering for a team, informally",
+          "What enthusiastic fans may be doing in the stands"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROPEIN",
+    "senses": [
+      {
+        "expression": "rope in",
+        "meaning": "enlist",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Enlist someone in an undertaking, informally (2 wds.)",
+          "Persuade a reluctant friend to help, perhaps (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROSETTE",
+    "senses": [
+      {
+        "expression": "rosette",
+        "meaning": "rose-shaped ornament",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Ornament arranged like a rose",
+          "Decorative ribbon award at some competitions"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROTATE",
+    "senses": [
+      {
+        "expression": "rotate",
+        "meaning": "turn about an axis",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Turn about an axis",
+          "Do what a spinning wheel does"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROTATED",
+    "senses": [
+      {
+        "expression": "rotated",
+        "meaning": "turned about an axis",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Turned about an axis"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROTATES",
+    "senses": [
+      {
+        "expression": "rotates",
+        "meaning": "turns about an axis",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Turns about an axis"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROTTEN",
+    "senses": [
+      {
+        "expression": "rotten",
+        "meaning": "decayed",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Decayed or spoiled",
+          "Like fruit left too long in a bowl"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROTUNDA",
+    "senses": [
+      {
+        "expression": "rotunda",
+        "meaning": "circular building or room",
+        "topics": [
+          "architecture"
+        ],
+        "clues": [
+          "Circular building or room",
+          "Room that may be topped by a dome"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROUNDED",
+    "senses": [
+      {
+        "expression": "rounded",
+        "meaning": "made curved",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Made curved rather than angular",
+          "Like corners smoothed to remove sharp edges"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROUNDS",
+    "senses": [
+      {
+        "expression": "rounds",
+        "meaning": "competition stages",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Stages of a competition",
+          "Segments of a boxing match"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROUNDUP",
+    "senses": [
+      {
+        "expression": "round up",
+        "meaning": "gather",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Gather together scattered people or things (2 wds.)",
+          "What a rancher might do to loose cattle (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROUTED",
+    "senses": [
+      {
+        "expression": "routed",
+        "meaning": "directed along a path",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Directed along a particular path",
+          "Like traffic diverted around roadworks"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROUTES",
+    "senses": [
+      {
+        "expression": "routes",
+        "meaning": "paths",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Paths from one place to another",
+          "What bus maps show"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROUTING",
+    "senses": [
+      {
+        "expression": "routing",
+        "meaning": "directing along a path",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Directing along a particular path",
+          "What network equipment does with data packets"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RUBBED",
+    "senses": [
+      {
+        "expression": "rubbed",
+        "meaning": "moved against a surface",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Moved back and forth against a surface",
+          "What someone did to polish a mirror with a cloth"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RUBBING",
+    "senses": [
+      {
+        "expression": "rubbing",
+        "meaning": "moving against a surface",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Moving back and forth against a surface"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RUFFLE",
+    "senses": [
+      {
+        "expression": "ruffle",
+        "meaning": "disturb smoothness",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Disturb the smoothness of",
+          "What wind might do to a bird's feathers"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RUFFLED",
+    "senses": [
+      {
+        "expression": "ruffled",
+        "meaning": "disturbed smoothness",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Disturbed the smoothness of",
+          "Like feathers disarranged by the wind"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RUGGED",
+    "senses": [
+      {
+        "expression": "rugged",
+        "meaning": "rough terrain",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Rough and uneven, as terrain",
+          "Like a mountainous landscape with steep rocky slopes"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RUINED",
+    "senses": [
+      {
+        "expression": "ruined",
+        "meaning": "spoiled",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Completely spoiled",
+          "Like a surprise party revealed too early"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RUINING",
+    "senses": [
+      {
+        "expression": "ruining",
+        "meaning": "spoiling",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Spoiling beyond repair"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RULEOUT",
+    "senses": [
+      {
+        "expression": "rule out",
+        "meaning": "exclude",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Exclude from consideration (2 wds.)",
+          "Eliminate as a possible explanation (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RULERS",
+    "senses": [
+      {
+        "expression": "rulers",
+        "meaning": "measuring instruments",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Straight measuring instruments marked in units of length",
+          "Items in a geometry kit that help draw straight lines"
+        ]
+      },
+      {
+        "expression": "rulers",
+        "meaning": "sovereigns",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "People exercising sovereign authority",
+          "Monarchs, for example"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RULING",
+    "senses": [
+      {
+        "expression": "ruling",
+        "meaning": "official decision",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Official decision by a judge",
+          "What a court may issue on a contested point"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RUMMAGE",
+    "senses": [
+      {
+        "expression": "rummage",
+        "meaning": "search by shifting things",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Search by moving things around",
+          "What one might do in a cluttered drawer"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RUMORED",
+    "senses": [
+      {
+        "expression": "rumored",
+        "meaning": "reported without confirmation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Reported without confirmation",
+          "Said to be true without established evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RUMORS",
+    "senses": [
+      {
+        "expression": "rumors",
+        "meaning": "unconfirmed reports",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Reports circulating without confirmation",
+          "What can spread through a workplace before an announcement"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RUNDOWN",
+    "senses": [
+      {
+        "expression": "rundown",
+        "meaning": "summary",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Concise summary of details",
+          "Brief account of what happened"
+        ]
+      },
+      {
+        "expression": "run-down",
+        "meaning": "in poor condition",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "In poor condition through neglect (hyph.)",
+          "Like a neglected building in need of repairs (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RUNINTO",
+    "senses": [
+      {
+        "expression": "run into",
+        "meaning": "meet unexpectedly",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Meet someone unexpectedly (2 wds.)",
+          "Encounter an old friend by chance (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RUNNER",
+    "senses": [
+      {
+        "expression": "runner",
+        "meaning": "person who runs",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Person who runs",
+          "Participant in a marathon, perhaps"
+        ]
+      },
+      {
+        "expression": "runner",
+        "meaning": "long rug",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Long narrow rug",
+          "Floor covering often used in a hallway"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RUNOFF",
+    "senses": [
+      {
+        "expression": "run off",
+        "meaning": "depart suddenly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Leave suddenly (2 wds.)",
+          "Dash away without warning (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RUNOUT",
+    "senses": [
+      {
+        "expression": "run out",
+        "meaning": "become depleted",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Become depleted, as supplies (2 wds.)",
+          "What a printer's ink may do at an inconvenient moment (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RUSHED",
+    "senses": [
+      {
+        "expression": "rushed",
+        "meaning": "hurried",
+        "topics": [
+          "time"
+        ],
+        "clues": [
+          "Moved with haste",
+          "Hurried to catch a closing elevator, perhaps"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RUSHES",
+    "senses": [
+      {
+        "expression": "rushes",
+        "meaning": "hurries",
+        "topics": [
+          "time"
+        ],
+        "clues": [
+          "Moves with haste"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RUSHING",
+    "senses": [
+      {
+        "expression": "rushing",
+        "meaning": "hurrying",
+        "topics": [
+          "time"
+        ],
+        "clues": [
+          "Moving with haste"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RUSTED",
+    "senses": [
+      {
+        "expression": "rusted",
+        "meaning": "corroded",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Corroded by oxidation of iron",
+          "Like a neglected iron gate exposed to rain"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RUSTLE",
+    "senses": [
+      {
+        "expression": "rustle",
+        "meaning": "make soft crackling sound",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Make a soft crackling sound",
+          "What dry leaves may do beneath one's feet"
+        ]
+      }
+    ]
+  }
+]
