@@ -1,0 +1,4464 @@
+[
+  {
+    "answer": "SACKED",
+    "senses": [
+      {
+        "expression": "sacked",
+        "meaning": "dismissed from employment",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Dismissed from a job, informally",
+          "Given the boot"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SACKING",
+    "senses": [
+      {
+        "expression": "sacking",
+        "meaning": "dismissing from employment",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Dismissing an employee, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SACRED",
+    "senses": [
+      {
+        "expression": "sacred",
+        "meaning": "held in religious reverence",
+        "topics": [
+          "religion"
+        ],
+        "clues": [
+          "Worthy of religious reverence",
+          "Like a site set apart for worship"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SADDEN",
+    "senses": [
+      {
+        "expression": "sadden",
+        "meaning": "make unhappy",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Cause someone to feel sorrow"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SADDENS",
+    "senses": [
+      {
+        "expression": "saddens",
+        "meaning": "makes unhappy",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Causes someone to feel sorrow"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SAFEBET",
+    "senses": [
+      {
+        "expression": "safe bet",
+        "meaning": "reliable choice",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Choice unlikely to disappoint (2 wds.)",
+          "Option with little apparent risk (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SAILED",
+    "senses": [
+      {
+        "expression": "sailed",
+        "meaning": "traveled by sailing",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Traveled aboard a sailing vessel",
+          "Crossed the water under canvas"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SAILING",
+    "senses": [
+      {
+        "expression": "sailing",
+        "meaning": "travel by sail",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Traveling by a vessel propelled by wind",
+          "Activity for which a mast and rigging are useful"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SAMPLED",
+    "senses": [
+      {
+        "expression": "sampled",
+        "meaning": "tried a small amount",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Tried a small portion of",
+          "Tasted, as dishes at a food festival"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SAMPLES",
+    "senses": [
+      {
+        "expression": "samples",
+        "meaning": "small representative portions",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Small representative portions of a larger quantity",
+          "Specimens collected for laboratory testing"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SANITY",
+    "senses": [
+      {
+        "expression": "sanity",
+        "meaning": "soundness of mind",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Soundness of mind"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SARCASM",
+    "senses": [
+      {
+        "expression": "sarcasm",
+        "meaning": "mockery by verbal irony",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Mockery that may express the opposite of what is meant",
+          "A cutting use of irony"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SAVINGS",
+    "senses": [
+      {
+        "expression": "savings",
+        "meaning": "money set aside",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Money set aside rather than spent",
+          "Funds kept for a rainy day"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SCALED",
+    "senses": [
+      {
+        "expression": "scaled",
+        "meaning": "climbed",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Climbed, as a steep cliff",
+          "Made one's way to the top of"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SCALES",
+    "senses": [
+      {
+        "expression": "scales",
+        "meaning": "weighing devices",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Instruments used for weighing",
+          "Devices used at a grocery produce counter"
+        ]
+      },
+      {
+        "expression": "scales",
+        "meaning": "musical note sequences",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Ordered sequences of musical notes",
+          "Patterns of notes a pianist may practice"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SCALING",
+    "senses": [
+      {
+        "expression": "scaling",
+        "meaning": "climbing",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Climbing, as a steep rock face"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SCANDAL",
+    "senses": [
+      {
+        "expression": "scandal",
+        "meaning": "public disgrace",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Event causing public outrage or disgrace",
+          "Story of misconduct that may dominate headlines"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SCANNED",
+    "senses": [
+      {
+        "expression": "scanned",
+        "meaning": "examined electronically",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Captured electronically, as a paper document",
+          "Converted into a digital image"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SCANNER",
+    "senses": [
+      {
+        "expression": "scanner",
+        "meaning": "image digitizer",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Device for converting a document to a digital image",
+          "Office equipment that may have a flat glass bed"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SCARCE",
+    "senses": [
+      {
+        "expression": "scarce",
+        "meaning": "in short supply",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "In short supply",
+          "Difficult to obtain when demand is high"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SCARES",
+    "senses": [
+      {
+        "expression": "scares",
+        "meaning": "frightens",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Frightens someone"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SCARING",
+    "senses": [
+      {
+        "expression": "scaring",
+        "meaning": "frightening",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Causing someone to feel fear"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SCARLET",
+    "senses": [
+      {
+        "expression": "scarlet",
+        "meaning": "bright red",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Vivid red color",
+          "Hue of a traditional British redcoat"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SCATTER",
+    "senses": [
+      {
+        "expression": "scatter",
+        "meaning": "disperse",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Disperse in different directions",
+          "What wind may do to loose papers"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SCENERY",
+    "senses": [
+      {
+        "expression": "scenery",
+        "meaning": "natural landscape",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Natural features of a landscape",
+          "What travelers may admire from a train window"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SCENES",
+    "senses": [
+      {
+        "expression": "scenes",
+        "meaning": "sections of a play or film",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Distinct sections of a play or film",
+          "Units of action sometimes separated by curtain changes"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SCHEMES",
+    "senses": [
+      {
+        "expression": "schemes",
+        "meaning": "plans or systems",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Plans of action, sometimes crafty ones"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SCHOLAR",
+    "senses": [
+      {
+        "expression": "scholar",
+        "meaning": "learned person",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Person devoted to academic study",
+          "Researcher with extensive knowledge of a subject"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SCORED",
+    "senses": [
+      {
+        "expression": "scored",
+        "meaning": "earned points",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Earned points in a contest",
+          "Put a goal on the scoreboard, for example"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SCORING",
+    "senses": [
+      {
+        "expression": "scoring",
+        "meaning": "earning points",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Earning points in a contest"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SCOTCH",
+    "senses": [
+      {
+        "expression": "Scotch",
+        "meaning": "whisky from Scotland",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Whisky produced in Scotland"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SCRAPS",
+    "senses": [
+      {
+        "expression": "scraps",
+        "meaning": "small leftover pieces",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Small leftover pieces of material",
+          "What may remain after cutting fabric to size"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SCREAM",
+    "senses": [
+      {
+        "expression": "scream",
+        "meaning": "cry out loudly",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Cry out loudly and sharply",
+          "What someone may do upon seeing a startling sight"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SCREAMS",
+    "senses": [
+      {
+        "expression": "screams",
+        "meaning": "cries out loudly",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Cries out loudly and sharply"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SCREWED",
+    "senses": [
+      {
+        "expression": "screwed",
+        "meaning": "fastened with a screw",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Fastened using a threaded metal pin"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SCREWS",
+    "senses": [
+      {
+        "expression": "screws",
+        "meaning": "threaded fasteners",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Threaded fasteners turned into position",
+          "Items often driven using a Phillips-head tool"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SCRIPTS",
+    "senses": [
+      {
+        "expression": "scripts",
+        "meaning": "written texts of performances",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Written texts containing dialogue for performances",
+          "What actors may receive before rehearsals"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SCROLL",
+    "senses": [
+      {
+        "expression": "scroll",
+        "meaning": "rolled written document",
+        "topics": [
+          "literature"
+        ],
+        "clues": [
+          "Rolled written document",
+          "Ancient text that may be unrolled for reading"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SCROLLS",
+    "senses": [
+      {
+        "expression": "scrolls",
+        "meaning": "rolled written documents",
+        "topics": [
+          "literature"
+        ],
+        "clues": [
+          "Rolled written documents",
+          "Manuscripts stored in cylindrical form, perhaps"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SEALED",
+    "senses": [
+      {
+        "expression": "sealed",
+        "meaning": "closed securely",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Closed securely against leakage",
+          "Like a jar whose lid has been tightly closed"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SEALING",
+    "senses": [
+      {
+        "expression": "sealing",
+        "meaning": "closing securely",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Closing securely against leakage",
+          "What a worker may do to gaps around a window frame"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SEASALT",
+    "senses": [
+      {
+        "expression": "sea salt",
+        "meaning": "salt obtained from seawater",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Seasoning produced from evaporated seawater (2 wds.)",
+          "What some recipes specify instead of table salt (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SECRETS",
+    "senses": [
+      {
+        "expression": "secrets",
+        "meaning": "concealed matters",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Matters kept from general knowledge",
+          "Things confidants are asked not to reveal"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SECTOR",
+    "senses": [
+      {
+        "expression": "sector",
+        "meaning": "part of a circle",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Region bounded by two radii and an arc",
+          "Shape of a wedge cut from a circular pie"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SECULAR",
+    "senses": [
+      {
+        "expression": "secular",
+        "meaning": "not religious",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Not connected with religion",
+          "Like a nonreligious institution"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SEEOFF",
+    "senses": [
+      {
+        "expression": "see off",
+        "meaning": "accompany someone departing",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Accompany a departing person to their point of departure (2 wds.)",
+          "Go to the station to wish a traveler farewell (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SEGMENT",
+    "senses": [
+      {
+        "expression": "segment",
+        "meaning": "part of a whole",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Distinct part of a whole",
+          "One section of a broadcast, for example"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SELFISH",
+    "senses": [
+      {
+        "expression": "selfish",
+        "meaning": "concerned excessively with oneself",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Concerned excessively with one's own interests",
+          "Unwilling to share despite having plenty, perhaps"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SENDER",
+    "senses": [
+      {
+        "expression": "sender",
+        "meaning": "person dispatching an item",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Person who dispatches a message or parcel",
+          "Whose name may appear in a return address"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SENDIN",
+    "senses": [
+      {
+        "expression": "send in",
+        "meaning": "submit",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Submit for consideration (2 wds.)",
+          "Forward an entry to a contest (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SENDOFF",
+    "senses": [
+      {
+        "expression": "send off",
+        "meaning": "dispatch",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Dispatch to a destination (2 wds.)",
+          "Put a parcel in the mail (2 wds.)"
+        ]
+      },
+      {
+        "expression": "send-off",
+        "meaning": "farewell occasion",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Farewell celebration (hyph.)",
+          "Gathering held before someone departs (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SENDUP",
+    "senses": [
+      {
+        "expression": "send up",
+        "meaning": "satirize",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Poke fun at through imitation, informally (2 wds.)",
+          "Parody, as a familiar television program (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SENSES",
+    "senses": [
+      {
+        "expression": "senses",
+        "meaning": "faculties of perception",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Faculties such as sight and hearing",
+          "Means by which people perceive their surroundings"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SEQUEL",
+    "senses": [
+      {
+        "expression": "sequel",
+        "meaning": "subsequent work continuing a story",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Work continuing a story told in an earlier work",
+          "Film picking up where another film left off"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SERMON",
+    "senses": [
+      {
+        "expression": "sermon",
+        "meaning": "religious discourse",
+        "topics": [
+          "religion"
+        ],
+        "clues": [
+          "Religious discourse delivered to a congregation",
+          "What a preacher may deliver from a pulpit"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SERVANT",
+    "senses": [
+      {
+        "expression": "servant",
+        "meaning": "person employed in domestic service",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Person employed to perform household duties"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SERVERS",
+    "senses": [
+      {
+        "expression": "servers",
+        "meaning": "networked computers providing services",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Computers providing resources to other computers",
+          "Machines that may host websites"
+        ]
+      },
+      {
+        "expression": "servers",
+        "meaning": "people serving food",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "People who bring meals to diners",
+          "Restaurant staff who may take orders"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SETBACK",
+    "senses": [
+      {
+        "expression": "set back",
+        "meaning": "delay progress",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Delay the progress of (2 wds.)",
+          "Cause a project to fall behind schedule (2 wds.)"
+        ]
+      },
+      {
+        "expression": "setback",
+        "meaning": "hindrance",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Reversal that hinders progress",
+          "Unexpected obstacle on the road to success"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SETOFF",
+    "senses": [
+      {
+        "expression": "set off",
+        "meaning": "begin a journey",
+        "topics": [
+          "travel"
+        ],
+        "clues": [
+          "Embark on a journey (2 wds.)",
+          "Leave for a destination (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SETOUT",
+    "senses": [
+      {
+        "expression": "set out",
+        "meaning": "begin a journey",
+        "topics": [
+          "travel"
+        ],
+        "clues": [
+          "Depart on a journey (2 wds.)",
+          "Start traveling toward a destination (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SEVENTH",
+    "senses": [
+      {
+        "expression": "seventh",
+        "meaning": "ordinal number",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Position immediately after sixth",
+          "Where someone finishing just behind the sixth-place runner ranks"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHADES",
+    "senses": [
+      {
+        "expression": "shades",
+        "meaning": "window coverings",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Window coverings used to block light",
+          "What may be lowered to darken a room"
+        ]
+      },
+      {
+        "expression": "shades",
+        "meaning": "varieties of color",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Varieties of a particular color",
+          "What a paint sample card may show"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHADOW",
+    "senses": [
+      {
+        "expression": "shadow",
+        "meaning": "dark area caused by blocked light",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Dark area produced by blocking light",
+          "What a person may cast on a sunny sidewalk"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHAKEN",
+    "senses": [
+      {
+        "expression": "shaken",
+        "meaning": "agitated by movement",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Moved rapidly back and forth",
+          "Like a bottle vigorously agitated before opening"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHAKES",
+    "senses": [
+      {
+        "expression": "shakes",
+        "meaning": "moves rapidly back and forth",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Moves rapidly back and forth"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHAKING",
+    "senses": [
+      {
+        "expression": "shaking",
+        "meaning": "agitating by movement",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Moving something rapidly back and forth"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHALLOW",
+    "senses": [
+      {
+        "expression": "shallow",
+        "meaning": "of little depth",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Not deep",
+          "Like the end of a pool intended for wading"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHAPED",
+    "senses": [
+      {
+        "expression": "shaped",
+        "meaning": "given a particular form",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Given a particular form",
+          "Like clay molded into a bowl"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHAPES",
+    "senses": [
+      {
+        "expression": "shapes",
+        "meaning": "geometrical forms",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Geometrical forms",
+          "Circles, triangles and rectangles, for example"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHAPING",
+    "senses": [
+      {
+        "expression": "shaping",
+        "meaning": "giving form to",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Giving a particular form to",
+          "What a potter does to a lump of clay on a wheel"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHARPLY",
+    "senses": [
+      {
+        "expression": "sharply",
+        "meaning": "with a sudden change",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Abruptly or steeply",
+          "How a road might turn at a hairpin bend"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHEETS",
+    "senses": [
+      {
+        "expression": "sheets",
+        "meaning": "bed linens",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Pieces of linen used to cover a bed",
+          "What may be changed along with pillowcases"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHELLS",
+    "senses": [
+      {
+        "expression": "shells",
+        "meaning": "hard animal coverings",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Hard protective coverings of some animals",
+          "What beachcombers may collect after a tide recedes"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHELTER",
+    "senses": [
+      {
+        "expression": "shelter",
+        "meaning": "place providing protection",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Place providing protection from the elements",
+          "What a hiker may seek during a thunderstorm"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHELVE",
+    "senses": [
+      {
+        "expression": "shelve",
+        "meaning": "put aside",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Put aside indefinitely, as a proposal",
+          "Set aside a project rather than proceed with it"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHELVES",
+    "senses": [
+      {
+        "expression": "shelves",
+        "meaning": "horizontal storage surfaces",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Horizontal surfaces used for storage",
+          "Where books may be arranged in a library"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHIFTED",
+    "senses": [
+      {
+        "expression": "shifted",
+        "meaning": "moved to another position",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Moved to a different position"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHIFTS",
+    "senses": [
+      {
+        "expression": "shifts",
+        "meaning": "periods of scheduled work",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Periods of scheduled work",
+          "What hospital staff may exchange with one another"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHINED",
+    "senses": [
+      {
+        "expression": "shined",
+        "meaning": "polished to a shine",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Polished, as a pair of shoes"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHINES",
+    "senses": [
+      {
+        "expression": "shines",
+        "meaning": "emits light",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Gives off light"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHINING",
+    "senses": [
+      {
+        "expression": "shining",
+        "meaning": "emitting light",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Giving off light",
+          "Like a bright star on a clear night"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHIPPED",
+    "senses": [
+      {
+        "expression": "shipped",
+        "meaning": "sent for delivery",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Sent goods for delivery",
+          "Dispatched, as a parcel from a warehouse"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHOCKED",
+    "senses": [
+      {
+        "expression": "shocked",
+        "meaning": "greatly surprised or upset",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Greatly surprised or distressed",
+          "Like someone who has just heard alarming news"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHOCKS",
+    "senses": [
+      {
+        "expression": "shocks",
+        "meaning": "sudden disturbing experiences",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Sudden disturbing experiences",
+          "Unexpected pieces of news that cause distress"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHOOTS",
+    "senses": [
+      {
+        "expression": "shoots",
+        "meaning": "young plant growths",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Young stems emerging from plants",
+          "Tender new growths seen in spring"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHORTEN",
+    "senses": [
+      {
+        "expression": "shorten",
+        "meaning": "make shorter",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Reduce in length or duration",
+          "Trim, as the hem of a skirt"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHORTS",
+    "senses": [
+      {
+        "expression": "shorts",
+        "meaning": "short trousers",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Trousers ending above or near the knee",
+          "Clothing often worn for a summer run"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHOUTED",
+    "senses": [
+      {
+        "expression": "shouted",
+        "meaning": "spoke very loudly",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Spoke in a very loud voice",
+          "Called out so as to be heard across a crowded room"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHOUTS",
+    "senses": [
+      {
+        "expression": "shouts",
+        "meaning": "speaks very loudly",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Speaks in a very loud voice"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHOWER",
+    "senses": [
+      {
+        "expression": "shower",
+        "meaning": "washing under a spray of water",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "A wash under a spray of water",
+          "Alternative to a bath"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHOWERS",
+    "senses": [
+      {
+        "expression": "showers",
+        "meaning": "brief periods of precipitation",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Brief spells of precipitation",
+          "Passing bursts of rain"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHOWIN",
+    "senses": [
+      {
+        "expression": "show in",
+        "meaning": "escort inside",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Escort a visitor inside (2 wds.)",
+          "Lead a caller into an office (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHOWOFF",
+    "senses": [
+      {
+        "expression": "show off",
+        "meaning": "behave boastfully",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Behave in a way intended to impress others (2 wds.)",
+          "Display one's abilities ostentatiously (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHOWUP",
+    "senses": [
+      {
+        "expression": "show up",
+        "meaning": "arrive",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Turn up, informally (2 wds.)",
+          "Arrive at a gathering (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHUTIN",
+    "senses": [
+      {
+        "expression": "shut in",
+        "meaning": "confine indoors",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Confine inside a building (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHUTOFF",
+    "senses": [
+      {
+        "expression": "shut off",
+        "meaning": "stop the flow",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Stop the flow of (2 wds.)",
+          "Turn a valve to cut the supply (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHUTOUT",
+    "senses": [
+      {
+        "expression": "shut out",
+        "meaning": "exclude from participation",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Exclude from participation (2 wds.)",
+          "Deny someone access to an activity (2 wds.)"
+        ]
+      },
+      {
+        "expression": "shutout",
+        "meaning": "game without opposing score",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Game in which one side prevents the other from scoring",
+          "Result credited to a baseball pitcher who allows no runs"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SICKEN",
+    "senses": [
+      {
+        "expression": "sicken",
+        "meaning": "make ill",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Cause to become ill"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SICKENS",
+    "senses": [
+      {
+        "expression": "sickens",
+        "meaning": "makes ill",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Causes to become ill"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SIDING",
+    "senses": [
+      {
+        "expression": "siding",
+        "meaning": "outer wall cladding",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Material covering the exterior walls of a building",
+          "Cladding on a house, often in overlapping strips"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SIGHTED",
+    "senses": [
+      {
+        "expression": "sighted",
+        "meaning": "caught sight of",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Caught sight of",
+          "Spotted, as a distant ship"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SIGHTS",
+    "senses": [
+      {
+        "expression": "sights",
+        "meaning": "places worth seeing",
+        "topics": [
+          "travel"
+        ],
+        "clues": [
+          "Places or objects worth seeing",
+          "What tourists visit on a guided tour"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SIGNIN",
+    "senses": [
+      {
+        "expression": "sign in",
+        "meaning": "record one's arrival",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Record one's arrival in a register (2 wds.)",
+          "Write one's name in a visitor log (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SIGNON",
+    "senses": [
+      {
+        "expression": "sign on",
+        "meaning": "agree to join",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Agree to join an undertaking (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SIGNUP",
+    "senses": [
+      {
+        "expression": "sign up",
+        "meaning": "enroll",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Enroll for an activity (2 wds.)",
+          "Register for a class (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SILENCE",
+    "senses": [
+      {
+        "expression": "silence",
+        "meaning": "absence of sound",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Absence of sound",
+          "What prevails when a room falls completely quiet"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SILENT",
+    "senses": [
+      {
+        "expression": "silent",
+        "meaning": "making no sound",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Making no sound",
+          "Like an audience listening without a whisper"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SILICON",
+    "senses": [
+      {
+        "expression": "silicon",
+        "meaning": "chemical element Si",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Element widely used in semiconductor chips",
+          "Element represented by the symbol Si"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SILLIER",
+    "senses": [
+      {
+        "expression": "sillier",
+        "meaning": "more foolish",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "More foolish or ridiculous"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SILVER",
+    "senses": [
+      {
+        "expression": "silver",
+        "meaning": "metal",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Lustrous metal used in jewelry",
+          "Element with the chemical symbol Ag"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SINCERE",
+    "senses": [
+      {
+        "expression": "sincere",
+        "meaning": "genuine",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Genuine in feeling or expression",
+          "Like an apology offered without pretense"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SINFUL",
+    "senses": [
+      {
+        "expression": "sinful",
+        "meaning": "morally wrong in a religious sense",
+        "topics": [
+          "religion"
+        ],
+        "clues": [
+          "Contrary to religious moral principles"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SINGER",
+    "senses": [
+      {
+        "expression": "singer",
+        "meaning": "vocal performer",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Person performing music with the voice",
+          "Musician who may perform without an instrument"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SINGERS",
+    "senses": [
+      {
+        "expression": "singers",
+        "meaning": "vocal performers",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "People performing music with their voices",
+          "Members of a choir"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SINGING",
+    "senses": [
+      {
+        "expression": "singing",
+        "meaning": "performing vocally",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Producing musical tones with the voice",
+          "What a choir may do during a concert"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SINGLES",
+    "senses": [
+      {
+        "expression": "singles",
+        "meaning": "one-song releases",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Music releases primarily featuring one song",
+          "Releases that may appear on a popular song chart"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SINKING",
+    "senses": [
+      {
+        "expression": "sinking",
+        "meaning": "descending below a liquid surface",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Descending below the surface of a liquid",
+          "What a dropped stone may be doing in a pond"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SISTER",
+    "senses": [
+      {
+        "expression": "sister",
+        "meaning": "female sibling",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Female sibling",
+          "Another daughter of one's parents"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SITBACK",
+    "senses": [
+      {
+        "expression": "sit back",
+        "meaning": "relax without intervening",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Relax without intervening (2 wds.)",
+          "Watch events unfold without taking an active part (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SITDOWN",
+    "senses": [
+      {
+        "expression": "sit down",
+        "meaning": "take a seat",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Take a seat (2 wds.)",
+          "What a host might invite a visitor to do (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SITOUT",
+    "senses": [
+      {
+        "expression": "sit out",
+        "meaning": "refrain from participating",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Refrain from taking part in a round of play (2 wds.)",
+          "Watch from the sidelines rather than participate (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SITUATE",
+    "senses": [
+      {
+        "expression": "situate",
+        "meaning": "place in a position",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Place in a particular location"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SIXTEEN",
+    "senses": [
+      {
+        "expression": "sixteen",
+        "meaning": "number",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Four squared",
+          "Number of ounces in an avoirdupois pound"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SIXTIES",
+    "senses": [
+      {
+        "expression": "sixties",
+        "meaning": "decade of years numbered sixty to sixty-nine",
+        "topics": [
+          "time"
+        ],
+        "clues": [
+          "Decade containing years numbered sixty through sixty-nine",
+          "Decade of the twentieth century in which humans first walked on the Moon"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SIZEUP",
+    "senses": [
+      {
+        "expression": "size up",
+        "meaning": "assess",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Assess someone or something, informally (2 wds.)",
+          "Form a quick judgment of a situation (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SIZING",
+    "senses": [
+      {
+        "expression": "sizing",
+        "meaning": "determining size",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Determining the dimensions of something"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SKETCH",
+    "senses": [
+      {
+        "expression": "sketch",
+        "meaning": "rough drawing",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Quick rough drawing",
+          "What an artist may make before beginning a painting"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SKILLED",
+    "senses": [
+      {
+        "expression": "skilled",
+        "meaning": "proficient",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Having developed expertise",
+          "Like a practiced craftsperson"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SKIPIT",
+    "senses": [
+      {
+        "expression": "skip it",
+        "meaning": "omit it",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Informal instruction to leave something out (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SKIPPED",
+    "senses": [
+      {
+        "expression": "skipped",
+        "meaning": "omitted",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Omitted deliberately",
+          "Passed over, as an optional question"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SLEEPIN",
+    "senses": [
+      {
+        "expression": "sleep in",
+        "meaning": "sleep later than usual",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Stay asleep past one's usual rising time (2 wds.)",
+          "What someone might do on a morning without an alarm (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SLEEPS",
+    "senses": [
+      {
+        "expression": "sleeps",
+        "meaning": "rests in a state of sleep",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Slumbers"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SLICED",
+    "senses": [
+      {
+        "expression": "sliced",
+        "meaning": "cut into thin pieces",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Cut into thin flat pieces",
+          "Like bread prepared for sandwiches"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SLICES",
+    "senses": [
+      {
+        "expression": "slices",
+        "meaning": "thin flat pieces",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Thin flat pieces cut from something larger",
+          "Portions of bread that fit into a toaster"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SLICING",
+    "senses": [
+      {
+        "expression": "slicing",
+        "meaning": "cutting into thin pieces",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Cutting into thin flat pieces",
+          "What a cook may do to a cucumber"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SLIDES",
+    "senses": [
+      {
+        "expression": "slides",
+        "meaning": "playground structures",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Sloping playground structures for descending",
+          "Equipment children may climb steps to use"
+        ]
+      },
+      {
+        "expression": "slides",
+        "meaning": "presentation pages",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Individual pages in a projected presentation",
+          "What a speaker may advance with a remote control"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SLIDING",
+    "senses": [
+      {
+        "expression": "sliding",
+        "meaning": "moving smoothly along a surface",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Moving smoothly along a surface",
+          "What a sled may do on packed snow"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SLIPPED",
+    "senses": [
+      {
+        "expression": "slipped",
+        "meaning": "lost footing",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Lost one's footing",
+          "Skidded, as on an icy step"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SLIPUP",
+    "senses": [
+      {
+        "expression": "slip up",
+        "meaning": "make a mistake",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Make a mistake, informally (2 wds.)"
+        ]
+      },
+      {
+        "expression": "slip-up",
+        "meaning": "minor mistake",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Minor mistake, informally (hyph.)",
+          "Small lapse in judgment or execution (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SLOGAN",
+    "senses": [
+      {
+        "expression": "slogan",
+        "meaning": "memorable phrase",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Short memorable phrase used in a campaign",
+          "Words chosen to make an advertisement memorable"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SLOPPY",
+    "senses": [
+      {
+        "expression": "sloppy",
+        "meaning": "careless",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Careless in execution",
+          "Like work done without attention to detail"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SLOWED",
+    "senses": [
+      {
+        "expression": "slowed",
+        "meaning": "decreased in speed",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Decreased in speed"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SLOWING",
+    "senses": [
+      {
+        "expression": "slowing",
+        "meaning": "decreasing in speed",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Decreasing in speed"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SMASHED",
+    "senses": [
+      {
+        "expression": "smashed",
+        "meaning": "broken violently",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Broken into pieces by a forceful impact",
+          "Like glass shattered by a heavy blow"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SMASHES",
+    "senses": [
+      {
+        "expression": "smashes",
+        "meaning": "breaks violently",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Breaks into pieces by forceful impact"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SMELLS",
+    "senses": [
+      {
+        "expression": "smells",
+        "meaning": "odors",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Odors perceived by the nose",
+          "Scents noticed upon entering a kitchen"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SMELLY",
+    "senses": [
+      {
+        "expression": "smelly",
+        "meaning": "having an unpleasant odor",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Having an unpleasant odor",
+          "Like unwashed socks after a long hike"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SMILED",
+    "senses": [
+      {
+        "expression": "smiled",
+        "meaning": "made a pleased facial expression",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Expressed pleasure with an upward curve of the lips"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SMILES",
+    "senses": [
+      {
+        "expression": "smiles",
+        "meaning": "pleased facial expressions",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Facial expressions with upturned corners of the mouth",
+          "What a photographer may ask subjects to display"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SMILING",
+    "senses": [
+      {
+        "expression": "smiling",
+        "meaning": "making a pleased facial expression",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Expressing pleasure with an upward curve of the lips"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SMOKED",
+    "senses": [
+      {
+        "expression": "smoked",
+        "meaning": "preserved or flavored with smoke",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Preserved or flavored by exposure to smoke",
+          "Like some salmon served on a bagel"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SMOKER",
+    "senses": [
+      {
+        "expression": "smoker",
+        "meaning": "device for smoking food",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Device used to flavor food with smoke",
+          "Outdoor equipment used for preparing brisket"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SMOKERS",
+    "senses": [
+      {
+        "expression": "smokers",
+        "meaning": "people who smoke tobacco",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "People who use tobacco by inhaling its smoke"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SMOKES",
+    "senses": [
+      {
+        "expression": "smokes",
+        "meaning": "emits smoke",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Gives off visible combustion products"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SMOKING",
+    "senses": [
+      {
+        "expression": "smoking",
+        "meaning": "flavoring food with smoke",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Flavoring or preserving food by exposing it to smoke"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SNEAKED",
+    "senses": [
+      {
+        "expression": "sneaked",
+        "meaning": "moved stealthily",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Moved quietly to avoid being noticed"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SNEAKS",
+    "senses": [
+      {
+        "expression": "sneaks",
+        "meaning": "moves stealthily",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Moves quietly to avoid being noticed"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SNEAKY",
+    "senses": [
+      {
+        "expression": "sneaky",
+        "meaning": "stealthy or deceitful",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Acting in a sly or secretive manner",
+          "Like someone trying to avoid being detected"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SOAPBOX",
+    "senses": [
+      {
+        "expression": "soapbox",
+        "meaning": "platform for expressing opinions",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Figurative platform for expressing opinions",
+          "What someone may get on to deliver an unsolicited lecture"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SOCKET",
+    "senses": [
+      {
+        "expression": "socket",
+        "meaning": "electrical receptacle",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Receptacle into which an electrical plug fits",
+          "What a wall plug connects to"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SOCKETS",
+    "senses": [
+      {
+        "expression": "sockets",
+        "meaning": "electrical receptacles",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Receptacles into which electrical plugs fit"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SOLDIER",
+    "senses": [
+      {
+        "expression": "soldier",
+        "meaning": "member of an army",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Member of an army",
+          "Person who may wear military fatigues"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SOLONG",
+    "senses": [
+      {
+        "expression": "so long",
+        "meaning": "farewell",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Informal farewell (2 wds.)",
+          "Words of parting (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SORDID",
+    "senses": [
+      {
+        "expression": "sordid",
+        "meaning": "morally shabby",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Morally degraded or dishonorable",
+          "Like a tale of corruption and betrayal"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SORTOUT",
+    "senses": [
+      {
+        "expression": "sort out",
+        "meaning": "resolve",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Resolve a difficulty (2 wds.)",
+          "Get a confusing situation straightened out (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SPACED",
+    "senses": [
+      {
+        "expression": "spaced",
+        "meaning": "separated at intervals",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Separated at intervals",
+          "Like plants placed at regular distances in a row"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SPACING",
+    "senses": [
+      {
+        "expression": "spacing",
+        "meaning": "arrangement at intervals",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Arrangement of gaps between objects",
+          "What affects the distance between letters in printed text"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SPARES",
+    "senses": [
+      {
+        "expression": "spares",
+        "meaning": "replacement parts",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Extra parts kept for replacement",
+          "What a repair shop may keep on hand for common failures"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SPATIAL",
+    "senses": [
+      {
+        "expression": "spatial",
+        "meaning": "relating to space and position",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Relating to position and distance in space",
+          "Like reasoning about how objects fit together"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SPEAKUP",
+    "senses": [
+      {
+        "expression": "speak up",
+        "meaning": "speak louder",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Raise one's voice to be heard (2 wds.)",
+          "What a listener with difficulty hearing may ask someone to do (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SPECIES",
+    "senses": [
+      {
+        "expression": "species",
+        "meaning": "biological classification unit",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Basic unit of biological classification",
+          "Taxonomic rank below genus"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SPEEDS",
+    "senses": [
+      {
+        "expression": "speeds",
+        "meaning": "rates of movement",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Rates of motion",
+          "Values measured in meters per second"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SPEEDUP",
+    "senses": [
+      {
+        "expression": "speed up",
+        "meaning": "accelerate",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Increase one's rate of movement (2 wds.)",
+          "Go faster (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SPHERE",
+    "senses": [
+      {
+        "expression": "sphere",
+        "meaning": "round solid",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Three-dimensional shape whose surface is equidistant from its center",
+          "Idealized shape of a billiard ball"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SPIGOT",
+    "senses": [
+      {
+        "expression": "spigot",
+        "meaning": "tap",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Tap controlling the flow of liquid",
+          "Fitting to which a garden hose may be attached"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SPINOFF",
+    "senses": [
+      {
+        "expression": "spin off",
+        "meaning": "create a separate entity",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Create a separate company from an existing business (2 wds.)"
+        ]
+      },
+      {
+        "expression": "spin-off",
+        "meaning": "derivative work",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Work derived from an existing television series (hyph.)",
+          "New show centered on a character from an earlier show (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SPIRAL",
+    "senses": [
+      {
+        "expression": "spiral",
+        "meaning": "curve winding about a center",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Curve winding around a central point",
+          "Shape drawn by circling a center at steadily increasing distance"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SPIRITS",
+    "senses": [
+      {
+        "expression": "spirits",
+        "meaning": "distilled alcoholic beverages",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Distilled alcoholic beverages",
+          "Gin and rum, collectively"
+        ]
+      },
+      {
+        "expression": "spirits",
+        "meaning": "supernatural beings",
+        "topics": [
+          "religion"
+        ],
+        "clues": [
+          "Supernatural beings",
+          "Ghosts, for example"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SPITOUT",
+    "senses": [
+      {
+        "expression": "spit out",
+        "meaning": "expel from mouth",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Expel something from the mouth (2 wds.)",
+          "What a diner might do with an unexpected seed (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SPOILED",
+    "senses": [
+      {
+        "expression": "spoiled",
+        "meaning": "ruined",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Ruined or made unfit for enjoyment",
+          "Like a surprise revealed too early"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SPOILS",
+    "senses": [
+      {
+        "expression": "spoils",
+        "meaning": "plunder",
+        "topics": [
+          "history"
+        ],
+        "clues": [
+          "Goods taken as plunder",
+          "Things seized by a victorious army"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SPONSOR",
+    "senses": [
+      {
+        "expression": "sponsor",
+        "meaning": "financial supporter",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Person or organization providing financial backing",
+          "Company whose logo may appear on a team's uniform"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SPORTS",
+    "senses": [
+      {
+        "expression": "sports",
+        "meaning": "athletic competitions",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Competitive physical activities",
+          "Events covered in a newspaper's athletics section"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SPOTON",
+    "senses": [
+      {
+        "expression": "spot on",
+        "meaning": "exactly right",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Exactly right, informally (2 wds.)",
+          "Remark approving a perfectly accurate guess (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SPRANG",
+    "senses": [
+      {
+        "expression": "sprang",
+        "meaning": "leapt",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Leapt suddenly"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SPRINGS",
+    "senses": [
+      {
+        "expression": "springs",
+        "meaning": "coiled elastic devices",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Coiled devices that exert force when compressed or stretched",
+          "Components in many mattresses"
+        ]
+      },
+      {
+        "expression": "springs",
+        "meaning": "natural sources of water",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Places where water flows naturally from the ground",
+          "Sources of water that may feed a stream"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SPRUNG",
+    "senses": [
+      {
+        "expression": "sprung",
+        "meaning": "leapt",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Leapt (after has)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SQUARED",
+    "senses": [
+      {
+        "expression": "squared",
+        "meaning": "multiplied by itself",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Multiplied by itself",
+          "What was done to five to obtain twenty-five"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SQUARES",
+    "senses": [
+      {
+        "expression": "squares",
+        "meaning": "four-sided shapes",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Quadrilaterals with four equal sides and four right angles",
+          "Shapes of the individual cells of a crossword grid"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SQUASH",
+    "senses": [
+      {
+        "expression": "squash",
+        "meaning": "edible gourd",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Edible gourd such as a zucchini",
+          "Vegetable group including butternut and acorn varieties"
+        ]
+      },
+      {
+        "expression": "squash",
+        "meaning": "crush flat",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Crush by pressing",
+          "Flatten by sitting on, perhaps"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SQUEEZE",
+    "senses": [
+      {
+        "expression": "squeeze",
+        "meaning": "compress",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Press firmly from opposite sides",
+          "What one does to a lemon to extract its juice"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STACKS",
+    "senses": [
+      {
+        "expression": "stacks",
+        "meaning": "piles",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Piles of objects arranged one above another",
+          "What tall piles of books may be called"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STAIRS",
+    "senses": [
+      {
+        "expression": "stairs",
+        "meaning": "steps between floors",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Series of steps connecting floors",
+          "Alternative to an elevator"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STAMPED",
+    "senses": [
+      {
+        "expression": "stamped",
+        "meaning": "marked with a stamp",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Marked with a design by pressing a tool against the surface",
+          "Like an envelope bearing a postmark"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STAMPS",
+    "senses": [
+      {
+        "expression": "stamps",
+        "meaning": "postal payment labels",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Small adhesive labels indicating postage paid",
+          "Items a philatelist collects"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STANCE",
+    "senses": [
+      {
+        "expression": "stance",
+        "meaning": "physical posture",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Position in which someone stands",
+          "What a batter adjusts before facing a pitch"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STANDBY",
+    "senses": [
+      {
+        "expression": "stand by",
+        "meaning": "remain ready",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Remain ready to act (2 wds.)",
+          "Wait for further instructions (2 wds.)"
+        ]
+      },
+      {
+        "expression": "standby",
+        "meaning": "reserve substitute",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Substitute kept in reserve",
+          "Person or thing available if the first choice fails"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STANDIN",
+    "senses": [
+      {
+        "expression": "stand in",
+        "meaning": "act as substitute",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Act in another person's place (2 wds.)",
+          "Temporarily take someone's role (2 wds.)"
+        ]
+      },
+      {
+        "expression": "stand-in",
+        "meaning": "substitute performer",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Substitute for a performer (hyph.)",
+          "Person who may take an actor's place while lighting is adjusted (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STANDUP",
+    "senses": [
+      {
+        "expression": "stand up",
+        "meaning": "rise to one's feet",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Rise to one's feet (2 wds.)",
+          "Do the opposite of taking a seat (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STARED",
+    "senses": [
+      {
+        "expression": "stared",
+        "meaning": "looked fixedly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Looked steadily and fixedly"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STARES",
+    "senses": [
+      {
+        "expression": "stares",
+        "meaning": "looks fixedly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Looks steadily and fixedly"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STARING",
+    "senses": [
+      {
+        "expression": "staring",
+        "meaning": "looking fixedly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Looking steadily and fixedly"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STARRED",
+    "senses": [
+      {
+        "expression": "starred",
+        "meaning": "appeared in a leading role",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Played a leading role in a production"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STARTER",
+    "senses": [
+      {
+        "expression": "starter",
+        "meaning": "initial course of a meal",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Small dish eaten before a main course",
+          "What may precede the entree on a menu"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STARTLE",
+    "senses": [
+      {
+        "expression": "startle",
+        "meaning": "surprise suddenly",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "Cause sudden surprise or alarm",
+          "Make someone jump unexpectedly"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STARTUP",
+    "senses": [
+      {
+        "expression": "start up",
+        "meaning": "begin operating",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Begin operating, as an engine (2 wds.)",
+          "Come to life when the ignition is turned (2 wds.)"
+        ]
+      },
+      {
+        "expression": "start-up",
+        "meaning": "new business",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Newly established business (hyph.)",
+          "Young company seeking its first customers (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STARVE",
+    "senses": [
+      {
+        "expression": "starve",
+        "meaning": "suffer from lack of food",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Suffer severely from lack of food"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STARVED",
+    "senses": [
+      {
+        "expression": "starved",
+        "meaning": "suffered from lack of food",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Suffered severely from lack of food"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STARVES",
+    "senses": [
+      {
+        "expression": "starves",
+        "meaning": "suffers from lack of food",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Suffers severely from lack of food"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STATIC",
+    "senses": [
+      {
+        "expression": "static",
+        "meaning": "not moving or changing",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Not moving or changing",
+          "Like a picture as opposed to an animation"
+        ]
+      },
+      {
+        "expression": "static",
+        "meaning": "radio interference",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Crackling interference in a radio signal",
+          "Noise heard between poorly tuned stations"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STAYIN",
+    "senses": [
+      {
+        "expression": "stay in",
+        "meaning": "remain at home",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Remain at home instead of going out (2 wds.)",
+          "Spend the evening without leaving one's house (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STAYUP",
+    "senses": [
+      {
+        "expression": "stay up",
+        "meaning": "remain awake",
+        "topics": [
+          "time"
+        ],
+        "clues": [
+          "Remain awake past the usual bedtime (2 wds.)",
+          "Watch television instead of going to bed, perhaps (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STEADY",
+    "senses": [
+      {
+        "expression": "steady",
+        "meaning": "firm and stable",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Firm and not shaking",
+          "Like the hand needed for threading a needle"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STEALS",
+    "senses": [
+      {
+        "expression": "steals",
+        "meaning": "takes dishonestly",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Takes another's property without permission"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STEERED",
+    "senses": [
+      {
+        "expression": "steered",
+        "meaning": "guided a vehicle",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Guided a vehicle in a particular direction"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STEERS",
+    "senses": [
+      {
+        "expression": "steers",
+        "meaning": "guides a vehicle",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Guides a vehicle in a particular direction"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STEPIN",
+    "senses": [
+      {
+        "expression": "step in",
+        "meaning": "intervene",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Intervene to help or settle a matter (2 wds.)",
+          "Become involved when a situation requires assistance (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STEPOUT",
+    "senses": [
+      {
+        "expression": "step out",
+        "meaning": "leave briefly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Leave a place for a short time (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STEPPED",
+    "senses": [
+      {
+        "expression": "stepped",
+        "meaning": "moved by taking a step",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Moved by lifting and placing a foot"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STEPUP",
+    "senses": [
+      {
+        "expression": "step up",
+        "meaning": "increase one's efforts",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Increase one's efforts (2 wds.)",
+          "Do more when additional help is needed (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STEREO",
+    "senses": [
+      {
+        "expression": "stereo",
+        "meaning": "two-channel sound reproduction",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Sound reproduction using two separate channels",
+          "What distinguishes a left-and-right audio mix from mono"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STERILE",
+    "senses": [
+      {
+        "expression": "sterile",
+        "meaning": "free of living microorganisms",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Free of living microorganisms",
+          "Like properly treated surgical instruments"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STICKY",
+    "senses": [
+      {
+        "expression": "sticky",
+        "meaning": "adhesive",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Tending to adhere to things",
+          "Like fingers coated with syrup"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STIRIN",
+    "senses": [
+      {
+        "expression": "stir in",
+        "meaning": "mix into",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Mix into by moving a spoon (2 wds.)",
+          "Incorporate an ingredient into a mixture (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STIRRED",
+    "senses": [
+      {
+        "expression": "stirred",
+        "meaning": "mixed by circular motion",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Mixed by moving a utensil around",
+          "Like soup after mixing it with a spoon"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STIRUP",
+    "senses": [
+      {
+        "expression": "stir up",
+        "meaning": "provoke",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Provoke or incite (2 wds.)",
+          "Cause trouble to arise (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STOCKS",
+    "senses": [
+      {
+        "expression": "stocks",
+        "meaning": "shares in companies",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Shares representing ownership in companies",
+          "Securities commonly traded on exchanges"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STOLEN",
+    "senses": [
+      {
+        "expression": "stolen",
+        "meaning": "taken without permission",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Taken unlawfully from another person"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STOMACH",
+    "senses": [
+      {
+        "expression": "stomach",
+        "meaning": "digestive organ",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Organ where food is mixed with digestive juices",
+          "What may growl when one is hungry"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STOPBY",
+    "senses": [
+      {
+        "expression": "stop by",
+        "meaning": "visit briefly",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Pay a brief visit (2 wds.)",
+          "Drop in for a quick chat (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STOPGAP",
+    "senses": [
+      {
+        "expression": "stopgap",
+        "meaning": "temporary remedy",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Temporary solution until a permanent one is available",
+          "Measure used to bridge an immediate gap"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STORIES",
+    "senses": [
+      {
+        "expression": "stories",
+        "meaning": "narratives",
+        "topics": [
+          "literature"
+        ],
+        "clues": [
+          "Narratives of real or imagined events",
+          "What a book of short fiction contains"
+        ]
+      },
+      {
+        "expression": "stories",
+        "meaning": "levels of buildings",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Levels of a building, in American spelling",
+          "Floors of a skyscraper, in US usage"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STORMS",
+    "senses": [
+      {
+        "expression": "storms",
+        "meaning": "violent weather disturbances",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Violent disturbances of the atmosphere",
+          "Weather events often involving thunder or strong winds"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STRAIN",
+    "senses": [
+      {
+        "expression": "strain",
+        "meaning": "injury to muscle or tendon",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Injury caused by overstretching a muscle or tendon",
+          "What lifting something too heavy might cause"
+        ]
+      },
+      {
+        "expression": "strain",
+        "meaning": "filter liquid",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Separate solids from liquid using a sieve",
+          "What a cook may do to pasta after boiling it"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STRAINS",
+    "senses": [
+      {
+        "expression": "strains",
+        "meaning": "varieties of organisms",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Genetically distinct varieties within a species",
+          "Variants of bacteria studied in a laboratory"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STREAMS",
+    "senses": [
+      {
+        "expression": "streams",
+        "meaning": "small flowing watercourses",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Small natural flowing watercourses",
+          "Brooks and creeks, collectively"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STREETS",
+    "senses": [
+      {
+        "expression": "streets",
+        "meaning": "urban thoroughfares",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Public roads within a town or city",
+          "What a city map may show in a grid"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STRESS",
+    "senses": [
+      {
+        "expression": "stress",
+        "meaning": "mental pressure",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Mental or emotional pressure",
+          "What a looming deadline may cause"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STRETCH",
+    "senses": [
+      {
+        "expression": "stretch",
+        "meaning": "extend one's limbs",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Extend one's limbs or muscles",
+          "What an athlete may do to improve flexibility"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STRIPS",
+    "senses": [
+      {
+        "expression": "strips",
+        "meaning": "long narrow pieces",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Long narrow pieces of material",
+          "Lengths of paper cut for making a paper chain"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STRIVE",
+    "senses": [
+      {
+        "expression": "strive",
+        "meaning": "make a great effort",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Make a great effort to achieve something"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STROKE",
+    "senses": [
+      {
+        "expression": "stroke",
+        "meaning": "swimming movement",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Repeated movement used to propel a swimmer",
+          "One cycle of the arm movement in freestyle, for example"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STUDIO",
+    "senses": [
+      {
+        "expression": "studio",
+        "meaning": "artist's workspace",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Room where an artist creates work",
+          "Space that may contain an easel and paints"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STUFFED",
+    "senses": [
+      {
+        "expression": "stuffed",
+        "meaning": "filled with material",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Filled with soft material",
+          "Like a toy animal filled with batting"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STUFFS",
+    "senses": [
+      {
+        "expression": "stuffs",
+        "meaning": "fills tightly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Fills tightly with material"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STUNNED",
+    "senses": [
+      {
+        "expression": "stunned",
+        "meaning": "astonished",
+        "topics": [
+          "emotion"
+        ],
+        "clues": [
+          "So astonished as to be temporarily speechless"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STYLES",
+    "senses": [
+      {
+        "expression": "styles",
+        "meaning": "distinctive manners or designs",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Distinctive ways of designing or creating things",
+          "What different periods of architecture may exhibit"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SUBTLY",
+    "senses": [
+      {
+        "expression": "subtly",
+        "meaning": "in an understated manner",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "In an understated or barely noticeable manner"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SUBWAY",
+    "senses": [
+      {
+        "expression": "subway",
+        "meaning": "underground railway",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Underground railway, in American usage",
+          "Urban transport often accessed via stairways from the street"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SUBWAYS",
+    "senses": [
+      {
+        "expression": "subways",
+        "meaning": "underground railways",
+        "topics": [
+          "transport"
+        ],
+        "clues": [
+          "Underground railways, in US usage"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SUFFIX",
+    "senses": [
+      {
+        "expression": "suffix",
+        "meaning": "word ending",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Element added at the end of a word",
+          "The ending -ness in kindness, for example"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SUITUP",
+    "senses": [
+      {
+        "expression": "suit up",
+        "meaning": "put on appropriate gear",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Put on the gear needed for an activity (2 wds.)",
+          "Get dressed for a game, as a player (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SUMMED",
+    "senses": [
+      {
+        "expression": "summed",
+        "meaning": "added together",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Added together"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SUMMING",
+    "senses": [
+      {
+        "expression": "summing",
+        "meaning": "adding together",
+        "topics": [
+          "mathematics"
+        ],
+        "clues": [
+          "Adding together"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SUNDRY",
+    "senses": [
+      {
+        "expression": "sundry",
+        "meaning": "various",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Various or miscellaneous"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SUNHAT",
+    "senses": [
+      {
+        "expression": "sun hat",
+        "meaning": "hat for sun protection",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Hat worn to protect the head from sunlight (2 wds.)",
+          "Wide-brimmed accessory for a bright day (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SUNRISE",
+    "senses": [
+      {
+        "expression": "sunrise",
+        "meaning": "appearance of the sun at dawn",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Appearance of the Sun above the horizon in the morning",
+          "What an early riser may watch from an east-facing beach"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SUPERB",
+    "senses": [
+      {
+        "expression": "superb",
+        "meaning": "excellent",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Of outstanding quality"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SUPREME",
+    "senses": [
+      {
+        "expression": "supreme",
+        "meaning": "highest in rank",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Highest in rank or authority"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SURGERY",
+    "senses": [
+      {
+        "expression": "surgery",
+        "meaning": "operative medical treatment",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Medical treatment involving an operation",
+          "What may take place in an operating theater"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SURNAME",
+    "senses": [
+      {
+        "expression": "surname",
+        "meaning": "family name",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Family name",
+          "What often appears after a given name in English"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SURVEYS",
+    "senses": [
+      {
+        "expression": "surveys",
+        "meaning": "questionnaires",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Questionnaires used to gather information",
+          "What pollsters may conduct to collect opinions"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SUSTAIN",
+    "senses": [
+      {
+        "expression": "sustain",
+        "meaning": "maintain over time",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Maintain over an extended period"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SWAMPED",
+    "senses": [
+      {
+        "expression": "swamped",
+        "meaning": "overwhelmed",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Overwhelmed by an excessive quantity",
+          "Like a worker facing more requests than can be handled"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SWAMPS",
+    "senses": [
+      {
+        "expression": "swamps",
+        "meaning": "wetlands dominated by woody plants",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Wetlands dominated by trees or shrubs",
+          "Waterlogged woodlands, in many cases"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SWAPPED",
+    "senses": [
+      {
+        "expression": "swapped",
+        "meaning": "exchanged",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Exchanged one thing for another"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SWEARS",
+    "senses": [
+      {
+        "expression": "swears",
+        "meaning": "uses profane language",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Uses profane language"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SWEATS",
+    "senses": [
+      {
+        "expression": "sweats",
+        "meaning": "perspires",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Perspires"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SWEEPS",
+    "senses": [
+      {
+        "expression": "sweeps",
+        "meaning": "cleans with a broom",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Cleans using a broom"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SYMPTOM",
+    "senses": [
+      {
+        "expression": "symptom",
+        "meaning": "manifestation of illness",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Subjective manifestation of a medical condition",
+          "A headache or nausea, for example"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SYNONYM",
+    "senses": [
+      {
+        "expression": "synonym",
+        "meaning": "word with similar meaning",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Word having the same or nearly the same meaning as another",
+          "What a thesaurus may suggest"
+        ]
+      }
+    ]
+  }
+]
