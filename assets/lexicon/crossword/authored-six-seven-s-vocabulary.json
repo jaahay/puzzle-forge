@@ -20,7 +20,7 @@
     "senses": [
       {
         "expression": "sacking",
-        "meaning": "dismissal from employment",
+        "meaning": "dismissing from employment",
         "topics": [
           "business"
         ],
@@ -72,6 +72,22 @@
         ],
         "clues": [
           "Causes someone to feel sorrow"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SAFEBET",
+    "senses": [
+      {
+        "expression": "safe bet",
+        "meaning": "reliable choice",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Choice unlikely to disappoint (2 wds.)",
+          "Option with little apparent risk (2 wds.)"
         ]
       }
     ]
@@ -639,6 +655,22 @@
     ]
   },
   {
+    "answer": "SEASALT",
+    "senses": [
+      {
+        "expression": "sea salt",
+        "meaning": "salt obtained from seawater",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Seasoning produced from evaporated seawater (2 wds.)",
+          "What some recipes specify instead of table salt (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "SECRETS",
     "senses": [
       {
@@ -687,6 +719,22 @@
     ]
   },
   {
+    "answer": "SEEOFF",
+    "senses": [
+      {
+        "expression": "see off",
+        "meaning": "accompany someone departing",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Accompany a departing person to their point of departure (2 wds.)",
+          "Go to the station to wish a traveler farewell (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "SEGMENT",
     "senses": [
       {
@@ -730,6 +778,65 @@
         "clues": [
           "Person who dispatches a message or parcel",
           "Whose name may appear in a return address"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SENDIN",
+    "senses": [
+      {
+        "expression": "send in",
+        "meaning": "submit",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Submit for consideration (2 wds.)",
+          "Forward an entry to a contest (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SENDOFF",
+    "senses": [
+      {
+        "expression": "send off",
+        "meaning": "dispatch",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Dispatch to a destination (2 wds.)",
+          "Put a parcel in the mail (2 wds.)"
+        ]
+      },
+      {
+        "expression": "send-off",
+        "meaning": "farewell occasion",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Farewell celebration (hyph.)",
+          "Gathering held before someone departs (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SENDUP",
+    "senses": [
+      {
+        "expression": "send up",
+        "meaning": "satirize",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Poke fun at through imitation, informally (2 wds.)",
+          "Parody, as a familiar television program (2 wds.)"
         ]
       }
     ]
@@ -820,6 +927,65 @@
         "clues": [
           "People who bring meals to diners",
           "Restaurant staff who may take orders"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SETBACK",
+    "senses": [
+      {
+        "expression": "set back",
+        "meaning": "delay progress",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Delay the progress of (2 wds.)",
+          "Cause a project to fall behind schedule (2 wds.)"
+        ]
+      },
+      {
+        "expression": "setback",
+        "meaning": "hindrance",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Reversal that hinders progress",
+          "Unexpected obstacle on the road to success"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SETOFF",
+    "senses": [
+      {
+        "expression": "set off",
+        "meaning": "begin a journey",
+        "topics": [
+          "travel"
+        ],
+        "clues": [
+          "Embark on a journey (2 wds.)",
+          "Leave for a destination (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SETOUT",
+    "senses": [
+      {
+        "expression": "set out",
+        "meaning": "begin a journey",
+        "topics": [
+          "travel"
+        ],
+        "clues": [
+          "Depart on a journey (2 wds.)",
+          "Start traveling toward a destination (2 wds.)"
         ]
       }
     ]
@@ -1046,7 +1212,7 @@
     "senses": [
       {
         "expression": "shelter",
-        "meaning": "protection from exposure",
+        "meaning": "place providing protection",
         "topics": [
           "home"
         ],
@@ -1298,12 +1464,12 @@
     "senses": [
       {
         "expression": "shower",
-        "meaning": "washing under falling water",
+        "meaning": "washing under a spray of water",
         "topics": [
           "home"
         ],
         "clues": [
-          "Wash under a spray of water",
+          "A wash under a spray of water",
           "Alternative to a bath"
         ]
       }
@@ -1321,6 +1487,112 @@
         "clues": [
           "Brief spells of precipitation",
           "Passing bursts of rain"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHOWIN",
+    "senses": [
+      {
+        "expression": "show in",
+        "meaning": "escort inside",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Escort a visitor inside (2 wds.)",
+          "Lead a caller into an office (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHOWOFF",
+    "senses": [
+      {
+        "expression": "show off",
+        "meaning": "behave boastfully",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Behave in a way intended to impress others (2 wds.)",
+          "Display one's abilities ostentatiously (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHOWUP",
+    "senses": [
+      {
+        "expression": "show up",
+        "meaning": "arrive",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Turn up, informally (2 wds.)",
+          "Arrive at a gathering (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHUTIN",
+    "senses": [
+      {
+        "expression": "shut in",
+        "meaning": "confine indoors",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Confine inside a building (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHUTOFF",
+    "senses": [
+      {
+        "expression": "shut off",
+        "meaning": "stop the flow",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Stop the flow of (2 wds.)",
+          "Turn a valve to cut the supply (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHUTOUT",
+    "senses": [
+      {
+        "expression": "shut out",
+        "meaning": "exclude from participation",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Exclude from participation (2 wds.)",
+          "Deny someone access to an activity (2 wds.)"
+        ]
+      },
+      {
+        "expression": "shutout",
+        "meaning": "game without opposing score",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Game in which one side prevents the other from scoring",
+          "Result credited to a baseball pitcher who allows no runs"
         ]
       }
     ]
@@ -1399,6 +1671,53 @@
         "clues": [
           "Places or objects worth seeing",
           "What tourists visit on a guided tour"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SIGNIN",
+    "senses": [
+      {
+        "expression": "sign in",
+        "meaning": "record one's arrival",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Record one's arrival in a register (2 wds.)",
+          "Write one's name in a visitor log (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SIGNON",
+    "senses": [
+      {
+        "expression": "sign on",
+        "meaning": "agree to join",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Agree to join an undertaking (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SIGNUP",
+    "senses": [
+      {
+        "expression": "sign up",
+        "meaning": "enroll",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Enroll for an activity (2 wds.)",
+          "Register for a class (2 wds.)"
         ]
       }
     ]
@@ -1582,13 +1901,13 @@
     "senses": [
       {
         "expression": "sinking",
-        "meaning": "descending beneath a surface",
+        "meaning": "descending below a liquid surface",
         "topics": [
           "science"
         ],
         "clues": [
           "Descending below the surface of a liquid",
-          "What a stone does after being dropped into water"
+          "What a dropped stone may be doing in a pond"
         ]
       }
     ]
@@ -1605,6 +1924,54 @@
         "clues": [
           "Female sibling",
           "Another daughter of one's parents"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SITBACK",
+    "senses": [
+      {
+        "expression": "sit back",
+        "meaning": "relax without intervening",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Relax without intervening (2 wds.)",
+          "Watch events unfold without taking an active part (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SITDOWN",
+    "senses": [
+      {
+        "expression": "sit down",
+        "meaning": "take a seat",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Take a seat (2 wds.)",
+          "What a host might invite a visitor to do (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SITOUT",
+    "senses": [
+      {
+        "expression": "sit out",
+        "meaning": "refrain from participating",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Refrain from taking part in a round of play (2 wds.)",
+          "Watch from the sidelines rather than participate (2 wds.)"
         ]
       }
     ]
@@ -1635,7 +2002,7 @@
         ],
         "clues": [
           "Four squared",
-          "Number of ounces in a pound"
+          "Number of ounces in an avoirdupois pound"
         ]
       }
     ]
@@ -1651,7 +2018,23 @@
         ],
         "clues": [
           "Decade containing years numbered sixty through sixty-nine",
-          "When the first crewed Moon landing took place, in the twentieth century"
+          "Decade of the twentieth century in which humans first walked on the Moon"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SIZEUP",
+    "senses": [
+      {
+        "expression": "size up",
+        "meaning": "assess",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Assess someone or something, informally (2 wds.)",
+          "Form a quick judgment of a situation (2 wds.)"
         ]
       }
     ]
@@ -1704,6 +2087,21 @@
     ]
   },
   {
+    "answer": "SKIPIT",
+    "senses": [
+      {
+        "expression": "skip it",
+        "meaning": "omit it",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Informal instruction to leave something out (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "SKIPPED",
     "senses": [
       {
@@ -1720,16 +2118,32 @@
     ]
   },
   {
+    "answer": "SLEEPIN",
+    "senses": [
+      {
+        "expression": "sleep in",
+        "meaning": "sleep later than usual",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Stay asleep past one's usual rising time (2 wds.)",
+          "What someone might do on a morning without an alarm (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "SLEEPS",
     "senses": [
       {
         "expression": "sleeps",
-        "meaning": "rests in sleep",
+        "meaning": "rests in a state of sleep",
         "topics": [
           "health"
         ],
         "clues": [
-          "Rests in a state of unconsciousness"
+          "Slumbers"
         ]
       }
     ]
@@ -1837,6 +2251,32 @@
         "clues": [
           "Lost one's footing",
           "Skidded, as on an icy step"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SLIPUP",
+    "senses": [
+      {
+        "expression": "slip up",
+        "meaning": "make a mistake",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Make a mistake, informally (2 wds.)"
+        ]
+      },
+      {
+        "expression": "slip-up",
+        "meaning": "minor mistake",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Minor mistake, informally (hyph.)",
+          "Small lapse in judgment or execution (hyph.)"
         ]
       }
     ]
@@ -2136,6 +2576,22 @@
     ]
   },
   {
+    "answer": "SOAPBOX",
+    "senses": [
+      {
+        "expression": "soapbox",
+        "meaning": "platform for expressing opinions",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Figurative platform for expressing opinions",
+          "What someone may get on to deliver an unsolicited lecture"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "SOCKET",
     "senses": [
       {
@@ -2183,6 +2639,22 @@
     ]
   },
   {
+    "answer": "SOLONG",
+    "senses": [
+      {
+        "expression": "so long",
+        "meaning": "farewell",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Informal farewell (2 wds.)",
+          "Words of parting (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "SORDID",
     "senses": [
       {
@@ -2194,6 +2666,22 @@
         "clues": [
           "Morally degraded or dishonorable",
           "Like a tale of corruption and betrayal"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SORTOUT",
+    "senses": [
+      {
+        "expression": "sort out",
+        "meaning": "resolve",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Resolve a difficulty (2 wds.)",
+          "Get a confusing situation straightened out (2 wds.)"
         ]
       }
     ]
@@ -2263,6 +2751,22 @@
     ]
   },
   {
+    "answer": "SPEAKUP",
+    "senses": [
+      {
+        "expression": "speak up",
+        "meaning": "speak louder",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Raise one's voice to be heard (2 wds.)",
+          "What a listener with difficulty hearing may ask someone to do (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "SPECIES",
     "senses": [
       {
@@ -2295,6 +2799,22 @@
     ]
   },
   {
+    "answer": "SPEEDUP",
+    "senses": [
+      {
+        "expression": "speed up",
+        "meaning": "accelerate",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Increase one's rate of movement (2 wds.)",
+          "Go faster (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "SPHERE",
     "senses": [
       {
@@ -2322,6 +2842,32 @@
         "clues": [
           "Tap controlling the flow of liquid",
           "Fitting to which a garden hose may be attached"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SPINOFF",
+    "senses": [
+      {
+        "expression": "spin off",
+        "meaning": "create a separate entity",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Create a separate company from an existing business (2 wds.)"
+        ]
+      },
+      {
+        "expression": "spin-off",
+        "meaning": "derivative work",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Work derived from an existing television series (hyph.)",
+          "New show centered on a character from an earlier show (hyph.)"
         ]
       }
     ]
@@ -2365,6 +2911,22 @@
         "clues": [
           "Supernatural beings",
           "Ghosts, for example"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SPITOUT",
+    "senses": [
+      {
+        "expression": "spit out",
+        "meaning": "expel from mouth",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Expel something from the mouth (2 wds.)",
+          "What a diner might do with an unexpected seed (2 wds.)"
         ]
       }
     ]
@@ -2434,6 +2996,22 @@
     ]
   },
   {
+    "answer": "SPOTON",
+    "senses": [
+      {
+        "expression": "spot on",
+        "meaning": "exactly right",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Exactly right, informally (2 wds.)",
+          "Remark approving a perfectly accurate guess (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "SPRANG",
     "senses": [
       {
@@ -2485,7 +3063,7 @@
           "language"
         ],
         "clues": [
-          "Leapt, in a perfect tense"
+          "Leapt (after has)"
         ]
       }
     ]
@@ -2646,6 +3224,76 @@
     ]
   },
   {
+    "answer": "STANDBY",
+    "senses": [
+      {
+        "expression": "stand by",
+        "meaning": "remain ready",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Remain ready to act (2 wds.)",
+          "Wait for further instructions (2 wds.)"
+        ]
+      },
+      {
+        "expression": "standby",
+        "meaning": "reserve substitute",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Substitute kept in reserve",
+          "Person or thing available if the first choice fails"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STANDIN",
+    "senses": [
+      {
+        "expression": "stand in",
+        "meaning": "act as substitute",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Act in another person's place (2 wds.)",
+          "Temporarily take someone's role (2 wds.)"
+        ]
+      },
+      {
+        "expression": "stand-in",
+        "meaning": "substitute performer",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Substitute for a performer (hyph.)",
+          "Person who may take an actor's place while lighting is adjusted (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STANDUP",
+    "senses": [
+      {
+        "expression": "stand up",
+        "meaning": "rise to one's feet",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Rise to one's feet (2 wds.)",
+          "Do the opposite of taking a seat (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "STARED",
     "senses": [
       {
@@ -2738,6 +3386,33 @@
     ]
   },
   {
+    "answer": "STARTUP",
+    "senses": [
+      {
+        "expression": "start up",
+        "meaning": "begin operating",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Begin operating, as an engine (2 wds.)",
+          "Come to life when the ignition is turned (2 wds.)"
+        ]
+      },
+      {
+        "expression": "start-up",
+        "meaning": "new business",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Newly established business (hyph.)",
+          "Young company seeking its first customers (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "STARVE",
     "senses": [
       {
@@ -2810,6 +3485,38 @@
     ]
   },
   {
+    "answer": "STAYIN",
+    "senses": [
+      {
+        "expression": "stay in",
+        "meaning": "remain at home",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Remain at home instead of going out (2 wds.)",
+          "Spend the evening without leaving one's house (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STAYUP",
+    "senses": [
+      {
+        "expression": "stay up",
+        "meaning": "remain awake",
+        "topics": [
+          "time"
+        ],
+        "clues": [
+          "Remain awake past the usual bedtime (2 wds.)",
+          "Watch television instead of going to bed, perhaps (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "STEADY",
     "senses": [
       {
@@ -2871,6 +3578,37 @@
     ]
   },
   {
+    "answer": "STEPIN",
+    "senses": [
+      {
+        "expression": "step in",
+        "meaning": "intervene",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Intervene to help or settle a matter (2 wds.)",
+          "Become involved when a situation requires assistance (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STEPOUT",
+    "senses": [
+      {
+        "expression": "step out",
+        "meaning": "leave briefly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Leave a place for a short time (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "STEPPED",
     "senses": [
       {
@@ -2881,6 +3619,22 @@
         ],
         "clues": [
           "Moved by lifting and placing a foot"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STEPUP",
+    "senses": [
+      {
+        "expression": "step up",
+        "meaning": "increase one's efforts",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Increase one's efforts (2 wds.)",
+          "Do more when additional help is needed (2 wds.)"
         ]
       }
     ]
@@ -2934,6 +3688,22 @@
     ]
   },
   {
+    "answer": "STIRIN",
+    "senses": [
+      {
+        "expression": "stir in",
+        "meaning": "mix into",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Mix into by moving a spoon (2 wds.)",
+          "Incorporate an ingredient into a mixture (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "STIRRED",
     "senses": [
       {
@@ -2944,7 +3714,23 @@
         ],
         "clues": [
           "Mixed by moving a utensil around",
-          "Like sugar dissolved in tea by moving a spoon"
+          "Like soup after mixing it with a spoon"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STIRUP",
+    "senses": [
+      {
+        "expression": "stir up",
+        "meaning": "provoke",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Provoke or incite (2 wds.)",
+          "Cause trouble to arise (2 wds.)"
         ]
       }
     ]
@@ -2992,6 +3778,38 @@
         "clues": [
           "Organ where food is mixed with digestive juices",
           "What may growl when one is hungry"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STOPBY",
+    "senses": [
+      {
+        "expression": "stop by",
+        "meaning": "visit briefly",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Pay a brief visit (2 wds.)",
+          "Drop in for a quick chat (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STOPGAP",
+    "senses": [
+      {
+        "expression": "stopgap",
+        "meaning": "temporary remedy",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Temporary solution until a permanent one is available",
+          "Measure used to bridge an immediate gap"
         ]
       }
     ]
@@ -3334,6 +4152,22 @@
     ]
   },
   {
+    "answer": "SUITUP",
+    "senses": [
+      {
+        "expression": "suit up",
+        "meaning": "put on appropriate gear",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Put on the gear needed for an activity (2 wds.)",
+          "Get dressed for a game, as a player (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "SUMMED",
     "senses": [
       {
@@ -3374,6 +4208,22 @@
         ],
         "clues": [
           "Various or miscellaneous"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SUNHAT",
+    "senses": [
+      {
+        "expression": "sun hat",
+        "meaning": "hat for sun protection",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Hat worn to protect the head from sunlight (2 wds.)",
+          "Wide-brimmed accessory for a bright day (2 wds.)"
         ]
       }
     ]
@@ -3513,8 +4363,8 @@
           "nature"
         ],
         "clues": [
-          "Wetlands commonly containing trees or shrubs",
-          "What parts of the Everglades include"
+          "Wetlands dominated by trees or shrubs",
+          "Waterlogged woodlands, in many cases"
         ]
       }
     ]
