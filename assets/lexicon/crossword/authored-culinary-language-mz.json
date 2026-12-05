@@ -1,0 +1,786 @@
+[
+  {
+    "answer": "MADEIRACAKE",
+    "senses": [
+      {
+        "expression": "Madeira cake",
+        "meaning": "rich closely textured sponge cake",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Rich sponge traditionally paired with a glass of fortified wine (2 wds.)",
+          "Firm-textured sponge sharing its name with a Portuguese island (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MARBLECAKE",
+    "senses": [
+      {
+        "expression": "marble cake",
+        "meaning": "cake with swirled light and dark batter",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Baked dessert with contrasting swirls of light and dark batter (2 wds.)",
+          "Sponge whose cross section resembles veined stone (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MELBATOAST",
+    "senses": [
+      {
+        "expression": "Melba toast",
+        "meaning": "very thin crisp toast",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Very thin crisp slices of browned bread (2 wds.)",
+          "Delicate crunchy accompaniment to soup or pâté (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MELONBALL",
+    "senses": [
+      {
+        "expression": "melon ball",
+        "meaning": "spherical piece cut from a melon",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Spherical morsel scooped from a large juicy fruit (2 wds.)",
+          "Round piece of cantaloupe in a fruit cup, perhaps (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MINERALWATER",
+    "senses": [
+      {
+        "expression": "mineral water",
+        "meaning": "water containing dissolved mineral salts",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Drinking liquid with dissolved inorganic salts (2 wds.)",
+          "Bottled beverage that may be naturally effervescent (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MOCKTURTLESOUP",
+    "senses": [
+      {
+        "expression": "mock turtle soup",
+        "meaning": "soup imitating turtle soup using other meat",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Broth-based dish originally made to imitate a reptile-based delicacy (3 wds.)",
+          "Imitation of a once prestigious soup using other meat (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MUENSTER",
+    "senses": [
+      {
+        "expression": "Muenster",
+        "meaning": "semisoft pale-yellow cheese",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Semisoft pale-yellow cheese",
+          "Mild slicing cheese whose name has a UE vowel pair"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MULLIGATAWNY",
+    "senses": [
+      {
+        "expression": "mulligatawny",
+        "meaning": "curry-flavored soup",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Curry-seasoned soup",
+          "Spiced soup often prepared with a chicken or meat base"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NAVELORANGE",
+    "senses": [
+      {
+        "expression": "navel orange",
+        "meaning": "orange with a small secondary fruit at one end",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Typically seedless citrus with a small secondary fruit at one end (2 wds.)",
+          "Citrus variety with a belly-button-like indentation (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NOUVELLECUISINE",
+    "senses": [
+      {
+        "expression": "nouvelle cuisine",
+        "meaning": "French cooking emphasizing light sauces and natural flavors",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "French culinary approach emphasizing light sauces (2 wds.)",
+          "Style of cooking that favors delicate preparations over heavy cream sauces (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ONIONBAGEL",
+    "senses": [
+      {
+        "expression": "onion bagel",
+        "meaning": "bagel flavored with onion",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Ring-shaped bread flavored with a pungent bulb (2 wds.)",
+          "Savory breakfast roll with pieces of an aromatic allium (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ONIONBREAD",
+    "senses": [
+      {
+        "expression": "onion bread",
+        "meaning": "bread containing onion",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Loaf containing minced aromatic bulbs (2 wds.)",
+          "Savory baked loaf flavored with an allium (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ONIONSALT",
+    "senses": [
+      {
+        "expression": "onion salt",
+        "meaning": "seasoning of dried onion and salt",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Seasoning combining sodium chloride and dried allium (2 wds.)",
+          "Savory shaker blend used to add a bulb vegetable's flavor (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ORANGEMARMALADE",
+    "senses": [
+      {
+        "expression": "orange marmalade",
+        "meaning": "orange preserve containing citrus rind",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Breakfast preserve made from the pulp and rind of a familiar citrus fruit (2 wds.)",
+          "Spread containing strips of peel from a sweet citrus fruit (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "OYSTERPLANT",
+    "senses": [
+      {
+        "expression": "oyster plant",
+        "meaning": "salsify used as a vegetable",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Vegetable also known as salsify (2 wds.)",
+          "Edible root with a shellfish-inspired name (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "OYSTERSTUFFING",
+    "senses": [
+      {
+        "expression": "oyster stuffing",
+        "meaning": "stuffing made with oysters",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Savory filling containing bivalve shellfish (2 wds.)",
+          "Seasoned mixture for poultry featuring a briny seafood ingredient (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PANCAKEBATTER",
+    "senses": [
+      {
+        "expression": "pancake batter",
+        "meaning": "uncooked mixture for making pancakes",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Uncooked mixture poured in rounds onto a griddle (2 wds.)",
+          "Pourable mixture used to make a syrup-ready breakfast stack (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PASSIONFRUIT",
+    "senses": [
+      {
+        "expression": "passion fruit",
+        "meaning": "tropical fruit of certain passionflower vines",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Tropical produce grown on a vine with elaborate flowers (2 wds.)",
+          "Egg-shaped tropical produce used to flavor sherbets and drinks (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PASTASALAD",
+    "senses": [
+      {
+        "expression": "pasta salad",
+        "meaning": "salad based on cooked pasta",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Cold mixed dish based on cooked noodles (2 wds.)",
+          "Side dish often made with macaroni or spiral-shaped noodles (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PEACHMELBA",
+    "senses": [
+      {
+        "expression": "peach Melba",
+        "meaning": "dessert of peaches and ice cream",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Dessert pairing stone fruit with ice cream (2 wds.)",
+          "Classic chilled combination of peaches and vanilla ice cream (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PEANUTBRITTLE",
+    "senses": [
+      {
+        "expression": "peanut brittle",
+        "meaning": "hard sugar candy containing peanuts",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Hard crunchy candy containing groundnuts (2 wds.)",
+          "Nut-studded confection that snaps into pieces (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PEPPERMINTPATTY",
+    "senses": [
+      {
+        "expression": "peppermint patty",
+        "meaning": "flat confection flavored with peppermint",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Flat mint-flavored confection (2 wds.)",
+          "Disk-shaped sweet with a cooling mint center (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PETITFOUR",
+    "senses": [
+      {
+        "expression": "petit four",
+        "meaning": "small individual decorated cake",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Tiny decorated individual cake (2 wds.)",
+          "Bite-sized French-style confection sometimes served with tea (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PLUMPUDDING",
+    "senses": [
+      {
+        "expression": "plum pudding",
+        "meaning": "rich steamed or boiled dessert",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Rich steamed or boiled dessert resembling a fruitcake (2 wds.)",
+          "Traditional dense festive dessert often made with dried fruits (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SALISBURYSTEAK",
+    "senses": [
+      {
+        "expression": "Salisbury steak",
+        "meaning": "ground beef patty served with sauce",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Minced beef patty typically served with gravy (2 wds.)",
+          "Entrée resembling a hamburger without its bun (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SLOPPYJOE",
+    "senses": [
+      {
+        "expression": "Sloppy Joe",
+        "meaning": "sandwich containing sauced ground beef",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Bun filled with loose saucy ground beef (2 wds.)",
+          "Messy sandwich whose filling is not formed into a patty (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SPAGHETTISQUASH",
+    "senses": [
+      {
+        "expression": "spaghetti squash",
+        "meaning": "squash with flesh separating into noodlelike strands",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Oval gourd whose cooked flesh separates into long strands (2 wds.)",
+          "Vegetable sometimes used in place of long pasta noodles (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SPANISHRICE",
+    "senses": [
+      {
+        "expression": "Spanish rice",
+        "meaning": "seasoned rice with tomatoes and other vegetables",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Seasoned grain dish often colored with tomatoes (2 wds.)",
+          "Side dish commonly prepared with onion and green pepper (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SPOTTEDDICK",
+    "senses": [
+      {
+        "expression": "spotted dick",
+        "meaning": "British suet pudding containing currants",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "British suet dessert studded with currants (2 wds.)",
+          "Steamed dessert whose speckled appearance inspires its name (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STEAMEDPUDDING",
+    "senses": [
+      {
+        "expression": "steamed pudding",
+        "meaning": "pudding cooked by steaming",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Dessert cooked using vapor rather than dry oven heat (2 wds.)",
+          "Dessert prepared in a covered basin above boiling water (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STUFFEDPEPPERS",
+    "senses": [
+      {
+        "expression": "stuffed peppers",
+        "meaning": "peppers filled with a savory mixture",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Capsicum shells filled with a savory mixture (2 wds.)",
+          "Hollow vegetables often baked with a meat and rice filling (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SUGARAPPLE",
+    "senses": [
+      {
+        "expression": "sugar apple",
+        "meaning": "sweet scaly-skinned tropical fruit",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Sweet tropical fruit with a scaly rind and dark seeds (2 wds.)",
+          "Pulpy fruit also known as sweetsop (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SWEETBREAD",
+    "senses": [
+      {
+        "expression": "sweetbread",
+        "meaning": "edible gland of a young animal",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Culinary term for a calf's or lamb's thymus or pancreas",
+          "Organ meat with a misleading bakery-like name"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SWEETCICELY",
+    "senses": [
+      {
+        "expression": "sweet cicely",
+        "meaning": "aromatic herb used for flavoring",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Ferny aromatic herb whose leaves and seeds are used in cooking (2 wds.)",
+          "Herb whose seeds may flavor confectionery or liqueurs (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SWISSROLL",
+    "senses": [
+      {
+        "expression": "Swiss roll",
+        "meaning": "rolled sponge cake with filling",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Thin sponge wrapped around a sweet filling (2 wds.)",
+          "Dessert revealing a spiral when sliced (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SWISSSTEAK",
+    "senses": [
+      {
+        "expression": "Swiss steak",
+        "meaning": "steak braised in a tomato and onion sauce",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Cut of beef braised in a tomato and onion mixture (2 wds.)",
+          "Meat entrée tenderized by long cooking in a vegetable sauce (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "TAPIOCAPUDDING",
+    "senses": [
+      {
+        "expression": "tapioca pudding",
+        "meaning": "sweet dessert thickened with tapioca",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Sweet dessert thickened with cassava starch (2 wds.)",
+          "Creamy dessert often containing small translucent pearls (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "TETRAZZINI",
+    "senses": [
+      {
+        "expression": "Tetrazzini",
+        "meaning": "pasta dish in a creamy mushroom sauce",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Pasta dish featuring a creamy mushroom sauce",
+          "Rich noodle preparation rather than a tomato-sauced one"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "TIPSYCAKE",
+    "senses": [
+      {
+        "expression": "tipsy cake",
+        "meaning": "cake dessert soaked in wine",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Wine-soaked baked dessert (2 wds.)",
+          "Trifle-like dessert whose name hints at its alcohol content (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "TURKEYDRUMSTICK",
+    "senses": [
+      {
+        "expression": "turkey drumstick",
+        "meaning": "lower leg of a turkey used as food",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Lower leg portion of a large Thanksgiving bird (2 wds.)",
+          "Bone-in poultry portion often eaten by holding the exposed bone (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "TURKISHDELIGHT",
+    "senses": [
+      {
+        "expression": "Turkish delight",
+        "meaning": "soft jellied confection often flavored with rosewater",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Jellied confection often scented with rosewater (2 wds.)",
+          "Soft sweet whose name evokes a country (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "UPSIDEDOWNCAKE",
+    "senses": [
+      {
+        "expression": "upside-down cake",
+        "meaning": "cake baked over fruit and inverted for serving",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Baked dessert turned over to reveal its fruit topping (2 wds.) (hyph.)",
+          "Dessert whose fruit topping starts out beneath the batter (2 wds.) (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "VANILLAEXTRACT",
+    "senses": [
+      {
+        "expression": "vanilla extract",
+        "meaning": "liquid flavoring derived from vanilla pods",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Aromatic baking flavoring made by soaking pods in alcohol (2 wds.)",
+          "Liquid flavoring commonly measured in small spoonfuls for cookies (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "VIENNACOFFEE",
+    "senses": [
+      {
+        "expression": "Vienna coffee",
+        "meaning": "coffee topped with whipped cream",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Brew topped with whipped cream (2 wds.)",
+          "Hot drink named for the Austrian capital (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "WALDORFSALAD",
+    "senses": [
+      {
+        "expression": "Waldorf salad",
+        "meaning": "apple and celery salad with mayonnaise",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Cold dish of apple and celery with a creamy dressing (2 wds.)",
+          "Fruit-and-vegetable mixture often containing walnuts (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "WELSHRAREBIT",
+    "senses": [
+      {
+        "expression": "Welsh rarebit",
+        "meaning": "savory melted cheese sauce on toast",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Toast topped with a savory melted cheese sauce (2 wds.)",
+          "Hot savory snack whose sauce may contain ale (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "WHIPPINGCREAM",
+    "senses": [
+      {
+        "expression": "whipping cream",
+        "meaning": "cream suitable for whipping",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Dairy product with enough fat to form a fluffy topping (2 wds.)",
+          "Liquid dairy ingredient beaten to form peaks (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "WHITECHOCOLATE",
+    "senses": [
+      {
+        "expression": "white chocolate",
+        "meaning": "confection made with cocoa butter but no nonfat cocoa solids",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Pale confection made with cocoa butter rather than dark cocoa solids (2 wds.)",
+          "Ivory-colored alternative to milk and dark varieties of cacao-based candy (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "WHOLEWHEATFLOUR",
+    "senses": [
+      {
+        "expression": "whole wheat flour",
+        "meaning": "flour retaining the wheat kernel's natural constituents",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Ground grain retaining the bran, germ and endosperm (3 wds.)",
+          "Baking ingredient made from the entire kernel rather than just its starchy center (3 wds.)"
+        ]
+      }
+    ]
+  }
+]
