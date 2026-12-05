@@ -4,13 +4,13 @@
     "senses": [
       {
         "expression": "Danish pastry",
-        "meaning": "sweet yeast pastry",
+        "meaning": "sweet pastry made with laminated yeast dough",
         "topics": [
           "food"
         ],
         "clues": [
-          "Flaky breakfast pastry often filled with fruit or sweetened cheese (2 wds.)",
-          "Bakery treat that may have a glossy apricot center (2 wds.)"
+          "Flaky breakfast treat made from layered yeast dough (2 wds.)",
+          "Bakery confection often filled with fruit or sweetened cheese (2 wds.)"
         ]
       }
     ]
@@ -20,13 +20,13 @@
     "senses": [
       {
         "expression": "Darjeeling",
-        "meaning": "tea grown in the Darjeeling region",
+        "meaning": "tea grown in the Darjeeling tea-producing region of India",
         "topics": [
           "food"
         ],
         "clues": [
-          "Fine Indian black tea with a distinctive aroma",
-          "Tea named for a region in the Himalayan foothills"
+          "Aromatic tea from the Himalayan foothills",
+          "Indian tea with a protected geographical name"
         ]
       }
     ]
@@ -191,13 +191,13 @@
     "senses": [
       {
         "expression": "dry cereal",
-        "meaning": "breakfast cereal served without cooking",
+        "meaning": "breakfast cereal served without added liquid",
         "topics": [
           "food"
         ],
         "clues": [
-          "Breakfast grains that need no cooking before serving (2 wds.)",
-          "Crunchy flakes eaten straight from the box, perhaps (2 wds.)"
+          "Unmoistened breakfast grains or flakes (2 wds.)",
+          "Crunchy breakfast flakes eaten straight from the box, perhaps (2 wds.)"
         ]
       }
     ]
@@ -346,8 +346,8 @@
           "food"
         ],
         "clues": [
-          "Aromatic seeds used in many Indian spice blends",
-          "Spice with a characteristic maple-like aroma"
+          "Aromatic seeds used in curry blends",
+          "Spice with a distinctive maple-syrup scent"
         ]
       }
     ]
@@ -394,8 +394,8 @@
           "food"
         ],
         "clues": [
-          "Traditionally smoked haddock associated with Scotland (2 wds.)",
-          "Fish sometimes poached in milk for breakfast, in Scottish cooking (2 wds.)"
+          "Scottish specialty of lightly smoked haddock (2 wds.)",
+          "Fish traditionally poached in milk for a Scottish breakfast (2 wds.)"
         ]
       }
     ]
@@ -443,7 +443,7 @@
         ],
         "clues": [
           "Small pale green French bean",
-          "Legume traditionally paired with lamb in French cooking"
+          "Legume served with lamb in French cooking"
         ]
       }
     ]
@@ -501,13 +501,13 @@
     "senses": [
       {
         "expression": "flounder",
-        "meaning": "flatfish used as food",
+        "meaning": "flesh of a flounder used as food",
         "topics": [
           "food"
         ],
         "clues": [
           "Delicate white seafood from a flatfish",
-          "Mild fillet that may be pan-fried with lemon and butter"
+          "Mild seafood fillet often pan-fried with lemon and butter"
         ]
       },
       {
@@ -651,13 +651,24 @@
     "senses": [
       {
         "expression": "French dressing",
-        "meaning": "oil and vinegar salad dressing",
+        "meaning": "oil-and-vinegar salad dressing, especially in British usage",
         "topics": [
           "food"
         ],
         "clues": [
-          "Oil-and-vinegar salad dressing in traditional usage (2 wds.)",
-          "Salad accompaniment that can be made with mustard and garlic (2 wds.)"
+          "Oil-and-vinegar salad accompaniment, in British usage (2 wds.)",
+          "Vinaigrette, in a traditional British sense (2 wds.)"
+        ]
+      },
+      {
+        "expression": "French dressing",
+        "meaning": "American-style salad dressing often flavored with tomato or paprika",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Tangy American salad topping often colored with tomato or paprika (2 wds.)",
+          "Often reddish salad condiment distinct from ranch, in American usage (2 wds.)"
         ]
       }
     ]
@@ -752,7 +763,7 @@
           "food"
         ],
         "clues": [
-          "Groceries preserved at subzero Celsius temperatures (2 wds.)",
+          "Groceries preserved by keeping them solidly chilled below their freezing point (2 wds.)",
           "Products found beside the ice cream in a supermarket (2 wds.)"
         ]
       }
@@ -971,12 +982,12 @@
     "senses": [
       {
         "expression": "graham flour",
-        "meaning": "coarsely ground whole wheat flour",
+        "meaning": "whole wheat flour",
         "topics": [
           "food"
         ],
         "clues": [
-          "Coarsely ground wheat retaining all parts of the kernel (2 wds.)",
+          "Whole-wheat baking ingredient retaining the bran and germ (2 wds.)",
           "Whole-grain baking ingredient associated with a namesake cracker (2 wds.)"
         ]
       }
@@ -1761,7 +1772,7 @@
         ],
         "clues": [
           "Vegetables cut into slender matchsticks",
-          "Garnish of thin strips of carrot or other vegetables"
+          "Garnish of thin uniform vegetable strips"
         ]
       }
     ]
@@ -2011,12 +2022,12 @@
     "senses": [
       {
         "expression": "lemon sole",
-        "meaning": "flatfish sold as lemon sole",
+        "meaning": "market name for certain edible flatfish",
         "topics": [
           "food"
         ],
         "clues": [
-          "Edible flatfish with delicate white flesh (2 wds.)",
+          "Seafood market name for certain flatfish (2 wds.)",
           "Flatfish with a citrus fruit in its name (2 wds.)"
         ]
       }
@@ -2139,7 +2150,7 @@
     "senses": [
       {
         "expression": "loganberry",
-        "meaning": "hybrid berry related to blackberry and raspberry",
+        "meaning": "hybrid fruit of raspberry and blackberry ancestry",
         "topics": [
           "food"
         ],
