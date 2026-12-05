@@ -16,6 +16,22 @@
     ]
   },
   {
+    "answer": "UNDERCOVER",
+    "senses": [
+      {
+        "expression": "undercover",
+        "meaning": "operating with a concealed identity",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Operating with one's true identity concealed",
+          "Like an investigator posing as someone else"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "UNDERLOCKANDKEY",
     "senses": [
       {
@@ -57,8 +73,8 @@
           "language"
         ],
         "clues": [
-          "Where something irritating figuratively gets (3 wds.)",
-          "Where a bothersome habit may get (3 wds.)"
+          "Where a persistent irritant may get, figuratively (3 wds.)",
+          "Where an exasperating habit can get (3 wds.)"
         ]
       }
     ]
@@ -157,6 +173,17 @@
           "Receiving intense public attention (3 wds.)",
           "Like a public figure subjected to close scrutiny (3 wds.)"
         ]
+      },
+      {
+        "expression": "under the spotlight",
+        "meaning": "illuminated by a focused beam",
+        "topics": [
+          "performing arts"
+        ],
+        "clues": [
+          "Illuminated by a focused beam onstage (3 wds.)",
+          "Where a soloist may stand during a performance (3 wds.)"
+        ]
       }
     ]
   },
@@ -171,7 +198,7 @@
         ],
         "clues": [
           "In existence anywhere (3 wds.)",
-          "Anywhere in the world (3 wds.)"
+          "Anywhere at all (everything ___) (3 wds.)"
         ]
       }
     ]
@@ -220,6 +247,33 @@
         "clues": [
           "Showing promise of future success (hyph.)",
           "Like a newcomer beginning to attract favorable attention (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "UPANDDOWN",
+    "senses": [
+      {
+        "expression": "up and down",
+        "meaning": "alternately rising and falling",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Alternately rising and falling (3 wds.)",
+          "How the ends of a seesaw move (3 wds.)"
+        ]
+      },
+      {
+        "expression": "up and down",
+        "meaning": "moving back and forth along a route",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Back and forth along a route (3 wds.)",
+          "How someone waiting impatiently may pace a corridor (3 wds.)"
         ]
       }
     ]
@@ -340,14 +394,14 @@
     "answer": "UPTOTHEMINUTE",
     "senses": [
       {
-        "expression": "up to the minute",
-        "meaning": "current to the latest moment",
+        "expression": "up-to-the-minute",
+        "meaning": "incorporating the latest information",
         "topics": [
           "language"
         ],
         "clues": [
-          "Including the most recent developments (4 wds.)",
-          "Not missing any of the latest information (4 wds.)"
+          "Incorporating the latest information (hyph.)",
+          "Like a news report reflecting the most recent developments (hyph.)"
         ]
       }
     ]
@@ -433,17 +487,34 @@
     ]
   },
   {
+    "answer": "VOTEWITHONESFEET",
+    "senses": [
+      {
+        "expression": "vote with one's feet",
+        "meaning": "express preferences through where one chooses to go",
+        "topics": [
+          "language",
+          "society"
+        ],
+        "clues": [
+          "Express a preference by leaving or choosing another venue (4 wds.)",
+          "Demonstrate dissatisfaction by going elsewhere instead of complaining (4 wds.)"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "WAGTHEDOG",
     "senses": [
       {
         "expression": "wag the dog",
-        "meaning": "allow a subordinate concern to dominate the principal one",
+        "meaning": "create a diversion from a more important political problem",
         "topics": [
           "language"
         ],
         "clues": [
-          "Let a minor concern dictate a larger course of action (3 wds.)",
-          "Reverse the proper relationship between a part and the whole (3 wds.)"
+          "Create a public diversion to distract from political trouble, idiomatically (3 wds.)",
+          "Use a political spectacle to divert attention from a more serious problem (3 wds.)"
         ]
       }
     ]
@@ -689,6 +760,22 @@
     ]
   },
   {
+    "answer": "WELLOILED",
+    "senses": [
+      {
+        "expression": "well-oiled",
+        "meaning": "operating smoothly and efficiently",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Operating smoothly and efficiently, figuratively (hyph.)",
+          "Like an organization whose parts work together without friction (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "WELLWISHER",
     "senses": [
       {
@@ -700,6 +787,33 @@
         "clues": [
           "Person who hopes for another's success (hyph.)",
           "Supporter who sends encouraging greetings (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "WELLWORN",
+    "senses": [
+      {
+        "expression": "well-worn",
+        "meaning": "showing signs of prolonged use",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Showing the effects of much use (hyph.)",
+          "Like favorite shoes after many miles (hyph.)"
+        ]
+      },
+      {
+        "expression": "well-worn",
+        "meaning": "familiar through frequent repetition",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Familiar through frequent repetition (hyph.)",
+          "Like an excuse that has been heard many times before (hyph.)"
         ]
       }
     ]
@@ -746,8 +860,24 @@
           "language"
         ],
         "clues": [
-          "Figurative indication that a process is underway (3 wds.)",
-          "What a project leader sets when initiating a plan (3 wds.)"
+          "What a project leader sets to initiate a plan (3 wds.)",
+          "What one figuratively sets to get a process underway (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "WHEREWITHAL",
+    "senses": [
+      {
+        "expression": "wherewithal",
+        "meaning": "means to accomplish something",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Means to accomplish something",
+          "Resources needed to carry out an ambitious plan"
         ]
       }
     ]
@@ -794,7 +924,7 @@
           "language"
         ],
         "clues": [
-          "Bring into satisfactory condition through energetic effort (3 wds.)",
+          "Bring into satisfactory condition through energetic discipline (3 wds.)",
           "Transform a disorganized group into an effective team (3 wds.)"
         ]
       }
@@ -844,6 +974,49 @@
         "clues": [
           "Causing intense anxiety or excitement (hyph.)",
           "Like a terrifying ride that makes passengers grip their seats (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "WHITEWASH",
+    "senses": [
+      {
+        "expression": "whitewash",
+        "meaning": "conceal faults through misleading presentation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Conceal faults through a misleadingly favorable account",
+          "Cover up wrongdoing rather than expose it"
+        ]
+      },
+      {
+        "expression": "whitewash",
+        "meaning": "coat with a lime-based white mixture",
+        "topics": [
+          "home"
+        ],
+        "clues": [
+          "Coat with a white lime-based mixture",
+          "Apply a traditional pale coating to a wall"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "WHOLEHOG",
+    "senses": [
+      {
+        "expression": "whole hog",
+        "meaning": "full extent of an undertaking",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Full extent of an undertaking (go the ___) (2 wds.)",
+          "What one goes when refusing to do things by halves (2 wds.)"
         ]
       }
     ]
@@ -1250,6 +1423,22 @@
     ]
   },
   {
+    "answer": "WITNESSSTAND",
+    "senses": [
+      {
+        "expression": "witness stand",
+        "meaning": "place occupied by a testifying witness",
+        "topics": [
+          "society"
+        ],
+        "clues": [
+          "Place occupied by someone testifying in court (2 wds.)",
+          "Where a person may give evidence under oath (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
     "answer": "WOLFATTHEDOOR",
     "senses": [
       {
@@ -1341,6 +1530,22 @@
         "clues": [
           "Mingle actively with people at a gathering (3 wds.)",
           "Move from group to group cultivating contacts (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "WORLDAPART",
+    "senses": [
+      {
+        "expression": "world apart",
+        "meaning": "very different from something else",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Utterly different (a ___ from the original) (2 wds.)",
+          "Far removed in character (a ___ from one's former life) (2 wds.)"
         ]
       }
     ]
