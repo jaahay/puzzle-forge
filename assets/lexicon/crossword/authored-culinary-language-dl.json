@@ -92,6 +92,17 @@
           "Small serving of strong black coffee",
           "After-dinner portion of coffee served in a tiny cup"
         ]
+      },
+      {
+        "expression": "demitasse",
+        "meaning": "small cup for serving strong coffee",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Tiny coffee cup",
+          "Cup sized for a shot of espresso"
+        ]
       }
     ]
   },
@@ -170,7 +181,7 @@
         ],
         "clues": [
           "Potable liquid for quenching thirst (2 wds.)",
-          "Essential supply for a hiker's journey (2 wds.)"
+          "Safe liquid supplied by a public fountain (2 wds.)"
         ]
       }
     ]
@@ -186,7 +197,7 @@
         ],
         "clues": [
           "Breakfast grains that need no cooking before serving (2 wds.)",
-          "Crunchy flakes poured from a box into a bowl (2 wds.)"
+          "Crunchy flakes eaten straight from the box, perhaps (2 wds.)"
         ]
       }
     ]
@@ -203,6 +214,28 @@
         "clues": [
           "Decorated hard-boiled item for a spring holiday (2 wds.)",
           "Colorful object hidden for a traditional holiday hunt (2 wds.)"
+        ]
+      },
+      {
+        "expression": "Easter egg",
+        "meaning": "egg-shaped confection for Easter",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Chocolate confection shaped like something laid by a hen (2 wds.)",
+          "Sweet often wrapped in colorful foil for a spring holiday (2 wds.)"
+        ]
+      },
+      {
+        "expression": "Easter egg",
+        "meaning": "hidden feature or message in software or media",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Hidden surprise deliberately placed in a video game (2 wds.)",
+          "Secret bonus tucked into software for curious users to discover (2 wds.)"
         ]
       }
     ]
@@ -473,8 +506,30 @@
           "food"
         ],
         "clues": [
-          "Edible flatfish with both eyes on one side",
-          "Mild white seafood often cooked as a delicate fillet"
+          "Delicate white seafood from a flatfish",
+          "Mild fillet that may be pan-fried with lemon and butter"
+        ]
+      },
+      {
+        "expression": "flounder",
+        "meaning": "marine flatfish",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Bottom-dwelling fish with both eyes on one side as an adult",
+          "Flat-bodied fish that can lie camouflaged on the seabed"
+        ]
+      },
+      {
+        "expression": "flounder",
+        "meaning": "struggle awkwardly or ineffectually",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Struggle awkwardly without making much progress",
+          "Have difficulty finding one's footing, figuratively"
         ]
       }
     ]
@@ -633,7 +688,7 @@
           "food"
         ],
         "clues": [
-          "Crusty loaf in the style of a Parisian bakery (2 wds.)",
+          "Crusty bakery bread in the Parisian style (2 wds.)",
           "Long bread that may be sliced for bruschetta (2 wds.)"
         ]
       }
@@ -1700,13 +1755,13 @@
     "senses": [
       {
         "expression": "julienne",
-        "meaning": "vegetable cut into slender strips",
+        "meaning": "vegetables cut into thin matchstick-like strips",
         "topics": [
           "food"
         ],
         "clues": [
-          "Preparation of vegetables cut into slender matchsticks",
-          "Style of carrot cut producing thin uniform strips"
+          "Vegetables cut into slender matchsticks",
+          "Garnish of thin strips of carrot or other vegetables"
         ]
       }
     ]
@@ -1962,7 +2017,7 @@
         ],
         "clues": [
           "Edible flatfish with delicate white flesh (2 wds.)",
-          "Mild seafood often served in thin fillets under this citrusy name (2 wds.)"
+          "Flatfish with a citrus fruit in its name (2 wds.)"
         ]
       }
     ]
