@@ -10,7 +10,7 @@
         ],
         "clues": [
           "In a seriously troubled condition (4 wds.)",
-          "Having suffered quite a setback, informally (4 wds.)"
+          "In considerable distress, informally (4 wds.)"
         ]
       }
     ]
@@ -74,7 +74,7 @@
         ],
         "clues": [
           "Plainly visible to observers (3 wds.)",
-          "Where nothing obstructs the sight of the spectators (3 wds.)"
+          "Where all the spectators can see what happens (3 wds.)"
         ]
       }
     ]
@@ -228,7 +228,7 @@
     "senses": [
       {
         "expression": "in the black",
-        "meaning": "financially solvent or profitable",
+        "meaning": "showing a financial surplus",
         "topics": [
           "language"
         ],
@@ -260,13 +260,24 @@
     "senses": [
       {
         "expression": "in the clear",
-        "meaning": "free from danger or suspicion",
+        "meaning": "free from suspicion",
         "topics": [
           "language"
         ],
         "clues": [
           "No longer under suspicion (3 wds.)",
-          "Safely beyond the immediate danger (3 wds.)"
+          "Like a suspect who has been exonerated (3 wds.)"
+        ]
+      },
+      {
+        "expression": "in the clear",
+        "meaning": "free from danger",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Safely beyond the immediate danger (3 wds.)",
+          "Like a runner who has escaped a pursuer, figuratively (3 wds.)"
         ]
       }
     ]
@@ -554,7 +565,7 @@
         ],
         "clues": [
           "As a precaution against a possible need (3 wds.)",
-          "Reason to pack an umbrella on a cloudy day (3 wds.)"
+          "Why one might pack an umbrella despite a promising forecast (3 wds.)"
         ]
       }
     ]
@@ -586,7 +597,7 @@
         ],
         "clues": [
           "Prevent from coming too close (3 wds.)",
-          "Ward off (___ a persistent threat) (3 wds.)"
+          "Hold a persistent threat at a distance (3 wds.)"
         ]
       }
     ]
@@ -810,7 +821,7 @@
         ],
         "clues": [
           "Demonstrate the conduct one expects of others (3 wds.)",
-          "Show subordinates how to behave through one's own actions (3 wds.)"
+          "Show others how to behave through one's own actions (3 wds.)"
         ]
       }
     ]
@@ -1547,6 +1558,22 @@
         "clues": [
           "Mischief or dishonest conduct, informally (2 wds.)",
           "Suspicious shenanigans that a supervisor might put a stop to (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MOUTHOFF",
+    "senses": [
+      {
+        "expression": "mouth off",
+        "meaning": "speak rudely or defiantly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Speak rudely or defiantly, informally (2 wds.)",
+          "Talk back in an insolent manner (2 wds.)"
         ]
       }
     ]
