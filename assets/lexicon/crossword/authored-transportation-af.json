@@ -1,0 +1,1576 @@
+[
+  {
+    "answer": "AIRBRAKE",
+    "senses": [
+      {
+        "expression": "air brake",
+        "meaning": "brake powered by compressed air",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Stopping mechanism powered by compressed air (2 wds.)",
+          "Braking system common on heavy trucks and trains (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AIRCORRIDOR",
+    "senses": [
+      {
+        "expression": "air corridor",
+        "meaning": "designated route through airspace",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Designated route through controlled airspace (2 wds.)",
+          "Strip of sky assigned for aircraft transit (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AIRFILTER",
+    "senses": [
+      {
+        "expression": "air filter",
+        "meaning": "device removing particles from incoming air",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Device that traps dust in a stream of incoming gas (2 wds.)",
+          "Engine component that keeps grit out of the intake (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AIRFREIGHT",
+    "senses": [
+      {
+        "expression": "air freight",
+        "meaning": "goods transported by aircraft",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Goods shipped by plane (2 wds.)",
+          "Cargo for which a flight may be worth the higher shipping cost (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AIRINTAKE",
+    "senses": [
+      {
+        "expression": "air intake",
+        "meaning": "opening admitting air to a machine",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Opening that admits air to an engine (2 wds.)",
+          "Passage through which a motor draws in oxygen-containing gas (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AIRMAILSTAMP",
+    "senses": [
+      {
+        "expression": "airmail stamp",
+        "meaning": "postage stamp for mail carried by aircraft",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Postage for correspondence sent by plane (2 wds.)",
+          "Stamp once used to pay for an overseas letter's flight (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AIRSICKNESS",
+    "senses": [
+      {
+        "expression": "airsickness",
+        "meaning": "nausea caused by air travel",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Motion-induced nausea aboard a plane",
+          "Reason a passenger might reach for the bag in a seat pocket"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AIRTRAVEL",
+    "senses": [
+      {
+        "expression": "air travel",
+        "meaning": "transportation by aircraft",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Transportation aboard aircraft (2 wds.)",
+          "Alternative to taking the train or driving (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AIRVENT",
+    "senses": [
+      {
+        "expression": "air vent",
+        "meaning": "opening for passage of air",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Opening through which air circulates (2 wds.)",
+          "Dashboard outlet that may be aimed toward one's face (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AXLEGREASE",
+    "senses": [
+      {
+        "expression": "axle grease",
+        "meaning": "lubricant used on axles",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Thick lubricant for a wheel's supporting shaft (2 wds.)",
+          "Substance used to reduce friction around an axle (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BAGGAGECAR",
+    "senses": [
+      {
+        "expression": "baggage car",
+        "meaning": "railway carriage for luggage",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Railway carriage reserved for luggage (2 wds.)",
+          "Part of a passenger train that carries suitcases rather than travelers (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BAGGAGECLAIM",
+    "senses": [
+      {
+        "expression": "baggage claim",
+        "meaning": "airport area for collecting checked luggage",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Airport area for retrieving checked suitcases (2 wds.)",
+          "Where arriving travelers watch a carousel (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BICYCLECHAIN",
+    "senses": [
+      {
+        "expression": "bicycle chain",
+        "meaning": "linked mechanism transmitting pedaling power to a wheel",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Linked mechanism that transfers pedaling power to a wheel (2 wds.)",
+          "Greasy loop running over a bike's sprockets (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BICYCLESEAT",
+    "senses": [
+      {
+        "expression": "bicycle seat",
+        "meaning": "saddle on a bicycle",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Saddle on a two-wheeler (2 wds.)",
+          "Part of a bike adjusted for a rider's sitting height (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BICYCLETIRE",
+    "senses": [
+      {
+        "expression": "bicycle tire",
+        "meaning": "rubber covering around a bicycle wheel",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Rubber covering around a bike wheel (2 wds.)",
+          "Part of a two-wheeler that may have a puncture (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BIKELOCK",
+    "senses": [
+      {
+        "expression": "bike lock",
+        "meaning": "device securing a bicycle against theft",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Device for securing a two-wheeler against theft (2 wds.)",
+          "U-shaped accessory fastened around a bicycle rack, perhaps (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BOATDOCK",
+    "senses": [
+      {
+        "expression": "boat dock",
+        "meaning": "structure at which small vessels berth",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Structure at the water's edge where small vessels can tie up (2 wds.)",
+          "Place to step ashore from a moored craft (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BOATHOOK",
+    "senses": [
+      {
+        "expression": "boat hook",
+        "meaning": "hooked pole for handling lines or fending off",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Hooked pole used to retrieve lines from the water (2 wds.)",
+          "Long-handled tool for maneuvering a craft near a dock (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BOATRAMP",
+    "senses": [
+      {
+        "expression": "boat ramp",
+        "meaning": "sloping surface for launching boats",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Sloping access from land into water for launching vessels (2 wds.)",
+          "Where a trailer may be backed down toward a lake (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BODYSHOP",
+    "senses": [
+      {
+        "expression": "body shop",
+        "meaning": "business repairing vehicle bodywork",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Business that repairs dented automobile panels (2 wds.)",
+          "Where a scraped bumper might be repainted (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BRAKELIGHT",
+    "senses": [
+      {
+        "expression": "brake light",
+        "meaning": "rear vehicle lamp signaling braking",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Rear vehicle lamp that signals braking (2 wds.)",
+          "Red signal to a following motorist that the driver is slowing down (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BRAKEPAD",
+    "senses": [
+      {
+        "expression": "brake pad",
+        "meaning": "friction component pressed against a disc to slow rotation",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Friction component pressed against a rotor to slow a wheel (2 wds.)",
+          "Part of a disc-braking system that wears with use (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BRAKEPEDAL",
+    "senses": [
+      {
+        "expression": "brake pedal",
+        "meaning": "foot-operated control for vehicle braking",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Foot control used to slow a car (2 wds.)",
+          "Pedal pressed when approaching a red traffic signal (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BREAKDOWNLANE",
+    "senses": [
+      {
+        "expression": "breakdown lane",
+        "meaning": "roadside lane for vehicles in distress",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Roadside strip reserved for disabled vehicles, in US usage (2 wds.)",
+          "Place to pull over when a car's motor fails, on some highways (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BUSFARE",
+    "senses": [
+      {
+        "expression": "bus fare",
+        "meaning": "price of a ride on a bus",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Price of a ride on a municipal coach (2 wds.)",
+          "Amount deducted from a transit card for a ride, perhaps (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BUSLANE",
+    "senses": [
+      {
+        "expression": "bus lane",
+        "meaning": "traffic lane designated for buses",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Roadway strip reserved for buses (2 wds.)",
+          "Transit-priority lane that ordinary motorists may be barred from using (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BUSROUTE",
+    "senses": [
+      {
+        "expression": "bus route",
+        "meaning": "path followed by a bus service",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Path followed by a scheduled road transit service (2 wds.)",
+          "What a map showing a series of transit stops may depict (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BUSSHELTER",
+    "senses": [
+      {
+        "expression": "bus shelter",
+        "meaning": "covered structure where bus passengers wait",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Covered waiting area at a transit stop (2 wds.)",
+          "Place to stand out of the rain while awaiting a city bus (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BUSTERMINAL",
+    "senses": [
+      {
+        "expression": "bus terminal",
+        "meaning": "facility where buses arrive and depart",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Station for arriving and departing road coaches (2 wds.)",
+          "Place to find several intercity coach boarding bays (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CABFARE",
+    "senses": [
+      {
+        "expression": "cab fare",
+        "meaning": "price of a taxi ride",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Price of a taxi ride (2 wds.)",
+          "Amount displayed on a taxi's meter, before any tip (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CABINCREW",
+    "senses": [
+      {
+        "expression": "cabin crew",
+        "meaning": "airline personnel attending passengers aboard an aircraft",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Airline staff who look after passengers in the air (2 wds.)",
+          "People demonstrating the safety equipment before takeoff (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CABRANK",
+    "senses": [
+      {
+        "expression": "cab rank",
+        "meaning": "designated place where taxis queue for passengers",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Designated taxi queue, in British usage (2 wds.)",
+          "British term for a place where taxis wait for hire (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CARGONET",
+    "senses": [
+      {
+        "expression": "cargo net",
+        "meaning": "net used for securing or lifting freight",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Mesh used to secure freight in transit (2 wds.)",
+          "Webbing that keeps loose luggage from shifting (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CARGOPLANE",
+    "senses": [
+      {
+        "expression": "cargo plane",
+        "meaning": "aircraft used to carry freight",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Aircraft used to transport goods rather than passengers (2 wds.)",
+          "Flying vehicle loaded with freight pallets (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CARGOSHIP",
+    "senses": [
+      {
+        "expression": "cargo ship",
+        "meaning": "ship designed to transport freight",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Seagoing vessel built to carry goods (2 wds.)",
+          "Vessel that may arrive at a port laden with containers (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CARHORN",
+    "senses": [
+      {
+        "expression": "car horn",
+        "meaning": "audible warning device on an automobile",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Automobile's audible warning device (2 wds.)",
+          "What might sound when a driver presses the steering-wheel center (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CARKEYS",
+    "senses": [
+      {
+        "expression": "car keys",
+        "meaning": "keys for unlocking or starting an automobile",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Items used to unlock or start an automobile (2 wds.)",
+          "Things a driver may search for before leaving the house (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CARPOOLLANE",
+    "senses": [
+      {
+        "expression": "carpool lane",
+        "meaning": "road lane reserved for qualifying high-occupancy vehicles",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Traffic lane favoring vehicles with multiple occupants (2 wds.)",
+          "Roadway strip often marked with a diamond (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CARRENTAL",
+    "senses": [
+      {
+        "expression": "car rental",
+        "meaning": "temporary hire of an automobile",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Temporary hire of an automobile (2 wds.)",
+          "Service that provides a traveler with a vehicle for a daily fee (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CARSEAT",
+    "senses": [
+      {
+        "expression": "car seat",
+        "meaning": "child restraint installed in an automobile",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Safety restraint for a young passenger in an automobile (2 wds.)",
+          "Equipment fitted for a toddler's road trip (2 wds.)"
+        ]
+      },
+      {
+        "expression": "car seat",
+        "meaning": "seat in an automobile",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Upholstered place to sit inside an automobile (2 wds.)",
+          "Part of a vehicle that may slide forward on rails (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CHAINHOIST",
+    "senses": [
+      {
+        "expression": "chain hoist",
+        "meaning": "lifting device operated using a chain",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Lifting device operated by a loop of linked metal (2 wds.)",
+          "Workshop apparatus for raising heavy machinery overhead (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CHECKINCOUNTER",
+    "senses": [
+      {
+        "expression": "check-in counter",
+        "meaning": "desk at which airline passengers check in",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Airport desk where travelers can hand over checked luggage (2 wds.) (hyph.)",
+          "Place to receive a boarding pass from an airline agent (2 wds.) (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "COACHCLASS",
+    "senses": [
+      {
+        "expression": "coach class",
+        "meaning": "economy passenger accommodation",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Economy passenger seating, in US usage (2 wds.)",
+          "Airline accommodation behind the premium cabins, typically (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "COLLISIONCOURSE",
+    "senses": [
+      {
+        "expression": "collision course",
+        "meaning": "trajectory likely to lead to a collision",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Path likely to end in a crash (2 wds.)",
+          "Trajectory of a vessel heading for an impact with another moving vessel (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "COMMUTERTRAIN",
+    "senses": [
+      {
+        "expression": "commuter train",
+        "meaning": "passenger train serving travelers between home and work",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Rail service carrying daily travelers to and from work (2 wds.)",
+          "Rush-hour railway transportation, often (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CONTROLTOWER",
+    "senses": [
+      {
+        "expression": "control tower",
+        "meaning": "airport building from which air traffic is directed",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Elevated airport building for directing aircraft movements (2 wds.)",
+          "Glass-sided structure overlooking runways, often (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "COOLANTHOSE",
+    "senses": [
+      {
+        "expression": "coolant hose",
+        "meaning": "flexible tube carrying engine coolant",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Flexible tube carrying liquid in a motor's cooling system (2 wds.)",
+          "Rubber passage between engine and radiator, perhaps (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CURBWEIGHT",
+    "senses": [
+      {
+        "expression": "curb weight",
+        "meaning": "weight of vehicle ready for use without passengers or cargo",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Weight of an automobile ready to drive but without its occupants or cargo (2 wds.)",
+          "Vehicle specification excluding passengers and payload (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CYCLINGHELMET",
+    "senses": [
+      {
+        "expression": "cycling helmet",
+        "meaning": "protective headgear for bicycling",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Protective headgear worn by a bicyclist (2 wds.)",
+          "Vented hard-shell accessory buckled on before a bike ride (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DECKHAND",
+    "senses": [
+      {
+        "expression": "deckhand",
+        "meaning": "crew member performing practical work on a vessel",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Crew member doing practical work aboard a vessel",
+          "Sailor who may handle mooring lines"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DEICINGFLUID",
+    "senses": [
+      {
+        "expression": "deicing fluid",
+        "meaning": "liquid used to remove ice from surfaces",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Liquid applied to remove ice from a surface (2 wds.)",
+          "Substance sprayed on icy aircraft wings before takeoff (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DIESELFUEL",
+    "senses": [
+      {
+        "expression": "diesel fuel",
+        "meaning": "fuel used in diesel engines",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Fuel commonly used in compression-ignition motors (2 wds.)",
+          "Liquid for some trucks that is sold separately from gasoline (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DOCKLINE",
+    "senses": [
+      {
+        "expression": "dock line",
+        "meaning": "rope securing a boat to a dock",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Rope securing a boat alongside a pier (2 wds.)",
+          "What a sailor might loop around a cleat before going ashore (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DOCKWORKER",
+    "senses": [
+      {
+        "expression": "dockworker",
+        "meaning": "person employed loading or unloading ships at a port",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Person employed handling freight at a port",
+          "Worker who may help unload an arriving cargo vessel"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DOORHANDLE",
+    "senses": [
+      {
+        "expression": "door handle",
+        "meaning": "part grasped to open or close a door",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Part grasped to pull open a door (2 wds.)",
+          "What a passenger might reach for to get out of a taxi (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DOORLOCK",
+    "senses": [
+      {
+        "expression": "door lock",
+        "meaning": "mechanism securing a door against opening",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Mechanism keeping a door from being opened without authorization (2 wds.)",
+          "Part of a vehicle actuated by a key or remote, perhaps (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DOORMIRROR",
+    "senses": [
+      {
+        "expression": "door mirror",
+        "meaning": "side-view mirror mounted on a vehicle door",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Side-view reflector mounted on a vehicle's door (2 wds.)",
+          "One of a motorist's aids when checking traffic beside the car (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DOUBLEDECKER",
+    "senses": [
+      {
+        "expression": "double-decker",
+        "meaning": "vehicle with two passenger levels",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Vehicle with two passenger levels (hyph.)",
+          "Classic red London bus, perhaps (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DRAWBAR",
+    "senses": [
+      {
+        "expression": "drawbar",
+        "meaning": "bar linking a vehicle to something it tows",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Rigid bar connecting a vehicle to its trailing load",
+          "Link between a tractor and certain towed implements"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DRIFTNET",
+    "senses": [
+      {
+        "expression": "drift net",
+        "meaning": "fishing net that drifts with currents",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Fishing mesh carried along by currents (2 wds.)",
+          "Net that floats with the moving water rather than being fixed in place (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DRIVECHAIN",
+    "senses": [
+      {
+        "expression": "drive chain",
+        "meaning": "chain transmitting mechanical power",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Linked loop transmitting mechanical power between sprockets (2 wds.)",
+          "Part of some motorcycles that carries power to the rear wheel (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DRIVESHAFT",
+    "senses": [
+      {
+        "expression": "drive shaft",
+        "meaning": "rotating shaft transmitting power in a vehicle",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Rotating rod that transmits mechanical power to a vehicle's wheels (2 wds.)",
+          "Part connecting the transmission to a driven axle in some cars (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DRIVINGGLOVES",
+    "senses": [
+      {
+        "expression": "driving gloves",
+        "meaning": "gloves worn for driving",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Handwear designed for gripping a steering wheel (2 wds.)",
+          "Motoring accessories sometimes made of perforated leather (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DRIVINGLESSON",
+    "senses": [
+      {
+        "expression": "driving lesson",
+        "meaning": "session of instruction in operating a vehicle",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Instructional session behind the wheel (2 wds.)",
+          "Appointment with a motoring instructor (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DUALCARRIAGEWAY",
+    "senses": [
+      {
+        "expression": "dual carriageway",
+        "meaning": "road with physically separated opposing traffic directions",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Road divided into separate carriageways for opposite traffic, in British usage (2 wds.)",
+          "British term for a road with a central reservation (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DUMPTRUCK",
+    "senses": [
+      {
+        "expression": "dump truck",
+        "meaning": "truck with a tipping bed for unloading loose material",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Vehicle with a tipping bed for loose material (2 wds.)",
+          "Truck that delivers gravel and can raise its own load bed (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DUSTCAP",
+    "senses": [
+      {
+        "expression": "dust cap",
+        "meaning": "cover protecting an opening from dust and dirt",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Small cover keeping dirt out of an opening (2 wds.)",
+          "Protective piece screwed onto a tire valve, perhaps (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EMERGENCYEXIT",
+    "senses": [
+      {
+        "expression": "emergency exit",
+        "meaning": "way out designated for emergencies",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Designated way out during an evacuation (2 wds.)",
+          "Opening identified in an airline's safety briefing (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ENGINECOOLANT",
+    "senses": [
+      {
+        "expression": "engine coolant",
+        "meaning": "liquid used in an engine's cooling system",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Liquid circulating to carry heat away from a motor (2 wds.)",
+          "Fluid checked at a car's expansion reservoir (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ENGINEHOOD",
+    "senses": [
+      {
+        "expression": "engine hood",
+        "meaning": "hinged cover over a car's engine compartment",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Hinged cover over a car's motor compartment, in US usage (2 wds.)",
+          "Panel lifted to check fluids in many automobiles (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ENGINEOIL",
+    "senses": [
+      {
+        "expression": "engine oil",
+        "meaning": "lubricant for an internal combustion engine",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Lubricant for an internal combustion motor (2 wds.)",
+          "Liquid checked with a dipstick, in many cars (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EXHAUSTPIPE",
+    "senses": [
+      {
+        "expression": "exhaust pipe",
+        "meaning": "pipe carrying combustion gases away from an engine",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Tube that conducts combustion gases away from a motor (2 wds.)",
+          "Vehicle component ending near the rear bumper, often (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EXITRAMP",
+    "senses": [
+      {
+        "expression": "exit ramp",
+        "meaning": "roadway connecting a highway to another road for departing traffic",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Roadway leading traffic off a freeway (2 wds.)",
+          "Highway branch taken to reach a local street (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EXPRESSLANE",
+    "senses": [
+      {
+        "expression": "express lane",
+        "meaning": "lane intended for faster or less obstructed travel",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Traffic lane intended for faster travel (2 wds.)",
+          "Highway lane that may bypass ordinary congestion (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FAREBOX",
+    "senses": [
+      {
+        "expression": "fare box",
+        "meaning": "container collecting fares on public transport",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Container for collecting payments aboard public transport (2 wds.)",
+          "Where a transit passenger might deposit coins for a ride (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FAREMETER",
+    "senses": [
+      {
+        "expression": "fare meter",
+        "meaning": "device calculating the price of a ride",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Device that calculates the cost of a taxi trip (2 wds.)",
+          "Instrument whose reading may increase while a cab waits in traffic (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FENDERBENDER",
+    "senses": [
+      {
+        "expression": "fender bender",
+        "meaning": "minor motor vehicle collision",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Minor road collision, informally (2 wds.)",
+          "Mishap that might leave a bumper dented but no one hurt (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FERRYCROSSING",
+    "senses": [
+      {
+        "expression": "ferry crossing",
+        "meaning": "journey by ferry from one shore to another",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Journey by boat between two shores on a regular service (2 wds.)",
+          "Part of a road trip that may involve driving onto a vessel (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FERRYTERMINAL",
+    "senses": [
+      {
+        "expression": "ferry terminal",
+        "meaning": "facility for arriving and departing ferry passengers or vehicles",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Departure and arrival facility for boats linking two shores (2 wds.)",
+          "Where cars may queue before boarding a vehicle-carrying vessel (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FIFTHWHEEL",
+    "senses": [
+      {
+        "expression": "fifth wheel",
+        "meaning": "coupling connecting semitrailer to tractor",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Coupling connecting a tractor unit to a semitrailer (2 wds.)",
+          "Pivoting plate on a big rig that receives a trailer's kingpin (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FIREENGINE",
+    "senses": [
+      {
+        "expression": "fire engine",
+        "meaning": "vehicle carrying firefighting equipment",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Emergency vehicle equipped for firefighting (2 wds.)",
+          "Vehicle that may arrive with hoses and a crew in protective gear (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FIRETRUCK",
+    "senses": [
+      {
+        "expression": "fire truck",
+        "meaning": "vehicle used by firefighters",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Vehicle used by firefighters, in US usage (2 wds.)",
+          "Emergency vehicle that may carry ladders and rescue tools (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FLATBEDTRUCK",
+    "senses": [
+      {
+        "expression": "flatbed truck",
+        "meaning": "truck with an open flat load platform",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Truck with an open flat load platform (2 wds.)",
+          "Vehicle suited to hauling large machinery that won't fit inside a van (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FLATTIRE",
+    "senses": [
+      {
+        "expression": "flat tire",
+        "meaning": "tire that has lost its inflation",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Tire that has lost its air pressure (2 wds.)",
+          "Roadside problem that might require a spare wheel (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FLIGHTATTENDANT",
+    "senses": [
+      {
+        "expression": "flight attendant",
+        "meaning": "airline crew member attending passengers",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Airline crew member responsible for passenger care and safety (2 wds.)",
+          "Person serving refreshments at cruising altitude, perhaps (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FLIGHTDECK",
+    "senses": [
+      {
+        "expression": "flight deck",
+        "meaning": "area of an aircraft where pilots operate controls",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Area of an aircraft occupied by its pilots and controls (2 wds.)",
+          "Where a copilot monitors instruments (2 wds.)"
+        ]
+      },
+      {
+        "expression": "flight deck",
+        "meaning": "surface of an aircraft carrier used for takeoff and landing",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Open surface of an aircraft carrier used for takeoffs and landings (2 wds.)",
+          "Shipboard surface on which aircraft may be launched (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FLIGHTNUMBER",
+    "senses": [
+      {
+        "expression": "flight number",
+        "meaning": "identifier assigned to a scheduled flight",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Identifier assigned to a scheduled airline service (2 wds.)",
+          "Code printed on a boarding pass to distinguish the journey (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FLIGHTPATH",
+    "senses": [
+      {
+        "expression": "flight path",
+        "meaning": "trajectory followed by an aircraft",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Trajectory followed by an aircraft (2 wds.)",
+          "Track plotted through the sky on a navigation display (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FLOORJACK",
+    "senses": [
+      {
+        "expression": "floor jack",
+        "meaning": "wheeled lifting device used to raise vehicles",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Low wheeled lifting device used under vehicles (2 wds.)",
+          "Garage tool for raising one end of a car (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FOGLIGHT",
+    "senses": [
+      {
+        "expression": "fog light",
+        "meaning": "vehicle lamp intended to improve visibility in fog",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Vehicle lamp designed for reduced visibility in mist (2 wds.)",
+          "Low-mounted lamp designed to illuminate a hazy road (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FOOTBRAKE",
+    "senses": [
+      {
+        "expression": "foot brake",
+        "meaning": "brake operated by the foot",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Stopping control operated by the foot (2 wds.)",
+          "Alternative to a hand-operated braking mechanism (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FOOTPEG",
+    "senses": [
+      {
+        "expression": "foot peg",
+        "meaning": "small projecting foot support on a motorcycle",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Small projecting support for a motorcyclist's foot (2 wds.)",
+          "Part of a motorcycle on which a rider rests a boot (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FREIGHTCAR",
+    "senses": [
+      {
+        "expression": "freight car",
+        "meaning": "railway wagon used to carry goods",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Railway carriage for transporting goods (2 wds.)",
+          "Part of a train that carries cargo rather than passengers (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FUELCAP",
+    "senses": [
+      {
+        "expression": "fuel cap",
+        "meaning": "removable closure for a vehicle's fuel tank opening",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Closure over an automobile's refueling opening (2 wds.)",
+          "Part removed before inserting a gas pump nozzle, on many cars (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FUELFILTER",
+    "senses": [
+      {
+        "expression": "fuel filter",
+        "meaning": "device removing contaminants from fuel",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Device that removes contaminants before fuel reaches a motor (2 wds.)",
+          "Part that traps debris in a vehicle's supply line (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FUELPUMP",
+    "senses": [
+      {
+        "expression": "fuel pump",
+        "meaning": "pump supplying fuel from a tank",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Device that moves gasoline from a tank toward an engine (2 wds.)",
+          "Component whose failure may starve a motor of gasoline (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FUELTANK",
+    "senses": [
+      {
+        "expression": "fuel tank",
+        "meaning": "container holding fuel for a vehicle or machine",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Container storing a vehicle's supply of fuel (2 wds.)",
+          "Part that receives gasoline when one fills up (2 wds.)"
+        ]
+      }
+    ]
+  }
+]
