@@ -9,8 +9,8 @@
           "food"
         ],
         "clues": [
-          "Thick fruit spread made by slowly cooking apples (2 wds.)",
-          "Spiced spread for toast that contains no dairy despite its name (2 wds.)"
+          "Thick spread made by slowly reducing orchard fruit (2 wds.)",
+          "Spiced preserve for toast that contains no dairy despite its name (2 wds.)"
         ]
       }
     ]
@@ -41,8 +41,8 @@
           "food"
         ],
         "clues": [
-          "Fried pastry containing pieces of apple (2 wds.)",
-          "Glazed bakery treat with fruit in its batter (2 wds.)"
+          "Fried pastry studded with orchard-fruit pieces (2 wds.)",
+          "Glazed bakery treat that may contain chunks of Granny Smith (2 wds.)"
         ]
       }
     ]
@@ -73,8 +73,8 @@
           "food"
         ],
         "clues": [
-          "Tender central portion of a thistle-like vegetable (2 wds.)",
-          "Edible delicacy often marinated and served in antipasto (2 wds.)"
+          "Tender edible center of a thistle-like vegetable (2 wds.)",
+          "Delicacy often marinated and served as antipasto (2 wds.)"
         ]
       }
     ]
@@ -89,8 +89,8 @@
           "food"
         ],
         "clues": [
-          "Beans cooked in a savory or sweetened sauce (2 wds.)",
-          "Classic accompaniment to toast in a British breakfast (2 wds.)"
+          "Legumes cooked in a savory or sweetened sauce (2 wds.)",
+          "Classic topping for toast in a British breakfast (2 wds.)"
         ]
       }
     ]
@@ -137,7 +137,7 @@
           "food"
         ],
         "clues": [
-          "Ice cream sundae served between two lengthwise halves of a fruit (2 wds.)",
+          "Ice cream sundae nestled between lengthwise halves of a tropical fruit (2 wds.)",
           "Dessert traditionally featuring three scoops and an elongated dish (2 wds.)"
         ]
       }
@@ -233,8 +233,8 @@
           "food"
         ],
         "clues": [
-          "Soft mixture of berries cooked with sugar (2 wds.)",
-          "Fruity topping for yogurt made by gently simmering raspberries or blueberries (2 wds.)"
+          "Soft preparation of small fruits gently cooked with sugar (2 wds.)",
+          "Fruity topping for yogurt made by simmering raspberries or blueberries (2 wds.)"
         ]
       }
     ]
@@ -266,7 +266,7 @@
         ],
         "clues": [
           "Dark sausage made with blood and grain or other fillers (2 wds.)",
-          "Traditional component of a full English breakfast made with blood (2 wds.)"
+          "Blood-based component of a full English breakfast (2 wds.)"
         ]
       }
     ]
@@ -347,6 +347,17 @@
         "clues": [
           "Small particle of a loaf",
           "One tiny bit of toast that might fall from a sandwich"
+        ]
+      },
+      {
+        "expression": "breadcrumb",
+        "meaning": "navigation aid indicating a location in a hierarchy",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Navigation aid showing where a page sits within a website's hierarchy",
+          "One link in a trail leading back through a site's sections"
         ]
       }
     ]
@@ -441,7 +452,7 @@
           "food"
         ],
         "clues": [
-          "Rice with its bran layer left intact (2 wds.)",
+          "Grain retaining its bran after the inedible hull is removed (2 wds.)",
           "Whole-grain alternative to polished white grains (2 wds.)"
         ]
       }
@@ -633,7 +644,7 @@
           "food"
         ],
         "clues": [
-          "Creamy spread made from ground cashew nuts (2 wds.)",
+          "Creamy spread made from curved tropical nuts (2 wds.)",
           "Alternative to peanut spread made from kidney-shaped nuts (2 wds.)"
         ]
       }
@@ -649,7 +660,7 @@
           "food"
         ],
         "clues": [
-          "Seasoning combining salt with ground celery seed (2 wds.)",
+          "Seasoning combining sodium chloride with ground seed from a stalk vegetable (2 wds.)",
           "Savory seasoning commonly sprinkled on a Chicago-style hot dog (2 wds.)"
         ]
       }
@@ -729,8 +740,8 @@
           "food"
         ],
         "clues": [
-          "Small round variety of tomato (2 wds.)",
-          "Bite-sized salad fruit that resembles a red stone fruit (2 wds.)"
+          "Small round fruit often tossed whole into a garden salad (2 wds.)",
+          "Bite-sized salad ingredient resembling a red stone fruit (2 wds.)"
         ]
       }
     ]
@@ -809,7 +820,7 @@
           "food"
         ],
         "clues": [
-          "Flour ground from garbanzo beans (2 wds.)",
+          "Powder ground from garbanzo beans (2 wds.)",
           "Ingredient also called besan and used in pakora batter (2 wds.)"
         ]
       }
@@ -986,7 +997,7 @@
         ],
         "clues": [
           "Pure dairy fat separated from water and milk solids (2 wds.)",
-          "Cooking fat produced by removing the nonfat components of melted dairy fat (2 wds.)"
+          "Cooking fat obtained by skimming and decanting a melted dairy product (2 wds.)"
         ]
       }
     ]
@@ -1065,7 +1076,7 @@
           "food"
         ],
         "clues": [
-          "Milk concentrated by removing much of its water (2 wds.)",
+          "Dairy product concentrated by removing much of its water (2 wds.)",
           "Dairy product often sold in a sweetened canned form for desserts (2 wds.)"
         ]
       }
@@ -1092,13 +1103,13 @@
     "senses": [
       {
         "expression": "cornflour",
-        "meaning": "finely ground maize product",
+        "meaning": "maize starch, in British usage",
         "topics": [
           "food"
         ],
         "clues": [
-          "In Britain, fine maize starch used to thicken sauces",
-          "British name for a common white thickener used in gravy"
+          "British name for the fine white maize starch used to thicken sauces",
+          "Common gravy thickener, in British usage"
         ]
       }
     ]
@@ -1145,7 +1156,7 @@
           "food"
         ],
         "clues": [
-          "Set custard dessert topped with caramel syrup (2 wds.)",
+          "Set custard dessert with a topping of amber sugar syrup (2 wds.)",
           "Dessert unmolded so its amber syrup runs down the sides (2 wds.)"
         ]
       }
@@ -1161,8 +1172,8 @@
           "food"
         ],
         "clues": [
-          "Thick cultured cream with a tangy flavor (2 wds.)",
-          "French dairy ingredient that adds richness to sauces and soups (2 wds.)"
+          "Thick cultured dairy product with a tangy flavor (2 wds.)",
+          "French ingredient that adds richness to sauces without the sweetness of whipped topping (2 wds.)"
         ]
       }
     ]
@@ -1177,7 +1188,7 @@
           "food"
         ],
         "clues": [
-          "Cake topped with a thick layer of sweet crumbs (2 wds.)",
+          "Sweet sponge topped with a thick layer of buttery streusel (2 wds.)",
           "Coffee-time treat often covered with cinnamon streusel (2 wds.)"
         ]
       }
