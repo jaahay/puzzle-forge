@@ -1,0 +1,4250 @@
+[
+  {
+    "answer": "AARON",
+    "senses": [
+      {
+        "expression": "Aaron",
+        "meaning": "given name of Moses' brother",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Brother of Moses in Exodus",
+          "Biblical figure whose rod is said to have budded"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ABBA",
+    "senses": [
+      {
+        "expression": "ABBA",
+        "meaning": "Swedish pop group",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Swedish quartet behind \"Dancing Queen\"",
+          "Group behind the songs in the musical \"Mamma Mia!\""
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ABBY",
+    "senses": [
+      {
+        "expression": "Abby",
+        "meaning": "name in a famous advice column",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Dear ___, longtime newspaper advice column"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ABDUL",
+    "senses": [
+      {
+        "expression": "Abdul",
+        "meaning": "surname of singer Paula Abdul",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Paula of \"Straight Up\""
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ABEL",
+    "senses": [
+      {
+        "expression": "Abel",
+        "meaning": "biblical brother of Cain",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Brother of Cain in Genesis"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ACLU",
+    "senses": [
+      {
+        "expression": "ACLU",
+        "meaning": "American Civil Liberties Union",
+        "topics": [
+          "civics"
+        ],
+        "clues": [
+          "US civil liberties advocacy org."
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ACURA",
+    "senses": [
+      {
+        "expression": "Acura",
+        "meaning": "Honda luxury automobile brand",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Honda's luxury marque",
+          "Automobile marque whose name begins and ends with A"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ADAMS",
+    "senses": [
+      {
+        "expression": "Adams",
+        "meaning": "surname of US presidents John and John Quincy",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Surname shared by the second and sixth US presidents"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ADDME",
+    "senses": [
+      {
+        "expression": "add me",
+        "meaning": "request for inclusion",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Request from someone who wants to join the list (2 wds.)",
+          "What a new participant might text the organizer (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ADOUT",
+    "senses": [
+      {
+        "expression": "ad out",
+        "meaning": "advantage to the receiver in tennis",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Tennis score when the receiver leads after deuce (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ADVIL",
+    "senses": [
+      {
+        "expression": "Advil",
+        "meaning": "brand of ibuprofen medication",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Pain reliever brand containing ibuprofen"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AGGIE",
+    "senses": [
+      {
+        "expression": "Aggie",
+        "meaning": "Texas A&M student or alumnus",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Texas A&M student, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AHAB",
+    "senses": [
+      {
+        "expression": "Ahab",
+        "meaning": "captain in Moby-Dick",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Captain obsessed with a white whale",
+          "Captain of the Pequod"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AIMAT",
+    "senses": [
+      {
+        "expression": "aim at",
+        "meaning": "direct something toward a target",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Train one's sights on (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AJAX",
+    "senses": [
+      {
+        "expression": "Ajax",
+        "meaning": "asynchronous JavaScript and XML web technique",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Web technique for updating a page without a full reload (acronym)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AKITA",
+    "senses": [
+      {
+        "expression": "Akita",
+        "meaning": "Japanese dog breed",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Large Japanese dog breed with a curled tail"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AKRON",
+    "senses": [
+      {
+        "expression": "Akron",
+        "meaning": "city in Ohio",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Ohio city associated with the rubber industry"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ALAMO",
+    "senses": [
+      {
+        "expression": "Alamo",
+        "meaning": "historic mission and fort in San Antonio",
+        "topics": [
+          "history"
+        ],
+        "clues": [
+          "San Antonio landmark remembered for an 1836 battle"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ALEVE",
+    "senses": [
+      {
+        "expression": "Aleve",
+        "meaning": "brand of naproxen medication",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Pain reliever brand containing naproxen"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ALF",
+    "senses": [
+      {
+        "expression": "ALF",
+        "meaning": "fictional alien from a television sitcom",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "TV alien whose name stands for Alien Life Form"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ALIST",
+    "senses": [
+      {
+        "expression": "A-list",
+        "meaning": "category of top celebrities",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Tier of the biggest stars (hyph.)",
+          "Hollywood's top tier, informally (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ALLIN",
+    "senses": [
+      {
+        "expression": "all in",
+        "meaning": "fully committed",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Completely committed to the venture (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ALPS",
+    "senses": [
+      {
+        "expression": "Alps",
+        "meaning": "European mountain range",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Mountain range that includes Mont Blanc",
+          "Mountains stretching across Switzerland and Austria, among other countries"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ALTOS",
+    "senses": [
+      {
+        "expression": "altos",
+        "meaning": "singers with alto voices",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Choir singers between sopranos and tenors"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ALVIN",
+    "senses": [
+      {
+        "expression": "Alvin",
+        "meaning": "fictional chipmunk",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Chipmunk whose brothers are Simon and Theodore"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AMC",
+    "senses": [
+      {
+        "expression": "AMC",
+        "meaning": "American cinema chain",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Movie theater chain whose initials stand for American Multi-Cinema"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AMOR",
+    "senses": [
+      {
+        "expression": "Amor",
+        "meaning": "Spanish word for love",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Love, in Spanish"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AMOS",
+    "senses": [
+      {
+        "expression": "Amos",
+        "meaning": "biblical prophet",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Old Testament prophet whose name is also a book title"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ANDES",
+    "senses": [
+      {
+        "expression": "Andes",
+        "meaning": "South American mountain range",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Mountain range running along western South America"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ANGUS",
+    "senses": [
+      {
+        "expression": "Angus",
+        "meaning": "breed of beef cattle",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Cattle breed often seen on steakhouse menus"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ANJOU",
+    "senses": [
+      {
+        "expression": "Anjou",
+        "meaning": "pear cultivar",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Pear variety available in green and red",
+          "Common pear variety with a French regional name"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ANNA",
+    "senses": [
+      {
+        "expression": "Anna",
+        "meaning": "fictional princess from Frozen",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Elsa's sister in \"Frozen\""
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ANNE",
+    "senses": [
+      {
+        "expression": "Anne",
+        "meaning": "given name of the protagonist in Anne of Green Gables",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Green Gables heroine who insists on an E"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ANTED",
+    "senses": [
+      {
+        "expression": "anted",
+        "meaning": "paid a preliminary stake",
+        "topics": [
+          "games"
+        ],
+        "clues": [
+          "Put up a stake before the cards were dealt"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ANTES",
+    "senses": [
+      {
+        "expression": "antes",
+        "meaning": "initial stakes in card games",
+        "topics": [
+          "games"
+        ],
+        "clues": [
+          "Bets made before a poker hand begins"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "APLUS",
+    "senses": [
+      {
+        "expression": "A-plus",
+        "meaning": "top letter grade",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Grade higher than an A (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "APP",
+    "senses": [
+      {
+        "expression": "app",
+        "meaning": "software application",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Program downloaded to a phone, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "APPS",
+    "senses": [
+      {
+        "expression": "apps",
+        "meaning": "software applications",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Programs represented by icons on a phone's home screen, often",
+          "Downloads from a phone's software store, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ARBYS",
+    "senses": [
+      {
+        "expression": "Arby's",
+        "meaning": "American fast-food chain",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Fast-food chain known for roast beef sandwiches"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ARGO",
+    "senses": [
+      {
+        "expression": "Argo",
+        "meaning": "ship in Greek mythology",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Jason's ship in Greek mythology"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ARKS",
+    "senses": [
+      {
+        "expression": "arks",
+        "meaning": "large vessels of the kind in the Noah story",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Vessels like Noah's"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ARLES",
+    "senses": [
+      {
+        "expression": "Arles",
+        "meaning": "city in southern France",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "French city where Van Gogh painted a famous bedroom"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ARLO",
+    "senses": [
+      {
+        "expression": "Arlo",
+        "meaning": "fictional dinosaur in The Good Dinosaur",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Young dinosaur in Pixar's \"The Good Dinosaur\""
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ASHE",
+    "senses": [
+      {
+        "expression": "Ashe",
+        "meaning": "surname of tennis player Arthur Ashe",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Arthur after whom the main US Open tennis stadium is named"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ASICS",
+    "senses": [
+      {
+        "expression": "ASICS",
+        "meaning": "athletic footwear brand",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Japanese running-shoe brand"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ASIF",
+    "senses": [
+      {
+        "expression": "as if",
+        "meaning": "expression of disbelief",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Dismissive response to an unlikely suggestion (2 wds.)",
+          "Sarcastic expression of disbelief (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ASYET",
+    "senses": [
+      {
+        "expression": "as yet",
+        "meaning": "up to the present time",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "So far, in a negative statement (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ATARI",
+    "senses": [
+      {
+        "expression": "Atari",
+        "meaning": "video game company",
+        "topics": [
+          "games"
+        ],
+        "clues": [
+          "Company behind \"Pong\""
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ATTA",
+    "senses": [
+      {
+        "expression": "atta",
+        "meaning": "informal expression of praise in attaboy",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "___ boy! (informal praise)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AUDI",
+    "senses": [
+      {
+        "expression": "Audi",
+        "meaning": "German automobile brand",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Car marque with four interlocking rings"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AVAST",
+    "senses": [
+      {
+        "expression": "avast",
+        "meaning": "nautical command to stop",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Stop! (old nautical command)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AVIS",
+    "senses": [
+      {
+        "expression": "Avis",
+        "meaning": "car rental brand",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Rental-car company associated with the slogan \"We try harder\"",
+          "Car rental competitor of Hertz"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AVON",
+    "senses": [
+      {
+        "expression": "Avon",
+        "meaning": "cosmetics brand",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Cosmetics brand associated with door-to-door sales"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AVOWS",
+    "senses": [
+      {
+        "expression": "avows",
+        "meaning": "declares openly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Declares openly",
+          "States one's convictions openly"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AWMAN",
+    "senses": [
+      {
+        "expression": "aw man",
+        "meaning": "informal expression of disappointment",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Disappointed cry when plans fall through (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "AXELS",
+    "senses": [
+      {
+        "expression": "axels",
+        "meaning": "figure skating jumps",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Skating jumps that take off facing forward"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BAAED",
+    "senses": [
+      {
+        "expression": "baaed",
+        "meaning": "made the sound of a sheep",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Sounded like a sheep",
+          "Made a bleating sound"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BABAR",
+    "senses": [
+      {
+        "expression": "Babar",
+        "meaning": "fictional elephant king",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Elephant king of children's books"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BAEZ",
+    "senses": [
+      {
+        "expression": "Baez",
+        "meaning": "surname of folk singer Joan Baez",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Joan who sang \"Diamonds & Rust\""
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BAJA",
+    "senses": [
+      {
+        "expression": "Baja",
+        "meaning": "Mexican peninsula region",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "___ California, Mexican peninsula"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BART",
+    "senses": [
+      {
+        "expression": "BART",
+        "meaning": "Bay Area Rapid Transit",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "San Francisco Bay Area rail system (acronym)"
+        ]
+      },
+      {
+        "expression": "Bart",
+        "meaning": "fictional Simpson boy",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Lisa Simpson's older brother"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BASIE",
+    "senses": [
+      {
+        "expression": "Basie",
+        "meaning": "surname of jazz bandleader Count Basie",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Count who led a celebrated jazz orchestra"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BBALL",
+    "senses": [
+      {
+        "expression": "b-ball",
+        "meaning": "informal short form of basketball",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Hoops, informally (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BBQ",
+    "senses": [
+      {
+        "expression": "BBQ",
+        "meaning": "barbecue abbreviated",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Cookout, for short"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BDAY",
+    "senses": [
+      {
+        "expression": "b-day",
+        "meaning": "informal abbreviation for birthday",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Annual occasion for cake and candles, for short (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BERN",
+    "senses": [
+      {
+        "expression": "Bern",
+        "meaning": "Swiss federal city",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Swiss city serving as the seat of the federal government"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BERRA",
+    "senses": [
+      {
+        "expression": "Berra",
+        "meaning": "surname of baseball catcher Yogi Berra",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Yogi of baseball fame"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BERT",
+    "senses": [
+      {
+        "expression": "Bert",
+        "meaning": "Sesame Street character",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Ernie's striped-shirted roommate"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BETTY",
+    "senses": [
+      {
+        "expression": "Betty",
+        "meaning": "fictional character from Archie comics",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Veronica's blond friend in Archie comics"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BFFS",
+    "senses": [
+      {
+        "expression": "BFFs",
+        "meaning": "best friends forever plural abbreviation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Inseparable pals, in texting shorthand"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BIDED",
+    "senses": [
+      {
+        "expression": "bided",
+        "meaning": "waited patiently",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Waited for the right moment (___ one's time)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BIDES",
+    "senses": [
+      {
+        "expression": "bides",
+        "meaning": "waits patiently",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Waits patiently (___ one's time)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BIDON",
+    "senses": [
+      {
+        "expression": "bidon",
+        "meaning": "water bottle used by cyclists",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Cyclist's water bottle, from the French"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BIGIF",
+    "senses": [
+      {
+        "expression": "big if",
+        "meaning": "condition that may be unlikely",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Major uncertainty in a hypothetical plan (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BILBO",
+    "senses": [
+      {
+        "expression": "Bilbo",
+        "meaning": "fictional hobbit",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Hobbit who finds a ring in a cave"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BILKS",
+    "senses": [
+      {
+        "expression": "bilks",
+        "meaning": "cheats someone out of money",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Swindles",
+          "Cheats someone out of money"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BING",
+    "senses": [
+      {
+        "expression": "Bing",
+        "meaning": "Microsoft search engine",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Microsoft's web search engine"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BIOS",
+    "senses": [
+      {
+        "expression": "bios",
+        "meaning": "short biographies",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Brief life stories, for short"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BITSY",
+    "senses": [
+      {
+        "expression": "bitsy",
+        "meaning": "tiny in informal usage",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Tiny, in a phrase with \"itsy\""
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BITTE",
+    "senses": [
+      {
+        "expression": "bitte",
+        "meaning": "German word meaning please",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Please, in German"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BIZET",
+    "senses": [
+      {
+        "expression": "Bizet",
+        "meaning": "French composer",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Composer of the opera \"Carmen\""
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BLECH",
+    "senses": [
+      {
+        "expression": "blech",
+        "meaning": "exclamation of disgust",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Expression of disgust at an unappetizing bite"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BLIGH",
+    "senses": [
+      {
+        "expression": "Bligh",
+        "meaning": "surname of HMS Bounty captain",
+        "topics": [
+          "history"
+        ],
+        "clues": [
+          "Captain of HMS Bounty at its famous mutiny"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BLOGS",
+    "senses": [
+      {
+        "expression": "blogs",
+        "meaning": "regularly updated online publications",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Online journals with individual posts"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BLUTO",
+    "senses": [
+      {
+        "expression": "Bluto",
+        "meaning": "fictional antagonist of Popeye",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Popeye's burly rival"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BMW",
+    "senses": [
+      {
+        "expression": "BMW",
+        "meaning": "German automobile brand",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "German automaker known by three initials"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BMX",
+    "senses": [
+      {
+        "expression": "BMX",
+        "meaning": "bicycle motocross sport",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Bike-racing discipline with ramps and dirt tracks, for short"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BODS",
+    "senses": [
+      {
+        "expression": "bods",
+        "meaning": "bodies informally",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Physiques, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BOISE",
+    "senses": [
+      {
+        "expression": "Boise",
+        "meaning": "capital of Idaho",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Capital of Idaho"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BOLOS",
+    "senses": [
+      {
+        "expression": "bolos",
+        "meaning": "string ties with decorative clasps",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Western-style neckties with decorative slides"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BOONE",
+    "senses": [
+      {
+        "expression": "Boone",
+        "meaning": "surname of frontiersman Daniel Boone",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Frontiersman Daniel's surname"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BOOP",
+    "senses": [
+      {
+        "expression": "boop",
+        "meaning": "playful light tap",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Playful tap on a pet's nose, informally",
+          "Gentle nose tap, in playful usage"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BOOS",
+    "senses": [
+      {
+        "expression": "boos",
+        "meaning": "expresses disapproval audibly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Voices displeasure at a performance"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BOPS",
+    "senses": [
+      {
+        "expression": "bops",
+        "meaning": "lightly hits",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Gives a light knock"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BOSCH",
+    "senses": [
+      {
+        "expression": "Bosch",
+        "meaning": "surname of painter Hieronymus Bosch",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Painter of \"The Garden of Earthly Delights\""
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BOSE",
+    "senses": [
+      {
+        "expression": "Bose",
+        "meaning": "audio equipment brand",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Brand of headphones and speakers"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BOWTO",
+    "senses": [
+      {
+        "expression": "bow to",
+        "meaning": "submit to or defer to",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Yield respectfully to (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BOYLE",
+    "senses": [
+      {
+        "expression": "Boyle",
+        "meaning": "surname of scientist Robert Boyle",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Scientist whose gas law relates pressure and volume"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BPLUS",
+    "senses": [
+      {
+        "expression": "B-plus",
+        "meaning": "letter grade",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Grade between a B and an A-minus (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BRAVA",
+    "senses": [
+      {
+        "expression": "brava",
+        "meaning": "Italian praise directed at a female performer",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Bravo's counterpart for a woman, in Italian"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BRONX",
+    "senses": [
+      {
+        "expression": "Bronx",
+        "meaning": "New York City borough",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "NYC borough north of Manhattan",
+          "Borough that is home to Yankee Stadium"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BROS",
+    "senses": [
+      {
+        "expression": "bros",
+        "meaning": "brothers informally",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Brothers, for short"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BTW",
+    "senses": [
+      {
+        "expression": "BTW",
+        "meaning": "by the way texting abbreviation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Incidentally, in a text"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BUCS",
+    "senses": [
+      {
+        "expression": "Bucs",
+        "meaning": "nickname of Tampa Bay Buccaneers",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Tampa Bay's NFL team, for short"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BUENO",
+    "senses": [
+      {
+        "expression": "bueno",
+        "meaning": "Spanish adjective meaning good",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Good, in Spanish"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BUFFY",
+    "senses": [
+      {
+        "expression": "Buffy",
+        "meaning": "fictional vampire slayer",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "TV vampire slayer played by Sarah Michelle Gellar"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BUICK",
+    "senses": [
+      {
+        "expression": "Buick",
+        "meaning": "automobile brand",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "GM marque with a three-shield emblem"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BULKS",
+    "senses": [
+      {
+        "expression": "bulks",
+        "meaning": "increases in mass",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Puts on mass (___ up)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BUNTS",
+    "senses": [
+      {
+        "expression": "bunts",
+        "meaning": "short deliberately tapped baseball hits",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Deliberately tapped baseball hits",
+          "Short hits that may advance a runner"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BURBS",
+    "senses": [
+      {
+        "expression": "burbs",
+        "meaning": "suburbs informally",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Residential areas outside a city, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BUSED",
+    "senses": [
+      {
+        "expression": "bused",
+        "meaning": "transported by bus",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Carried by coach"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BUTS",
+    "senses": [
+      {
+        "expression": "buts",
+        "meaning": "objections",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Objections in \"no ifs, ands or ___\""
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BYES",
+    "senses": [
+      {
+        "expression": "byes",
+        "meaning": "automatic advancement in tournament",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Free passes to the next round of a tournament",
+          "Automatic advances without playing a match"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CAIN",
+    "senses": [
+      {
+        "expression": "Cain",
+        "meaning": "biblical brother of Abel",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Biblical brother of Abel"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CAMRY",
+    "senses": [
+      {
+        "expression": "Camry",
+        "meaning": "Toyota automobile model",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Toyota sedan model"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CAMS",
+    "senses": [
+      {
+        "expression": "cams",
+        "meaning": "rotating mechanical profiles",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Rotating profiles that drive followers in machinery",
+          "Parts whose shaped surfaces can produce reciprocating motion"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CANIT",
+    "senses": [
+      {
+        "expression": "can it",
+        "meaning": "informal command to stop talking",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Stop talking! (informal) (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CAPED",
+    "senses": [
+      {
+        "expression": "caped",
+        "meaning": "wearing a cape",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Like Superman's usual costume, for example",
+          "Wearing a garment that hangs from the shoulders"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CARBO",
+    "senses": [
+      {
+        "expression": "carbo",
+        "meaning": "carbohydrate informally",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Short form of carbohydrate (___-loading)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CAWED",
+    "senses": [
+      {
+        "expression": "cawed",
+        "meaning": "made the call of a crow",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Sounded like a crow"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CAWS",
+    "senses": [
+      {
+        "expression": "caws",
+        "meaning": "makes the call of a crow",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Calls like a crow"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CCELL",
+    "senses": [
+      {
+        "expression": "C cell",
+        "meaning": "cylindrical battery size",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Battery size between AA and D in diameter (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CDROM",
+    "senses": [
+      {
+        "expression": "CD-ROM",
+        "meaning": "read-only compact disc storage",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Read-only optical storage medium (acronym) (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CDS",
+    "senses": [
+      {
+        "expression": "CDs",
+        "meaning": "compact discs",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Music albums on small optical discs, for short",
+          "Discs read by a laser, for short"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CEL",
+    "senses": [
+      {
+        "expression": "cel",
+        "meaning": "transparent sheet used in animation",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "Transparent sheet used in traditional animation"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CELEB",
+    "senses": [
+      {
+        "expression": "celeb",
+        "meaning": "celebrity informally",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Famous person, for short"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CELTS",
+    "senses": [
+      {
+        "expression": "Celts",
+        "meaning": "peoples associated with Celtic cultures",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Peoples traditionally associated with Gaelic and Brittonic languages"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CGI",
+    "senses": [
+      {
+        "expression": "CGI",
+        "meaning": "computer-generated imagery",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Digital visual effects, for short"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CHAI",
+    "senses": [
+      {
+        "expression": "chai",
+        "meaning": "spiced tea",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Tea often made with milk and spices",
+          "Beverage often prepared with cardamom and ginger"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CHER",
+    "senses": [
+      {
+        "expression": "Cher",
+        "meaning": "American singer",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Singer of \"Believe\""
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CHEVY",
+    "senses": [
+      {
+        "expression": "Chevy",
+        "meaning": "informal name of Chevrolet",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Chevrolet, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CHEX",
+    "senses": [
+      {
+        "expression": "Chex",
+        "meaning": "cereal brand",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Cereal squares used in a namesake party mix"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CHIA",
+    "senses": [
+      {
+        "expression": "chia",
+        "meaning": "seed of Salvia hispanica",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Tiny seed that forms a gel when soaked",
+          "Seed often used in overnight pudding"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CHINO",
+    "senses": [
+      {
+        "expression": "chino",
+        "meaning": "cotton twill cloth",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Cotton twill used for casual trousers"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CHITS",
+    "senses": [
+      {
+        "expression": "chits",
+        "meaning": "small written notes or vouchers",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Small written vouchers"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CHOO",
+    "senses": [
+      {
+        "expression": "choo",
+        "meaning": "imitation of locomotive sound",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Repeated sound in a child's imitation of a locomotive"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CHOWS",
+    "senses": [
+      {
+        "expression": "chows",
+        "meaning": "eats informally",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Eats (___ down), informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CHOY",
+    "senses": [
+      {
+        "expression": "choy",
+        "meaning": "part of name bok choy",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Bok ___, leafy Asian vegetable"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CHUMS",
+    "senses": [
+      {
+        "expression": "chums",
+        "meaning": "close friends",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Close pals",
+          "Good buddies"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CIGS",
+    "senses": [
+      {
+        "expression": "cigs",
+        "meaning": "cigarettes informally",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Smokes, for short"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CINCO",
+    "senses": [
+      {
+        "expression": "cinco",
+        "meaning": "Spanish number five",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Five, in Spanish"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CINDY",
+    "senses": [
+      {
+        "expression": "Cindy",
+        "meaning": "youngest Brady daughter",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Youngest Brady sister on television"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CISCO",
+    "senses": [
+      {
+        "expression": "Cisco",
+        "meaning": "networking technology company",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Networking company associated with routers and switches"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CLAUS",
+    "senses": [
+      {
+        "expression": "Claus",
+        "meaning": "surname of Santa Claus",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Surname of the North Pole gift giver"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CLINE",
+    "senses": [
+      {
+        "expression": "cline",
+        "meaning": "gradual variation across a geographic region",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Gradual change in a biological trait across a geographic area"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CLIO",
+    "senses": [
+      {
+        "expression": "Clio",
+        "meaning": "Greek muse of history",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Greek muse of history"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CLODS",
+    "senses": [
+      {
+        "expression": "clods",
+        "meaning": "lumps of soil",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Lumps of earth"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CLOMP",
+    "senses": [
+      {
+        "expression": "clomp",
+        "meaning": "walk heavily",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Walk with heavy, noisy steps",
+          "Tramp loudly in boots"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CLOP",
+    "senses": [
+      {
+        "expression": "clop",
+        "meaning": "sound of a hoof striking a hard surface",
+        "topics": [
+          "sound"
+        ],
+        "clues": [
+          "Sound of a hoof striking pavement",
+          "One sound in a horse's clip-clop"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CMON",
+    "senses": [
+      {
+        "expression": "c'mon",
+        "meaning": "informal urging",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Hurry up! (contracted)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CNN",
+    "senses": [
+      {
+        "expression": "CNN",
+        "meaning": "Cable News Network",
+        "topics": [
+          "media"
+        ],
+        "clues": [
+          "US news channel whose initials stand for Cable News Network"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CNOTE",
+    "senses": [
+      {
+        "expression": "C-note",
+        "meaning": "hundred-dollar bill informally",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Hundred-dollar bill, informally (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "COBB",
+    "senses": [
+      {
+        "expression": "Cobb",
+        "meaning": "surname in a type of salad",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "___ salad, often made with bacon, egg and avocado"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "COEN",
+    "senses": [
+      {
+        "expression": "Coen",
+        "meaning": "surname of filmmaker brothers Joel and Ethan",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Surname shared by filmmaking brothers Joel and Ethan"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "COIFS",
+    "senses": [
+      {
+        "expression": "coifs",
+        "meaning": "hairstyles",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Styled hairdos",
+          "Hairstyles, especially carefully arranged ones"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "COLBY",
+    "senses": [
+      {
+        "expression": "Colby",
+        "meaning": "mild American cheese",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Mild cheese named for a Wisconsin town",
+          "Cheese often sold in a blend with Monterey Jack"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "COMER",
+    "senses": [
+      {
+        "expression": "comer",
+        "meaning": "person showing promise",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Promising newcomer",
+          "Person on the rise"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "COMO",
+    "senses": [
+      {
+        "expression": "Como",
+        "meaning": "Italian lake",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Lake in northern Italy famous for lakeside villas"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "COMPS",
+    "senses": [
+      {
+        "expression": "comps",
+        "meaning": "complimentary goods or services",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Free perks offered to casino guests, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CONAN",
+    "senses": [
+      {
+        "expression": "Conan",
+        "meaning": "fictional barbarian",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Barbarian played by Arnold Schwarzenegger in a 1982 film"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CONKS",
+    "senses": [
+      {
+        "expression": "conks",
+        "meaning": "stops working informally",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Stops working (___ out), informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "COOPS",
+    "senses": [
+      {
+        "expression": "coops",
+        "meaning": "enclosures for poultry",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Chicken houses",
+          "Structures where hens may roost"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "COOPT",
+    "senses": [
+      {
+        "expression": "co-opt",
+        "meaning": "absorb into a group or adopt for one's purposes",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Take over for one's own purposes (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "COPTO",
+    "senses": [
+      {
+        "expression": "cop to",
+        "meaning": "admit informally",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Admit to wrongdoing, informally (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CORFU",
+    "senses": [
+      {
+        "expression": "Corfu",
+        "meaning": "Greek island",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Greek island off the country's northwestern coast"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CORP",
+    "senses": [
+      {
+        "expression": "corp",
+        "meaning": "corporation abbreviation",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Company suffix, for short"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "COWLS",
+    "senses": [
+      {
+        "expression": "cowls",
+        "meaning": "hoods",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Hoods on monastic garments"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CRETE",
+    "senses": [
+      {
+        "expression": "Crete",
+        "meaning": "Greek island",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Greek island home to the ruins of Knossos"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CROCS",
+    "senses": [
+      {
+        "expression": "Crocs",
+        "meaning": "brand of foam clogs",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Footwear brand known for perforated foam clogs"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CRUNK",
+    "senses": [
+      {
+        "expression": "crunk",
+        "meaning": "subgenre of hip-hop music",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Energetic Southern hip-hop style associated with Lil Jon"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CSPAN",
+    "senses": [
+      {
+        "expression": "C-SPAN",
+        "meaning": "US public affairs cable network",
+        "topics": [
+          "media"
+        ],
+        "clues": [
+          "Cable network broadcasting US congressional proceedings (acronym) (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CUTIN",
+    "senses": [
+      {
+        "expression": "cut in",
+        "meaning": "interrupt",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Interrupt someone who is speaking (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CYBER",
+    "senses": [
+      {
+        "expression": "cyber",
+        "meaning": "relating to computers or networks",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Prefix for a kind of security involving computer networks"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DACHA",
+    "senses": [
+      {
+        "expression": "dacha",
+        "meaning": "Russian country house",
+        "topics": [
+          "household"
+        ],
+        "clues": [
+          "Russian country cottage",
+          "Seasonal home outside a Russian city"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DADOS",
+    "senses": [
+      {
+        "expression": "dados",
+        "meaning": "grooves cut across wood",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Grooves cut into wood to receive another piece"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DANES",
+    "senses": [
+      {
+        "expression": "Danes",
+        "meaning": "people from Denmark",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "People from Denmark"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DARTH",
+    "senses": [
+      {
+        "expression": "Darth",
+        "meaning": "title used by Sith lords in Star Wars",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Vader's title in \"Star Wars\""
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DATER",
+    "senses": [
+      {
+        "expression": "dater",
+        "meaning": "person going on a date",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Person going out with a romantic prospect",
+          "Participant in a speed-dating event, perhaps"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DEERE",
+    "senses": [
+      {
+        "expression": "Deere",
+        "meaning": "surname in a farm equipment brand",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "John whose name appears on green-and-yellow farm machinery"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DEETS",
+    "senses": [
+      {
+        "expression": "deets",
+        "meaning": "details informally",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Details, in slang",
+          "Specifics, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DEGAS",
+    "senses": [
+      {
+        "expression": "Degas",
+        "meaning": "French painter",
+        "topics": [
+          "art"
+        ],
+        "clues": [
+          "French artist known for paintings of ballet dancers"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DEKE",
+    "senses": [
+      {
+        "expression": "deke",
+        "meaning": "feint in hockey",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Fake move used to evade a defender in hockey",
+          "Feint by a hockey puck carrier"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DEKES",
+    "senses": [
+      {
+        "expression": "dekes",
+        "meaning": "feints in hockey",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Fakes out an opposing hockey player"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DELLS",
+    "senses": [
+      {
+        "expression": "dells",
+        "meaning": "small wooded valleys",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Small wooded valleys"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DIFF",
+    "senses": [
+      {
+        "expression": "diff",
+        "meaning": "difference informally",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Difference, for short"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DIJON",
+    "senses": [
+      {
+        "expression": "Dijon",
+        "meaning": "French city associated with mustard",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "French city whose name appears on jars of mustard"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DINOS",
+    "senses": [
+      {
+        "expression": "dinos",
+        "meaning": "dinosaurs informally",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Prehistoric reptiles, for short"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DIOR",
+    "senses": [
+      {
+        "expression": "Dior",
+        "meaning": "French fashion house",
+        "topics": [
+          "clothing"
+        ],
+        "clues": [
+          "Fashion house founded by Christian ___"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DJS",
+    "senses": [
+      {
+        "expression": "DJs",
+        "meaning": "disc jockeys",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "People spinning records, for short"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DMS",
+    "senses": [
+      {
+        "expression": "DMs",
+        "meaning": "direct messages",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Private social-media messages, for short",
+          "Inbox items on many social platforms, for short"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DOA",
+    "senses": [
+      {
+        "expression": "DOA",
+        "meaning": "dead on arrival abbreviation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Not alive when brought in, for short"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DOCS",
+    "senses": [
+      {
+        "expression": "docs",
+        "meaning": "documents informally",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Written files, for short"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DODOS",
+    "senses": [
+      {
+        "expression": "dodos",
+        "meaning": "extinct flightless birds",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Extinct flightless birds of Mauritius",
+          "Birds that disappeared after human settlement on Mauritius"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DOHA",
+    "senses": [
+      {
+        "expression": "Doha",
+        "meaning": "capital of Qatar",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Capital of Qatar"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DOIT",
+    "senses": [
+      {
+        "expression": "do it",
+        "meaning": "command to proceed",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Go ahead and act! (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DONT",
+    "senses": [
+      {
+        "expression": "don't",
+        "meaning": "contraction of do not",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Do not, contracted"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DOS",
+    "senses": [
+      {
+        "expression": "dos",
+        "meaning": "things one should do",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Recommended actions, paired with don'ts"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DOURO",
+    "senses": [
+      {
+        "expression": "Douro",
+        "meaning": "river in Spain and Portugal",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "River reaching the Atlantic at Porto"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DOWNS",
+    "senses": [
+      {
+        "expression": "downs",
+        "meaning": "drinks quickly",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Gulps a drink"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DRABS",
+    "senses": [
+      {
+        "expression": "drabs",
+        "meaning": "small amounts",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Small amounts, as in \"dribs and ___\""
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DRATS",
+    "senses": [
+      {
+        "expression": "drats",
+        "meaning": "exclamation of frustration",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Mild exclamation of frustration"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DUGIN",
+    "senses": [
+      {
+        "expression": "dug in",
+        "meaning": "began eating heartily",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Started eating with gusto (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DUNNO",
+    "senses": [
+      {
+        "expression": "dunno",
+        "meaning": "informal contraction of do not know",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "I have no idea, informally",
+          "Uncertain response, colloquially"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DVDS",
+    "senses": [
+      {
+        "expression": "DVDs",
+        "meaning": "digital versatile discs",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Movie discs, for short"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DYED",
+    "senses": [
+      {
+        "expression": "dyed",
+        "meaning": "colored with a dye",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Changed the color of fabric",
+          "Colored a garment with pigment"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DYES",
+    "senses": [
+      {
+        "expression": "dyes",
+        "meaning": "coloring substances",
+        "topics": [
+          "craft"
+        ],
+        "clues": [
+          "Colorants for fabric"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EASES",
+    "senses": [
+      {
+        "expression": "eases",
+        "meaning": "makes less difficult",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Makes less painful"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EATAT",
+    "senses": [
+      {
+        "expression": "eat at",
+        "meaning": "trouble persistently",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Trouble persistently, as a worry might (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EATIN",
+    "senses": [
+      {
+        "expression": "eat in",
+        "meaning": "eat at home or at an establishment rather than take away",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Choose a table rather than takeout (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EATUP",
+    "senses": [
+      {
+        "expression": "eat up",
+        "meaning": "consume all food",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Finish everything on one's plate (2 wds.)",
+          "Consume the whole meal (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EBAY",
+    "senses": [
+      {
+        "expression": "eBay",
+        "meaning": "online marketplace",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Online marketplace associated with auctions"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EBOLA",
+    "senses": [
+      {
+        "expression": "Ebola",
+        "meaning": "viral disease",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "Viral disease named after a river in Africa"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EBOOK",
+    "senses": [
+      {
+        "expression": "e-book",
+        "meaning": "electronic book",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Novel read on a Kindle, perhaps (hyph.)",
+          "Digital volume (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EBRO",
+    "senses": [
+      {
+        "expression": "Ebro",
+        "meaning": "river in Spain",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "River flowing through Zaragoza"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ECO",
+    "senses": [
+      {
+        "expression": "eco",
+        "meaning": "environmentally friendly prefix",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Prefix suggesting environmental friendliness",
+          "Prefix before \"friendly\" in a green product description"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EDDA",
+    "senses": [
+      {
+        "expression": "Edda",
+        "meaning": "collection of Old Norse literature",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Old Norse collection of mythological literature"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EDGER",
+    "senses": [
+      {
+        "expression": "edger",
+        "meaning": "tool for trimming a lawn border",
+        "topics": [
+          "tools"
+        ],
+        "clues": [
+          "Lawn tool used beside a sidewalk",
+          "Tool for trimming the grass along a path"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EDSEL",
+    "senses": [
+      {
+        "expression": "Edsel",
+        "meaning": "discontinued Ford automobile marque",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Ford marque named after Henry Ford's son"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EER",
+    "senses": [
+      {
+        "expression": "e'er",
+        "meaning": "poetic contraction of ever",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Ever, in poetry"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EIGER",
+    "senses": [
+      {
+        "expression": "Eiger",
+        "meaning": "mountain in the Swiss Alps",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Swiss Alpine peak with a famous north face"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EKES",
+    "senses": [
+      {
+        "expression": "ekes",
+        "meaning": "manages with difficulty",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Barely manages (___ out a living)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ELAL",
+    "senses": [
+      {
+        "expression": "El Al",
+        "meaning": "Israeli airline",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Israeli flag carrier airline (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ELGAR",
+    "senses": [
+      {
+        "expression": "Elgar",
+        "meaning": "English composer",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Composer of the \"Pomp and Circumstance\" marches"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ELI",
+    "senses": [
+      {
+        "expression": "Eli",
+        "meaning": "given name of inventor Whitney",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Whitney associated with the cotton gin"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ELIZA",
+    "senses": [
+      {
+        "expression": "Eliza",
+        "meaning": "fictional flower seller in My Fair Lady",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "___ Doolittle, flower seller in \"My Fair Lady\""
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ELLA",
+    "senses": [
+      {
+        "expression": "Ella",
+        "meaning": "given name of jazz singer Fitzgerald",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Fitzgerald known as the First Lady of Song"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ELMO",
+    "senses": [
+      {
+        "expression": "Elmo",
+        "meaning": "Sesame Street character",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Red furry Sesame Street character"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ELVIS",
+    "senses": [
+      {
+        "expression": "Elvis",
+        "meaning": "American singer",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "Singer nicknamed the King of Rock and Roll"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EMACS",
+    "senses": [
+      {
+        "expression": "Emacs",
+        "meaning": "extensible text editor",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Text editor associated with the GNU project"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EMUS",
+    "senses": [
+      {
+        "expression": "emus",
+        "meaning": "large flightless Australian birds",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Large flightless birds on Australia's coat of arms, along with the kangaroo"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ENDAT",
+    "senses": [
+      {
+        "expression": "end at",
+        "meaning": "terminate at a particular point",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Finish at a specified point (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ENDIN",
+    "senses": [
+      {
+        "expression": "end in",
+        "meaning": "have as a result or final portion",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Result in (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EPCOT",
+    "senses": [
+      {
+        "expression": "Epcot",
+        "meaning": "Walt Disney World theme park",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Disney World park with a giant geodesic sphere"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ERGS",
+    "senses": [
+      {
+        "expression": "ergs",
+        "meaning": "units of energy in the CGS system",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "CGS units of energy"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ERNIE",
+    "senses": [
+      {
+        "expression": "Ernie",
+        "meaning": "Sesame Street character",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Bert's rubber-duckie-loving roommate"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ERRED",
+    "senses": [
+      {
+        "expression": "erred",
+        "meaning": "made a mistake",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Got it wrong",
+          "Made a mistake"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ESL",
+    "senses": [
+      {
+        "expression": "ESL",
+        "meaning": "English as a second language",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "English instruction for nonnative speakers, for short"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ESTOP",
+    "senses": [
+      {
+        "expression": "estop",
+        "meaning": "prevent by legal bar",
+        "topics": [
+          "law"
+        ],
+        "clues": [
+          "Bar someone from asserting a legal claim"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ETD",
+    "senses": [
+      {
+        "expression": "ETD",
+        "meaning": "estimated time of departure",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "When a flight is expected to leave, for short"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ETON",
+    "senses": [
+      {
+        "expression": "Eton",
+        "meaning": "English school",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "English boarding school near Windsor"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ETTA",
+    "senses": [
+      {
+        "expression": "Etta",
+        "meaning": "given name of singer Etta James",
+        "topics": [
+          "music"
+        ],
+        "clues": [
+          "James who recorded \"At Last\""
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EUROS",
+    "senses": [
+      {
+        "expression": "euros",
+        "meaning": "European currency units",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Currency units used in France and Germany",
+          "Money units issued by the European Central Bank"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EVIAN",
+    "senses": [
+      {
+        "expression": "Evian",
+        "meaning": "French mineral water brand",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Bottled water brand named for a town on Lake Geneva"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EVITA",
+    "senses": [
+      {
+        "expression": "Evita",
+        "meaning": "musical about Eva Peron",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Musical featuring \"Don't Cry for Me Argentina\""
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EWES",
+    "senses": [
+      {
+        "expression": "ewes",
+        "meaning": "female sheep",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Mothers of lambs"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EWOK",
+    "senses": [
+      {
+        "expression": "Ewok",
+        "meaning": "fictional Star Wars creature",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Furry forest dweller from \"Return of the Jedi\""
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EXCON",
+    "senses": [
+      {
+        "expression": "ex-con",
+        "meaning": "former convict informally",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Former prisoner, informally (hyph.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EXE",
+    "senses": [
+      {
+        "expression": "EXE",
+        "meaning": "Windows executable file extension",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "File extension for many Windows programs"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EXEC",
+    "senses": [
+      {
+        "expression": "exec",
+        "meaning": "executive informally",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Company leader, for short"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EXES",
+    "senses": [
+      {
+        "expression": "exes",
+        "meaning": "former romantic partners",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Former romantic partners",
+          "People one used to date"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "EXURB",
+    "senses": [
+      {
+        "expression": "exurb",
+        "meaning": "settlement beyond suburbs",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Residential community beyond a city's suburbs"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FAQS",
+    "senses": [
+      {
+        "expression": "FAQs",
+        "meaning": "frequently asked questions",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Help-page entries, for short",
+          "Common queries answered on a support page, for short"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FARAD",
+    "senses": [
+      {
+        "expression": "farad",
+        "meaning": "SI unit of capacitance",
+        "topics": [
+          "science"
+        ],
+        "clues": [
+          "SI unit of electrical capacitance"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FAUST",
+    "senses": [
+      {
+        "expression": "Faust",
+        "meaning": "legendary scholar who bargains with the devil",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Legendary scholar who bargains with the devil"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FAXED",
+    "senses": [
+      {
+        "expression": "faxed",
+        "meaning": "sent by facsimile",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Sent using a machine on a phone line"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FEDEX",
+    "senses": [
+      {
+        "expression": "FedEx",
+        "meaning": "parcel delivery company",
+        "topics": [
+          "business"
+        ],
+        "clues": [
+          "Delivery company with a hidden arrow in its logo"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FEDS",
+    "senses": [
+      {
+        "expression": "feds",
+        "meaning": "federal agents informally",
+        "topics": [
+          "civics"
+        ],
+        "clues": [
+          "Federal agents, informally"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FEDUP",
+    "senses": [
+      {
+        "expression": "fed up",
+        "meaning": "annoyed beyond tolerance",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Tired of putting up with something (2 wds.)",
+          "Out of patience (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FELIX",
+    "senses": [
+      {
+        "expression": "Felix",
+        "meaning": "fictional cartoon cat",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Cartoon cat with a magic bag of tricks"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FELON",
+    "senses": [
+      {
+        "expression": "felon",
+        "meaning": "person convicted of a felony",
+        "topics": [
+          "law"
+        ],
+        "clues": [
+          "Person convicted of a serious crime"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FIAT",
+    "senses": [
+      {
+        "expression": "Fiat",
+        "meaning": "Italian automobile marque",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Italian car brand with a model called the 500"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FIFA",
+    "senses": [
+      {
+        "expression": "FIFA",
+        "meaning": "international soccer governing body",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "International soccer governing body (acronym)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FIGS",
+    "senses": [
+      {
+        "expression": "figs",
+        "meaning": "fruit of fig trees",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Fruits found in some filled cookies"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FINNS",
+    "senses": [
+      {
+        "expression": "Finns",
+        "meaning": "people from Finland",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "People from Finland"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FINS",
+    "senses": [
+      {
+        "expression": "fins",
+        "meaning": "fish appendages used for swimming",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Fish appendages used for swimming",
+          "Parts of a fish that aid propulsion and balance"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FIRMA",
+    "senses": [
+      {
+        "expression": "firma",
+        "meaning": "word in terra firma",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Terra ___, solid ground"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FIRS",
+    "senses": [
+      {
+        "expression": "firs",
+        "meaning": "evergreen trees",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Evergreen trees with upright cones"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FITIN",
+    "senses": [
+      {
+        "expression": "fit in",
+        "meaning": "be accepted as part of a group",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Blend in socially (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FLEES",
+    "senses": [
+      {
+        "expression": "flees",
+        "meaning": "runs away",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Runs away from danger",
+          "Escapes in haste"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FOALS",
+    "senses": [
+      {
+        "expression": "foals",
+        "meaning": "young horses",
+        "topics": [
+          "animals"
+        ],
+        "clues": [
+          "Young horses",
+          "Mares' offspring"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FOES",
+    "senses": [
+      {
+        "expression": "foes",
+        "meaning": "enemies",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Enemies",
+          "Adversaries"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FOGUP",
+    "senses": [
+      {
+        "expression": "fog up",
+        "meaning": "become obscured by condensation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Become cloudy with condensation (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FORA",
+    "senses": [
+      {
+        "expression": "fora",
+        "meaning": "plural of forum",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Discussion venues, using a Latin plural"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FOULS",
+    "senses": [
+      {
+        "expression": "fouls",
+        "meaning": "infractions in a game",
+        "topics": [
+          "sports"
+        ],
+        "clues": [
+          "Rule violations in basketball, for example",
+          "Infractions that may lead to free throws"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FRATS",
+    "senses": [
+      {
+        "expression": "frats",
+        "meaning": "college fraternities informally",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "College brotherhoods, for short"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FRAU",
+    "senses": [
+      {
+        "expression": "Frau",
+        "meaning": "German title for a woman",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Mrs., in German"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FRODO",
+    "senses": [
+      {
+        "expression": "Frodo",
+        "meaning": "fictional hobbit",
+        "topics": [
+          "culture"
+        ],
+        "clues": [
+          "Hobbit who carries the Ring toward Mordor"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FROYO",
+    "senses": [
+      {
+        "expression": "froyo",
+        "meaning": "frozen yogurt informally",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Frozen yogurt, informally",
+          "Cold dessert in a cup, for short"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FUJI",
+    "senses": [
+      {
+        "expression": "Fuji",
+        "meaning": "Japanese mountain",
+        "topics": [
+          "geography"
+        ],
+        "clues": [
+          "Japan's highest mountain"
+        ]
+      }
+    ]
+  }
+]
