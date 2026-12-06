@@ -1,7 +1,7 @@
 import { createRandom, normalizeSeed } from "../shared";
 import { parseMiniClueBank } from "./clues";
 import { buildCrosswordTopology, type CrosswordBoard, type CrosswordAnswer } from "./model";
-import { fillCrosswordTopology, shuffleCrosswordCandidates } from "./construction";
+import { findCrosswordFill, shuffleCrosswordCandidates } from "./construction";
 
 // Distinct connected, fully checked 5×5 geometries with viable curated fills.
 // Do not count transpositions or reflections alone as meaningful variety.
@@ -38,16 +38,14 @@ export const generateMiniCrossword = (seed: string, bank: unknown): CrosswordBoa
     candidates.push(record);
     byLength.set(record.answer.length, candidates);
   }
-  for (const topology of shuffleCrosswordCandidates(miniTopologies, random)) {
-    const candidate = fillCrosswordTopology(topology, byLength, { remaining: maxCandidateVisitsPerLayout });
-    if (!candidate) continue;
-    const { width, height, blocks, numbers, entries } = topology;
-    const { solution } = candidate;
-    const filledEntries = entries.map((entry, index) => ({ ...entry, clue: selectClue(candidate.answers[index], normalizedSeed) }));
-    // Progress depends on the fill and geometry, not on the displayed clues.
-    // The row-major solution includes blocks; entry geometry derives from them.
-    const checksum = JSON.stringify(["mini", width, height, solution]);
-    return { format: "mini", seed: normalizedSeed, width, height, blocks, numbers, entries: filledEntries, solution, checksum };
-  }
-  throw new Error("Could not construct a valid Mini Crossword from the approved clue bank.");
+  const candidate = findCrosswordFill(shuffleCrosswordCandidates(miniTopologies, random), byLength,
+    { remaining: miniTopologies.length * maxCandidateVisitsPerLayout }, maxCandidateVisitsPerLayout);
+  if (!candidate) throw new Error("Could not construct a valid Mini Crossword from the approved clue bank.");
+  const { width, height, blocks, numbers, entries } = candidate.topology;
+  const { solution } = candidate;
+  const filledEntries = entries.map((entry, index) => ({ ...entry, clue: selectClue(candidate.answers[index], normalizedSeed) }));
+  // Progress depends on the fill and geometry, not on the displayed clues.
+  // The row-major solution includes blocks; entry geometry derives from them.
+  const checksum = JSON.stringify(["mini", width, height, solution]);
+  return { format: "mini", seed: normalizedSeed, width, height, blocks, numbers, entries: filledEntries, solution, checksum };
 };

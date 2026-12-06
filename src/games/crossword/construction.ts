@@ -1,4 +1,4 @@
-import { buildCrosswordTopology, type CrosswordAnswer, type CrosswordTopology } from "./model";
+import { buildCrosswordTopology, isCrosswordMaskValid, type CrosswordAnswer, type CrosswordTopology } from "./model";
 
 export const shuffleCrosswordCandidates = <T>(values: readonly T[], random: () => number): T[] => {
   const result = [...values];
@@ -57,6 +57,7 @@ export const fillCrosswordTopology = (
   byLength: ReadonlyMap<number, readonly CrosswordAnswer[]>,
   budget: CrosswordSearchBudget,
 ): CrosswordFill | null => {
+  if (!Number.isSafeInteger(budget.remaining) || budget.remaining < 0) throw new Error("Invalid crossword search budget.");
   const { entries, blocks } = topology;
   const crossings = buildCrossings(topology);
   const spend = (count: number) => {
@@ -81,17 +82,39 @@ export const fillCrosswordTopology = (
   // Initial domains of the same length share one immutable representation.
   const byLengthDomain = new Map<number, Domain>();
   const initial: Domain[] = [];
+  // Candidate order is immutable and shared by every restricted domain of a length.
+  const ranks = new Map<string, number>();
   for (const entry of entries) {
     const length = entry.cells.length;
     let domain = byLengthDomain.get(length);
     if (!domain) {
-      const created = makeDomain(byLength.get(length) ?? []);
+      const records = byLength.get(length) ?? [];
+      if (!spend(records.length)) return null;
+      records.forEach((record, index) => ranks.set(record.answer, index));
+      const created = makeDomain(records);
       if (!created) return null;
       domain = created;
       byLengthDomain.set(length, domain);
     }
     initial.push(domain);
   }
+
+  // A forced word excludes at most nine specific spellings. Binary-search
+  // their original seeded ranks rather than repeatedly scanning large
+  // domains that do not contain any of them.
+  const contains = (domain: Domain, answer: string): boolean => {
+    const rank = ranks.get(answer);
+    if (rank === undefined) return false;
+    let lo = 0;
+    let hi = domain.records.length;
+    while (lo < hi) {
+      if (!spend(1)) return false;
+      const mid = (lo + hi) >>> 1;
+      if (ranks.get(domain.records[mid].answer)! < rank) lo = mid + 1;
+      else hi = mid;
+    }
+    return domain.records[lo]?.answer === answer;
+  };
 
   // Propagate letter support even when neither crossing entry has been assigned.
   // Domain records retain the original seeded ordering throughout the search.
@@ -127,11 +150,15 @@ export const fillCrosswordTopology = (
       }
       if (domain.records.length !== 1) continue;
       const answer = domain.records[0].answer;
-      // A forced answer excludes its spelling and obvious inflections elsewhere.
+      // Only these exact spellings can violate the all-different/variant rule.
+      const forbidden = new Set([answer, ...suffixes.map(suffix => answer + suffix),
+        ...suffixes.filter(suffix => answer.endsWith(suffix)).map(suffix => answer.slice(0, -suffix.length))]);
       for (let other = 0; other < domains.length; other++) {
         if (other === index || Math.abs(domains[other].masks.length - answer.length) > 2) continue;
-        if (!restrict(other, record =>
-          record.answer !== answer && !areNearDuplicateCrosswordAnswers(record.answer, answer))) return false;
+        const affected = [...forbidden].some(word => word.length === domains[other].masks.length &&
+          contains(domains[other], word));
+        if (budget.remaining === 0) return false;
+        if (affected && !restrict(other, record => !forbidden.has(record.answer))) return false;
       }
     }
     return true;
@@ -169,20 +196,23 @@ export const fillCrosswordTopology = (
   return { solution: letters.join(""), answers };
 };
 
-const readTopology = (blocks: readonly boolean[], width: number, height: number): CrosswordTopology | null => {
-  const rows = Array.from({ length: height }, (_, row) =>
-    blocks.slice(row * width, (row + 1) * width).map(block => block ? "#" : ".").join(""));
-  try {
-    return buildCrosswordTopology(rows);
-  } catch {
-    // Proposed block placement may introduce a short run or disconnected area.
-    return null;
-  }
-};
+const readTopology = (blocks: readonly boolean[], width: number, height: number): CrosswordTopology =>
+  buildCrosswordTopology(Array.from({ length: height }, (_, row) =>
+    blocks.slice(row * width, (row + 1) * width).map(block => block ? "#" : ".").join("")));
 
-// Produce valid candidate geometries lazily. Symmetry is an aesthetic
-// preference, not a requirement; periodic asymmetric attempts broaden the
-// search space, notably for even and narrow rectangular dimensions.
+// A generated board must use its requested dimensions, not pad a smaller
+// puzzle with an entirely blocked exterior row or column.
+const spansBoard = (blocks: readonly boolean[], width: number, height: number): boolean =>
+  blocks.slice(0, width).some(block => !block) &&
+  blocks.slice((height - 1) * width).some(block => !block) &&
+  blocks.some((block, cell) => !block && cell % width === 0) &&
+  blocks.some((block, cell) => !block && cell % width === width - 1);
+
+// Diversify topology before spending heavily on fill. Single-cell cuts tend
+// to preserve openness; compound cuts can create separated entry runs that
+// cannot be reached through individually valid intermediate masks. Prefer
+// rotational symmetry, with occasional asymmetric attempts for narrow/even
+// boards. All accepted masks use the same structural validity predicate.
 export function* generateCrosswordTopologies(
   width: number,
   height: number,
@@ -194,29 +224,77 @@ export function* generateCrosswordTopologies(
       !Number.isSafeInteger(width * height) || width * height > 441) {
     throw new Error("Invalid crossword dimensions.");
   }
+  if (!Number.isSafeInteger(maxAttempts) || maxAttempts < 0) throw new Error("Invalid topology attempt budget.");
   const area = width * height;
   const seen = new Set<string>();
+  if (![...availableLengths].some(length => length >= 3 && length <= Math.min(width, height))) return;
   for (let attempt = 0; attempt < maxAttempts; attempt++) {
-    const symmetric = attempt % 3 !== 2;
+    const compound = attempt % 3 !== 0;
+    const symmetric = attempt % 4 !== 3;
     const blocks = Array<boolean>(area).fill(false);
-    const positions = shuffleCrosswordCandidates(
-      Array.from({ length: symmetric ? Math.ceil(area / 2) : area }, (_, index) => index), random);
-    const target = Math.floor(area * (0.21 + random() * 0.08));
+    const target = Math.floor(area * (compound ? 0.22 + random() * 0.16 : 0.21 + random() * 0.08));
+    const positions = shuffleCrosswordCandidates(Array.from({ length: area }, (_, index) => index), random);
     let count = 0;
-    for (const cell of positions) {
-      const mirror = symmetric ? area - 1 - cell : cell;
-      const added = cell === mirror ? 1 : 2;
-      if (count + added > target) continue;
-      blocks[cell] = blocks[mirror] = true;
-      if (readTopology(blocks, width, height)) count += added;
-      else blocks[cell] = blocks[mirror] = false;
+    const propose = (cell: number, cutWidth: number, cutHeight: number) => {
+      const row = Math.floor(cell / width);
+      const col = cell % width;
+      const added = new Set<number>();
+      for (let y = row; y < Math.min(height, row + cutHeight); y++) {
+        for (let x = col; x < Math.min(width, col + cutWidth); x++) {
+          const index = y * width + x;
+          if (!blocks[index]) added.add(index);
+          const mirror = area - 1 - index;
+          if (symmetric && !blocks[mirror]) added.add(mirror);
+        }
+      }
+      if (!added.size || count + added.size > target) return;
+      for (const index of added) blocks[index] = true;
+      if (isCrosswordMaskValid(blocks, width, height) && spansBoard(blocks, width, height)) count += added.size;
+      else for (const index of added) blocks[index] = false;
+    };
+    // Random compound proposals first, then single-cell refinement. Each
+    // attempt has a fixed linear proposal cap; no unbounded geometry retries.
+    if (compound) {
+      for (const cell of positions) propose(cell, 1 + Math.floor(random() * 3), 1 + Math.floor(random() * 3));
     }
+    for (const cell of positions) propose(cell, 1, 1);
     const topology = readTopology(blocks, width, height);
-    if (!topology || count === 0 ||
-        topology.entries.some(entry => !availableLengths.has(entry.cells.length))) continue;
+    if (!count || topology.entries.some(entry => !availableLengths.has(entry.cells.length))) continue;
     const key = blocks.map(block => block ? "#" : ".").join("");
     if (seen.has(key)) continue;
     seen.add(key);
     yield topology;
   }
+  // A completely open mask is legal. It is particularly useful for the
+  // smallest dimensions, where no connected, fully checked cut may exist.
+  // Use it when no eligible blocked geometry was found.
+  if (maxAttempts > 0 && !seen.size && availableLengths.has(width) && availableLengths.has(height)) {
+    yield readTopology(Array<boolean>(area).fill(false), width, height);
+  }
 }
+
+export type CrosswordConstruction = CrosswordFill & { topology: CrosswordTopology };
+
+// Shared portfolio policy for both curated and procedural topologies. A
+// difficult layout must not consume all the puzzle's construction allowance.
+export const findCrosswordFill = (
+  topologies: Iterable<CrosswordTopology>,
+  byLength: ReadonlyMap<number, readonly CrosswordAnswer[]>,
+  budget: CrosswordSearchBudget,
+  visitsPerLayout: number,
+): CrosswordConstruction | null => {
+  if (!Number.isSafeInteger(budget.remaining) || budget.remaining < 0 ||
+      !Number.isSafeInteger(visitsPerLayout) || visitsPerLayout <= 0) {
+    throw new Error("Invalid crossword construction budget.");
+  }
+  if (!budget.remaining) return null;
+  for (const topology of topologies) {
+    const allowance = Math.min(budget.remaining, visitsPerLayout);
+    const local = { remaining: allowance };
+    const result = fillCrosswordTopology(topology, byLength, local);
+    budget.remaining -= allowance - local.remaining;
+    if (result) return { topology, ...result };
+    if (!budget.remaining) break;
+  }
+  return null;
+};
