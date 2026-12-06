@@ -189,7 +189,7 @@ export const fillCrosswordTopology = (
   if (!propagate(initial, initial.map((_, index) => index))) return null;
   const answers = search(initial);
   if (!answers) return null;
-  const letters = blocks.map(block => block ? "#" : "");
+  const letters: string[] = blocks.map(block => block ? "#" : "");
   entries.forEach((entry, index) => entry.cells.forEach((cell, position) => {
     letters[cell] = answers[index].answer[position];
   }));
