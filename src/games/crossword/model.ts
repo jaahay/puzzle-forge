@@ -35,6 +35,59 @@ export type CrosswordBoard = Omit<CrosswordTopology, "entries"> & {
   checksum: string;
 };
 
+// A valid mask has exactly one nonempty connected playable region and
+// no maximal Across or Down run shorter than three. Checking runs in both
+// directions also establishes that every playable cell is fully checked.
+// Keep this lightweight: topology construction tests many proposed masks.
+export const isCrosswordMaskValid = (blocks: readonly boolean[], width: number, height: number): boolean => {
+  if (!Number.isInteger(width) || !Number.isInteger(height) || width < 3 || height < 3 ||
+      blocks.length !== width * height) return false;
+  let open = 0;
+  let first = -1;
+  for (let row = 0; row < height; row++) {
+    let run = 0;
+    for (let col = 0; col <= width; col++) {
+      const cell = row * width + col;
+      if (col < width && !blocks[cell]) {
+        if (first < 0) first = cell;
+        open++;
+        run++;
+      } else {
+        if (run > 0 && run < 3) return false;
+        run = 0;
+      }
+    }
+  }
+  if (first < 0) return false;
+  for (let col = 0; col < width; col++) {
+    let run = 0;
+    for (let row = 0; row <= height; row++) {
+      if (row < height && !blocks[row * width + col]) run++;
+      else {
+        if (run > 0 && run < 3) return false;
+        run = 0;
+      }
+    }
+  }
+  // The one traversal also rejects disconnected fully checked islands.
+  const seen = new Uint8Array(blocks.length);
+  const queue = [first];
+  seen[first] = 1;
+  const visit = (cell: number) => {
+    if (cell < 0 || cell >= blocks.length || blocks[cell] || seen[cell]) return;
+    seen[cell] = 1;
+    queue.push(cell);
+  };
+  for (let cursor = 0; cursor < queue.length; cursor++) {
+    const cell = queue[cursor];
+    visit(cell - width);
+    visit(cell + width);
+    if (cell % width > 0) visit(cell - 1);
+    if (cell % width < width - 1) visit(cell + 1);
+  }
+  return queue.length === open;
+};
+
 // Read maximal runs; number shared Across/Down starts only once.
 export const buildCrosswordTopology = (rows: readonly string[]): CrosswordTopology => {
   const height = rows.length;
@@ -43,9 +96,11 @@ export const buildCrosswordTopology = (rows: readonly string[]): CrosswordTopolo
     throw new Error("Malformed crossword layout.");
   }
   const blocks = [...rows.join("")].map(cell => cell === "#");
+  if (!isCrosswordMaskValid(blocks, width, height)) {
+    throw new Error("Crossword layout must be connected, fully checked and have entries of at least three letters.");
+  }
   const numbers: (number | null)[] = blocks.map(() => null);
   const entries: CrosswordEntry[] = [];
-  const coverage = blocks.map(() => 0);
   let number = 0;
   for (let cell = 0; cell < blocks.length; cell++) {
     if (blocks[cell]) continue;
@@ -60,33 +115,9 @@ export const buildCrosswordTopology = (rows: readonly string[]): CrosswordTopolo
       for (let i = cell; i < blocks.length && !blocks[i]
           && (direction === "down" || Math.floor(i / width) === Math.floor(cell / width)); i += step) {
         cells.push(i);
-        coverage[i]++;
       }
-      if (cells.length < 3) throw new Error("Crossword entries must contain at least three letters.");
       entries.push({ number, direction, cells });
     }
-  }
-  if (!entries.length || blocks.some((block, cell) => !block && coverage[cell] !== 2)) {
-    throw new Error("Crossword layout must be fully checked.");
-  }
-
-  // Fully checked islands are still disconnected; require one playable region.
-  const first = blocks.findIndex(block => !block);
-  const seen = new Set([first]);
-  const queue = [first];
-  for (let cursor = 0; cursor < queue.length; cursor++) {
-    const i = queue[cursor];
-    const neighbors = [i - width, i + width];
-    if (i % width > 0) neighbors.push(i - 1);
-    if (i % width < width - 1) neighbors.push(i + 1);
-    for (const neighbor of neighbors) {
-      if (neighbor < 0 || neighbor >= blocks.length || blocks[neighbor] || seen.has(neighbor)) continue;
-      seen.add(neighbor);
-      queue.push(neighbor);
-    }
-  }
-  if (seen.size !== blocks.filter(block => !block).length) {
-    throw new Error("Crossword layout is disconnected.");
   }
   return { width, height, blocks, numbers, entries };
 };
