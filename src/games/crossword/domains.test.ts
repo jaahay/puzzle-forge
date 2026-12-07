@@ -10,7 +10,7 @@ const unlimited = () => true;
 const words = (domain: ReturnType<typeof createCrosswordDomain>) =>
   [...crosswordDomainRanks(domain)].map(rank => domain.index.records[rank].answer);
 
-describe("Indexed Crossword domains", () => {
+describe("Crossword candidate domains", () => {
   it("intersects positional postings without losing correlations or seeded order", () => {
     // More than eight survivors exercise posting-based support; the later
     // restriction crosses into direct small-domain support calculation.
@@ -43,6 +43,19 @@ describe("Indexed Crossword domains", () => {
     expect([...crosswordDomainRanks(reduced)]).toEqual(Array.from({ length: 36 }, (_, i) => i)
       .filter(rank => rank !== 0 && rank !== 32));
     expect(reduced.size).toBe(34);
+    // The posting spans rank 31 (the sign bit of its machine word)
+    // and the partial final word. Restriction must preserve both.
+    const tail = restrictCrosswordDomain(reduced, 1, mask("F"), unlimited)!;
+    expect([...crosswordDomainRanks(tail)]).toEqual([30, 31, 33, 34, 35]);
+    expect(tail.masks).toEqual([mask("A"), mask("F"), mask("ABDEF")]);
+    const narrowed = excludeCrosswordDomainAnswers(tail, [records[31].answer], unlimited)!;
+    expect([...crosswordDomainRanks(narrowed)]).toEqual([30, 33, 34, 35]);
+    expect(narrowed.masks).toEqual([mask("A"), mask("F"), mask("ADEF")]);
+    expect(chooseCrosswordDomainAnswer(narrowed, 31, unlimited)).toBeNull();
+    expect(firstCrosswordDomainAnswer(narrowed)).toBe(records[30]);
+    expect(words(restrictCrosswordDomain(narrowed, 2, mask("EF"), unlimited)!))
+      .toEqual([records[34].answer, records[35].answer]);
+    expect([...crosswordDomainRanks(tail)]).toEqual([30, 31, 33, 34, 35]);
     expect(chooseCrosswordDomainAnswer(reduced, 32, unlimited)).toBeNull();
     const selected = chooseCrosswordDomainAnswer(reduced, 35, unlimited)!;
     expect(selected.size).toBe(1);

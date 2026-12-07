@@ -9,12 +9,19 @@ type DomainIndex = {
   units: number;
 };
 
-export type CrosswordDomain = {
+type DomainBase = {
   index: DomainIndex;
-  bits: bigint;
   size: number;
   masks: readonly number[];
 };
+
+type IndexedDomain = DomainBase & { bits: bigint };
+type SparseDomain = DomainBase & { ranks: readonly number[] };
+export type CrosswordDomain = IndexedDomain | SparseDomain;
+
+// A small subset no longer benefits from vocabulary-wide set operations.
+// Domains only shrink along a branch, so conversion is one-way.
+const sparseLimit = 8;
 
 type Spend = (units: number) => boolean;
 const letterIndex = (answer: string, position: number) => answer.charCodeAt(position) - 65;
@@ -32,59 +39,79 @@ function* ranks(bits: bigint): IterableIterator<number> {
   }
 }
 
-export const crosswordDomainRanks = (domain: CrosswordDomain): IterableIterator<number> => ranks(domain.bits);
+export const crosswordDomainRanks = (domain: CrosswordDomain): IterableIterator<number> =>
+  "ranks" in domain ? domain.ranks[Symbol.iterator]() : ranks(domain.bits);
 
 // Input is a nonempty length group of unique, approved A-Z grid forms.
 export const createCrosswordDomain = (records: readonly CrosswordAnswer[]): CrosswordDomain => {
   const length = records[0].answer.length;
-  const positions = Array.from({ length }, () => Array<bigint>(26).fill(0n));
+  const units = Math.ceil(records.length / 32);
+  // Build in mutable machine words: repeated BigInt OR during indexing
+  // would copy a growing immutable posting for every candidate.
+  const words = Array.from({ length }, () =>
+    Array.from({ length: 26 }, () => new Uint32Array(units)));
   const masks = Array<number>(length).fill(0);
   const byAnswer = new Map<string, number>();
   records.forEach((record, rank) => {
-    const bit = rankBit(rank);
+    const word = rank >>> 5;
+    const bit = 1 << (rank & 31);
     byAnswer.set(record.answer, rank);
     for (let position = 0; position < length; position++) {
       const letter = letterIndex(record.answer, position);
-      positions[position][letter] |= bit;
+      words[position][letter][word] |= bit;
       masks[position] |= 1 << letter;
     }
   });
-  return {
-    index: { records, positions, byAnswer, units: Math.ceil(records.length / 32) },
-    bits: rankBit(records.length) - 1n,
-    size: records.length,
-    masks,
-  };
+  // Convert each completed little-endian posting once; preserve rank zero
+  // as the least significant bit, including partial final machine words.
+  const positions = words.map(row => row.map(posting => BigInt("0x" +
+    Array.from(posting).reverse().map(word => word.toString(16).padStart(8, "0")).join(""))));
+  const index = { records, positions, byAnswer, units };
+  const base = { index, size: records.length, masks };
+  return records.length <= sparseLimit
+    ? { ...base, ranks: records.map((_, rank) => rank) }
+    : { ...base, bits: rankBit(records.length) - 1n };
+};
+
+const fromRanks = (index: DomainIndex, ranks: readonly number[], spend: Spend): SparseDomain | null => {
+  if (!ranks.length) return null;
+  const length = index.records[0].answer.length;
+  if (!spend(ranks.length * length)) return null;
+  const masks = Array<number>(length).fill(0);
+  for (const rank of ranks) {
+    const answer = index.records[rank].answer;
+    for (let position = 0; position < length; position++) {
+      masks[position] |= 1 << letterIndex(answer, position);
+    }
+  }
+  return { index, ranks, size: ranks.length, masks };
+};
+
+const filterSparse = (domain: SparseDomain, keep: (rank: number) => boolean, spend: Spend): CrosswordDomain | null => {
+  if (!spend(domain.size)) return null;
+  const survivors = domain.ranks.filter(keep);
+  return survivors.length === domain.size ? domain : fromRanks(domain.index, survivors, spend);
 };
 
 // A domain can only lose candidates. Intersect its bitset with the immutable
 // positional postings to recover exact support, checking only letters that
-// were previously possible. Small domains are cheaper to inspect directly.
-const withBits = (domain: CrosswordDomain, bits: bigint, spend: Spend): CrosswordDomain | null => {
+// were previously possible. Convert small subsets into explicit ranks.
+const withBits = (domain: IndexedDomain, bits: bigint, spend: Spend): CrosswordDomain | null => {
   if (!bits) return null;
   if (bits === domain.bits) return domain;
   const { index } = domain;
   if (!spend(index.units)) return null;
   let size = 0;
   for (const digit of bits.toString(16)) size += popcounts[Number.parseInt(digit, 16)];
+  if (size <= sparseLimit) return fromRanks(index, [...ranks(bits)], spend);
   const masks = Array<number>(domain.masks.length).fill(0);
-  if (size <= 8) {
-    if (!spend(size * masks.length)) return null;
-    for (const rank of ranks(bits)) {
-      const answer = index.records[rank].answer;
-      for (let position = 0; position < masks.length; position++) {
-        masks[position] |= 1 << letterIndex(answer, position);
-      }
-    }
-  } else {
-    for (let position = 0; position < masks.length; position++) {
-      let possible = domain.masks[position];
-      while (possible) {
-        const bit = possible & -possible;
-        possible &= possible - 1;
-        if (!spend(index.units)) return null;
-        if (bits & index.positions[position][31 - Math.clz32(bit)]) masks[position] |= bit;
-      }
+  for (let position = 0; position < masks.length; position++) {
+    let possible = domain.masks[position];
+    while (possible) {
+      const bit = possible & -possible;
+      possible &= possible - 1;
+      if (!spend(index.units)) return null;
+      if (bits & index.positions[position][31 - Math.clz32(bit)]) masks[position] |= bit;
     }
   }
   return { index, bits, size, masks };
@@ -98,6 +125,8 @@ export const restrictCrosswordDomain = (
   if (!retained) return null;
   const removed = supported & ~allowed;
   if (!removed) return domain;
+  if ("ranks" in domain) return filterSparse(domain, rank =>
+    (allowed & (1 << letterIndex(domain.index.records[rank].answer, position))) !== 0, spend);
   const countLetters = (mask: number) => {
     let count = 0;
     for (; mask; mask &= mask - 1) count++;
@@ -123,6 +152,8 @@ export const restrictCrosswordDomain = (
 export const excludeCrosswordDomainAnswers = (
   domain: CrosswordDomain, answers: readonly string[], spend: Spend,
 ): CrosswordDomain | null => {
+  if ("ranks" in domain) return filterSparse(domain,
+    rank => !answers.includes(domain.index.records[rank].answer), spend);
   let excluded = 0n;
   for (const answer of answers) {
     const rank = domain.index.byAnswer.get(answer);
@@ -135,7 +166,11 @@ export const excludeCrosswordDomainAnswers = (
 
 export const chooseCrosswordDomainAnswer = (
   domain: CrosswordDomain, rank: number, spend: Spend,
-): CrosswordDomain | null => withBits(domain, domain.bits & rankBit(rank), spend);
+): CrosswordDomain | null => {
+  const present = "ranks" in domain ? domain.ranks.includes(rank) : Boolean(domain.bits & rankBit(rank));
+  if (!present) return null;
+  return domain.size === 1 ? domain : fromRanks(domain.index, [rank], spend);
+};
 
 export const firstCrosswordDomainAnswer = (domain: CrosswordDomain): CrosswordAnswer =>
-  domain.index.records[ranks(domain.bits).next().value!];
+  domain.index.records[crosswordDomainRanks(domain).next().value!];
