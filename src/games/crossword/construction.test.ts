@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { createRandom } from "../shared";
-import { buildCrosswordTopology, isCrosswordMaskValid, type CrosswordAnswer } from "./model";
+import { buildCrosswordTopology, buildCrosswordTopologyFromMask, isCrosswordMaskValid, isCrosswordMaskValidAfterBlocking, type CrosswordAnswer } from "./model";
 import { areNearDuplicateCrosswordAnswers, fillCrosswordTopology, findCrosswordFill, generateCrosswordTopologies, describeCrosswordTopology } from "./construction";
 
 const record = (answer: string): CrosswordAnswer => ({
@@ -18,6 +18,30 @@ const byLength = (answers: readonly string[]) => {
 };
 
 describe("Rectangular Crossword construction", () => {
+  it("validates only affected runs without weakening the global geometry invariant", () => {
+    const fixtures = [
+      { width: 5, height: 5, cuts: [0, 24], valid: true },
+      { width: 5, height: 5, cuts: [2], valid: false },
+      { width: 5, height: 5, cuts: [10], valid: false },
+      { width: 7, height: 3, cuts: [3, 10, 17], valid: false },
+      { width: 3, height: 3, cuts: [0, 1, 2, 3, 4, 5, 6, 7, 8], valid: false },
+    ];
+    for (const { width, height, cuts, valid } of fixtures) {
+      const blocks = Array<boolean>(width * height).fill(false);
+      expect(isCrosswordMaskValid(blocks, width, height)).toBe(true);
+      for (const cell of cuts) blocks[cell] = true;
+      expect(isCrosswordMaskValidAfterBlocking(blocks, width, height, cuts)).toBe(valid);
+      expect(isCrosswordMaskValid(blocks, width, height)).toBe(valid);
+      if (valid) {
+        const topology = buildCrosswordTopologyFromMask(blocks, width, height);
+        const rows = Array.from({ length: height }, (_, row) =>
+          blocks.slice(row * width, (row + 1) * width).map(block => block ? "#" : ".").join(""));
+        expect(topology).toEqual(buildCrosswordTopology(rows));
+        blocks[0] = false;
+        expect(topology.blocks[0]).toBe(true);
+      }
+    }
+  });
   it("fills a rectangular, fully checked layout using approved-length candidates", () => {
     const topology = buildCrosswordTopology([
       "#...#", "....#", ".....", ".....", "#....", "#...#",

@@ -1,4 +1,4 @@
-import { buildCrosswordTopology, isCrosswordMaskValid, type CrosswordAnswer, type CrosswordTopology } from "./model";
+import { buildCrosswordTopologyFromMask, isCrosswordMaskValidAfterBlocking, type CrosswordAnswer, type CrosswordTopology } from "./model";
 import { createCrosswordDomain, restrictCrosswordDomain, excludeCrosswordDomainAnswers,
   chooseCrosswordDomainAnswer, firstCrosswordDomainAnswer, crosswordDomainRanks,
   type CrosswordDomain } from "./domains";
@@ -184,10 +184,6 @@ const fillPreparedTopology = (
   return { solution: letters.join(""), answers };
 };
 
-const readTopology = (blocks: readonly boolean[], width: number, height: number): CrosswordTopology =>
-  buildCrosswordTopology(Array.from({ length: height }, (_, row) =>
-    blocks.slice(row * width, (row + 1) * width).map(block => block ? "#" : ".").join("")));
-
 // A generated board must use its requested dimensions, not pad a smaller
 // puzzle with an entirely blocked exterior row or column.
 const spansBoard = (blocks: readonly boolean[], width: number, height: number): boolean =>
@@ -281,7 +277,7 @@ export function* generateCrosswordTopologies(
   let openPending = openEligible && maxAttempts > 0;
   const takeOpen = () => {
     openPending = false;
-    return readTopology(Array<boolean>(area).fill(false), width, height);
+    return buildCrosswordTopologyFromMask(Array<boolean>(area).fill(false), width, height);
   };
   if (![...availableLengths].some(length => length >= 3 && length <= Math.min(width, height))) return;
   for (let attempt = 0; attempt < maxAttempts; attempt++) {
@@ -311,7 +307,7 @@ export function* generateCrosswordTopologies(
       }
       if (!added.size || count + added.size > target) return;
       for (const index of added) blocks[index] = true;
-      if (isCrosswordMaskValid(blocks, width, height) && spansBoard(blocks, width, height)) count += added.size;
+      if (isCrosswordMaskValidAfterBlocking(blocks, width, height, added) && spansBoard(blocks, width, height)) count += added.size;
       else for (const index of added) blocks[index] = false;
     };
     // Random compound proposals first, then single-cell refinement. Each
@@ -320,11 +316,14 @@ export function* generateCrosswordTopologies(
       for (const cell of positions) propose(cell, 1 + Math.floor(random() * 3), 1 + Math.floor(random() * 3));
     }
     for (const cell of positions) propose(cell, 1, 1);
-    const topology = readTopology(blocks, width, height);
-    if (!count || topology.entries.some(entry => !availableLengths.has(entry.cells.length))) continue;
+    // The open mask has its own portfolio position. An identical blocked
+    // mask has the same geometry and length demand, regardless of its cuts.
+    if (!count) continue;
     const key = blocks.map(block => block ? "#" : ".").join("");
     if (seen.has(key)) continue;
     seen.add(key);
+    const topology = buildCrosswordTopologyFromMask(blocks, width, height);
+    if (topology.entries.some(entry => !availableLengths.has(entry.cells.length))) continue;
     batch.push(topology);
     if (batch.length === 3) {
       yield* takeBatch();

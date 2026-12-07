@@ -35,41 +35,22 @@ export type CrosswordBoard = Omit<CrosswordTopology, "entries"> & {
   checksum: string;
 };
 
-// A valid mask has exactly one nonempty connected playable region and
-// no maximal Across or Down run shorter than three. Checking runs in both
-// directions also establishes that every playable cell is fully checked.
-// Keep this lightweight: topology construction tests many proposed masks.
-export const isCrosswordMaskValid = (blocks: readonly boolean[], width: number, height: number): boolean => {
-  if (!Number.isInteger(width) || !Number.isInteger(height) || width < 3 || height < 3 ||
-      blocks.length !== width * height) return false;
-  let open = 0;
-  let first = -1;
-  for (let row = 0; row < height; row++) {
-    let run = 0;
-    for (let col = 0; col <= width; col++) {
-      const cell = row * width + col;
-      if (col < width && !blocks[cell]) {
-        if (first < 0) first = cell;
-        open++;
-        run++;
-      } else {
-        if (run > 0 && run < 3) return false;
-        run = 0;
-      }
+// The same run predicate is used for full validation and local block cuts.
+const hasValidRuns = (blocks: readonly boolean[], start: number, step: number, length: number): boolean => {
+  let run = 0;
+  for (let position = 0; position < length; position++) {
+    if (!blocks[start + position * step]) run++;
+    else {
+      if (run > 0 && run < 3) return false;
+      run = 0;
     }
   }
+  return run === 0 || run >= 3;
+};
+
+const hasConnectedOpenCells = (blocks: readonly boolean[], width: number): boolean => {
+  const first = blocks.indexOf(false);
   if (first < 0) return false;
-  for (let col = 0; col < width; col++) {
-    let run = 0;
-    for (let row = 0; row <= height; row++) {
-      if (row < height && !blocks[row * width + col]) run++;
-      else {
-        if (run > 0 && run < 3) return false;
-        run = 0;
-      }
-    }
-  }
-  // The one traversal also rejects disconnected fully checked islands.
   const seen = new Uint8Array(blocks.length);
   const queue = [first];
   seen[first] = 1;
@@ -85,7 +66,42 @@ export const isCrosswordMaskValid = (blocks: readonly boolean[], width: number, 
     if (cell % width > 0) visit(cell - 1);
     if (cell % width < width - 1) visit(cell + 1);
   }
-  return queue.length === open;
+  return blocks.every((blocked, cell) => blocked || seen[cell] === 1);
+};
+
+// A valid mask has one nonempty connected playable region and no maximal
+// Across or Down run shorter than three. Both directions are fully checked.
+export const isCrosswordMaskValid = (blocks: readonly boolean[], width: number, height: number): boolean => {
+  if (!Number.isInteger(width) || !Number.isInteger(height) || width < 3 || height < 3 ||
+      blocks.length !== width * height) return false;
+  for (let row = 0; row < height; row++) {
+    if (!hasValidRuns(blocks, row * width, 1, width)) return false;
+  }
+  for (let col = 0; col < width; col++) {
+    if (!hasValidRuns(blocks, col, width, height)) return false;
+  }
+  return hasConnectedOpenCells(blocks, width);
+};
+
+// Precondition: the previous mask was valid at these dimensions and
+// changedCells contains every newly blocked cell. Unchanged rows and columns
+// retain their valid runs; connectivity is global and still needs checking.
+export const isCrosswordMaskValidAfterBlocking = (
+  blocks: readonly boolean[], width: number, height: number, changedCells: Iterable<number>,
+): boolean => {
+  const rows = new Set<number>();
+  const cols = new Set<number>();
+  for (const cell of changedCells) {
+    rows.add(Math.floor(cell / width));
+    cols.add(cell % width);
+  }
+  for (const row of rows) {
+    if (!hasValidRuns(blocks, row * width, 1, width)) return false;
+  }
+  for (const col of cols) {
+    if (!hasValidRuns(blocks, col, width, height)) return false;
+  }
+  return hasConnectedOpenCells(blocks, width);
 };
 
 // Read maximal runs; number shared Across/Down starts only once.
@@ -95,10 +111,16 @@ export const buildCrosswordTopology = (rows: readonly string[]): CrosswordTopolo
   if (!width || !height || rows.some(row => row.length !== width || !/^[.#]+$/.test(row))) {
     throw new Error("Malformed crossword layout.");
   }
-  const blocks = [...rows.join("")].map(cell => cell === "#");
-  if (!isCrosswordMaskValid(blocks, width, height)) {
+  return buildCrosswordTopologyFromMask([...rows.join("")].map(cell => cell === "#"), width, height);
+};
+
+export const buildCrosswordTopologyFromMask = (
+  mask: readonly boolean[], width: number, height: number,
+): CrosswordTopology => {
+  if (!isCrosswordMaskValid(mask, width, height)) {
     throw new Error("Crossword layout must be connected, fully checked and have entries of at least three letters.");
   }
+  const blocks = [...mask];
   const numbers: (number | null)[] = blocks.map(() => null);
   const entries: CrosswordEntry[] = [];
   let number = 0;
