@@ -263,14 +263,12 @@ export const describeCrosswordTopology = (topology: CrosswordTopology) => {
   };
 };
 
-// Prefer openness and a balanced entry-length mix, rather than rewarding
-// every long entry equally. Dense crossing windows can be tightly coupled.
+// A modest preference for openness, longer entries and rotational symmetry.
 // No quality threshold or exclusion; the weights are exploratory. Compare
 // within a small seed-ordered batch, not across the entire search space.
 const topologyPreference = (topology: CrosswordTopology) => {
   const stats = describeCrosswordTopology(topology);
-  return stats.openFraction + stats.middleFraction * 0.25 - stats.denseWindowFraction * 0.5 +
-    (stats.rotationallySymmetric ? 0.05 : 0);
+  return stats.openFraction + (1 - stats.shortFraction) * 0.2 + (stats.rotationallySymmetric ? 0.05 : 0);
 };
 
 // Diversify topology before spending heavily on fill. Single-cell cuts tend
@@ -308,14 +306,13 @@ export function* generateCrosswordTopologies(
       yield* takeBatch();
       if (openPending) yield takeOpen();
     }
-    const compound = attempt % 3 === 1;
-    const distributed = attempt % 3 === 2;
+    const compound = attempt % 3 !== 0;
     const symmetric = attempt % 4 !== 3;
     const blocks = Array<boolean>(area).fill(false);
     const target = Math.floor(area * (compound ? 0.22 + random() * 0.16 : 0.21 + random() * 0.08));
     const positions = shuffleCrosswordCandidates(Array.from({ length: area }, (_, index) => index), random);
     let count = 0;
-    const propose = (cell: number, cutWidth: number, cutHeight: number, separate = false) => {
+    const propose = (cell: number, cutWidth: number, cutHeight: number) => {
       const row = Math.floor(cell / width);
       const col = cell % width;
       const added = new Set<number>();
@@ -328,18 +325,6 @@ export function* generateCrosswordTopologies(
         }
       }
       if (!added.size || count + added.size > target) return;
-      if (separate) {
-        // In this first pass, scatter interior interruptions before growing
-        // block clusters. An adjacent existing block would merge the cut.
-        for (const index of added) {
-          const y = Math.floor(index / width);
-          const x = index % width;
-          for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) {
-            if (y + dy >= 0 && y + dy < height && x + dx >= 0 && x + dx < width &&
-                blocks[(y + dy) * width + x + dx]) return;
-          }
-        }
-      }
       for (const index of added) blocks[index] = true;
       if (isCrosswordMaskValid(blocks, width, height) && spansBoard(blocks, width, height)) count += added.size;
       else for (const index of added) blocks[index] = false;
@@ -348,12 +333,6 @@ export function* generateCrosswordTopologies(
     // attempt has a fixed linear proposal cap; no unbounded geometry retries.
     if (compound) {
       for (const cell of positions) propose(cell, 1 + Math.floor(random() * 3), 1 + Math.floor(random() * 3));
-    } else if (distributed) {
-      for (const cell of positions) {
-        const row = Math.floor(cell / width);
-        const col = cell % width;
-        if (row >= 3 && row < height - 3 && col >= 3 && col < width - 3) propose(cell, 1, 1, true);
-      }
     }
     for (const cell of positions) propose(cell, 1, 1);
     const topology = readTopology(blocks, width, height);
