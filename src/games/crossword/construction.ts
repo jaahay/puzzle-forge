@@ -219,6 +219,7 @@ export const describeCrosswordTopology = (topology: CrosswordTopology) => {
   const { width, height, blocks, entries } = topology;
   const open = blocks.filter(block => !block).length;
   const short = entries.filter(entry => entry.cells.length === 3).length;
+  const middle = entries.filter(entry => entry.cells.length >= 4 && entry.cells.length <= 9).length;
   const lengths = new Map<number, number>();
   for (const entry of entries) lengths.set(entry.cells.length, (lengths.get(entry.cells.length) ?? 0) + 1);
   // Count single-link row/column seams as a descriptive proxy for narrow
@@ -234,9 +235,27 @@ export const describeCrosswordTopology = (topology: CrosswordTopology) => {
     for (let row = 0; row < height; row++) if (!blocks[row * width + col] && !blocks[row * width + col - 1]) links++;
     if (links === 1) narrowSeams++;
   }
+  // Four fully open rows crossing four fully open columns form a tightly
+  // coupled region of the constraint graph. Measure overlap, not a hard ban:
+  // large open regions and long answers are legitimate crossword features.
+  let denseWindows = 0;
+  for (let row = 0; row + 3 < height; row++) {
+    for (let col = 0; col + 3 < width; col++) {
+      let dense = true;
+      for (let dy = 0; dy < 4 && dense; dy++) {
+        for (let dx = 0; dx < 4; dx++) {
+          if (blocks[(row + dy) * width + col + dx]) { dense = false; break; }
+        }
+      }
+      if (dense) denseWindows++;
+    }
+  }
+  const windows = Math.max(0, width - 3) * Math.max(0, height - 3);
   return {
     openFraction: open / blocks.length,
     shortFraction: short / entries.length,
+    middleFraction: middle / entries.length,
+    denseWindowFraction: windows ? denseWindows / windows : 0,
     meanLength: entries.reduce((sum, entry) => sum + entry.cells.length, 0) / entries.length,
     rotationallySymmetric: blocks.every((block, cell) => block === blocks[blocks.length - 1 - cell]),
     narrowSeams,
@@ -244,12 +263,14 @@ export const describeCrosswordTopology = (topology: CrosswordTopology) => {
   };
 };
 
-// A modest preference for openness, longer entries and rotational symmetry.
+// Prefer openness and a balanced entry-length mix, rather than rewarding
+// every long entry equally. Dense crossing windows can be tightly coupled.
 // No quality threshold or exclusion; the weights are exploratory. Compare
 // within a small seed-ordered batch, not across the entire search space.
 const topologyPreference = (topology: CrosswordTopology) => {
   const stats = describeCrosswordTopology(topology);
-  return stats.openFraction + (1 - stats.shortFraction) * 0.2 + (stats.rotationallySymmetric ? 0.05 : 0);
+  return stats.openFraction + stats.middleFraction * 0.25 - stats.denseWindowFraction * 0.5 +
+    (stats.rotationallySymmetric ? 0.05 : 0);
 };
 
 // Diversify topology before spending heavily on fill. Single-cell cuts tend
@@ -287,13 +308,14 @@ export function* generateCrosswordTopologies(
       yield* takeBatch();
       if (openPending) yield takeOpen();
     }
-    const compound = attempt % 3 !== 0;
+    const compound = attempt % 3 === 1;
+    const distributed = attempt % 3 === 2;
     const symmetric = attempt % 4 !== 3;
     const blocks = Array<boolean>(area).fill(false);
     const target = Math.floor(area * (compound ? 0.22 + random() * 0.16 : 0.21 + random() * 0.08));
     const positions = shuffleCrosswordCandidates(Array.from({ length: area }, (_, index) => index), random);
     let count = 0;
-    const propose = (cell: number, cutWidth: number, cutHeight: number) => {
+    const propose = (cell: number, cutWidth: number, cutHeight: number, separate = false) => {
       const row = Math.floor(cell / width);
       const col = cell % width;
       const added = new Set<number>();
@@ -306,6 +328,18 @@ export function* generateCrosswordTopologies(
         }
       }
       if (!added.size || count + added.size > target) return;
+      if (separate) {
+        // In this first pass, scatter interior interruptions before growing
+        // block clusters. An adjacent existing block would merge the cut.
+        for (const index of added) {
+          const y = Math.floor(index / width);
+          const x = index % width;
+          for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) {
+            if (y + dy >= 0 && y + dy < height && x + dx >= 0 && x + dx < width &&
+                blocks[(y + dy) * width + x + dx]) return;
+          }
+        }
+      }
       for (const index of added) blocks[index] = true;
       if (isCrosswordMaskValid(blocks, width, height) && spansBoard(blocks, width, height)) count += added.size;
       else for (const index of added) blocks[index] = false;
@@ -314,6 +348,12 @@ export function* generateCrosswordTopologies(
     // attempt has a fixed linear proposal cap; no unbounded geometry retries.
     if (compound) {
       for (const cell of positions) propose(cell, 1 + Math.floor(random() * 3), 1 + Math.floor(random() * 3));
+    } else if (distributed) {
+      for (const cell of positions) {
+        const row = Math.floor(cell / width);
+        const col = cell % width;
+        if (row >= 3 && row < height - 3 && col >= 3 && col < width - 3) propose(cell, 1, 1, true);
+      }
     }
     for (const cell of positions) propose(cell, 1, 1);
     const topology = readTopology(blocks, width, height);

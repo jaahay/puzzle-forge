@@ -213,6 +213,19 @@ describe("Construction portfolio recovery", () => {
     expect(budget.remaining).toBe(0);
   });
 
+  it("measures dense crossing regions consistently across transposed masks", () => {
+    const open = buildCrosswordTopology([".....", ".....", ".....", "....."]);
+    expect(describeCrosswordTopology(open).denseWindowFraction).toBe(1);
+    expect(describeCrosswordTopology(open).middleFraction).toBe(1);
+    const rows = ["#...#", "....#", ".....", ".....", "#....", "#...#"];
+    const original = buildCrosswordTopology(rows);
+    const transposed = buildCrosswordTopology(Array.from({ length: rows[0].length }, (_, col) =>
+      rows.map(row => row[col]).join("")));
+    expect(describeCrosswordTopology(original)).toEqual(describeCrosswordTopology(transposed));
+    expect(describeCrosswordTopology(original).denseWindowFraction).toBeLessThan(1);
+    expect(describeCrosswordTopology(buildCrosswordTopology(["...", "...", "..."])).denseWindowFraction).toBe(0);
+  });
+
   it("describes topology without inventing an editorial quality verdict", () => {
     const topology = buildCrosswordTopology(["#...#", "....#", ".....", ".....", "#....", "#...#"]);
     const stats = describeCrosswordTopology(topology);
