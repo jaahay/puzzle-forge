@@ -4,7 +4,7 @@
 
 Puzzle Forge should offer generous, trustworthy English vocabulary without maintaining a word-by-word database. Licensed external lexical datasets are **source assets**, acquired and transformed offline in the same spirit as the artwork ingestion pipeline. The deployed browser application consumes small, same-origin derivatives, not upstream dictionary services.
 
-This contract serves **Word Guess**, **Word Search**, and **Crossword (Mini first)**. It can support further word games later, but does not require a universal word-game engine. A valid spelling is not necessarily a fair answer, appropriate themed word, or useful crossword fill.
+This contract serves **Word Guess**, **Word Search**, and **Crossword**. It can support further word games later, but does not require a universal word-game engine. A valid spelling is not necessarily a fair answer, appropriate themed word, or useful crossword fill.
 
 ## Source acquisition and rights
 
@@ -42,7 +42,7 @@ Separate the concerns:
 - **Word-sense eligibility**: meaning-specific theme membership or clue applicability. For example, CRANE can be a bird or a lifting machine; theme selection must not blindly attach to the spelling.
 - **Crossword content**: reviewed clue–answer pairs, with provenance for externally sourced clues. Lexical definitions can assist construction but do not automatically constitute good crossword clues.
 
-The compiled asset format should be as simple as the consumer needs. A Word Guess length-specific accepted-word list does not need definitions, pronunciations, or the entire WordNet graph. Word Search can consume theme-specific sets. Mini Crossword can consume curated clue/grid material. Share normalizing utilities only when they genuinely reduce duplication.
+The compiled asset format should be as simple as the consumer needs. A Word Guess length-specific accepted-word list does not need definitions, pronunciations, or the entire WordNet graph. Word Search can consume theme-specific sets. Crossword consumes curated clue-bearing records partitioned by answer length. Share normalizing utilities only when they genuinely reduce duplication.
 
 ### Word Guess
 
@@ -54,7 +54,7 @@ Select familiar, meaningfully themed words. Difficulty changes directional/spati
 
 ### Crossword
 
-Pursue 100,000+ distinct clue-bearing, construction-eligible grid forms, with broad offline acquisition unconstrained by the current grid sizes. Preserve natural expressions and senses independently of their normalized grid representation; names, slang, colloquialisms and multiword expressions are welcome when fair. Candidate inventories, approved crossword content and other puzzle eligibility remain separate. The compiled Mini bank remains small until reviewed content is integrated. Use original, source-grounded AI-assisted editorial enrichment at scale, and reject forced obscure fill; cross-checked spellings alone are insufficient proof of quality. Do not scrape copyrighted published crossword clues or require live clue generation. See [Crossword design](crossword-design.md#lexical-content-architecture) for the editorial and construction model.
+Pursue 100,000+ distinct clue-bearing, construction-eligible grid forms, with broad offline acquisition unconstrained by the current grid sizes. Preserve natural expressions and senses independently of their normalized grid representation; names, slang, colloquialisms and multiword expressions are welcome when fair. Candidate inventories, approved crossword content and other puzzle eligibility remain separate. Publish the approved corpus by construction-supported answer length; keep longer forms in the offline editorial inventory. Load only lengths that can occur in the requested board, with immutable indexes reused within the worker. Use original, source-grounded AI-assisted editorial enrichment at scale, and reject forced obscure fill; cross-checked spellings alone are insufficient proof of quality. Do not scrape copyrighted published crossword clues or require live clue generation. See [Crossword design](crossword-design.md#lexical-content-architecture) for the editorial and construction model.
 
 ## Client loading and runtime identity
 
@@ -69,7 +69,7 @@ The canonical puzzle URL **already includes its random seed**, together with the
 1. Establish and test licensed source ingestion, attribution, deterministic derivatives, and source/asset provenance. Choose an actual archive only after verifying its contents.
 2. Integrate a broad accepted-guess bank and familiar answer selection into Word Guess; ensure answer-aware baseline integrity. Verify representative everyday guesses across word lengths, editorial exceptions, deterministic generation, and failure/recovery.
 3. Add Word Search with small curated themes over the same lexical foundation, and test placement quality plus pointer/touch/keyboard selection.
-4. Add Mini Crossword using validated clue–answer content, deterministic construction/selection, and conventional Across/Down navigation.
+4. Add Crossword using validated clue–answer content, deterministic construction/selection, and conventional Across/Down navigation.
 5. Reassess transfer size and startup effects with built assets and a network waterfall. Optimize only where the measured cost matters.
 
 The completion criterion is a playable, fair product: broad guess acceptance, coherent themes and clues, reproducible seeded puzzles, minimal initial download, and rights that can be explained and verified. No dictionary-release migration or runtime version-control feature is part of this work.

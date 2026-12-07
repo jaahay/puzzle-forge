@@ -12,7 +12,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "assets/lexicon"
 EDITORIAL = ASSETS / "crossword"
-OUTPUT = ROOT / "public/lexicon/crossword/mini-clues.json"
+OUTPUT = ROOT / "public/lexicon/crossword/banks"
+MAX_RUNTIME_LENGTH = 15
 
 
 def read_json(path):
@@ -88,6 +89,31 @@ def compile_bank(rows):
         ]}
         for answer in sorted(bank)
     ]
+
+
+def runtime_banks(corpus):
+    """Project approved records into independently loadable construction lengths."""
+    banks = {length: [] for length in range(3, MAX_RUNTIME_LENGTH + 1)}
+    for record in corpus:
+        length = len(record["answer"])
+        if length in banks:
+            banks[length].append(record)
+    return banks
+
+
+def publish_runtime_banks(corpus, verify=False):
+    banks = runtime_banks(corpus)
+    if not verify:
+        OUTPUT.mkdir(parents=True, exist_ok=True)
+    for length, records in banks.items():
+        path = OUTPUT / f"{length}.json"
+        encoded = (json.dumps(records, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf8")
+        if verify:
+            if path.read_bytes() != encoded:
+                raise ValueError(f"Compiled Crossword asset differs: {path.name}; regenerate it.")
+        else:
+            path.write_bytes(encoded)
+    return [record for records in banks.values() for record in records]
 
 
 def draft_queue(entries, synsets, familiarity, admitted_forms):
@@ -266,14 +292,8 @@ def main():
     if args.archive:
         inspect_archive(args.archive, manifest, rows, args.candidates, args.drafts,
                         {record["answer"] for record in corpus})
-    bank = [record for record in corpus if 3 <= len(record["answer"]) <= 5]
     print(f"{len(corpus)} distinct editorial grid forms across all lengths.")
-    encoded = (json.dumps(bank, ensure_ascii=False, indent=2) + "\n").encode("utf8")
-    if args.verify:
-        if OUTPUT.read_bytes() != encoded:
-            raise ValueError("Compiled Crossword asset differs; regenerate it.")
-    else:
-        OUTPUT.write_bytes(encoded)
+    bank = publish_runtime_banks(corpus, verify=args.verify)
     print(f"{len(bank)} answers, {sum(len(r['senses']) for r in bank)} senses, "
           f"{sum(len(s['clues']) for r in bank for s in r['senses'])} clues.")
 

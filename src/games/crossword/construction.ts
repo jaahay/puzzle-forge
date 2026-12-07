@@ -52,16 +52,17 @@ type Vocabulary = ReadonlyMap<number, readonly CrosswordAnswer[]>;
 
 // A prepared vocabulary owns only immutable, seed-independent knowledge.
 // Search-specific permutations and reduced domains never enter this cache.
-export class CrosswordVocabulary {
-  private readonly initial = new Map<number, CrosswordDomain>();
+const initialDomains = new WeakMap<readonly CrosswordAnswer[], CrosswordDomain>();
 
+export class CrosswordVocabulary {
   constructor(readonly byLength: Vocabulary) {}
 
   domain(length: number): CrosswordDomain {
-    let domain = this.initial.get(length);
+    const records = this.byLength.get(length)!;
+    let domain = initialDomains.get(records);
     if (!domain) {
-      domain = createCrosswordDomain(this.byLength.get(length)!);
-      this.initial.set(length, domain);
+      domain = createCrosswordDomain(records);
+      initialDomains.set(records, domain);
     }
     return domain;
   }

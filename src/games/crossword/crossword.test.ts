@@ -1,3 +1,4 @@
+import { readCrosswordTestBank } from "./testBank";
 import { readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { buildCrosswordTopology } from "./model";
@@ -5,7 +6,7 @@ import { parseCrosswordClueBank } from "./clues";
 import { prepareCrosswordBank } from "./bank";
 import { areNearDuplicateCrosswordAnswers, generateCrossword } from "./generate";
 
-const bank = parseCrosswordClueBank(JSON.parse(readFileSync(new URL("../../../public/lexicon/crossword/mini-clues.json", import.meta.url), "utf8")));
+const bank = parseCrosswordClueBank(readCrosswordTestBank());
 
 describe("Crossword topology", () => {
   it("numbers starts in reading order, sharing a number across directions", () => {

@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { readCrosswordTestBank } from "../games/crossword/testBank";
 import { describe, expect, it } from "vitest";
 import { getPuzzleDefinition, isGeneratable } from "../catalog/puzzleCatalog";
 import { generatePuzzle } from "../games/registry";
@@ -16,7 +16,7 @@ import { buildPersistedPuzzleSession, restorePuzzleSessionFromPersisted } from "
 import { formatPuzzleShareProgress, getPuzzleShareResource } from "./puzzleShare";
 import { initialSolitaireStats } from "./session";
 
-const bank: unknown = JSON.parse(readFileSync(new URL("../../public/lexicon/crossword/mini-clues.json", import.meta.url), "utf8"));
+const bank: unknown = readCrosswordTestBank();
 const identity = resolveGenerationIdentity({
   puzzleId: "crossword", currentPuzzle: null,
   runtimeSettings: { seed: "crossword-integration", width: 9, height: 9, difficulty: "Hard",
