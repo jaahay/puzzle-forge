@@ -34,6 +34,20 @@ describe("Crossword candidate domains", () => {
     expect(restrictCrosswordDomain(original, 0, mask("A"), () => false)).toBeNull();
   });
 
+  it("preserves exact supports after indexed restriction and targeted exclusions", () => {
+    const records = ["ABCA", "ABCB", "ABCC", "ABDA", "ABDB", "ABDC",
+      "ACCA", "ACCB", "ACCC", "ACDA", "ACDB", "ACDC", "ADZZ", "AEXX"].map(record);
+    const original = createCrosswordDomain(records);
+    const restricted = restrictCrosswordDomain(original, 1, mask("BCD"), unlimited)!;
+    expect(restricted.size).toBe(13);
+    expect(restricted.masks).toEqual([mask("A"), mask("BCD"), mask("CDZ"), mask("ABCZ")]);
+    const reduced = excludeCrosswordDomainAnswers(restricted, ["ADZZ", "AEXX", "ABCA"], unlimited)!;
+    expect(reduced.size).toBe(11);
+    expect(words(reduced)).toEqual(records.slice(1, 12).map(item => item.answer));
+    expect(reduced.masks).toEqual([mask("A"), mask("BC"), mask("CD"), mask("ABC")]);
+    expect(original.masks).toEqual([mask("A"), mask("BCDE"), mask("CDXZ"), mask("ABCXZ")]);
+  });
+
   it("excludes exact spellings and chooses ranks across a machine-word boundary", () => {
     const records = Array.from({ length: 36 }, (_, i) =>
       record("A" + String.fromCharCode(65 + Math.floor(i / 6)) + String.fromCharCode(65 + i % 6)));

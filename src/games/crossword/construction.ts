@@ -76,9 +76,16 @@ const fillPreparedTopology = (
   if (!Number.isSafeInteger(budget.remaining) || budget.remaining < 0) throw new Error("Invalid crossword search budget.");
   if (!budget.remaining) return null;
   const { entries, blocks } = topology;
-  const demand = new Map<number, number>();
-  for (const entry of entries) demand.set(entry.cells.length, (demand.get(entry.cells.length) ?? 0) + 1);
-  for (const [length, count] of demand) if ((byLength.get(length)?.length ?? 0) < count) return null;
+  const entriesByLength = new Map<number, number[]>();
+  entries.forEach((entry, index) => {
+    const length = entry.cells.length;
+    const group = entriesByLength.get(length) ?? [];
+    group.push(index);
+    entriesByLength.set(length, group);
+  });
+  for (const [length, group] of entriesByLength) {
+    if ((byLength.get(length)?.length ?? 0) < group.length) return null;
+  }
   const crossings = buildCrossings(topology);
   const spend = (count: number) => {
     if (budget.remaining < count) {
@@ -92,9 +99,17 @@ const fillPreparedTopology = (
 
   // Domains are immutable values. Backtracking copies only the entry array,
   // and every branch shares the original positional vocabulary postings.
-  const propagate = (domains: CrosswordDomain[], changed: readonly number[]): boolean => {
+  const propagate = (
+    domains: CrosswordDomain[], changed: readonly number[],
+    previous?: readonly CrosswordDomain[],
+  ): boolean => {
     const queue = [...changed];
     const queued = new Set(queue);
+    // The parent search state is already at a fixpoint. At initialization
+    // there is no prior support. Keep the last propagated domain per entry
+    // so multiple pending reductions are compared with the right baseline.
+    const propagated: (CrosswordDomain | undefined)[] = previous
+      ? [...previous] : Array<CrosswordDomain | undefined>(domains.length).fill(undefined);
     const replace = (index: number, next: CrosswordDomain | null): boolean => {
       if (!next) return false;
       if (next === domains[index]) return true;
@@ -110,19 +125,29 @@ const fillPreparedTopology = (
       const index = queue.pop()!;
       queued.delete(index);
       const domain = domains[index];
+      const prior = propagated[index];
+      propagated[index] = domain;
       for (const crossing of crossings[index]) {
         const allowed = domain.masks[crossing.position];
+        if (prior?.masks[crossing.position] === allowed) continue;
         const neighbor = domains[crossing.neighbor];
         if (!replace(crossing.neighbor,
           restrictCrosswordDomain(neighbor, crossing.neighborPosition, allowed, spend))) return false;
       }
-      if (domain.size !== 1) continue;
+      if (domain.size !== 1 || prior?.size === 1) continue;
       const answer = firstCrosswordDomainAnswer(domain).answer;
-      const forbidden = [answer, ...suffixes.map(suffix => answer + suffix),
-        ...suffixes.filter(suffix => answer.endsWith(suffix)).map(suffix => answer.slice(0, -suffix.length))];
-      for (let other = 0; other < domains.length; other++) {
-        if (other === index || Math.abs(domains[other].masks.length - answer.length) > 2) continue;
-        if (!replace(other, excludeCrosswordDomainAnswers(domains[other], forbidden, spend))) return false;
+      const forbiddenByLength = new Map<number, string[]>();
+      for (const word of [answer, ...suffixes.map(suffix => answer + suffix),
+        ...suffixes.filter(suffix => answer.endsWith(suffix)).map(suffix => answer.slice(0, -suffix.length))]) {
+        const group = forbiddenByLength.get(word.length) ?? [];
+        group.push(word);
+        forbiddenByLength.set(word.length, group);
+      }
+      for (const [length, forbidden] of forbiddenByLength) {
+        for (const other of entriesByLength.get(length) ?? []) {
+          if (other === index) continue;
+          if (!replace(other, excludeCrosswordDomainAnswers(domains[other], forbidden, spend))) return false;
+        }
       }
     }
     return true;
@@ -140,7 +165,7 @@ const fillPreparedTopology = (
       if (!singleton) return null;
       const branch = domains.slice();
       branch[next] = singleton;
-      if (propagate(branch, [next])) {
+      if (propagate(branch, [next], domains)) {
         const result = search(branch);
         if (result) return result;
       }

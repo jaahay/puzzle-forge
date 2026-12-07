@@ -94,9 +94,13 @@ const filterSparse = (domain: SparseDomain, keep: (rank: number) => boolean, spe
 };
 
 // A domain can only lose candidates. Intersect its bitset with the immutable
-// positional postings to recover exact support, checking only letters that
-// were previously possible. Convert small subsets into explicit ranks.
-const withBits = (domain: IndexedDomain, bits: bigint, spend: Spend): CrosswordDomain | null => {
+// positional postings to recover exact support. A surviving singleton
+// letter cannot disappear; the restricted position is already exact. For
+// explicit answer exclusions only letters of excluded words can lose support.
+const withBits = (
+  domain: IndexedDomain, bits: bigint, spend: Spend,
+  knownPosition = -1, affectedMasks?: readonly number[],
+): CrosswordDomain | null => {
   if (!bits) return null;
   if (bits === domain.bits) return domain;
   const { index } = domain;
@@ -104,14 +108,15 @@ const withBits = (domain: IndexedDomain, bits: bigint, spend: Spend): CrosswordD
   let size = 0;
   for (const digit of bits.toString(16)) size += popcounts[Number.parseInt(digit, 16)];
   if (size <= sparseLimit) return fromRanks(index, [...ranks(bits)], spend);
-  const masks = Array<number>(domain.masks.length).fill(0);
+  const masks = [...domain.masks];
   for (let position = 0; position < masks.length; position++) {
-    let possible = domain.masks[position];
+    if (position === knownPosition || (masks[position] & (masks[position] - 1)) === 0) continue;
+    let possible = masks[position] & (affectedMasks?.[position] ?? masks[position]);
     while (possible) {
       const bit = possible & -possible;
       possible &= possible - 1;
       if (!spend(index.units)) return null;
-      if (bits & index.positions[position][31 - Math.clz32(bit)]) masks[position] |= bit;
+      if (!(bits & index.positions[position][31 - Math.clz32(bit)])) masks[position] &= ~bit;
     }
   }
   return { index, bits, size, masks };
@@ -146,7 +151,7 @@ export const restrictCrosswordDomain = (
   if (!spend(domain.index.units)) return null;
   const masks = [...domain.masks];
   masks[position] = retained;
-  return withBits({ ...domain, masks }, domain.bits & (keep ? union : ~union), spend);
+  return withBits({ ...domain, masks }, domain.bits & (keep ? union : ~union), spend, position);
 };
 
 export const excludeCrosswordDomainAnswers = (
@@ -155,13 +160,18 @@ export const excludeCrosswordDomainAnswers = (
   if ("ranks" in domain) return filterSparse(domain,
     rank => !answers.includes(domain.index.records[rank].answer), spend);
   let excluded = 0n;
+  const affected = Array<number>(domain.masks.length).fill(0);
   for (const answer of answers) {
     const rank = domain.index.byAnswer.get(answer);
-    if (rank !== undefined) excluded |= rankBit(rank);
+    if (rank === undefined) continue;
+    excluded |= rankBit(rank);
+    for (let position = 0; position < affected.length; position++) {
+      affected[position] |= 1 << letterIndex(answer, position);
+    }
   }
   if (!excluded) return domain;
   if (!spend(domain.index.units)) return null;
-  return withBits(domain, domain.bits & ~excluded, spend);
+  return withBits(domain, domain.bits & ~excluded, spend, -1, affected);
 };
 
 export const chooseCrosswordDomainAnswer = (
