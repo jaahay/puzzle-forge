@@ -350,8 +350,9 @@ export const findCrosswordFill = (
     throw new Error("Invalid crossword construction budget.");
   }
   if (!budget.remaining) return null;
-  for (const topology of topologies) {
-    const allowance = Math.min(budget.remaining, visitsPerLayout);
+  type DeferredLayout = { topology: CrosswordTopology; allowance: number };
+  let deferred: DeferredLayout[] = [];
+  const tryLayout = (topology: CrosswordTopology, allowance: number): CrosswordConstruction | null => {
     // Charge each attempted topology, even an immediate cardinality rejection.
     const local = { remaining: allowance - 1 };
     const result = fillCrosswordTopology(topology, byLength, local);
@@ -359,7 +360,30 @@ export const findCrosswordFill = (
     budget.remaining -= visits;
     onAttempt?.({ topology, visits, outcome: result ? "filled" : local.remaining === 0 ? "budget-exhausted" : "contradiction" });
     if (result) return { topology, ...result };
-    if (!budget.remaining) break;
+    if (local.remaining === 0) deferred.push({ topology, allowance });
+    return null;
+  };
+
+  // Explore fresh layouts first. An inexpensive contradiction needs no retry.
+  for (const topology of topologies) {
+    const result = tryLayout(topology, Math.min(budget.remaining, visitsPerLayout));
+    if (result) return result;
+    if (!budget.remaining) return null;
+  }
+
+  // If the topology portfolio is sparse, unused total work may be enough
+  // to solve a previously budget-limited layout. Deterministic deepening
+  // restarts the search with a strictly larger allowance. This spends work
+  // on replay, but needs no retained search trees or extra mutable state.
+  while (budget.remaining && deferred.length) {
+    const round = deferred;
+    deferred = [];
+    for (const { topology, allowance } of round) {
+      if (budget.remaining <= allowance) continue;
+      const nextAllowance = Math.min(budget.remaining, allowance * 2);
+      const result = tryLayout(topology, nextAllowance);
+      if (result) return result;
+    }
   }
   return null;
 };

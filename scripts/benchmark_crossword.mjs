@@ -77,9 +77,13 @@ try {
         }
       }
       const attempts = [];
+      const attemptedMasks = new Set();
       const budget = { remaining: settings.totalVisits };
       const result = findCrosswordFill(counted(), bank, budget, settings.perLayout,
-        attempt => attempts.push({ outcome: attempt.outcome, visits: attempt.visits }));
+        attempt => {
+          attemptedMasks.add(attempt.topology.blocks.join(","));
+          attempts.push({ outcome: attempt.outcome, visits: attempt.visits });
+        });
       const ms = performance.now() - start;
       if (result) {
         const words = result.answers.map(record => record.answer);
@@ -100,7 +104,7 @@ try {
           entries: result.topology.entries.map((entry, i) => ({ number: entry.number, direction: entry.direction,
             answer: words[i], exampleClues: result.answers[i].senses.map(sense => sense.clues[0]) })) });
       }
-      runs.push({ seed, solved: Boolean(result), layouts: attempts.length, visits: settings.totalVisits - budget.remaining,
+      runs.push({ seed, solved: Boolean(result), layouts: attemptedMasks.size, layoutAttempts: attempts.length, retries: attempts.length - attemptedMasks.size, visits: settings.totalVisits - budget.remaining,
         outcome: result ? "filled" : budget.remaining === 0 ? "total-budget-exhausted" : !attempts.length ? "no-eligible-layout" : "portfolio-exhausted",
         layoutContradictions: attempts.filter(attempt => attempt.outcome === "contradiction").length,
         layoutBudgetExhaustions: attempts.filter(attempt => attempt.outcome === "budget-exhausted").length,

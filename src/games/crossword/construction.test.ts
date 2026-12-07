@@ -183,6 +183,24 @@ describe("Construction portfolio recovery", () => {
     expect(budget.remaining).toBeGreaterThan(0);
   });
 
+  it("deepens an exhausted layout only after the fresh portfolio is exhausted", () => {
+    const topology = buildCrosswordTopology(["...", "...", "..."]);
+    const bank = byLength(["ABC", "DEF", "GHI", "ADG", "BEH", "CFI"]);
+    const outcomes: string[] = [];
+    const budget = { remaining: 300 };
+    const result = findCrosswordFill([topology], bank, budget, 80, attempt => outcomes.push(attempt.outcome));
+    expect(outcomes).toEqual(["budget-exhausted", "filled"]);
+    expect(result?.solution).toBeDefined();
+    expect(budget.remaining).toBeGreaterThan(0);
+    // No pointless restart when the available allowance cannot improve on
+    // the exhausted attempt; it would explore precisely the same prefix.
+    const small = { remaining: 150 };
+    const retries: string[] = [];
+    expect(findCrosswordFill([topology], bank, small, 80, attempt => retries.push(attempt.outcome))).toBeNull();
+    expect(retries).toEqual(["budget-exhausted"]);
+    expect(small.remaining).toBe(70);
+  });
+
   it("charges even immediate contradictions and stops requesting more layouts when exhausted", () => {
     const topology = buildCrosswordTopology(["...", "...", "..."]);
     let yielded = 0;
