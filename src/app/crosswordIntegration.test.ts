@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { getPuzzleDefinition, isGeneratable } from "../catalog/puzzleCatalog";
 import { generatePuzzle } from "../games/registry";
-import { parseMiniClueBank } from "../games/crossword/clues";
+import { parseCrosswordClueBank } from "../games/crossword/clues";
 import { defaultSolitaireVariation } from "../games/solitaire/variation";
 import { defaultSudokuVariation } from "../games/sudoku/variation";
 import { canMoveCrosswordHistory, crosswordHistoryLimit, isCrosswordComplete, moveCrosswordHistory, recordCrosswordEdit, restoreCrosswordProgress, writeCrosswordLetter } from "../games/crossword/progress";
@@ -24,7 +24,7 @@ const identity = resolveGenerationIdentity({
   makeSeed: () => "unused",
 });
 const generate = () => generatePuzzle(identity, undefined, undefined, bank);
-const generateWithRevisedClues = () => generatePuzzle(identity, undefined, undefined, parseMiniClueBank(bank).map(record => ({
+const generateWithRevisedClues = () => generatePuzzle(identity, undefined, undefined, parseCrosswordClueBank(bank).map(record => ({
   ...record, senses: record.senses.map(sense => ({ ...sense, clues: sense.clues.map(clue => clue + " (revised)") })),
 })));
 
@@ -42,6 +42,27 @@ describe("Crossword platform integration", () => {
     expect(resolveDailyResource("crossword", "2026-11-25", "").ok).toBe(true);
     expect(resolveDailyResource("crossword", "2026-11-25", "?difficulty=hard").ok).toBe(false);
     expect(() => generatePuzzle(identity)).toThrow();
+  });
+
+  it("generates a rectangular board through the same registry without substituting dimensions", () => {
+    const words = ["ABCDE", "FGHIJ", "KLMNO", "PQRST", "UVWXY", "ZABCD",
+      "AFKPUZ", "BGLQVA", "CHMRWB", "DINSXC", "EJOTYD"];
+    const inventory = words.map(answer => ({ answer, senses: [{ meaning: "Fixture", topics: ["test"], clues: [answer + " clue"] }] }));
+    for (const [width, height] of [[5, 6], [6, 5]]) {
+      const request = { ...identity, width, height };
+      const puzzle = generatePuzzle(request, undefined, undefined, inventory);
+      if (puzzle.kind !== "crossword") throw new Error("Unexpected puzzle kind");
+      expect([puzzle.width, puzzle.height]).toEqual([width, height]);
+      expect(puzzle.id).toBe(`crossword:${width}x${height}:${request.seed}`);
+      expect(generatedPuzzleMatchesIdentity(puzzle, request)).toBe(true);
+      expect(generatedPuzzleMatchesIdentity(puzzle, { ...request, width: height, height: width })).toBe(false);
+      expect(puzzle.solution).toHaveLength(width * height);
+      expect(new Set(puzzle.entries.map(entry => entry.cells.map(cell => puzzle.solution[cell]).join("")))).toEqual(new Set(words));
+      expect(puzzle.checksum).toBe(JSON.stringify(["crossword", width, height, puzzle.solution]));
+      const regenerated = generatePuzzle(request, undefined, undefined, [...inventory].reverse());
+      expect(regenerated.kind === "crossword" && regenerated.solution).toBe(puzzle.solution);
+    }
+    expect(() => generatePuzzle({ ...identity, width: 5, height: 16 }, undefined, undefined, inventory)).toThrow("Invalid Crossword dimensions");
   });
 
   it("persists bounded edit history at the actual undo position, including redo", () => {
@@ -113,7 +134,7 @@ describe("Crossword platform integration", () => {
     expect(restored?.kind === "crossword" && isCrosswordComplete(restored.puzzle, restored.progress)).toBe(true);
     // Removing a used answer forces a different fill for the same resource.
     const answer = session.puzzle.entries[0].cells.map(index => session.puzzle.solution[index]).join("");
-    const changed = generatePuzzle(identity, undefined, undefined, parseMiniClueBank(bank).filter(record => record.answer !== answer));
+    const changed = generatePuzzle(identity, undefined, undefined, parseCrosswordClueBank(bank).filter(record => record.answer !== answer));
     if (changed.kind !== "crossword") throw new Error("Unexpected puzzle kind");
     expect(changed.solution).not.toBe(session.puzzle.solution);
     expect(changed.checksum).not.toBe(session.puzzle.checksum);

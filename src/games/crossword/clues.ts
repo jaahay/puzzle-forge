@@ -10,15 +10,15 @@ const strings = (value: unknown): value is string[] =>
 
 // Eligibility is an explicitly authored answer and its usable senses, not
 // membership in another game's answer list. Normalize order for seeded play.
-export const parseMiniClueBank = (value: unknown): CrosswordAnswer[] => {
-  if (!Array.isArray(value) || !value.length) throw new Error("Mini Crossword clue bank is empty.");
+export const parseCrosswordClueBank = (value: unknown): CrosswordAnswer[] => {
+  if (!Array.isArray(value) || !value.length) throw new Error("Crossword clue bank is empty.");
   const seen = new Set<string>();
   const answers: CrosswordAnswer[] = [];
   for (const record of value) {
     if (!record || typeof record !== "object"
-        || typeof record.answer !== "string" || !/^[A-Z]{3,5}$/.test(record.answer)
+        || typeof record.answer !== "string" || !/^[A-Z]{3,}$/.test(record.answer)
         || seen.has(record.answer) || !Array.isArray(record.senses) || !record.senses.length) {
-      throw new Error("Malformed or duplicate Mini Crossword answer.");
+      throw new Error("Malformed or duplicate Crossword answer.");
     }
     const meanings = new Set<string>();
     const clues = new Set<string>();
@@ -27,7 +27,7 @@ export const parseMiniClueBank = (value: unknown): CrosswordAnswer[] => {
       if (!sense || typeof sense !== "object" || !text(sense.meaning)
           || meanings.has(sense.meaning) || !strings(sense.topics) || !strings(sense.clues)
           || sense.clues.some((clue: string) => clues.has(clue))) {
-        throw new Error("Malformed or duplicate Mini Crossword sense or clue.");
+        throw new Error("Malformed or duplicate Crossword sense or clue.");
       }
       meanings.add(sense.meaning);
       sense.clues.forEach((clue: string) => clues.add(clue));

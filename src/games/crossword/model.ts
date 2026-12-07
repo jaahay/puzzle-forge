@@ -1,3 +1,9 @@
+// Construction domain; the catalog may expose a smaller preview range.
+export const minCrosswordDimension = 5;
+export const maxCrosswordDimension = 15;
+export const isCrosswordDimension = (value: number) =>
+  Number.isInteger(value) && value >= minCrosswordDimension && value <= maxCrosswordDimension;
+
 export type CrosswordDirection = "across" | "down";
 
 export type CrosswordEntry = {
@@ -28,7 +34,6 @@ export type CrosswordAnswer = {
 };
 
 export type CrosswordBoard = Omit<CrosswordTopology, "entries"> & {
-  format: "mini";
   seed: string;
   solution: string; // Row-major ASCII letters and # for blocks.
   entries: readonly (CrosswordEntry & { clue: string })[];

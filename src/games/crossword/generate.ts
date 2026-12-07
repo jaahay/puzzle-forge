@@ -1,11 +1,11 @@
 import { createRandom, normalizeSeed } from "../shared";
-import { prepareMiniCrosswordBank } from "./bank";
-import { buildCrosswordTopology, type CrosswordBoard, type CrosswordAnswer } from "./model";
-import { CrosswordVocabulary, createCrosswordSearchOrder, findCrosswordFill, shuffleCrosswordCandidates } from "./construction";
+import { prepareCrosswordBank } from "./bank";
+import { buildCrosswordTopology, isCrosswordDimension, type CrosswordBoard, type CrosswordAnswer } from "./model";
+import { CrosswordVocabulary, createCrosswordSearchOrder, findCrosswordFill, generateCrosswordTopologies, shuffleCrosswordCandidates } from "./construction";
 
 // Distinct connected, fully checked 5×5 geometries with viable curated fills.
 // Do not count transpositions or reflections alone as meaningful variety.
-const miniTopologies = [
+const compactTopologies = [
   ["##...", "#....", ".....", "....#", "...##"],
   ["##...", "##...", ".....", "...##", "...##"],
   ["##...", "##...", ".....", "....#", "...##"],
@@ -14,35 +14,43 @@ const miniTopologies = [
   ["#...#", ".....", ".....", ".....", "#...#"],
   ["##...", ".....", ".....", ".....", "...##"],
 ].map(buildCrosswordTopology);
-// Preserve the existing curated 5×5 topology inventory while the larger
-// construction and platform integration are validated.
-// Bitset work units are not comparable to the previous array inspections.
+// The small curated portfolio and procedural layouts use one fill solver.
+// Deterministic resource bounds protect interactive generation.
 const maxDomainWorkPerLayout = 6_000_000;
+const maxDomainWork = 42_000_000;
 
 export { areNearDuplicateCrosswordAnswers } from "./construction";
 
 // Give each sense an equal opportunity, then select one formulation. A
 // separate seed stream means clue edits cannot change the constructed fill.
 const selectClue = (record: CrosswordAnswer, seed: string): string => {
-  const random = createRandom(`crossword:mini:clue:${seed}:${record.answer}`);
+  const random = createRandom(`${seed}:clue:${record.answer}`);
   const sense = record.senses[Math.floor(random() * record.senses.length)];
   return sense.clues[Math.floor(random() * sense.clues.length)];
 };
 
-export const generateMiniCrossword = (seed: string, bank: unknown): CrosswordBoard => {
+export const generateCrossword = (
+  seed: string, width: number, height: number, bank: unknown,
+): CrosswordBoard => {
+  if (!isCrosswordDimension(width) || !isCrosswordDimension(height)) {
+    throw new Error("Invalid Crossword dimensions.");
+  }
   const normalizedSeed = normalizeSeed(seed);
-  const vocabulary = bank instanceof CrosswordVocabulary ? bank : prepareMiniCrosswordBank(bank);
-  const geometryRandom = createRandom(`crossword:mini:geometry:${normalizedSeed}`);
+  const generationSeed = `crossword:${width}x${height}:${normalizedSeed}`;
+  const vocabulary = bank instanceof CrosswordVocabulary ? bank : prepareCrosswordBank(bank);
+  const geometryRandom = createRandom(`${generationSeed}:geometry`);
   const order = createCrosswordSearchOrder(vocabulary,
-    length => createRandom(`crossword:mini:answers:${normalizedSeed}:${length}`));
-  const candidate = findCrosswordFill(shuffleCrosswordCandidates(miniTopologies, geometryRandom), vocabulary,
-    { remaining: miniTopologies.length * maxDomainWorkPerLayout }, maxDomainWorkPerLayout, undefined, order);
-  if (!candidate) throw new Error("Could not construct a valid Mini Crossword from the approved clue bank.");
-  const { width, height, blocks, numbers, entries } = candidate.topology;
+    length => createRandom(`${generationSeed}:answers:${length}`));
+  const topologies = width === 5 && height === 5
+    ? shuffleCrosswordCandidates(compactTopologies, geometryRandom)
+    : generateCrosswordTopologies(width, height, new Set(vocabulary.byLength.keys()), geometryRandom);
+  const candidate = findCrosswordFill(topologies, vocabulary,
+    { remaining: maxDomainWork }, maxDomainWorkPerLayout, undefined, order);
+  if (!candidate) throw new Error(`Could not construct a valid ${width} × ${height} Crossword from the approved clue bank.`);
+  const { blocks, numbers, entries } = candidate.topology;
   const { solution } = candidate;
-  const filledEntries = entries.map((entry, index) => ({ ...entry, clue: selectClue(candidate.answers[index], normalizedSeed) }));
-  // Progress depends on the fill and geometry, not on the displayed clues.
-  // The row-major solution includes blocks; entry geometry derives from them.
-  const checksum = JSON.stringify(["mini", width, height, solution]);
-  return { format: "mini", seed: normalizedSeed, width, height, blocks, numbers, entries: filledEntries, solution, checksum };
+  const filledEntries = entries.map((entry, index) => ({ ...entry, clue: selectClue(candidate.answers[index], generationSeed) }));
+  // Progress depends on fill and geometry, not the displayed clues.
+  const checksum = JSON.stringify(["crossword", width, height, solution]);
+  return { seed: normalizedSeed, width, height, blocks, numbers, entries: filledEntries, solution, checksum };
 };
