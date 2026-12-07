@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { createRandom } from "../shared";
+import { createCrosswordRowMaskSampler } from "./rowTopology";
 import { buildCrosswordTopology, buildCrosswordTopologyFromMask, isCrosswordMaskValid, isCrosswordMaskValidAfterBlocking, type CrosswordAnswer } from "./model";
 import { areNearDuplicateCrosswordAnswers, fillCrosswordTopology, findCrosswordFill, generateCrosswordTopologies, describeCrosswordTopology } from "./construction";
 
@@ -83,6 +84,35 @@ describe("Rectangular Crossword construction", () => {
       expect(buildCrosswordTopology(rows)).toEqual(topology);
       expect(topology.blocks.some(Boolean)).toBe(true);
     }
+  });
+
+  it("constructs bounded-run rectangular masks even without full-width answers", () => {
+    const lengths = new Set([3, 4, 5, 6, 7, 8, 9]);
+    const sample = (width: number, height: number) =>
+      createCrosswordRowMaskSampler(width, height, lengths)!(createRandom("row-construction"))!;
+    const blocks = sample(12, 15);
+    expect(blocks).toEqual(sample(12, 15));
+    expect(isCrosswordMaskValid(blocks, 12, 15)).toBe(true);
+    const transpose = sample(15, 12);
+    expect(transpose).toEqual(Array.from({ length: 180 }, (_, cell) =>
+      blocks[(cell % 15) * 12 + Math.floor(cell / 15)]));
+    for (const [width, height, mask] of [[12, 15, blocks], [15, 12, transpose]] as const) {
+      const topology = buildCrosswordTopologyFromMask(mask, width, height);
+      expect(topology.entries.every(entry => lengths.has(entry.cells.length))).toBe(true);
+      expect(mask.slice(0, width).some(block => !block)).toBe(true);
+      expect(mask.slice(-width).some(block => !block)).toBe(true);
+      expect(mask.some((block, cell) => !block && cell % width === 0)).toBe(true);
+      expect(mask.some((block, cell) => !block && cell % width === width - 1)).toBe(true);
+    }
+    expect(createCrosswordRowMaskSampler(12, 15, new Set([16]))).toBeNull();
+  });
+
+  it("includes whole-row proposals in the bounded geometry portfolio", () => {
+    const lengths = new Set(Array.from({ length: 13 }, (_, index) => index + 3));
+    const layouts = [...generateCrosswordTopologies(12, 15, lengths, createRandom("row-construction"), 1)];
+    const bounded = layouts.find(topology => topology.blocks.some(Boolean));
+    expect(bounded).toBeDefined();
+    expect(bounded!.entries.every(entry => entry.cells.length <= 10)).toBe(true);
   });
 
   it("does not return geometries with unsupported entry lengths", () => {

@@ -1,4 +1,5 @@
-import { buildCrosswordTopologyFromMask, isCrosswordMaskValidAfterBlocking, type CrosswordAnswer, type CrosswordTopology } from "./model";
+import { buildCrosswordTopologyFromMask, isCrosswordMaskValid, isCrosswordMaskValidAfterBlocking, type CrosswordAnswer, type CrosswordTopology } from "./model";
+import { createCrosswordRowMaskSampler } from "./rowTopology";
 import { createCrosswordDomain, restrictCrosswordDomain, excludeCrosswordDomainAnswers,
   chooseCrosswordDomainAnswer, firstCrosswordDomainAnswer, crosswordDomainRanks,
   type CrosswordDomain, type CrosswordRankOrder } from "./domains";
@@ -297,6 +298,13 @@ export function* generateCrosswordTopologies(
   }
   if (!Number.isSafeInteger(maxAttempts) || maxAttempts < 0) throw new Error("Invalid topology attempt budget.");
   const area = width * height;
+  // Whole-row proposals complement block cuts. Some use a shorter run
+  // inventory to break up long, densely coupled entries; other proposals
+  // retain the complete inventory, so this is not a restriction on fill.
+  const maxDimension = Math.max(width, height);
+  const fullRows = maxDimension >= 8 ? createCrosswordRowMaskSampler(width, height, availableLengths) : null;
+  const shorterRows = fullRows ? createCrosswordRowMaskSampler(width, height,
+    new Set([...availableLengths].filter(length => length <= Math.ceil(maxDimension * 2 / 3)))) : null;
   const seen = new Set<string>();
   const batch: CrosswordTopology[] = [];
   const takeBatch = () => batch.splice(0).sort((a, b) => topologyPreference(b) - topologyPreference(a));
@@ -314,38 +322,46 @@ export function* generateCrosswordTopologies(
       yield* takeBatch();
       if (openPending) yield takeOpen();
     }
-    const compound = attempt % 3 !== 0;
-    const symmetric = attempt % 4 !== 3;
-    const blocks = Array<boolean>(area).fill(false);
-    const target = Math.floor(area * (compound ? 0.22 + random() * 0.16 : 0.21 + random() * 0.08));
-    const positions = shuffleCrosswordCandidates(Array.from({ length: area }, (_, index) => index), random);
-    let count = 0;
-    const propose = (cell: number, cutWidth: number, cutHeight: number) => {
-      const row = Math.floor(cell / width);
-      const col = cell % width;
-      const added = new Set<number>();
-      for (let y = row; y < Math.min(height, row + cutHeight); y++) {
-        for (let x = col; x < Math.min(width, col + cutWidth); x++) {
-          const index = y * width + x;
-          if (!blocks[index]) added.add(index);
-          const mirror = area - 1 - index;
-          if (symmetric && !blocks[mirror]) added.add(mirror);
+    let blocks: boolean[];
+    if (fullRows && attempt % 4 === 0) {
+      const sampler = attempt % 8 === 0 ? shorterRows ?? fullRows : fullRows;
+      const proposal = sampler(random);
+      if (!proposal || !isCrosswordMaskValid(proposal, width, height)) continue;
+      blocks = proposal;
+    } else {
+      const compound = attempt % 3 !== 0;
+      const symmetric = attempt % 4 !== 3;
+      blocks = Array<boolean>(area).fill(false);
+      const target = Math.floor(area * (compound ? 0.22 + random() * 0.16 : 0.21 + random() * 0.08));
+      const positions = shuffleCrosswordCandidates(Array.from({ length: area }, (_, index) => index), random);
+      let count = 0;
+      const propose = (cell: number, cutWidth: number, cutHeight: number) => {
+        const row = Math.floor(cell / width);
+        const col = cell % width;
+        const added = new Set<number>();
+        for (let y = row; y < Math.min(height, row + cutHeight); y++) {
+          for (let x = col; x < Math.min(width, col + cutWidth); x++) {
+            const index = y * width + x;
+            if (!blocks[index]) added.add(index);
+            const mirror = area - 1 - index;
+            if (symmetric && !blocks[mirror]) added.add(mirror);
+          }
         }
+        if (!added.size || count + added.size > target) return;
+        for (const index of added) blocks[index] = true;
+        if (isCrosswordMaskValidAfterBlocking(blocks, width, height, added) && spansBoard(blocks, width, height)) count += added.size;
+        else for (const index of added) blocks[index] = false;
+      };
+      // Random compound proposals first, then single-cell refinement. Each
+      // attempt has a fixed linear proposal cap; no unbounded geometry retries.
+      if (compound) {
+        for (const cell of positions) propose(cell, 1 + Math.floor(random() * 3), 1 + Math.floor(random() * 3));
       }
-      if (!added.size || count + added.size > target) return;
-      for (const index of added) blocks[index] = true;
-      if (isCrosswordMaskValidAfterBlocking(blocks, width, height, added) && spansBoard(blocks, width, height)) count += added.size;
-      else for (const index of added) blocks[index] = false;
-    };
-    // Random compound proposals first, then single-cell refinement. Each
-    // attempt has a fixed linear proposal cap; no unbounded geometry retries.
-    if (compound) {
-      for (const cell of positions) propose(cell, 1 + Math.floor(random() * 3), 1 + Math.floor(random() * 3));
+      for (const cell of positions) propose(cell, 1, 1);
     }
-    for (const cell of positions) propose(cell, 1, 1);
     // The open mask has its own portfolio position. An identical blocked
     // mask has the same geometry and length demand, regardless of its cuts.
-    if (!count) continue;
+    if (!blocks.some(Boolean)) continue;
     const key = blocks.map(block => block ? "#" : ".").join("");
     if (seen.has(key)) continue;
     seen.add(key);
