@@ -25,6 +25,33 @@ type Domain = {
 
 const letterBit = (answer: string, position: number) => 1 << (answer.charCodeAt(position) - 65);
 
+// A restricted domain is a subset of its predecessor. Its letter support
+// cannot grow. Once a position has witnessed all its possible letters, no
+// further record can change that position's support. Stop when all positions
+// are settled, but scan to the end for any support that might have disappeared.
+// The caller supplies sound upper bounds and a deterministic work allowance.
+export const collectCrosswordLetterSupport = (
+  records: readonly CrosswordAnswer[],
+  upperMasks: readonly number[],
+  visit: () => boolean,
+): readonly number[] | null => {
+  const masks = Array<number>(upperMasks.length).fill(0);
+  const pending = Array.from({ length: upperMasks.length }, (_, position) => position);
+  for (const record of records) {
+    if (!visit()) return null;
+    for (let i = pending.length - 1; i >= 0; i--) {
+      const position = pending[i];
+      masks[position] |= letterBit(record.answer, position);
+      if (masks[position] === upperMasks[position]) {
+        pending[i] = pending[pending.length - 1];
+        pending.pop();
+      }
+    }
+    if (!pending.length) break;
+  }
+  return masks;
+};
+
 type Crossing = { neighbor: number; position: number; neighborPosition: number };
 
 const buildCrossings = (topology: CrosswordTopology): Crossing[][] => {
@@ -74,15 +101,11 @@ export const fillCrosswordTopology = (
     budget.remaining -= count;
     return true;
   };
-  const makeDomain = (records: readonly CrosswordAnswer[]): Domain | null => {
-    if (!records.length || !spend(records.length)) return null;
-    const masks = Array<number>(records[0].answer.length).fill(0);
-    for (const record of records) {
-      for (let position = 0; position < masks.length; position++) {
-        masks[position] |= letterBit(record.answer, position);
-      }
-    }
-    return { records, masks };
+  const makeDomain = (records: readonly CrosswordAnswer[], caps?: readonly number[]): Domain | null => {
+    if (!records.length) return null;
+    const masks = collectCrosswordLetterSupport(records,
+      caps ?? Array<number>(records[0].answer.length).fill(0x3ffffff), () => spend(1));
+    return masks ? { records, masks } : null;
   };
 
   // Initial domains of the same length share one immutable representation.
@@ -127,12 +150,14 @@ export const fillCrosswordTopology = (
   const propagate = (domains: Domain[], changed: readonly number[]): boolean => {
     const queue = [...changed];
     const queued = new Set(queue);
-    const restrict = (index: number, keep: (record: CrosswordAnswer) => boolean): boolean => {
+    const restrict = (index: number, keep: (record: CrosswordAnswer) => boolean, crossing?: { position: number; allowed: number }): boolean => {
       const previous = domains[index];
       if (!spend(previous.records.length)) return false;
       const records = previous.records.filter(keep);
       if (records.length === previous.records.length) return true;
-      const next = makeDomain(records);
+      const caps = [...previous.masks];
+      if (crossing) caps[crossing.position] &= crossing.allowed;
+      const next = makeDomain(records, caps);
       if (!next) return false;
       domains[index] = next;
       if (!queued.has(index)) {
@@ -152,7 +177,8 @@ export const fillCrosswordTopology = (
         // No scan is needed if every supported neighbor letter is allowed.
         if ((neighbor.masks[crossing.neighborPosition] & ~allowed) === 0) continue;
         if (!restrict(crossing.neighbor, record =>
-          (allowed & letterBit(record.answer, crossing.neighborPosition)) !== 0)) return false;
+          (allowed & letterBit(record.answer, crossing.neighborPosition)) !== 0,
+          { position: crossing.neighborPosition, allowed })) return false;
       }
       if (domain.records.length !== 1) continue;
       const answer = domain.records[0].answer;
@@ -267,8 +293,11 @@ export const describeCrosswordTopology = (topology: CrosswordTopology) => {
 // No quality threshold or exclusion; the weights are exploratory. Compare
 // within a small seed-ordered batch, not across the entire search space.
 const topologyPreference = (topology: CrosswordTopology) => {
-  const stats = describeCrosswordTopology(topology);
-  return stats.openFraction + (1 - stats.shortFraction) * 0.2 + (stats.rotationallySymmetric ? 0.05 : 0);
+  const { blocks, entries } = topology;
+  const openFraction = blocks.filter(block => !block).length / blocks.length;
+  const shortFraction = entries.filter(entry => entry.cells.length === 3).length / entries.length;
+  const symmetric = blocks.every((block, cell) => block === blocks[blocks.length - 1 - cell]);
+  return openFraction + (1 - shortFraction) * 0.2 + (symmetric ? 0.05 : 0);
 };
 
 // Diversify topology before spending heavily on fill. Single-cell cuts tend

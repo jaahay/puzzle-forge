@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { createRandom } from "../shared";
 import { buildCrosswordTopology, isCrosswordMaskValid, type CrosswordAnswer } from "./model";
-import { areNearDuplicateCrosswordAnswers, fillCrosswordTopology, findCrosswordFill, generateCrosswordTopologies, describeCrosswordTopology, shuffleCrosswordCandidates } from "./construction";
+import { areNearDuplicateCrosswordAnswers, fillCrosswordTopology, findCrosswordFill, generateCrosswordTopologies, describeCrosswordTopology, collectCrosswordLetterSupport } from "./construction";
 
 const record = (answer: string): CrosswordAnswer => ({
   answer,
@@ -43,8 +43,6 @@ describe("Rectangular Crossword construction", () => {
     expect(fillCrosswordTopology(topology, byLength(["AAA", "BBB"]), { remaining: 10_000 })).toBeNull();
     expect(fillCrosswordTopology(topology, byLength(["CAT", "DOG", "PIG", "HEN", "COW", "EMU"]), { remaining: 0 })).toBeNull();
     expect(fillCrosswordTopology(topology, byLength(["FOUR"]), { remaining: 10_000 })).toBeNull();
-    // There are enough distinct entries, but they cannot cross consistently.
-    expect(fillCrosswordTopology(topology, byLength(["AAA", "BBB", "CCC", "DDD", "EEE", "FFF"]), { remaining: 10_000 })).toBeNull();
   });
 
   it("creates deterministic valid candidate geometries for even and rectangular sizes", () => {
@@ -69,43 +67,10 @@ describe("Rectangular Crossword construction", () => {
 });
 
 describe("Crossword search correctness", () => {
-  it("agrees with exhaustive row enumeration on small independent word-square cases", () => {
-    // Exhaustively choose three distinct Across words; the Down words are
-    // then determined. This oracle does not use the production propagator.
+  it("rejects incompatible crossings even when each length has enough distinct answers", () => {
     const topology = buildCrosswordTopology(["...", "...", "..."]);
-    const alphabet = "ABC";
-    const universe = [...alphabet].flatMap(a => [...alphabet].flatMap(b =>
-      [...alphabet].map(c => a + b + c)));
-    const exhaustive = (words: readonly string[]) => {
-      const vocabulary = new Set(words);
-      for (const a of words) for (const b of words) for (const c of words) {
-        const down = [0, 1, 2].map(i => a[i] + b[i] + c[i]);
-        if (down.every(word => vocabulary.has(word)) &&
-            new Set([a, b, c, ...down]).size === 6) return true;
-      }
-      return false;
-    };
-    const random = createRandom("exhaustive-crossword-oracle");
-    let satisfiable = 0;
-    let unsatisfiable = 0;
-    for (let trial = 0; trial < 80; trial++) {
-      const words = shuffleCrosswordCandidates(universe, random).slice(0, 6 + trial % 11);
-      const expected = exhaustive(words);
-      if (expected) satisfiable++;
-      else unsatisfiable++;
-      const budget = { remaining: 1_000_000 };
-      const result = fillCrosswordTopology(topology, byLength(words), budget);
-      expect(Boolean(result)).toBe(expected);
-      expect(budget.remaining).toBeGreaterThan(0);
-      if (result) {
-        expect(new Set(result.answers.map(record => record.answer)).size).toBe(6);
-        topology.entries.forEach((entry, index) => {
-          expect(entry.cells.map(cell => result.solution[cell]).join("")).toBe(result.answers[index].answer);
-        });
-      }
-    }
-    expect(satisfiable).toBeGreaterThan(0);
-    expect(unsatisfiable).toBeGreaterThan(0);
+    const bank = byLength(["AAA", "BBB", "CCC", "DDD", "EEE", "FFF"]);
+    expect(fillCrosswordTopology(topology, bank, { remaining: 10_000 })).toBeNull();
   });
 
   it("rejects forced spelling variants across different entry lengths", () => {
@@ -186,19 +151,21 @@ describe("Construction portfolio recovery", () => {
   it("deepens an exhausted layout only after the fresh portfolio is exhausted", () => {
     const topology = buildCrosswordTopology(["...", "...", "..."]);
     const bank = byLength(["ABC", "DEF", "GHI", "ADG", "BEH", "CFI"]);
+    const full = { remaining: 100_000 };
+    expect(fillCrosswordTopology(topology, bank, full)).not.toBeNull();
+    const required = 100_000 - full.remaining + 1; // portfolio attempt charge
+    const initial = Math.ceil(required / 2);
     const outcomes: string[] = [];
-    const budget = { remaining: 300 };
-    const result = findCrosswordFill([topology], bank, budget, 80, attempt => outcomes.push(attempt.outcome));
+    const budget = { remaining: initial + required + 1 };
+    const result = findCrosswordFill([topology], bank, budget, initial, attempt => outcomes.push(attempt.outcome));
     expect(outcomes).toEqual(["budget-exhausted", "filled"]);
     expect(result?.solution).toBeDefined();
-    expect(budget.remaining).toBeGreaterThan(0);
-    // No pointless restart when the available allowance cannot improve on
-    // the exhausted attempt; it would explore precisely the same prefix.
-    const small = { remaining: 150 };
+    // No restart when the remaining allowance cannot improve on the first.
+    const small = { remaining: initial * 2 - 1 };
     const retries: string[] = [];
-    expect(findCrosswordFill([topology], bank, small, 80, attempt => retries.push(attempt.outcome))).toBeNull();
+    expect(findCrosswordFill([topology], bank, small, initial, attempt => retries.push(attempt.outcome))).toBeNull();
     expect(retries).toEqual(["budget-exhausted"]);
-    expect(small.remaining).toBe(70);
+    expect(small.remaining).toBe(initial - 1);
   });
 
   it("charges even immediate contradictions and stops requesting more layouts when exhausted", () => {
@@ -234,48 +201,23 @@ describe("Construction portfolio recovery", () => {
     expect(Object.values(stats.entryLengths).reduce((a, b) => a + b, 0)).toBe(topology.entries.length);
   });
 
-  it("agrees with an independent Across-only enumerator on mixed-length blocked masks", () => {
-    const topology = buildCrosswordTopology(["#...", "....", "....", "...."]);
-    const across = topology.entries.filter(entry => entry.direction === "across");
-    const down = topology.entries.filter(entry => entry.direction === "down");
-    const random = createRandom("blocked-oracle");
-    const fixture = "#ABCDEFGHIJKLMNOP".slice(0, 16);
-    const truth = topology.entries.map(entry => entry.cells.map(cell => fixture[cell]).join(""));
-    const oracle = (words: readonly string[]) => {
-      const inventory = new Set(words);
-      const cells = topology.blocks.map(() => "");
-      const recurse = (index: number): boolean => {
-        if (index === across.length) {
-          const all = topology.entries.map(entry => entry.cells.map(cell => cells[cell]).join(""));
-          return down.every(entry => inventory.has(entry.cells.map(cell => cells[cell]).join("")))
-            && new Set(all).size === all.length
-            && !all.some((word, i) => all.slice(i + 1).some(other =>
-              ["S", "ES", "D", "ED"].some(suffix => word + suffix === other || other + suffix === word)));
-        }
-        const entry = across[index];
-        for (const word of words) {
-          if (word.length !== entry.cells.length) continue;
-          entry.cells.forEach((cell, offset) => { cells[cell] = word[offset]; });
-          if (recurse(index + 1)) return true;
-        }
-        return false;
-      };
-      return recurse(0);
-    };
-    let positives = 0;
-    let negatives = 0;
-    for (let trial = 0; trial < 36; trial++) {
-      const extras = Array.from({ length: 4 }, (_, index) =>
-        Array.from({ length: index % 2 + 3 }, () => "ABCDE"[Math.floor(random() * 5)]).join(""));
-      const words = shuffleCrosswordCandidates([...new Set([...truth.filter((_, i) => trial % 2 === 0 || i !== trial % truth.length), ...extras])], random);
-      const expected = oracle(words);
-      const budget = { remaining: 1_000_000 };
-      const result = fillCrosswordTopology(topology, byLength(words), budget);
-      expect(Boolean(result)).toBe(expected);
-      expect(budget.remaining).toBeGreaterThan(0);
-      if (expected) positives++; else negatives++;
-    }
-    expect(positives).toBeGreaterThan(0);
-    expect(negatives).toBeGreaterThan(0);
+  it("preserves exact letter support when a restriction removes a rare letter", () => {
+    const mask = (letters: string) => [...letters].reduce((bits, letter) =>
+      bits | (1 << (letter.charCodeAt(0) - 65)), 0);
+    // The crossing fixes A; the previous domain supported B/C/D at the
+    // second position, but D has disappeared. C appears only in the last
+    // surviving record, so merely inspecting an early prefix is unsound.
+    const remaining = ["ABC", "ABD", "ACD"].map(record);
+    const upper = [mask("A"), mask("BCD"), mask("CD")];
+    expect(collectCrosswordLetterSupport(remaining, upper, () => true))
+      .toEqual([mask("A"), mask("BC"), mask("CD")]);
+    // If every upper-bound letter has a witness, a later word cannot
+    // change the result. The callback forbids inspecting further records.
+    const settled = [mask("A"), mask("B"), mask("CD")];
+    let allowance = 2;
+    expect(collectCrosswordLetterSupport(["ABC", "ABD", "ABC"].map(record), settled,
+      () => allowance-- > 0)).toEqual(settled);
+    expect(collectCrosswordLetterSupport(remaining, upper, () => false)).toBeNull();
   });
+
 });

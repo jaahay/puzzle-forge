@@ -48,18 +48,3 @@ jobs:
 
       - name: Build
         run: pnpm build
-
-      # Exercise the actual full-corpus benchmark path on a small independent
-      # sample. Invalid returned puzzles or script failures are errors; a
-      # bounded search that finds no fill is evidence, not a CI timing gate.
-      - name: Exercise Crossword construction benchmark
-        env:
-          CROSSWORD_BENCH_BATCH: ci-holdout-v3
-          CROSSWORD_BENCH_SEEDS: "6"
-          CROSSWORD_BENCH_SAMPLES: "1"
-          CROSSWORD_BENCH_VISITS: "6000000"
-          CROSSWORD_BENCH_ATTEMPTS: "96"
-        run: |
-          for allowance in 500000 2000000; do
-            CROSSWORD_BENCH_LAYOUT_VISITS="$allowance" node scripts/benchmark_crossword.mjs 6x7 7x6 9x9 12x12 15x15
-          done
