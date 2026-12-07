@@ -1,4 +1,4 @@
-import { parseCrosswordClueBank } from "./clues";
+import { decodeCrosswordLengthBank, parseCrosswordClueBank } from "./clues";
 import { CrosswordVocabulary } from "./construction";
 import { isCrosswordDimension, type CrosswordAnswer } from "./model";
 
@@ -22,13 +22,7 @@ const loadLength = (length: number): Promise<readonly CrosswordAnswer[]> => {
   if (existing) return existing;
   const pending = fetch(`${import.meta.env.BASE_URL}lexicon/crossword/banks/${length}.json`).then(async response => {
     if (!response.ok) throw new Error(`Crossword clue bank for length ${length} could not be loaded.`);
-    const value: unknown = await response.json();
-    if (Array.isArray(value) && value.length === 0) return [];
-    const records = parseCrosswordClueBank(value);
-    if (records.some(record => record.answer.length !== length)) {
-      throw new Error(`Crossword clue bank contains an incorrect answer length: ${length}.`);
-    }
-    return records;
+    return decodeCrosswordLengthBank(await response.json(), length);
   }).catch((reason: unknown) => {
     pendingByLength.delete(length);
     throw reason;

@@ -42,7 +42,7 @@ Separate the concerns:
 - **Word-sense eligibility**: meaning-specific theme membership or clue applicability. For example, CRANE can be a bird or a lifting machine; theme selection must not blindly attach to the spelling.
 - **Crossword content**: reviewed clue–answer pairs, with provenance for externally sourced clues. Lexical definitions can assist construction but do not automatically constitute good crossword clues.
 
-The compiled asset format should be as simple as the consumer needs. A Word Guess length-specific accepted-word list does not need definitions, pronunciations, or the entire WordNet graph. Word Search can consume theme-specific sets. Crossword consumes curated clue-bearing records partitioned by answer length. Share normalizing utilities only when they genuinely reduce duplication.
+The compiled asset format should be as simple as the consumer needs. A Word Guess length-specific accepted-word list does not need definitions, pronunciations, or the entire WordNet graph. Word Search can consume theme-specific sets. Crossword consumes curated clue-bearing records partitioned by answer length. The runtime projection carries only answers and their distinct groups of alternative clues; descriptive meanings, topics, provenance and natural expressions remain in the editorial sources until a runtime feature actually requires them. Share normalizing utilities only when they genuinely reduce duplication.
 
 ### Word Guess
 

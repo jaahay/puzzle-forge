@@ -47,7 +47,7 @@ describe("Crossword platform integration", () => {
   it("generates a rectangular board through the same registry without substituting dimensions", () => {
     const words = ["ABCDE", "FGHIJ", "KLMNO", "PQRST", "UVWXY", "ZABCD",
       "AFKPUZ", "BGLQVA", "CHMRWB", "DINSXC", "EJOTYD"];
-    const inventory = words.map(answer => ({ answer, senses: [{ meaning: "Fixture", topics: ["test"], clues: [answer + " clue"] }] }));
+    const inventory = words.map(answer => ({ answer, senses: [{ clues: [answer + " clue"] }] }));
     for (const [width, height] of [[5, 6], [6, 5]]) {
       const request = { ...identity, width, height };
       const puzzle = generatePuzzle(request, undefined, undefined, inventory);

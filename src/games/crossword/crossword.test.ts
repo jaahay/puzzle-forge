@@ -67,14 +67,14 @@ describe("Crossword clue inventory", () => {
     }
   });
   it("rejects malformed records and duplicate answers, senses or clue formulations", () => {
-    const sense = { meaning: "domestic animal", topics: ["animals"], clues: ["Pet that purrs"] };
+    const sense = { clues: ["Pet that purrs"] };
     const valid = { answer: "CAT", senses: [sense] };
     for (const invalid of [
       null, [], [{ ...valid, answer: "cat" }], [{ ...valid, answer: "AB" }],
       [{ ...valid, senses: [] }], [valid, valid],
       [{ ...valid, senses: [sense, sense] }],
-      [{ ...valid, senses: [sense, { ...sense, meaning: "different" }] }],
-      [{ ...valid, senses: [{ ...sense, topics: [] }] }],
+      [{ ...valid, senses: [sense, { clues: ["Other clue", "Pet that purrs"] }] }],
+      [{ ...valid, senses: [{ clues: [] }] }],
       [{ ...valid, senses: [{ ...sense, clues: [""] }] }],
       [{ ...valid, senses: [{ ...sense, clues: ["Pet", "Pet"] }] }],
     ]) expect(() => parseCrosswordClueBank(invalid)).toThrow();
@@ -121,7 +121,7 @@ describe("Compact Crossword construction", () => {
       }
       const reordered = [...bank].reverse().map(record => ({
         ...record, senses: [...record.senses].reverse().map(sense => ({
-          ...sense, topics: [...sense.topics].reverse(), clues: [...sense.clues].reverse(),
+          ...sense, clues: [...sense.clues].reverse(),
         })),
       }));
       expect(generateCrossword(`sweep-${i}`, 5, 5, reordered)).toEqual(board);
@@ -152,8 +152,8 @@ describe("Compact Crossword construction", () => {
   it("does not weight fill by the number of clues or senses", () => {
     const expanded = bank.map(record => ({
       ...record, senses: [
-        ...record.senses.map(sense => ({ ...sense, clues: [...sense.clues, "Alternate formulation for " + sense.meaning] })),
-        { meaning: "synthetic test sense", topics: ["test"], clues: ["Synthetic test clue"] },
+        ...record.senses.map((sense, index) => ({ ...sense, clues: [...sense.clues, "Synthetic alternate formulation " + index] })),
+        { clues: ["Synthetic test clue"] },
       ],
     }));
     for (let i = 0; i < 12; i++) {
@@ -174,6 +174,6 @@ describe("Compact Crossword construction", () => {
   });
 
   it("fails explicitly with insufficient fill", () => {
-    expect(() => generateCrossword("impossible", 5, 5, [{ answer: "CAT", senses: [{ meaning: "animal", topics: ["animals"], clues: ["Pet"] }] }])).toThrow("Could not construct");
+    expect(() => generateCrossword("impossible", 5, 5, [{ answer: "CAT", senses: [{ clues: ["Pet"] }] }])).toThrow("Could not construct");
   });
 });

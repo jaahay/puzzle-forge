@@ -6,7 +6,7 @@ import { areNearDuplicateCrosswordAnswers, fillCrosswordTopology, findCrosswordF
 
 const record = (answer: string): CrosswordAnswer => ({
   answer,
-  senses: [{ meaning: "Test fixture", topics: ["test"], clues: ["Test clue"] }],
+  senses: [{ clues: ["Test clue"] }],
 });
 const byLength = (answers: readonly string[]) => {
   const map = new Map<number, CrosswordAnswer[]>();

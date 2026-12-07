@@ -21,10 +21,9 @@ export type CrosswordTopology = {
 };
 
 // A spelling participates in fill once, independently of how many senses
-// or alternative formulations it has. Topics describe the intended sense.
+// or alternative formulations it has. The runtime needs only the clue
+// group for each sense, not the offline editorial meaning or topic labels.
 export type CrosswordSense = {
-  meaning: string;
-  topics: readonly string[];
   clues: readonly string[];
 };
 

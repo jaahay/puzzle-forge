@@ -107,7 +107,10 @@ def publish_runtime_banks(corpus, verify=False):
         OUTPUT.mkdir(parents=True, exist_ok=True)
     for length, records in banks.items():
         path = OUTPUT / f"{length}.json"
-        encoded = (json.dumps(records, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf8")
+        # Retain sense grouping, not editorial descriptions or topic labels.
+        playable = [[record["answer"], [sense["clues"] for sense in record["senses"]]]
+                    for record in records]
+        encoded = (json.dumps(playable, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf8")
         if verify:
             if path.read_bytes() != encoded:
                 raise ValueError(f"Compiled Crossword asset differs: {path.name}; regenerate it.")

@@ -65,7 +65,7 @@ class CandidateProjectionTest(unittest.TestCase):
             with patch.object(compiler, "OUTPUT", root):
                 published = compiler.publish_runtime_banks(corpus)
                 self.assertEqual(published, corpus[:3])
-                self.assertEqual(json.loads((root / "6.json").read_text(encoding="utf8")), [corpus[1]])
+                self.assertEqual(json.loads((root / "6.json").read_text(encoding="utf8")), [["NODICE", [["Test clue"]]]])
                 self.assertEqual(json.loads((root / "4.json").read_text(encoding="utf8")), [])
                 self.assertFalse((root / "16.json").exists())
                 self.assertEqual(compiler.publish_runtime_banks(corpus, verify=True), published)

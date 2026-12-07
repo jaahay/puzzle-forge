@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 
-const record = (answer: string) => ({ answer, senses: [{ meaning: "Fixture", topics: ["test"], clues: ["Fixture clue"] }] });
+const record = (answer: string) => [answer, [["Fixture clue"]]];
 
 afterEach(() => {
   vi.unstubAllGlobals();
