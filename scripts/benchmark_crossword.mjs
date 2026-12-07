@@ -4,11 +4,14 @@
 import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { performance } from "node:perf_hooks";
+import { createHash } from "node:crypto";
+import { cpus, platform, arch } from "node:os";
 import { createServer } from "vite";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const settings = {
   seeds: Number(process.env.CROSSWORD_BENCH_SEEDS ?? 12),
+  samples: Number(process.env.CROSSWORD_BENCH_SAMPLES ?? 3),
   totalVisits: Number(process.env.CROSSWORD_BENCH_VISITS ?? 12_000_000),
   perLayout: Number(process.env.CROSSWORD_BENCH_LAYOUT_VISITS ?? 2_000_000),
   attempts: Number(process.env.CROSSWORD_BENCH_ATTEMPTS ?? 256),
@@ -16,8 +19,9 @@ const settings = {
 for (const [key, value] of Object.entries(settings)) {
   if (!Number.isSafeInteger(value) || value <= 0) throw new Error("Invalid benchmark setting: " + key);
 }
+const seedBatch = process.env.CROSSWORD_BENCH_BATCH ?? "holdout-v2";
 const dimensions = (process.argv.length > 2 ? process.argv.slice(2) :
-  ["5x5", "5x6", "6x6", "6x7", "7x7", "7x8", "8x8", "9x9", "11x11", "15x15"]).map(value => {
+  ["5x5", "5x6", "6x5", "6x6", "6x7", "7x6", "7x7", "7x8", "8x8", "9x9", "5x12", "12x5", "10x12", "11x11", "15x15"]).map(value => {
   const match = /^(\d+)x(\d+)$/.exec(value);
   if (!match) throw new Error("Expected WIDTHxHEIGHT: " + value);
   const width = Number(match[1]);
@@ -31,13 +35,15 @@ const compile = spawnSync(process.env.PYTHON ?? "python3", ["-c",
 if (compile.error) throw compile.error;
 if (compile.status !== 0) throw new Error(compile.stderr || "Editorial compilation failed.");
 const corpus = JSON.parse(compile.stdout);
+const corpusHash = createHash("sha256").update(JSON.stringify(corpus)).digest("hex");
 const counts = {};
 for (const record of corpus) counts[record.answer.length] = (counts[record.answer.length] ?? 0) + 1;
-console.log(JSON.stringify({ corpus: corpus.length, counts, settings, node: process.version }));
+console.log(JSON.stringify({ corpus: corpus.length, corpusHash, counts, settings, seedBatch,
+  node: process.version, platform: platform(), arch: arch(), cpu: cpus()[0]?.model }));
 
 const server = await createServer({ root, configFile: false, server: { middlewareMode: true }, appType: "custom" });
 try {
-  const { generateCrosswordTopologies, findCrosswordFill, shuffleCrosswordCandidates, areNearDuplicateCrosswordAnswers } =
+  const { generateCrosswordTopologies, findCrosswordFill, shuffleCrosswordCandidates, areNearDuplicateCrosswordAnswers, describeCrosswordTopology } =
     await server.ssrLoadModule("/src/games/crossword/construction.ts");
   const { createRandom } = await server.ssrLoadModule("/src/games/shared.ts");
   const percentile = (values, fraction) => [...values].sort((a, b) => a - b)[Math.ceil(values.length * fraction) - 1];
@@ -47,8 +53,9 @@ try {
     const uniqueFills = new Set();
     const uniqueAnswerSets = new Set();
     const runs = [];
+    const samples = [];
     for (let index = 0; index < settings.seeds; index++) {
-      const seed = "construction-benchmark:" + width + "x" + height + ":" + index;
+      const seed = "construction-benchmark:" + seedBatch + ":" + width + "x" + height + ":" + index;
       const start = performance.now();
       const bank = new Map();
       for (const record of shuffleCrosswordCandidates(eligible, createRandom(seed + ":words"))) {
@@ -56,17 +63,23 @@ try {
         if (!bank.has(length)) bank.set(length, []);
         bank.get(length).push(record);
       }
+      const preparationMs = performance.now() - start;
       const candidates = generateCrosswordTopologies(width, height, new Set(bank.keys()),
         createRandom(seed + ":geometry"), settings.attempts);
-      let layouts = 0;
+      let geometryMs = 0;
       function* counted() {
-        for (const topology of candidates) {
-          layouts++;
-          yield topology;
+        while (true) {
+          const started = performance.now();
+          const next = candidates.next();
+          geometryMs += performance.now() - started;
+          if (next.done) return;
+          yield next.value;
         }
       }
+      const attempts = [];
       const budget = { remaining: settings.totalVisits };
-      const result = findCrosswordFill(counted(), bank, budget, settings.perLayout);
+      const result = findCrosswordFill(counted(), bank, budget, settings.perLayout,
+        attempt => attempts.push({ outcome: attempt.outcome, visits: attempt.visits }));
       const ms = performance.now() - start;
       if (result) {
         const words = result.answers.map(record => record.answer);
@@ -81,15 +94,25 @@ try {
         uniqueLayouts.add(result.topology.blocks.join(","));
         uniqueFills.add(result.solution);
         uniqueAnswerSets.add([...words].sort().join(","));
+        if (samples.length < settings.samples) samples.push({ seed,
+          rows: Array.from({ length: height }, (_, row) => result.solution.slice(row * width, (row + 1) * width)),
+          topology: describeCrosswordTopology(result.topology),
+          entries: result.topology.entries.map((entry, i) => ({ number: entry.number, direction: entry.direction,
+            answer: words[i], exampleClues: result.answers[i].senses.map(sense => sense.clues[0]) })) });
       }
-      runs.push({ seed, solved: Boolean(result), layouts, visits: settings.totalVisits - budget.remaining,
-        ms: Math.round(ms), openFraction: result ? result.topology.blocks.filter(block => !block).length / (width * height) : null });
+      runs.push({ seed, solved: Boolean(result), layouts: attempts.length, visits: settings.totalVisits - budget.remaining,
+        outcome: result ? "filled" : budget.remaining === 0 ? "total-budget-exhausted" : !attempts.length ? "no-eligible-layout" : "portfolio-exhausted",
+        layoutContradictions: attempts.filter(attempt => attempt.outcome === "contradiction").length,
+        layoutBudgetExhaustions: attempts.filter(attempt => attempt.outcome === "budget-exhausted").length,
+        ms: Math.round(ms), preparationMs: Math.round(preparationMs), geometryMs: Math.round(geometryMs),
+        fillAndOverheadMs: Math.round(Math.max(0, ms - preparationMs - geometryMs)),
+        topology: result ? describeCrosswordTopology(result.topology) : null });
     }
     const solved = runs.filter(run => run.solved);
     console.log(JSON.stringify({ width, height, solved: solved.length, trials: runs.length,
       uniqueLayouts: uniqueLayouts.size, uniqueFills: uniqueFills.size, uniqueAnswerSets: uniqueAnswerSets.size,
       medianMs: percentile(runs.map(run => run.ms), 0.5), p95Ms: percentile(runs.map(run => run.ms), 0.95),
-      maxMs: Math.max(...runs.map(run => run.ms)), noLayouts: runs.filter(run => run.layouts === 0).length, runs }));
+      maxMs: Math.max(...runs.map(run => run.ms)), noLayouts: runs.filter(run => run.layouts === 0).length, runs, samples }));
   }
 } finally {
   await server.close();
