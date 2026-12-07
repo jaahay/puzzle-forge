@@ -1,0 +1,54 @@
+import { describe, expect, it } from "vitest";
+import type { CrosswordAnswer } from "./model";
+import { createCrosswordDomain, restrictCrosswordDomain, excludeCrosswordDomainAnswers,
+  chooseCrosswordDomainAnswer, firstCrosswordDomainAnswer, crosswordDomainRanks } from "./domains";
+
+const record = (answer: string): CrosswordAnswer => ({ answer, senses: [] });
+const mask = (letters: string) => [...letters].reduce((bits, letter) =>
+  bits | (1 << (letter.charCodeAt(0) - 65)), 0);
+const unlimited = () => true;
+const words = (domain: ReturnType<typeof createCrosswordDomain>) =>
+  [...crosswordDomainRanks(domain)].map(rank => domain.index.records[rank].answer);
+
+describe("Indexed Crossword domains", () => {
+  it("intersects positional postings without losing correlations or seeded order", () => {
+    // More than eight survivors exercise posting-based support; the later
+    // restriction crosses into direct small-domain support calculation.
+    const records = ["ABD", "ACD", "ABE", "ACE", "ABF", "ACF", "ABG", "ACG", "ABH", "ACH",
+      "BAD", "DBZ"].map(record);
+    const original = createCrosswordDomain(records);
+    // A broad allowed mask can be implemented by subtracting just D.
+    expect(words(restrictCrosswordDomain(original, 0, mask("AB"), unlimited)!))
+      .toEqual(records.slice(0, 11).map(item => item.answer));
+    const first = restrictCrosswordDomain(original, 0, mask("A"), unlimited)!;
+    expect(first.size).toBe(10);
+    expect(first.masks).toEqual([mask("A"), mask("BC"), mask("DEFGH")]);
+    expect(words(first)).toEqual(records.slice(0, 10).map(item => item.answer));
+    const second = restrictCrosswordDomain(first, 1, mask("C"), unlimited)!;
+    expect(words(second)).toEqual(["ACD", "ACE", "ACF", "ACG", "ACH"]);
+    expect(second.masks).toEqual([mask("A"), mask("C"), mask("DEFGH")]);
+    expect(restrictCrosswordDomain(second, 0, mask("A"), unlimited)).toBe(second);
+    // C in position two and Z in position three cannot be combined.
+    expect(restrictCrosswordDomain(second, 2, mask("Z"), unlimited)).toBeNull();
+    expect(words(original)).toEqual(records.map(item => item.answer));
+    expect(restrictCrosswordDomain(original, 0, mask("A"), () => false)).toBeNull();
+  });
+
+  it("excludes exact spellings and chooses ranks across a machine-word boundary", () => {
+    const records = Array.from({ length: 36 }, (_, i) =>
+      record("A" + String.fromCharCode(65 + Math.floor(i / 6)) + String.fromCharCode(65 + i % 6)));
+    const original = createCrosswordDomain(records);
+    const reduced = excludeCrosswordDomainAnswers(original,
+      [records[0].answer, records[32].answer, "ZZZ"], unlimited)!;
+    expect([...crosswordDomainRanks(reduced)]).toEqual(Array.from({ length: 36 }, (_, i) => i)
+      .filter(rank => rank !== 0 && rank !== 32));
+    expect(reduced.size).toBe(34);
+    expect(chooseCrosswordDomainAnswer(reduced, 32, unlimited)).toBeNull();
+    const selected = chooseCrosswordDomainAnswer(reduced, 35, unlimited)!;
+    expect(selected.size).toBe(1);
+    expect(firstCrosswordDomainAnswer(selected)).toBe(records[35]);
+    expect(selected.masks).toEqual([...records[35].answer].map(mask));
+    expect(excludeCrosswordDomainAnswers(selected, [records[35].answer], unlimited)).toBeNull();
+    expect(original.size).toBe(36);
+  });
+});

@@ -1,4 +1,7 @@
 import { buildCrosswordTopology, isCrosswordMaskValid, type CrosswordAnswer, type CrosswordTopology } from "./model";
+import { createCrosswordDomain, restrictCrosswordDomain, excludeCrosswordDomainAnswers,
+  chooseCrosswordDomainAnswer, firstCrosswordDomainAnswer, crosswordDomainRanks,
+  type CrosswordDomain } from "./domains";
 
 export const shuffleCrosswordCandidates = <T>(values: readonly T[], random: () => number): T[] => {
   const result = [...values];
@@ -15,41 +18,6 @@ const suffixes = ["S", "ES", "D", "ED"] as const;
 export const areNearDuplicateCrosswordAnswers = (a: string, b: string) => {
   const [short, long] = a.length < b.length ? [a, b] : [b, a];
   return suffixes.some(suffix => long === short + suffix);
-};
-
-type Domain = {
-  records: readonly CrosswordAnswer[];
-  // Bit i denotes support for letter A + i at the corresponding position.
-  masks: readonly number[];
-};
-
-const letterBit = (answer: string, position: number) => 1 << (answer.charCodeAt(position) - 65);
-
-// A restricted domain is a subset of its predecessor. Its letter support
-// cannot grow. Once a position has witnessed all its possible letters, no
-// further record can change that position's support. Stop when all positions
-// are settled, but scan to the end for any support that might have disappeared.
-// The caller supplies sound upper bounds and a deterministic work allowance.
-export const collectCrosswordLetterSupport = (
-  records: readonly CrosswordAnswer[],
-  upperMasks: readonly number[],
-  visit: () => boolean,
-): readonly number[] | null => {
-  const masks = Array<number>(upperMasks.length).fill(0);
-  const pending = Array.from({ length: upperMasks.length }, (_, position) => position);
-  for (const record of records) {
-    if (!visit()) return null;
-    for (let i = pending.length - 1; i >= 0; i--) {
-      const position = pending[i];
-      masks[position] |= letterBit(record.answer, position);
-      if (masks[position] === upperMasks[position]) {
-        pending[i] = pending[pending.length - 1];
-        pending.pop();
-      }
-    }
-    if (!pending.length) break;
-  }
-  return masks;
 };
 
 type Crossing = { neighbor: number; position: number; neighborPosition: number };
@@ -74,21 +42,40 @@ export type CrosswordFill = {
   answers: readonly CrosswordAnswer[];
 };
 
-// Budget candidate inspections rather than elapsed time, so the same inputs
-// produce the same outcome on different devices. Each inspection is bounded
-// by answer length. A puzzle-level caller can share this budget across layouts.
+// Charge deterministic bitset word operations and small-domain inspections,
+// not elapsed time. Index preparation is separately bounded by the vocabulary.
 export type CrosswordSearchBudget = { remaining: number };
 export type CrosswordLayoutAttempt = { topology: CrosswordTopology; visits: number; outcome: "filled" | "contradiction" | "budget-exhausted" };
 
+type Vocabulary = ReadonlyMap<number, readonly CrosswordAnswer[]>;
+
+const prepareVocabulary = (byLength: Vocabulary) => {
+  const initial = new Map<number, CrosswordDomain>();
+  return (length: number): CrosswordDomain => {
+    let domain = initial.get(length);
+    if (!domain) {
+      domain = createCrosswordDomain(byLength.get(length)!);
+      initial.set(length, domain);
+    }
+    return domain;
+  };
+};
+
 export const fillCrosswordTopology = (
   topology: CrosswordTopology,
-  byLength: ReadonlyMap<number, readonly CrosswordAnswer[]>,
+  byLength: Vocabulary,
+  budget: CrosswordSearchBudget,
+): CrosswordFill | null => fillPreparedTopology(topology, byLength, prepareVocabulary(byLength), budget);
+
+const fillPreparedTopology = (
+  topology: CrosswordTopology,
+  byLength: Vocabulary,
+  initialDomain: (length: number) => CrosswordDomain,
   budget: CrosswordSearchBudget,
 ): CrosswordFill | null => {
   if (!Number.isSafeInteger(budget.remaining) || budget.remaining < 0) throw new Error("Invalid crossword search budget.");
+  if (!budget.remaining) return null;
   const { entries, blocks } = topology;
-  // All entries of a given length need distinct words. Reject obviously
-  // undersupplied layouts before allocating domains or exploring crossings.
   const demand = new Map<number, number>();
   for (const entry of entries) demand.set(entry.cells.length, (demand.get(entry.cells.length) ?? 0) + 1);
   for (const [length, count] of demand) if ((byLength.get(length)?.length ?? 0) < count) return null;
@@ -101,64 +88,16 @@ export const fillCrosswordTopology = (
     budget.remaining -= count;
     return true;
   };
-  const makeDomain = (records: readonly CrosswordAnswer[], caps?: readonly number[]): Domain | null => {
-    if (!records.length) return null;
-    const masks = collectCrosswordLetterSupport(records,
-      caps ?? Array<number>(records[0].answer.length).fill(0x3ffffff), () => spend(1));
-    return masks ? { records, masks } : null;
-  };
+  const initial = entries.map(entry => initialDomain(entry.cells.length));
 
-  // Initial domains of the same length share one immutable representation.
-  const byLengthDomain = new Map<number, Domain>();
-  const initial: Domain[] = [];
-  // Candidate order is immutable and shared by every restricted domain of a length.
-  const ranks = new Map<string, number>();
-  for (const entry of entries) {
-    const length = entry.cells.length;
-    let domain = byLengthDomain.get(length);
-    if (!domain) {
-      const records = byLength.get(length) ?? [];
-      if (!spend(records.length)) return null;
-      records.forEach((record, index) => ranks.set(record.answer, index));
-      const created = makeDomain(records);
-      if (!created) return null;
-      domain = created;
-      byLengthDomain.set(length, domain);
-    }
-    initial.push(domain);
-  }
-
-  // A forced word excludes at most nine specific spellings. Binary-search
-  // their original seeded ranks rather than repeatedly scanning large
-  // domains that do not contain any of them.
-  const contains = (domain: Domain, answer: string): boolean => {
-    const rank = ranks.get(answer);
-    if (rank === undefined) return false;
-    let lo = 0;
-    let hi = domain.records.length;
-    while (lo < hi) {
-      if (!spend(1)) return false;
-      const mid = (lo + hi) >>> 1;
-      if (ranks.get(domain.records[mid].answer)! < rank) lo = mid + 1;
-      else hi = mid;
-    }
-    return domain.records[lo]?.answer === answer;
-  };
-
-  // Propagate letter support even when neither crossing entry has been assigned.
-  // Domain records retain the original seeded ordering throughout the search.
-  const propagate = (domains: Domain[], changed: readonly number[]): boolean => {
+  // Domains are immutable values. Backtracking copies only the entry array,
+  // and every branch shares the original positional vocabulary postings.
+  const propagate = (domains: CrosswordDomain[], changed: readonly number[]): boolean => {
     const queue = [...changed];
     const queued = new Set(queue);
-    const restrict = (index: number, keep: (record: CrosswordAnswer) => boolean, crossing?: { position: number; allowed: number }): boolean => {
-      const previous = domains[index];
-      if (!spend(previous.records.length)) return false;
-      const records = previous.records.filter(keep);
-      if (records.length === previous.records.length) return true;
-      const caps = [...previous.masks];
-      if (crossing) caps[crossing.position] &= crossing.allowed;
-      const next = makeDomain(records, caps);
+    const replace = (index: number, next: CrosswordDomain | null): boolean => {
       if (!next) return false;
+      if (next === domains[index]) return true;
       domains[index] = next;
       if (!queued.has(index)) {
         queued.add(index);
@@ -174,38 +113,30 @@ export const fillCrosswordTopology = (
       for (const crossing of crossings[index]) {
         const allowed = domain.masks[crossing.position];
         const neighbor = domains[crossing.neighbor];
-        // No scan is needed if every supported neighbor letter is allowed.
-        if ((neighbor.masks[crossing.neighborPosition] & ~allowed) === 0) continue;
-        if (!restrict(crossing.neighbor, record =>
-          (allowed & letterBit(record.answer, crossing.neighborPosition)) !== 0,
-          { position: crossing.neighborPosition, allowed })) return false;
+        if (!replace(crossing.neighbor,
+          restrictCrosswordDomain(neighbor, crossing.neighborPosition, allowed, spend))) return false;
       }
-      if (domain.records.length !== 1) continue;
-      const answer = domain.records[0].answer;
-      // Only these exact spellings can violate the all-different/variant rule.
+      if (domain.size !== 1) continue;
+      const answer = firstCrosswordDomainAnswer(domain).answer;
       const forbidden = [answer, ...suffixes.map(suffix => answer + suffix),
         ...suffixes.filter(suffix => answer.endsWith(suffix)).map(suffix => answer.slice(0, -suffix.length))];
       for (let other = 0; other < domains.length; other++) {
         if (other === index || Math.abs(domains[other].masks.length - answer.length) > 2) continue;
-        const affected = forbidden.some(word => word.length === domains[other].masks.length &&
-          contains(domains[other], word));
-        if (budget.remaining === 0) return false;
-        if (affected && !restrict(other, record => !forbidden.includes(record.answer))) return false;
+        if (!replace(other, excludeCrosswordDomainAnswers(domains[other], forbidden, spend))) return false;
       }
     }
     return true;
   };
 
-  const search = (domains: Domain[]): readonly CrosswordAnswer[] | null => {
+  const search = (domains: CrosswordDomain[]): readonly CrosswordAnswer[] | null => {
     if (!spend(1)) return null;
     let next = -1;
     for (let i = 0; i < domains.length; i++) {
-      if (domains[i].records.length > 1 &&
-          (next < 0 || domains[i].records.length < domains[next].records.length)) next = i;
+      if (domains[i].size > 1 && (next < 0 || domains[i].size < domains[next].size)) next = i;
     }
-    if (next < 0) return domains.map(domain => domain.records[0]);
-    for (const record of domains[next].records) {
-      const singleton = makeDomain([record]);
+    if (next < 0) return domains.map(firstCrosswordDomainAnswer);
+    for (const rank of crosswordDomainRanks(domains[next])) {
+      const singleton = chooseCrosswordDomainAnswer(domains[next], rank, spend);
       if (!singleton) return null;
       const branch = domains.slice();
       branch[next] = singleton;
@@ -398,12 +329,13 @@ export const findCrosswordFill = (
     throw new Error("Invalid crossword construction budget.");
   }
   if (!budget.remaining) return null;
+  const initialDomain = prepareVocabulary(byLength);
   type DeferredLayout = { topology: CrosswordTopology; allowance: number };
   let deferred: DeferredLayout[] = [];
   const tryLayout = (topology: CrosswordTopology, allowance: number): CrosswordConstruction | null => {
     // Charge each attempted topology, even an immediate cardinality rejection.
     const local = { remaining: allowance - 1 };
-    const result = fillCrosswordTopology(topology, byLength, local);
+    const result = fillPreparedTopology(topology, byLength, initialDomain, local);
     const visits = allowance - local.remaining;
     budget.remaining -= visits;
     onAttempt?.({ topology, visits, outcome: result ? "filled" : local.remaining === 0 ? "budget-exhausted" : "contradiction" });

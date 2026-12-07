@@ -16,7 +16,8 @@ const miniTopologies = [
 ].map(buildCrosswordTopology);
 // Preserve the existing curated 5×5 topology inventory while the larger
 // construction and platform integration are validated.
-const maxCandidateVisitsPerLayout = 2_000_000;
+// Bitset work units are not comparable to the previous array inspections.
+const maxDomainWorkPerLayout = 6_000_000;
 
 export { areNearDuplicateCrosswordAnswers } from "./construction";
 
@@ -39,7 +40,7 @@ export const generateMiniCrossword = (seed: string, bank: unknown): CrosswordBoa
     byLength.set(record.answer.length, candidates);
   }
   const candidate = findCrosswordFill(shuffleCrosswordCandidates(miniTopologies, random), byLength,
-    { remaining: miniTopologies.length * maxCandidateVisitsPerLayout }, maxCandidateVisitsPerLayout);
+    { remaining: miniTopologies.length * maxDomainWorkPerLayout }, maxDomainWorkPerLayout);
   if (!candidate) throw new Error("Could not construct a valid Mini Crossword from the approved clue bank.");
   const { width, height, blocks, numbers, entries } = candidate.topology;
   const { solution } = candidate;

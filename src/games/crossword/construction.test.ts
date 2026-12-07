@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { createRandom } from "../shared";
 import { buildCrosswordTopology, isCrosswordMaskValid, type CrosswordAnswer } from "./model";
-import { areNearDuplicateCrosswordAnswers, fillCrosswordTopology, findCrosswordFill, generateCrosswordTopologies, describeCrosswordTopology, collectCrosswordLetterSupport } from "./construction";
+import { areNearDuplicateCrosswordAnswers, fillCrosswordTopology, findCrosswordFill, generateCrosswordTopologies, describeCrosswordTopology } from "./construction";
 
 const record = (answer: string): CrosswordAnswer => ({
   answer,
@@ -137,15 +137,22 @@ describe("Construction portfolio recovery", () => {
   it("continues after an actual per-layout budget exhaustion", () => {
     const hard = buildCrosswordTopology(["....", "....", "....", "...."]);
     const easy = buildCrosswordTopology(["...", "...", "..."]);
-    const alphabet = "ABCDEFGH";
-    const four = [...alphabet].flatMap(a => [...alphabet].flatMap(b => [...alphabet].map(c => a + b + c + "X")));
-    const bank = byLength(["ABC", "DEF", "GHI", "ADG", "BEH", "CFI", ...four]);
+    const bank = byLength(["ABC", "DEF", "GHI", "ADG", "BEH", "CFI",
+      "ABCD", "EFGH", "IJKL", "MNOP", "AEIM", "BFJN", "CGKO", "DHLP"]);
+    const cost = (topology: typeof easy) => {
+      const full = { remaining: 100_000 };
+      expect(fillCrosswordTopology(topology, bank, full)).not.toBeNull();
+      return 100_000 - full.remaining + 1;
+    };
+    const allowance = cost(easy);
+    // These are fixed domains, with a deliberately insufficient allowance
+    // for the larger problem, not an elapsed-time or performance assertion.
+    expect(fillCrosswordTopology(hard, bank, { remaining: allowance - 1 })).toBeNull();
     const outcomes: string[] = [];
-    const budget = { remaining: 1_000 };
-    const result = findCrosswordFill([hard, easy], bank, budget, 500, attempt => outcomes.push(attempt.outcome));
+    const result = findCrosswordFill([hard, easy], bank, { remaining: allowance * 2 },
+      allowance, attempt => outcomes.push(attempt.outcome));
     expect(outcomes).toEqual(["budget-exhausted", "filled"]);
     expect(result?.topology).toEqual(easy);
-    expect(budget.remaining).toBeGreaterThan(0);
   });
 
   it("deepens an exhausted layout only after the fresh portfolio is exhausted", () => {
@@ -201,23 +208,5 @@ describe("Construction portfolio recovery", () => {
     expect(Object.values(stats.entryLengths).reduce((a, b) => a + b, 0)).toBe(topology.entries.length);
   });
 
-  it("preserves exact letter support when a restriction removes a rare letter", () => {
-    const mask = (letters: string) => [...letters].reduce((bits, letter) =>
-      bits | (1 << (letter.charCodeAt(0) - 65)), 0);
-    // The crossing fixes A; the previous domain supported B/C/D at the
-    // second position, but D has disappeared. C appears only in the last
-    // surviving record, so merely inspecting an early prefix is unsound.
-    const remaining = ["ABC", "ABD", "ACD"].map(record);
-    const upper = [mask("A"), mask("BCD"), mask("CD")];
-    expect(collectCrosswordLetterSupport(remaining, upper, () => true))
-      .toEqual([mask("A"), mask("BC"), mask("CD")]);
-    // If every upper-bound letter has a witness, a later word cannot
-    // change the result. The callback forbids inspecting further records.
-    const settled = [mask("A"), mask("B"), mask("CD")];
-    let allowance = 2;
-    expect(collectCrosswordLetterSupport(["ABC", "ABD", "ABC"].map(record), settled,
-      () => allowance-- > 0)).toEqual(settled);
-    expect(collectCrosswordLetterSupport(remaining, upper, () => false)).toBeNull();
-  });
 
 });

@@ -12,8 +12,8 @@ const root = fileURLToPath(new URL("../", import.meta.url));
 const settings = {
   seeds: Number(process.env.CROSSWORD_BENCH_SEEDS ?? 12),
   samples: Number(process.env.CROSSWORD_BENCH_SAMPLES ?? 3),
-  totalVisits: Number(process.env.CROSSWORD_BENCH_VISITS ?? 12_000_000),
-  perLayout: Number(process.env.CROSSWORD_BENCH_LAYOUT_VISITS ?? 2_000_000),
+  totalVisits: Number(process.env.CROSSWORD_BENCH_VISITS ?? 60_000_000),
+  perLayout: Number(process.env.CROSSWORD_BENCH_LAYOUT_VISITS ?? 15_000_000),
   attempts: Number(process.env.CROSSWORD_BENCH_ATTEMPTS ?? 256),
 };
 for (const [key, value] of Object.entries(settings)) {
@@ -39,6 +39,7 @@ const corpusHash = createHash("sha256").update(JSON.stringify(corpus)).digest("h
 const counts = {};
 for (const record of corpus) counts[record.answer.length] = (counts[record.answer.length] ?? 0) + 1;
 console.log(JSON.stringify({ corpus: corpus.length, corpusHash, counts, settings, seedBatch,
+  workUnit: "indexed-domain-word-operations",
   node: process.version, platform: platform(), arch: arch(), cpu: cpus()[0]?.model }));
 
 const server = await createServer({ root, configFile: false, server: { middlewareMode: true }, appType: "custom" });
