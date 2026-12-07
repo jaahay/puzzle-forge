@@ -1,7 +1,7 @@
 import { buildCrosswordTopologyFromMask, isCrosswordMaskValidAfterBlocking, type CrosswordAnswer, type CrosswordTopology } from "./model";
 import { createCrosswordDomain, restrictCrosswordDomain, excludeCrosswordDomainAnswers,
   chooseCrosswordDomainAnswer, firstCrosswordDomainAnswer, crosswordDomainRanks,
-  type CrosswordDomain } from "./domains";
+  type CrosswordDomain, type CrosswordRankOrder } from "./domains";
 
 export const shuffleCrosswordCandidates = <T>(values: readonly T[], random: () => number): T[] => {
   const result = [...values];
@@ -49,15 +49,42 @@ export type CrosswordLayoutAttempt = { topology: CrosswordTopology; visits: numb
 
 type Vocabulary = ReadonlyMap<number, readonly CrosswordAnswer[]>;
 
-const prepareVocabulary = (byLength: Vocabulary) => {
-  const initial = new Map<number, CrosswordDomain>();
-  return (length: number): CrosswordDomain => {
-    let domain = initial.get(length);
+// A prepared vocabulary owns only immutable, seed-independent knowledge.
+// Search-specific permutations and reduced domains never enter this cache.
+export class CrosswordVocabulary {
+  private readonly initial = new Map<number, CrosswordDomain>();
+
+  constructor(readonly byLength: Vocabulary) {}
+
+  domain(length: number): CrosswordDomain {
+    let domain = this.initial.get(length);
     if (!domain) {
-      domain = createCrosswordDomain(byLength.get(length)!);
-      initial.set(length, domain);
+      domain = createCrosswordDomain(this.byLength.get(length)!);
+      this.initial.set(length, domain);
     }
     return domain;
+  }
+}
+
+export type CrosswordSearchOrder = (length: number) => CrosswordRankOrder;
+
+// Derive each length's permutation independently, only when search needs
+// it. Repeated layouts and retries use the same order without rebuilding it.
+export const createCrosswordSearchOrder = (
+  vocabulary: CrosswordVocabulary, randomForLength: (length: number) => () => number,
+): CrosswordSearchOrder => {
+  const orders = new Map<number, CrosswordRankOrder>();
+  return length => {
+    let order = orders.get(length);
+    if (!order) {
+      const count = vocabulary.byLength.get(length)!.length;
+      const ranks = shuffleCrosswordCandidates(Array.from({ length: count }, (_, rank) => rank), randomForLength(length));
+      const priorities = Array<number>(count);
+      ranks.forEach((rank, priority) => { priorities[rank] = priority; });
+      order = { ranks, priorities };
+      orders.set(length, order);
+    }
+    return order;
   };
 };
 
@@ -65,13 +92,13 @@ export const fillCrosswordTopology = (
   topology: CrosswordTopology,
   byLength: Vocabulary,
   budget: CrosswordSearchBudget,
-): CrosswordFill | null => fillPreparedTopology(topology, byLength, prepareVocabulary(byLength), budget);
+): CrosswordFill | null => fillPreparedTopology(topology, new CrosswordVocabulary(byLength), budget);
 
 const fillPreparedTopology = (
   topology: CrosswordTopology,
-  byLength: Vocabulary,
-  initialDomain: (length: number) => CrosswordDomain,
+  vocabulary: CrosswordVocabulary,
   budget: CrosswordSearchBudget,
+  order?: CrosswordSearchOrder,
 ): CrosswordFill | null => {
   if (!Number.isSafeInteger(budget.remaining) || budget.remaining < 0) throw new Error("Invalid crossword search budget.");
   if (!budget.remaining) return null;
@@ -84,7 +111,7 @@ const fillPreparedTopology = (
     entriesByLength.set(length, group);
   });
   for (const [length, group] of entriesByLength) {
-    if ((byLength.get(length)?.length ?? 0) < group.length) return null;
+    if ((vocabulary.byLength.get(length)?.length ?? 0) < group.length) return null;
   }
   const crossings = buildCrossings(topology);
   const spend = (count: number) => {
@@ -95,7 +122,7 @@ const fillPreparedTopology = (
     budget.remaining -= count;
     return true;
   };
-  const initial = entries.map(entry => initialDomain(entry.cells.length));
+  const initial = entries.map(entry => vocabulary.domain(entry.cells.length));
 
   // Domains are immutable values. Backtracking copies only the entry array,
   // and every branch shares the original positional vocabulary postings.
@@ -160,7 +187,7 @@ const fillPreparedTopology = (
       if (domains[i].size > 1 && (next < 0 || domains[i].size < domains[next].size)) next = i;
     }
     if (next < 0) return domains.map(firstCrosswordDomainAnswer);
-    for (const rank of crosswordDomainRanks(domains[next])) {
+    for (const rank of crosswordDomainRanks(domains[next], order?.(entries[next].cells.length))) {
       const singleton = chooseCrosswordDomainAnswer(domains[next], rank, spend);
       if (!singleton) return null;
       const branch = domains.slice();
@@ -343,23 +370,24 @@ export type CrosswordConstruction = CrosswordFill & { topology: CrosswordTopolog
 // difficult layout must not consume all the puzzle's construction allowance.
 export const findCrosswordFill = (
   topologies: Iterable<CrosswordTopology>,
-  byLength: ReadonlyMap<number, readonly CrosswordAnswer[]>,
+  source: Vocabulary | CrosswordVocabulary,
   budget: CrosswordSearchBudget,
   visitsPerLayout: number,
   onAttempt?: (attempt: CrosswordLayoutAttempt) => void,
+  order?: CrosswordSearchOrder,
 ): CrosswordConstruction | null => {
   if (!Number.isSafeInteger(budget.remaining) || budget.remaining < 0 ||
       !Number.isSafeInteger(visitsPerLayout) || visitsPerLayout <= 0) {
     throw new Error("Invalid crossword construction budget.");
   }
   if (!budget.remaining) return null;
-  const initialDomain = prepareVocabulary(byLength);
+  const vocabulary = source instanceof CrosswordVocabulary ? source : new CrosswordVocabulary(source);
   type DeferredLayout = { topology: CrosswordTopology; allowance: number };
   let deferred: DeferredLayout[] = [];
   const tryLayout = (topology: CrosswordTopology, allowance: number): CrosswordConstruction | null => {
     // Charge each attempted topology, even an immediate cardinality rejection.
     const local = { remaining: allowance - 1 };
-    const result = fillPreparedTopology(topology, byLength, initialDomain, local);
+    const result = fillPreparedTopology(topology, vocabulary, local, order);
     const visits = allowance - local.remaining;
     budget.remaining -= visits;
     onAttempt?.({ topology, visits, outcome: result ? "filled" : local.remaining === 0 ? "budget-exhausted" : "contradiction" });

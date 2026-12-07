@@ -39,17 +39,23 @@ const corpusHash = createHash("sha256").update(JSON.stringify(corpus)).digest("h
 const counts = {};
 for (const record of corpus) counts[record.answer.length] = (counts[record.answer.length] ?? 0) + 1;
 console.log(JSON.stringify({ corpus: corpus.length, corpusHash, counts, settings, seedBatch,
-  workUnit: "indexed-domain-word-operations",
+  workUnit: "indexed-domain-word-operations", vocabularyLifetime: "shared across runs; indexes and rank orders lazy",
   node: process.version, platform: platform(), arch: arch(), cpu: cpus()[0]?.model }));
 
 const server = await createServer({ root, configFile: false, server: { middlewareMode: true }, appType: "custom" });
 try {
-  const { generateCrosswordTopologies, findCrosswordFill, shuffleCrosswordCandidates, areNearDuplicateCrosswordAnswers, describeCrosswordTopology } =
+  const { CrosswordVocabulary, createCrosswordSearchOrder, generateCrosswordTopologies, findCrosswordFill, areNearDuplicateCrosswordAnswers, describeCrosswordTopology } =
     await server.ssrLoadModule("/src/games/crossword/construction.ts");
   const { createRandom } = await server.ssrLoadModule("/src/games/shared.ts");
+  const bank = new Map();
+  for (const record of corpus) {
+    const length = record.answer.length;
+    if (!bank.has(length)) bank.set(length, []);
+    bank.get(length).push(record);
+  }
+  const vocabulary = new CrosswordVocabulary(bank);
   const percentile = (values, fraction) => [...values].sort((a, b) => a - b)[Math.ceil(values.length * fraction) - 1];
   for (const { width, height } of dimensions) {
-    const eligible = corpus.filter(record => record.answer.length <= Math.max(width, height));
     const uniqueLayouts = new Set();
     const uniqueFills = new Set();
     const uniqueAnswerSets = new Set();
@@ -58,12 +64,7 @@ try {
     for (let index = 0; index < settings.seeds; index++) {
       const seed = "construction-benchmark:" + seedBatch + ":" + width + "x" + height + ":" + index;
       const start = performance.now();
-      const bank = new Map();
-      for (const record of shuffleCrosswordCandidates(eligible, createRandom(seed + ":words"))) {
-        const length = record.answer.length;
-        if (!bank.has(length)) bank.set(length, []);
-        bank.get(length).push(record);
-      }
+      const order = createCrosswordSearchOrder(vocabulary, length => createRandom(seed + ":words:" + length));
       const preparationMs = performance.now() - start;
       const candidates = generateCrosswordTopologies(width, height, new Set(bank.keys()),
         createRandom(seed + ":geometry"), settings.attempts);
@@ -80,11 +81,11 @@ try {
       const attempts = [];
       const attemptedMasks = new Set();
       const budget = { remaining: settings.totalVisits };
-      const result = findCrosswordFill(counted(), bank, budget, settings.perLayout,
+      const result = findCrosswordFill(counted(), vocabulary, budget, settings.perLayout,
         attempt => {
           attemptedMasks.add(attempt.topology.blocks.join(","));
           attempts.push({ outcome: attempt.outcome, visits: attempt.visits });
-        });
+        }, order);
       const ms = performance.now() - start;
       if (result) {
         const words = result.answers.map(record => record.answer);

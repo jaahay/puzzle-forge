@@ -2,6 +2,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { buildCrosswordTopology } from "./model";
 import { parseMiniClueBank } from "./clues";
+import { prepareMiniCrosswordBank } from "./bank";
 import { areNearDuplicateCrosswordAnswers, generateMiniCrossword } from "./generate";
 
 const bank = parseMiniClueBank(JSON.parse(readFileSync(new URL("../../../public/lexicon/crossword/mini-clues.json", import.meta.url), "utf8")));
@@ -136,6 +137,16 @@ describe("Mini Crossword construction", () => {
     expect(bank.some(record => record.senses.filter(sense =>
       sense.clues.some(clue => selectedClues.get(record.answer)?.has(clue))).length > 1)).toBe(true);
   }, 30_000);
+
+  it("reuses a prepared vocabulary without retaining search state or changing seeded output", () => {
+    const prepared = prepareMiniCrosswordBank(bank);
+    const index = prepared.domain(3);
+    const first = generateMiniCrossword("reused-bank", prepared);
+    generateMiniCrossword("other-seed", prepared);
+    expect(prepared.domain(3)).toBe(index);
+    expect(generateMiniCrossword("reused-bank", prepared)).toEqual(first);
+    expect(generateMiniCrossword("reused-bank", bank)).toEqual(first);
+  });
 
   it("does not weight fill by the number of clues or senses", () => {
     const expanded = bank.map(record => ({

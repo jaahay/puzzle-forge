@@ -48,6 +48,22 @@ describe("Crossword candidate domains", () => {
     expect(original.masks).toEqual([mask("A"), mask("BCDE"), mask("CDXZ"), mask("ABCXZ")]);
   });
 
+  it("traverses the same immutable index in an independent candidate order", () => {
+    const records = Array.from({ length: 36 }, (_, i) =>
+      record("A" + String.fromCharCode(65 + Math.floor(i / 6)) + String.fromCharCode(65 + i % 6)));
+    const original = createCrosswordDomain(records);
+    const permutation = Array.from({ length: records.length }, (_, i) => (i * 5 + 7) % records.length);
+    const priorities = Array<number>(records.length);
+    permutation.forEach((rank, priority) => { priorities[rank] = priority; });
+    const order = { ranks: permutation, priorities };
+    const dense = excludeCrosswordDomainAnswers(original, [records[0].answer, records[32].answer], unlimited)!;
+    expect([...crosswordDomainRanks(dense, order)]).toEqual(permutation.filter(rank => rank !== 0 && rank !== 32));
+    const sparse = restrictCrosswordDomain(dense, 1, mask("F"), unlimited)!;
+    expect([...crosswordDomainRanks(sparse, order)]).toEqual(permutation.filter(rank => rank >= 30 && rank !== 32));
+    expect([...crosswordDomainRanks(sparse)]).toEqual([30, 31, 33, 34, 35]);
+    expect([...crosswordDomainRanks(original)]).toEqual(records.map((_, rank) => rank));
+  });
+
   it("excludes exact spellings and chooses ranks across a machine-word boundary", () => {
     const records = Array.from({ length: 36 }, (_, i) =>
       record("A" + String.fromCharCode(65 + Math.floor(i / 6)) + String.fromCharCode(65 + i % 6)));

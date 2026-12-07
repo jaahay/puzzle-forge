@@ -1,7 +1,8 @@
 import type { CrosswordAnswer } from "./model";
 
-// Candidate rank is its position in the caller's seeded, unique spelling
-// order. One immutable index per length is reusable across every layout.
+// Candidate rank is its position in the unique spelling inventory.
+// Positional postings are independent of the order in which search tries
+// candidates. One immutable index per length is reusable across puzzles.
 type DomainIndex = {
   records: readonly CrosswordAnswer[];
   positions: readonly (readonly bigint[])[];
@@ -28,7 +29,7 @@ const letterIndex = (answer: string, position: number) => answer.charCodeAt(posi
 const popcounts = [0, 1, 1, 2, 1, 2, 2, 3, 1, 2, 2, 3, 2, 3, 3, 4];
 const rankBit = (rank: number) => 1n << BigInt(rank);
 
-// Visit set bits in the original candidate order, not lexical or hash order.
+// Visit set bits in canonical index order.
 function* ranks(bits: bigint): IterableIterator<number> {
   const hex = bits.toString(16);
   for (let i = hex.length - 1; i >= 0; i--) {
@@ -39,8 +40,29 @@ function* ranks(bits: bigint): IterableIterator<number> {
   }
 }
 
-export const crosswordDomainRanks = (domain: CrosswordDomain): IterableIterator<number> =>
-  "ranks" in domain ? domain.ranks[Symbol.iterator]() : ranks(domain.bits);
+export type CrosswordRankOrder = {
+  ranks: readonly number[];
+  priorities: readonly number[];
+};
+
+// Convert the bitset once, then test each rank in the seeded permutation
+// without a vocabulary-wide BigInt operation per candidate.
+function* orderedRanks(bits: bigint, order: CrosswordRankOrder): IterableIterator<number> {
+  const hex = bits.toString(16);
+  for (const rank of order.ranks) {
+    const position = hex.length - 1 - Math.floor(rank / 4);
+    if (position >= 0 && (Number.parseInt(hex[position], 16) & (1 << (rank & 3)))) yield rank;
+  }
+}
+
+export const crosswordDomainRanks = (
+  domain: CrosswordDomain, order?: CrosswordRankOrder,
+): IterableIterator<number> => {
+  if ("ranks" in domain) return order
+    ? [...domain.ranks].sort((a, b) => order.priorities[a] - order.priorities[b])[Symbol.iterator]()
+    : domain.ranks[Symbol.iterator]();
+  return order ? orderedRanks(domain.bits, order) : ranks(domain.bits);
+};
 
 // Input is a nonempty length group of unique, approved A-Z grid forms.
 export const createCrosswordDomain = (records: readonly CrosswordAnswer[]): CrosswordDomain => {

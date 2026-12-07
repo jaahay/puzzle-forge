@@ -1,7 +1,7 @@
 import { createRandom, normalizeSeed } from "../shared";
-import { parseMiniClueBank } from "./clues";
+import { prepareMiniCrosswordBank } from "./bank";
 import { buildCrosswordTopology, type CrosswordBoard, type CrosswordAnswer } from "./model";
-import { findCrosswordFill, shuffleCrosswordCandidates } from "./construction";
+import { CrosswordVocabulary, createCrosswordSearchOrder, findCrosswordFill, shuffleCrosswordCandidates } from "./construction";
 
 // Distinct connected, fully checked 5×5 geometries with viable curated fills.
 // Do not count transpositions or reflections alone as meaningful variety.
@@ -31,16 +31,12 @@ const selectClue = (record: CrosswordAnswer, seed: string): string => {
 
 export const generateMiniCrossword = (seed: string, bank: unknown): CrosswordBoard => {
   const normalizedSeed = normalizeSeed(seed);
-  const random = createRandom(`crossword:mini:${normalizedSeed}`);
-  const answers = shuffleCrosswordCandidates(parseMiniClueBank(bank), random);
-  const byLength = new Map<number, CrosswordAnswer[]>();
-  for (const record of answers) {
-    const candidates = byLength.get(record.answer.length) ?? [];
-    candidates.push(record);
-    byLength.set(record.answer.length, candidates);
-  }
-  const candidate = findCrosswordFill(shuffleCrosswordCandidates(miniTopologies, random), byLength,
-    { remaining: miniTopologies.length * maxDomainWorkPerLayout }, maxDomainWorkPerLayout);
+  const vocabulary = bank instanceof CrosswordVocabulary ? bank : prepareMiniCrosswordBank(bank);
+  const geometryRandom = createRandom(`crossword:mini:geometry:${normalizedSeed}`);
+  const order = createCrosswordSearchOrder(vocabulary,
+    length => createRandom(`crossword:mini:answers:${normalizedSeed}:${length}`));
+  const candidate = findCrosswordFill(shuffleCrosswordCandidates(miniTopologies, geometryRandom), vocabulary,
+    { remaining: miniTopologies.length * maxDomainWorkPerLayout }, maxDomainWorkPerLayout, undefined, order);
   if (!candidate) throw new Error("Could not construct a valid Mini Crossword from the approved clue bank.");
   const { width, height, blocks, numbers, entries } = candidate.topology;
   const { solution } = candidate;

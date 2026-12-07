@@ -1,14 +1,26 @@
 import { parseMiniClueBank } from "./clues";
+import { CrosswordVocabulary } from "./construction";
 import type { CrosswordAnswer } from "./model";
 
-let pending: Promise<readonly CrosswordAnswer[]> | undefined;
+export const prepareMiniCrosswordBank = (value: unknown): CrosswordVocabulary => {
+  const byLength = new Map<number, CrosswordAnswer[]>();
+  for (const record of parseMiniClueBank(value)) {
+    const length = record.answer.length;
+    const group = byLength.get(length) ?? [];
+    group.push(record);
+    byLength.set(length, group);
+  }
+  return new CrosswordVocabulary(byLength);
+};
+
+let pending: Promise<CrosswordVocabulary> | undefined;
 
 // Only the generation worker loads the compiled bank, and failures may retry.
-export const loadCrosswordBank = (): Promise<readonly CrosswordAnswer[]> => {
+export const loadCrosswordBank = (): Promise<CrosswordVocabulary> => {
   if (pending) return pending;
   pending = fetch(`${import.meta.env.BASE_URL}lexicon/crossword/mini-clues.json`).then(async response => {
     if (!response.ok) throw new Error("Crossword clue bank could not be loaded.");
-    return parseMiniClueBank(await response.json());
+    return prepareMiniCrosswordBank(await response.json());
   }).catch((reason: unknown) => {
     pending = undefined;
     throw reason;
