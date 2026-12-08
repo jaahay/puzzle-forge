@@ -1,7 +1,7 @@
 import { createRandom, normalizeSeed } from "../shared";
 import { prepareCrosswordBank } from "./bank";
 import { buildCrosswordTopology, isCrosswordDimension, type CrosswordBoard, type CrosswordAnswer } from "./model";
-import { CrosswordVocabulary, createCrosswordSearchOrder, findCrosswordFill, generateCrosswordPortfolio, shuffleCrosswordCandidates, usesFullSizePortfolio } from "./construction";
+import { CrosswordVocabulary, createCrosswordSearchOrder, findCrosswordFill, generateCrosswordPortfolio, shuffleCrosswordCandidates, usesFullSizePortfolio, describeCrosswordTopology, type CrosswordConstruction } from "./construction";
 
 // Distinct connected, fully checked 5×5 geometries with viable curated fills.
 // Do not count transpositions or reflections alone as meaningful variety.
@@ -21,6 +21,15 @@ const proceduralInitialWorkPerLayout = 3_000_000;
 const maxDomainWork = 42_000_000;
 const fullSizeInitialWorkPerLayout = 12_000_000;
 const fullSizeMaxDomainWork = 180_000_000;
+
+// Prefer richer composition among successful alternatives, never reject a
+// valid fill solely because its geometry is less desirable.
+const compositionPreference = (candidate: CrosswordConstruction): number => {
+  const stats = describeCrosswordTopology(candidate.topology);
+  const anchors = candidate.topology.entries.filter(entry => entry.cells.length >= 9).length;
+  return stats.openFraction + (1 - stats.shortFraction) * 0.65 + Math.min(2, anchors) * 0.06
+    + (stats.rotationallySymmetric ? 0.05 : 0);
+};
 
 export { areNearDuplicateCrosswordAnswers } from "./construction";
 
@@ -53,8 +62,35 @@ export const generateCrossword = (
   const fullSize = usesFullSizePortfolio(width, height);
   const initialWork = compact ? compactInitialWorkPerLayout
     : fullSize ? fullSizeInitialWorkPerLayout : proceduralInitialWorkPerLayout;
-  const candidate = findCrosswordFill(topologies, vocabulary,
-    { remaining: fullSize ? fullSizeMaxDomainWork : maxDomainWork }, initialWork, undefined, order);
+  const budget = { remaining: fullSize ? fullSizeMaxDomainWork : maxDomainWork };
+  let candidate = findCrosswordFill(topologies, vocabulary, budget, initialWork, undefined, order);
+  // A deterministic restart explores a different geometry and answer order,
+  // rather than repeating the failed prefix or substituting dimensions.
+  const retry = (suffix: string, allowance: number, perLayout: number) => {
+    const stream = generationSeed + suffix;
+    const remaining = { remaining: allowance };
+    const fill = findCrosswordFill(
+      generateCrosswordPortfolio(width, height, new Set(vocabulary.byLength.keys()), stream),
+      vocabulary, remaining, perLayout, undefined,
+      createCrosswordSearchOrder(vocabulary, length => createRandom(`${stream}:answers:${length}`)));
+    return { fill, spent: allowance - remaining.remaining };
+  };
+  if (!candidate && !compact) {
+    // Only failed procedural constructions receive the additional allowance.
+    candidate = retry(":recovery", maxDomainWork, proceduralInitialWorkPerLayout).fill;
+  } else if (candidate && width * height >= 64) {
+    // Spend at most the unused primary allowance, in two bounded attempts.
+    // Keep the best valid result even if a subsequent search exhausts its share.
+    for (const suffix of [":recovery", ":recovery:2"]) {
+      const allowance = Math.min(budget.remaining, initialWork * 4);
+      if (!allowance) break;
+      const alternative = retry(suffix, allowance, initialWork);
+      budget.remaining -= alternative.spent;
+      if (alternative.fill && compositionPreference(alternative.fill) > compositionPreference(candidate)) {
+        candidate = alternative.fill;
+      }
+    }
+  }
   if (!candidate) throw new Error(`Could not construct a valid ${width} × ${height} Crossword from the approved clue bank.`);
   const { blocks, numbers, entries } = candidate.topology;
   const { solution } = candidate;

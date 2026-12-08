@@ -87,7 +87,15 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
     if (!large || disabled) return;
     const viewport = gridViewport.current;
     const target = grid.current?.querySelector<HTMLElement>(`[data-crossword-cell="${selection.cell}"]`);
-    if (viewport && target) revealWithin(viewport, target);
+    if (!viewport || !target) return;
+    const reveal = () => revealWithin(viewport, target);
+    reveal();
+    // Orientation, expanded display and responsive layout can change the
+    // visible rectangle without changing the selected cell.
+    const observer = new ResizeObserver(reveal);
+    observer.observe(viewport);
+    if (grid.current) observer.observe(grid.current);
+    return () => observer.disconnect();
   }, [large, disabled, identity, selection.cell]);
   useLayoutEffect(() => {
     if (!large || disabled || !activeClueId) return;
@@ -102,7 +110,15 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
     setStored({ identity, selection: next });
     const target = grid.current?.querySelector<HTMLButtonElement>(`[data-crossword-cell="${next.cell}"]`);
     if (focus && target) target.focus({ preventScroll: true });
-    if (scroll) target?.scrollIntoView({ block: "nearest", inline: "nearest" });
+    if (large && target && gridViewport.current) {
+      // Explicit actions reveal even a same-cell edit/direction switch.
+      // Only navigation that requests page scrolling may move the viewport
+      // itself; keypad input leaves the surrounding controls in place.
+      if (scroll) gridViewport.current.scrollIntoView({ block: "nearest", inline: "nearest" });
+      revealWithin(gridViewport.current, target);
+    } else if (scroll) {
+      target?.scrollIntoView({ block: "nearest", inline: "nearest" });
+    }
   };
   const applyKey = (key: string, focus = true, from = selection, scroll = true) => {
     if (disabled || isPuzzleModalOpen()) return false;

@@ -111,6 +111,25 @@ const writeSession = (storage: Map<string, string>, session: PersistedPuzzleSess
 };
 
 describe("persisted session boundary validation", () => {
+  it("loads full-size Crossword progress and redo history from storage", () => {
+    withMockWindowStorage(storage => {
+      const generationId = encodeGenerationId({
+        puzzleId: "crossword", seed: "full-size-storage", width: 15, height: 15,
+        difficulty: "Medium", requireUniqueSolution: true, sudokuVariation: "classic",
+        solitaireVariation: defaultSolitaireVariation,
+      });
+      const persisted: PersistedPuzzleSession = {
+        puzzleId: "crossword", generationId, baselineChecksum: "full-size-checksum",
+        updatedAt: "2026-12-07T00:00:00.000Z",
+        progress: { kind: "crossword", letters: ".".repeat(225), history: {
+          undo: [], redo: [".".repeat(224) + "A"],
+        } },
+      };
+      const resourceKey = writeSession(storage, persisted);
+      expect(loadPersistedPuzzleSessions()?.sessions[resourceKey]).toEqual(persisted);
+    });
+  });
+
   it("loads Crossword letters and history at the encoded rectangular dimensions", () => {
     withMockWindowStorage(storage => {
       const generationId = encodeGenerationId({

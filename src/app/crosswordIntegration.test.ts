@@ -89,6 +89,43 @@ describe("Crossword platform integration", () => {
     expect(() => generatePuzzle({ ...identity, width: 5, height: 16 }, undefined, undefined, inventory)).toThrow("Invalid Crossword dimensions");
   });
 
+  it("round-trips a full-size generated puzzle, editing history and Share", () => {
+    // Fully open synthetic fixture with distinct rows and columns. No
+    // dependence on editorial inventory changes or measured search speed.
+    const rows = Array.from({ length: 15 }, (_, row) => Array.from({ length: 15 }, (_, column) =>
+      String.fromCharCode(65 + (row * 17 + column * 7 + row * column * 3) % 26)).join(""));
+    const columns = Array.from({ length: 15 }, (_, column) => rows.map(row => row[column]).join(""));
+    const words = [...rows, ...columns];
+    const inventory = words.map(answer => ({ answer, senses: [{ clues: [answer + " clue"] }] }));
+    const request = { ...identity, width: 15, height: 15 };
+    const puzzle = generatePuzzle(request, undefined, undefined, inventory);
+    if (puzzle.kind !== "crossword") throw new Error("Unexpected puzzle kind");
+    expect([puzzle.width, puzzle.height]).toEqual([15, 15]);
+    expect(puzzle.solution).toHaveLength(225);
+    expect(new Set(puzzle.entries.map(entry => entry.cells.map(cell => puzzle.solution[cell]).join("")))).toEqual(new Set(words));
+    const generationId = encodeGenerationId(request);
+    const decoded = decodeGenerationId("crossword", generationId);
+    if (!decoded.ok) throw new Error("Full-size resource did not decode");
+    expect(generatedPuzzleMatchesIdentity(puzzle, decoded.identity)).toBe(true);
+    const session = buildFreshSessionForGeneratedPuzzle(puzzle);
+    if (session.kind !== "crossword") throw new Error("Unexpected session");
+    const edit = recordCrosswordEdit(puzzle, session.progress, writeCrosswordLetter(puzzle, session.progress, 224, "A"))!;
+    const undone = moveCrosswordHistory(puzzle, edit, "undo")!;
+    expect(undone.letters).toHaveLength(225);
+    const resource = { puzzleId: "crossword" as const, generationId };
+    const persisted = buildPersistedPuzzleSession(resource, { ...session, progress: { kind: "crossword", ...undone } })!;
+    const regenerated = generatePuzzle(decoded.identity, undefined, undefined, [...inventory].reverse());
+    if (regenerated.kind !== "crossword") throw new Error("Unexpected regenerated puzzle");
+    expect(regenerated.solution).toBe(puzzle.solution);
+    const restored = restorePuzzleSessionFromPersisted(persisted, regenerated);
+    expect(restored?.progress).toEqual({ kind: "crossword", ...undone });
+    if (restored?.kind !== "crossword") throw new Error("Full-size session did not restore");
+    expect(moveCrosswordHistory(regenerated, restored.progress, "redo")?.letters).toBe(edit.letters);
+    expect(getPuzzleShareResource({ kind: "resource", ...resource }, regenerated, "https://example.test")).toMatchObject({
+      url: "https://example.test/crossword/" + generationId, description: "15 × 15 · 30 clues",
+    });
+  });
+
   it("persists bounded edit history at the actual undo position, including redo", () => {
     const session = buildFreshSessionForGeneratedPuzzle(generate());
     if (session.kind !== "crossword") throw new Error("Unexpected puzzle kind");
