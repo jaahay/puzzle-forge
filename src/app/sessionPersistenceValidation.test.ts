@@ -111,6 +111,36 @@ const writeSession = (storage: Map<string, string>, session: PersistedPuzzleSess
 };
 
 describe("persisted session boundary validation", () => {
+  it("loads Crossword letters and history at the encoded rectangular dimensions", () => {
+    withMockWindowStorage(storage => {
+      const generationId = encodeGenerationId({
+        puzzleId: "crossword", seed: "rectangular-storage", width: 6, height: 7,
+        difficulty: "Medium", requireUniqueSolution: true, sudokuVariation: "classic",
+        solitaireVariation: defaultSolitaireVariation,
+      });
+      const letters = "A" + ".".repeat(41);
+      const persisted: PersistedPuzzleSession = {
+        puzzleId: "crossword", generationId, baselineChecksum: "rectangular-checksum",
+        updatedAt: "2026-12-07T00:00:00.000Z",
+        progress: { kind: "crossword", letters, history: {
+          undo: [".".repeat(42)], redo: ["AB" + ".".repeat(40)],
+        } },
+      };
+      const resourceKey = writeSession(storage, persisted);
+      expect(loadPersistedPuzzleSessions()?.sessions[resourceKey]).toEqual(persisted);
+
+      for (const malformed of [
+        { kind: "crossword" as const, letters: ".".repeat(25) },
+        { kind: "crossword" as const, letters: ".".repeat(43) },
+        { kind: "crossword" as const, letters: "?" + ".".repeat(41) },
+        { kind: "crossword" as const, letters, history: { undo: [".".repeat(25)], redo: [] } },
+      ]) {
+        writeSession(storage, { ...persisted, progress: malformed });
+        expect(loadPersistedPuzzleSessions()).toBeNull();
+      }
+    });
+  });
+
   it("accepts a valid compact grid session", () => {
     withMockWindowStorage((storage) => {
       const persisted = buildPersistedPuzzleSession(makeSudokuResource(), makeSudokuSession());
