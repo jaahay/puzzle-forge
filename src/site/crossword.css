@@ -383,4 +383,26 @@
     max-height: max(12rem, calc(100dvh - 16rem));
   }
   .crossword-play.large .crossword-active-clue { display: block; }
+  /* Landscape touch screens can keep the keypad beside a scrollable grid
+     rather than using most of the available height for a vertical stack. */
+  @container (min-width: 32rem) {
+    .crossword-play.large {
+      grid-template-columns: minmax(0, 52%) minmax(0, 1fr);
+      grid-template-rows: auto auto;
+    }
+    .crossword-play.large .crossword-board-viewport {
+      max-height: max(12rem, calc(100dvh - 8rem));
+    }
+    .crossword-play.large .crossword-action-column {
+      grid-column: 2;
+      grid-row: 1;
+    }
+    .crossword-play.large .crossword-clue-list {
+      grid-column: 1 / -1;
+      grid-row: 2;
+    }
+    .crossword-play.large .crossword-clue-list ul {
+      max-height: 16rem;
+    }
+  }
 }
