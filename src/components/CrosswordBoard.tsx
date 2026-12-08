@@ -130,10 +130,10 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
 
   return (
     <section class="crossword-surface" aria-label="Crossword">
-      <div class="crossword-play">
+      <div class="crossword-play" style={{ "--crossword-columns": board.width, "--crossword-aspect": board.width / board.height } as JSX.CSSProperties}>
       <div class="crossword-board-column">
         <div class="crossword-grid" ref={grid} tabIndex={-1} role="group" aria-label="Crossword letter cells"
-          aria-describedby={helpId} data-workspace-play-focus style={{ "--crossword-columns": board.width } as JSX.CSSProperties}>
+          aria-describedby={helpId} data-workspace-play-focus>
           {board.blocks.map((block, cell) => {
             if (block) return <div key={cell} class="crossword-block" aria-hidden="true" />;
             const letter = progress.letters[cell] === "." ? "" : progress.letters[cell];
