@@ -374,7 +374,7 @@ const isPersistedGridProgress = (value: Record<string, unknown>): value is Persi
 
 const isPersistedPuzzleProgress = (value: unknown, cellCount: number): value is PersistedPuzzleProgress => {
   if (!isRecord(value)) return false;
-  if (value.kind === "crossword") return typeof value.letters === "string" && value.letters.length === cellCount && /^[#.A-Z]+$/.test(value.letters)
+  if (value.kind === "crossword") return typeof value.letters === "string" && value.letters.length === cellCount && !/[^#.A-Z]/.test(value.letters)
     && (value.history === undefined || isCrosswordHistory(value.history, value.letters));
   if (value.kind === "word-search") return Array.isArray(value.found) &&
     value.found.every(word => typeof word === "string") && new Set(value.found).size === value.found.length;

@@ -133,6 +133,7 @@ describe("persisted session boundary validation", () => {
         { kind: "crossword" as const, letters: ".".repeat(25) },
         { kind: "crossword" as const, letters: ".".repeat(43) },
         { kind: "crossword" as const, letters: "?" + ".".repeat(41) },
+        { kind: "crossword" as const, letters: ".".repeat(41) + "\n" },
         { kind: "crossword" as const, letters, history: { undo: [".".repeat(25)], redo: [] } },
       ]) {
         writeSession(storage, { ...persisted, progress: malformed });
