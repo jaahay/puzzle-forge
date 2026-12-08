@@ -16,7 +16,8 @@ const compactTopologies = [
 ].map(buildCrosswordTopology);
 // The small curated portfolio and procedural layouts use one fill solver.
 // Deterministic resource bounds protect interactive generation.
-const maxDomainWorkPerLayout = 6_000_000;
+const compactInitialWorkPerLayout = 6_000_000;
+const proceduralInitialWorkPerLayout = 3_000_000;
 const maxDomainWork = 42_000_000;
 
 export { areNearDuplicateCrosswordAnswers } from "./construction";
@@ -41,11 +42,16 @@ export const generateCrossword = (
   const geometryRandom = createRandom(`${generationSeed}:geometry`);
   const order = createCrosswordSearchOrder(vocabulary,
     length => createRandom(`${generationSeed}:answers:${length}`));
-  const topologies = width === 5 && height === 5
+  const compact = width === 5 && height === 5;
+  const topologies = compact
     ? shuffleCrosswordCandidates(compactTopologies, geometryRandom)
     : generateCrosswordTopologies(width, height, new Set(vocabulary.byLength.keys()), geometryRandom);
+  // Procedural portfolios have many more alternatives than the seven
+  // curated compact layouts. Explore more distinct geometries before
+  // exhausting the shared allowance; sparse portfolios can still deepen.
+  const initialWork = compact ? compactInitialWorkPerLayout : proceduralInitialWorkPerLayout;
   const candidate = findCrosswordFill(topologies, vocabulary,
-    { remaining: maxDomainWork }, maxDomainWorkPerLayout, undefined, order);
+    { remaining: maxDomainWork }, initialWork, undefined, order);
   if (!candidate) throw new Error(`Could not construct a valid ${width} × ${height} Crossword from the approved clue bank.`);
   const { blocks, numbers, entries } = candidate.topology;
   const { solution } = candidate;
