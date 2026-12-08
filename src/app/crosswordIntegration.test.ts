@@ -10,7 +10,7 @@ import { resolveGenerationIdentity } from "./generationSettings";
 import { generatedPuzzleMatchesIdentity } from "./generationIdentity";
 import { decodeGenerationId, encodeGenerationId } from "./puzzleResourceIdentity";
 import { parseAppRoute } from "./routes";
-import { resolveDailyResource } from "./dailyResource";
+import { makeDailyResourceLocatorPath, resolveDailyResource } from "./dailyResource";
 import { buildFreshSessionForGeneratedPuzzle, clonePuzzleSession } from "./usePuzzleSessions";
 import { buildPersistedPuzzleSession, restorePuzzleSessionFromPersisted } from "./session";
 import { formatPuzzleShareProgress, getPuzzleShareResource } from "./puzzleShare";
@@ -19,7 +19,7 @@ import { initialSolitaireStats } from "./session";
 const bank: unknown = readCrosswordTestBank();
 const identity = resolveGenerationIdentity({
   puzzleId: "crossword", currentPuzzle: null,
-  runtimeSettings: { seed: "crossword-integration", width: 9, height: 9, difficulty: "Hard",
+  runtimeSettings: { seed: "crossword-integration", width: 5, height: 5, difficulty: "Hard",
     requireUniqueSolution: true, sudokuVariation: defaultSudokuVariation, solitaireVariation: defaultSolitaireVariation },
   makeSeed: () => "unused",
 });
@@ -29,17 +29,30 @@ const generateWithRevisedClues = () => generatePuzzle(identity, undefined, undef
 })));
 
 describe("Crossword platform integration", () => {
-  it("registers Mini as a fixed format with seed-only configuration and a daily track", () => {
+  it("round-trips independent dimensions and dimension-specific daily tracks", () => {
     expect(isGeneratable(getPuzzleDefinition("crossword"))).toBe(true);
     expect(parseAppRoute("/crossword", "")).toEqual({ kind: "puzzle", puzzleId: "crossword" });
     expect(identity.width).toBe(5);
     expect(identity.height).toBe(5);
     const generationId = encodeGenerationId(identity);
     expect(encodeGenerationId({ ...identity, difficulty: "Easy" })).toBe(generationId);
-    expect(() => encodeGenerationId({ ...identity, width: 6 })).toThrow();
+    const rectangular = { ...identity, width: 6, height: 7 };
+    const rectangularId = encodeGenerationId(rectangular);
+    expect(rectangularId).not.toBe(generationId);
+    expect(rectangularId).not.toBe(encodeGenerationId({ ...rectangular, width: 7, height: 6 }));
+    expect(decodeGenerationId("crossword", rectangularId)).toMatchObject({ ok: true, identity: { width: 6, height: 7 } });
+    expect(() => encodeGenerationId({ ...identity, width: 8 })).toThrow();
     const decoded = decodeGenerationId("crossword", generationId);
     expect(decoded.ok && generatedPuzzleMatchesIdentity(generate(), decoded.identity)).toBe(true);
-    expect(resolveDailyResource("crossword", "2026-11-25", "").ok).toBe(true);
+    const compactDaily = resolveDailyResource("crossword", "2026-11-25", "");
+    const rectangleDaily = resolveDailyResource("crossword", "2026-11-25", "?size=6x7");
+    expect(compactDaily.ok).toBe(true);
+    expect(rectangleDaily.ok).toBe(true);
+    if (!compactDaily.ok || !rectangleDaily.ok) throw new Error("Daily resolution failed");
+    expect(rectangleDaily.identity.seed).not.toBe(compactDaily.identity.seed);
+    expect(makeDailyResourceLocatorPath(rectangleDaily.identity)).toBe("/crossword/daily/2026-11-25?size=6x7");
+    expect(resolveDailyResource("crossword", "2026-11-25", "?size=5x5")).toMatchObject({ ok: true, query: "" });
+    expect(resolveDailyResource("crossword", "2026-11-25", "?size=8x5").ok).toBe(false);
     expect(resolveDailyResource("crossword", "2026-11-25", "?difficulty=hard").ok).toBe(false);
     expect(() => generatePuzzle(identity)).toThrow();
   });
@@ -59,6 +72,14 @@ describe("Crossword platform integration", () => {
       expect(puzzle.solution).toHaveLength(width * height);
       expect(new Set(puzzle.entries.map(entry => entry.cells.map(cell => puzzle.solution[cell]).join("")))).toEqual(new Set(words));
       expect(puzzle.checksum).toBe(JSON.stringify(["crossword", width, height, puzzle.solution]));
+      const resource = { puzzleId: "crossword" as const, generationId: encodeGenerationId(request) };
+      const shared = getPuzzleShareResource({ kind: "resource", ...resource }, puzzle, "https://example.test");
+      expect(shared?.url).toBe("https://example.test/crossword/" + resource.generationId);
+      expect(shared?.description).toBe(`${width} × ${height} · ${puzzle.entries.length} clues`);
+      const session = buildFreshSessionForGeneratedPuzzle(puzzle);
+      if (session.kind !== "crossword") throw new Error("Unexpected session");
+      const persisted = buildPersistedPuzzleSession(resource, session)!;
+      expect(restorePuzzleSessionFromPersisted(persisted, puzzle)?.progress).toEqual(session.progress);
       const regenerated = generatePuzzle(request, undefined, undefined, [...inventory].reverse());
       expect(regenerated.kind === "crossword" && regenerated.solution).toBe(puzzle.solution);
     }

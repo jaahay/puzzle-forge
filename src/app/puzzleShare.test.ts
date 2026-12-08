@@ -68,7 +68,7 @@ describe("canonical puzzle sharing", () => {
       expect(invitation.native.text).toBe(`${resource!.title} · Puzzle Forge\n${resource!.description}`);
       const size = `${puzzle.width} × ${puzzle.height}`;
       if (puzzle.kind === "crossword") {
-        expect(resource!.title).toBe("Mini Crossword");
+        expect(resource!.title).toBe("Crossword");
         expect(resource!.description).toBe(`${size} · ${puzzle.entries.length} clues`);
       } else if (puzzle.kind === "word-search") {
         expect(resource!.description).toBe(`Mixed · Medium\n${size} · ${puzzle.targets.length} words`);

@@ -43,6 +43,14 @@ const sudokuPuzzle: GeneratedPuzzle = {
 };
 
 describe("buildNextPuzzleDraft", () => {
+  it("keeps independent Crossword dimensions rather than resetting to the compact default", () => {
+    expect(buildNextPuzzleDraft({
+      puzzleId: "crossword", selectedPuzzleId: "crossword", currentPuzzle: null, runtimeSettings,
+    })).toMatchObject({ width: 6, height: 7 });
+    expect(buildNextPuzzleDraft({
+      puzzleId: "crossword", selectedPuzzleId: "sudoku", currentPuzzle: sudokuPuzzle, runtimeSettings,
+    })).toMatchObject({ width: 5, height: 5 });
+  });
   it("uses the current generated puzzle as the initial draft when it matches the selected type", () => {
     expect(buildNextPuzzleDraft({
       puzzleId: "sudoku",

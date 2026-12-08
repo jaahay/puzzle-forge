@@ -4,6 +4,7 @@ import { canMoveCrosswordHistory, isCrosswordComplete, type CrosswordHistoryActi
 import { CurrentPuzzleHeader, getPuzzleArrivalIdentity, usePuzzleArrival } from "./CurrentPuzzleIdentity";
 import { CrosswordBoard } from "./CrosswordBoard";
 import { NewPuzzleCommand } from "./NewPuzzleCommand";
+import { BoundedNumberInput } from "./BoundedNumberInput";
 import { PuzzleHistoryActions } from "./PuzzleHistoryActions";
 import { isPuzzleModalOpen } from "../interactions/keyboardOwnership";
 import { PuzzleTerminalDock } from "./PuzzleTerminalDock";
@@ -13,6 +14,7 @@ import { usePuzzleCompletionPresentation } from "./usePuzzleCompletionPresentati
 
 export const CrosswordWorkspace = ({
   puzzle, crosswordProgress, onCrosswordProgressChange, canMoveCrosswordHistoryNow, onCrosswordHistory, seedLoadInput,
+  selectedDefinition, nextPuzzleDraft, onNextPuzzleDraftChange,
   selectedPuzzleIsGeneratable, statusMessage, isGenerating, onReset,
   onSeedLoadInputChange, onNewPuzzle, onToday, onLoadSeed,
 }: ImageWorkspaceProps) => {
@@ -41,7 +43,20 @@ export const CrosswordWorkspace = ({
     canRedoNow={() => !isPuzzleModalOpen() && Boolean(canMoveCrosswordHistoryNow?.(board.id, "redo"))}
     onUndo={() => moveHistory("undo")} onRedo={() => moveHistory("redo")} /> : null;
   const newControl = <NewPuzzleCommand puzzleTitle="Crossword" currentSeed={board?.seed ?? ""}
-    configurationSummary="Mini" seedLoadInput={seedLoadInput} disabled={disabled}
+    configurationSummary={`${nextPuzzleDraft.width}×${nextPuzzleDraft.height}`} seedLoadInput={seedLoadInput} disabled={disabled}
+    settings={<div class="new-puzzle-size-options" role="group" aria-label="Crossword size">
+      <label><span aria-hidden="true">W</span>
+        <BoundedNumberInput ariaLabel="Width" value={nextPuzzleDraft.width}
+          min={selectedDefinition.minWidth} max={selectedDefinition.maxWidth} disabled={disabled} commitOnValidInput
+          onCommit={width => onNextPuzzleDraftChange({ width })} />
+      </label>
+      <span class="new-puzzle-size-separator" aria-hidden="true">×</span>
+      <label><span aria-hidden="true">H</span>
+        <BoundedNumberInput ariaLabel="Height" value={nextPuzzleDraft.height}
+          min={selectedDefinition.minHeight} max={selectedDefinition.maxHeight} disabled={disabled} commitOnValidInput
+          onCommit={height => onNextPuzzleDraftChange({ height })} />
+      </label>
+    </div>}
     onSeedLoadInputChange={onSeedLoadInputChange} onNewPuzzle={onNewPuzzle} onToday={onToday} onLoadSeed={onLoadSeed}
     info={<p>Select a clue to set the typing direction, or use Enter or Space on the grid to switch direction. Typing into a blank skips filled letters; typing over an existing letter advances one cell at a time. Entry stops within the selected clue.</p>} />;
   const controls = board && progress ? (
