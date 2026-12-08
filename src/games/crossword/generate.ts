@@ -77,7 +77,7 @@ export const generateCrossword = (
   };
   if (!candidate && !compact) {
     // Only failed procedural constructions receive the additional allowance.
-    candidate = retry(":recovery", maxDomainWork, proceduralInitialWorkPerLayout).fill;
+    candidate = retry(":recovery", maxDomainWork, initialWork).fill;
   } else if (candidate && width * height >= 64) {
     // Spend at most the unused primary allowance, in two bounded attempts.
     // Keep the best valid result even if a subsequent search exhausts its share.
