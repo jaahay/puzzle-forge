@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { createRandom } from "../shared";
 import { createCrosswordRowMaskSampler } from "./rowTopology";
 import { buildCrosswordTopology, buildCrosswordTopologyFromMask, isCrosswordMaskValid, isCrosswordMaskValidAfterBlocking, type CrosswordAnswer } from "./model";
-import { areNearDuplicateCrosswordAnswers, fillCrosswordTopology, findCrosswordFill, generateCrosswordTopologies, generateCrosswordPortfolio, describeCrosswordTopology } from "./construction";
+import { areNearDuplicateCrosswordAnswers, fillCrosswordTopology, findCrosswordFill, generateCrosswordTopologies, generateCrosswordPortfolio, usesFullSizePortfolio, describeCrosswordTopology } from "./construction";
 
 const record = (answer: string): CrosswordAnswer => ({
   answer,
@@ -113,6 +113,14 @@ describe("Rectangular Crossword construction", () => {
     const bounded = layouts.find(topology => topology.blocks.some(Boolean));
     expect(bounded).toBeDefined();
     expect(bounded!.entries.every(entry => entry.cells.length <= 10)).toBe(true);
+  });
+
+  it("selects the full-size portfolio by area, including narrow rectangles", () => {
+    expect(usesFullSizePortfolio(9, 11)).toBe(false);
+    expect(usesFullSizePortfolio(10, 10)).toBe(true);
+    expect(usesFullSizePortfolio(9, 15)).toBe(true);
+    expect(usesFullSizePortfolio(15, 9)).toBe(true);
+    expect(usesFullSizePortfolio(5, 15)).toBe(false);
   });
 
   it("interleaves distinct bounded and unrestricted full-size layouts", () => {

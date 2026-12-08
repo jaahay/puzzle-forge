@@ -390,7 +390,7 @@ export function* generateCrosswordTopologies(
 // the entire fill budget on long, tightly coupled runs. These are proposal
 // families, not restrictions on the answers allowed in the resulting puzzle.
 export const usesFullSizePortfolio = (width: number, height: number): boolean =>
-  Math.min(width, height) >= 10;
+  width * height >= 100;
 
 export function* generateCrosswordPortfolio(
   width: number, height: number, availableLengths: ReadonlySet<number>,
