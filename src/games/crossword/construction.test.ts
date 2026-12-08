@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { createRandom } from "../shared";
 import { createCrosswordRowMaskSampler } from "./rowTopology";
 import { buildCrosswordTopology, buildCrosswordTopologyFromMask, isCrosswordMaskValid, isCrosswordMaskValidAfterBlocking, type CrosswordAnswer } from "./model";
-import { areNearDuplicateCrosswordAnswers, fillCrosswordTopology, findCrosswordFill, generateCrosswordTopologies, describeCrosswordTopology } from "./construction";
+import { areNearDuplicateCrosswordAnswers, fillCrosswordTopology, findCrosswordFill, generateCrosswordTopologies, generateCrosswordPortfolio, describeCrosswordTopology } from "./construction";
 
 const record = (answer: string): CrosswordAnswer => ({
   answer,
@@ -113,6 +113,37 @@ describe("Rectangular Crossword construction", () => {
     const bounded = layouts.find(topology => topology.blocks.some(Boolean));
     expect(bounded).toBeDefined();
     expect(bounded!.entries.every(entry => entry.cells.length <= 10)).toBe(true);
+  });
+
+  it("interleaves distinct bounded and unrestricted full-size layouts", () => {
+    const lengths = new Set(Array.from({ length: 13 }, (_, index) => index + 3));
+    const seed = "crossword:15x15:full-size-dec7:0";
+    const make = () => generateCrosswordPortfolio(15, 15, lengths, seed);
+    const portfolio = make();
+    const expected = [8, 7, 6].map(cap => {
+      const random = createRandom(`${seed}:geometry:cap${cap}`);
+      const sample = createCrosswordRowMaskSampler(15, 15,
+        new Set([...lengths].filter(length => length <= cap)))!;
+      for (let attempt = 0; attempt < 256; attempt++) {
+        const mask = sample(random);
+        if (mask && isCrosswordMaskValid(mask, 15, 15)) return buildCrosswordTopologyFromMask(mask, 15, 15);
+      }
+      throw new Error("Expected a bounded-row proposal");
+    });
+    expected.push(generateCrosswordTopologies(15, 15, lengths, createRandom(`${seed}:geometry`)).next().value!);
+    const layouts = expected.map(() => portfolio.next().value);
+    expect(layouts).toEqual(expected);
+    expect(layouts).toEqual(expected.map((_, index) => {
+      const iterator = make();
+      for (let step = 0; step < index; step++) iterator.next();
+      return iterator.next().value;
+    }));
+    const finite = [...generateCrosswordPortfolio(12, 15, lengths, seed, 8)];
+    expect(finite.length).toBeLessThanOrEqual(33);
+    expect(new Set(finite.map(layout => layout.blocks.join(","))).size).toBe(finite.length);
+    expect(finite.every(layout => isCrosswordMaskValid(layout.blocks, 12, 15))).toBe(true);
+    expect([...generateCrosswordPortfolio(15, 15, lengths, seed, 0)]).toEqual([]);
+    expect([...generateCrosswordPortfolio(15, 15, new Set([16]), seed, 8)]).toEqual([]);
   });
 
   it("does not return geometries with unsupported entry lengths", () => {

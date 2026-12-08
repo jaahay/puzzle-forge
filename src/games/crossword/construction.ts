@@ -1,5 +1,6 @@
 import { buildCrosswordTopologyFromMask, isCrosswordMaskValid, isCrosswordMaskValidAfterBlocking, type CrosswordAnswer, type CrosswordTopology } from "./model";
 import { createCrosswordRowMaskSampler } from "./rowTopology";
+import { createRandom } from "../shared";
 import { createCrosswordDomain, restrictCrosswordDomain, excludeCrosswordDomainAnswers,
   chooseCrosswordDomainAnswer, firstCrosswordDomainAnswer, crosswordDomainRanks,
   type CrosswordDomain, type CrosswordRankOrder } from "./domains";
@@ -281,6 +282,14 @@ const topologyPreference = (topology: CrosswordTopology) => {
   return openFraction + (1 - shortFraction) * 0.2 + (symmetric ? 0.05 : 0);
 };
 
+const validateTopologyRequest = (width: number, height: number, maxAttempts: number) => {
+  if (!Number.isInteger(width) || !Number.isInteger(height) || width < 3 || height < 3 ||
+      !Number.isSafeInteger(width * height) || width * height > 441) {
+    throw new Error("Invalid crossword dimensions.");
+  }
+  if (!Number.isSafeInteger(maxAttempts) || maxAttempts < 0) throw new Error("Invalid topology attempt budget.");
+};
+
 // Diversify topology before spending heavily on fill. Single-cell cuts tend
 // to preserve openness; compound cuts can create separated entry runs that
 // cannot be reached through individually valid intermediate masks. Prefer
@@ -293,11 +302,7 @@ export function* generateCrosswordTopologies(
   random: () => number,
   maxAttempts = 256,
 ): IterableIterator<CrosswordTopology> {
-  if (!Number.isInteger(width) || !Number.isInteger(height) || width < 3 || height < 3 ||
-      !Number.isSafeInteger(width * height) || width * height > 441) {
-    throw new Error("Invalid crossword dimensions.");
-  }
-  if (!Number.isSafeInteger(maxAttempts) || maxAttempts < 0) throw new Error("Invalid topology attempt budget.");
+  validateTopologyRequest(width, height, maxAttempts);
   const area = width * height;
   // Whole-row proposals complement block cuts. Some use a shorter run
   // inventory to break up long, densely coupled entries; other proposals
@@ -379,6 +384,55 @@ export function* generateCrosswordTopologies(
   }
   yield* takeBatch();
   if (openPending) yield takeOpen();
+}
+
+// Large grids benefit from several crossing structures, rather than spending
+// the entire fill budget on long, tightly coupled runs. These are proposal
+// families, not restrictions on the answers allowed in the resulting puzzle.
+export const usesFullSizePortfolio = (width: number, height: number): boolean =>
+  Math.min(width, height) >= 10;
+
+export function* generateCrosswordPortfolio(
+  width: number, height: number, availableLengths: ReadonlySet<number>,
+  seed: string, maxAttempts = 256,
+): IterableIterator<CrosswordTopology> {
+  validateTopologyRequest(width, height, maxAttempts);
+  const unrestricted = generateCrosswordTopologies(width, height, availableLengths,
+    createRandom(`${seed}:geometry`), maxAttempts);
+  if (!usesFullSizePortfolio(width, height)) {
+    yield* unrestricted;
+    return;
+  }
+  function* boundedRows(cap: number): IterableIterator<CrosswordTopology> {
+    const random = createRandom(`${seed}:geometry:cap${cap}`);
+    const sampler = createCrosswordRowMaskSampler(width, height,
+      new Set([...availableLengths].filter(length => length <= cap)));
+    if (!sampler) return;
+    for (let attempt = 0; attempt < maxAttempts; attempt++) {
+      const mask = sampler(random);
+      if (mask && isCrosswordMaskValid(mask, width, height)) {
+        yield buildCrosswordTopologyFromMask(mask, width, height);
+      }
+    }
+  }
+  // Pull one candidate at a time. An exhausted family cannot prevent the
+  // others from progressing, and a duplicate never consumes fill allowance.
+  const streams = [boundedRows(8), boundedRows(7), boundedRows(6), unrestricted];
+  const seen = new Set<string>();
+  while (streams.length) {
+    for (let index = 0; index < streams.length;) {
+      const next = streams[index].next();
+      if (next.done) {
+        streams.splice(index, 1);
+        continue;
+      }
+      index++;
+      const key = next.value.blocks.join(",");
+      if (seen.has(key)) continue;
+      seen.add(key);
+      yield next.value;
+    }
+  }
 }
 
 export type CrosswordConstruction = CrosswordFill & { topology: CrosswordTopology };

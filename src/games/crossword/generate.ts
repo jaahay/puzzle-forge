@@ -1,7 +1,7 @@
 import { createRandom, normalizeSeed } from "../shared";
 import { prepareCrosswordBank } from "./bank";
 import { buildCrosswordTopology, isCrosswordDimension, type CrosswordBoard, type CrosswordAnswer } from "./model";
-import { CrosswordVocabulary, createCrosswordSearchOrder, findCrosswordFill, generateCrosswordTopologies, shuffleCrosswordCandidates } from "./construction";
+import { CrosswordVocabulary, createCrosswordSearchOrder, findCrosswordFill, generateCrosswordPortfolio, shuffleCrosswordCandidates, usesFullSizePortfolio } from "./construction";
 
 // Distinct connected, fully checked 5×5 geometries with viable curated fills.
 // Do not count transpositions or reflections alone as meaningful variety.
@@ -19,6 +19,8 @@ const compactTopologies = [
 const compactInitialWorkPerLayout = 6_000_000;
 const proceduralInitialWorkPerLayout = 3_000_000;
 const maxDomainWork = 42_000_000;
+const fullSizeInitialWorkPerLayout = 12_000_000;
+const fullSizeMaxDomainWork = 180_000_000;
 
 export { areNearDuplicateCrosswordAnswers } from "./construction";
 
@@ -39,19 +41,20 @@ export const generateCrossword = (
   const normalizedSeed = normalizeSeed(seed);
   const generationSeed = `crossword:${width}x${height}:${normalizedSeed}`;
   const vocabulary = bank instanceof CrosswordVocabulary ? bank : prepareCrosswordBank(bank);
-  const geometryRandom = createRandom(`${generationSeed}:geometry`);
   const order = createCrosswordSearchOrder(vocabulary,
     length => createRandom(`${generationSeed}:answers:${length}`));
   const compact = width === 5 && height === 5;
   const topologies = compact
-    ? shuffleCrosswordCandidates(compactTopologies, geometryRandom)
-    : generateCrosswordTopologies(width, height, new Set(vocabulary.byLength.keys()), geometryRandom);
+    ? shuffleCrosswordCandidates(compactTopologies, createRandom(`${generationSeed}:geometry`))
+    : generateCrosswordPortfolio(width, height, new Set(vocabulary.byLength.keys()), generationSeed);
   // Procedural portfolios have many more alternatives than the seven
   // curated compact layouts. Explore more distinct geometries before
   // exhausting the shared allowance; sparse portfolios can still deepen.
-  const initialWork = compact ? compactInitialWorkPerLayout : proceduralInitialWorkPerLayout;
+  const fullSize = usesFullSizePortfolio(width, height);
+  const initialWork = compact ? compactInitialWorkPerLayout
+    : fullSize ? fullSizeInitialWorkPerLayout : proceduralInitialWorkPerLayout;
   const candidate = findCrosswordFill(topologies, vocabulary,
-    { remaining: maxDomainWork }, initialWork, undefined, order);
+    { remaining: fullSize ? fullSizeMaxDomainWork : maxDomainWork }, initialWork, undefined, order);
   if (!candidate) throw new Error(`Could not construct a valid ${width} × ${height} Crossword from the approved clue bank.`);
   const { blocks, numbers, entries } = candidate.topology;
   const { solution } = candidate;

@@ -44,7 +44,7 @@ console.log(JSON.stringify({ corpus: corpus.length, corpusHash, counts, settings
 
 const server = await createServer({ root, configFile: false, server: { middlewareMode: true }, appType: "custom" });
 try {
-  const { CrosswordVocabulary, createCrosswordSearchOrder, generateCrosswordTopologies, findCrosswordFill, areNearDuplicateCrosswordAnswers, describeCrosswordTopology } =
+  const { CrosswordVocabulary, createCrosswordSearchOrder, generateCrosswordPortfolio, findCrosswordFill, areNearDuplicateCrosswordAnswers, describeCrosswordTopology } =
     await server.ssrLoadModule("/src/games/crossword/construction.ts");
   const { createRandom } = await server.ssrLoadModule("/src/games/shared.ts");
   const bank = new Map();
@@ -66,8 +66,7 @@ try {
       const start = performance.now();
       const order = createCrosswordSearchOrder(vocabulary, length => createRandom(seed + ":words:" + length));
       const preparationMs = performance.now() - start;
-      const candidates = generateCrosswordTopologies(width, height, new Set(bank.keys()),
-        createRandom(seed + ":geometry"), settings.attempts);
+      const candidates = generateCrosswordPortfolio(width, height, new Set(bank.keys()), seed, settings.attempts);
       let geometryMs = 0;
       function* counted() {
         while (true) {
