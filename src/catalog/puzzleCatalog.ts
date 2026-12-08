@@ -72,9 +72,9 @@ export const puzzleCatalog: PuzzleDefinition[] = [
     defaultWidth: 5,
     defaultHeight: 5,
     minWidth: 5,
-    maxWidth: 7,
+    maxWidth: 15,
     minHeight: 5,
-    maxHeight: 7,
+    maxHeight: 15,
   },
   {
     id: "logic-grid",

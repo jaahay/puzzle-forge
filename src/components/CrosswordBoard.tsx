@@ -27,6 +27,26 @@ type Props = {
 const directions: readonly CrosswordDirection[] = ["across", "down"];
 const directionLabel = (direction: CrosswordDirection) => direction === "across" ? "Across" : "Down";
 
+// Reveal a selection inside its own scrolling surface, without moving the
+// page, stealing keypad focus, or disturbing the other clue list.
+const revealWithin = (viewport: HTMLElement, target: HTMLElement) => {
+  if (!viewport.clientWidth || !viewport.clientHeight) return;
+  const outer = viewport.getBoundingClientRect();
+  const inner = target.getBoundingClientRect();
+  const left = outer.left + viewport.clientLeft;
+  const top = outer.top + viewport.clientTop;
+  const right = left + viewport.clientWidth;
+  const bottom = top + viewport.clientHeight;
+  if (viewport.scrollWidth > viewport.clientWidth) {
+    if (inner.left < left) viewport.scrollLeft += inner.left - left;
+    else if (inner.right > right) viewport.scrollLeft += inner.right - right;
+  }
+  if (viewport.scrollHeight > viewport.clientHeight) {
+    if (inner.top < top) viewport.scrollTop += inner.top - top;
+    else if (inner.bottom > bottom) viewport.scrollTop += inner.bottom - bottom;
+  }
+};
+
 // The parent owns the resource and progress. Only selection and focus live
 // here; no private persistence, generation, or completion state.
 export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, disabled = false, controls, completionPhase, resetVersion = 0, checked = false }: Props) => {
@@ -38,6 +58,9 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
     setStored(current => current.identity === identity ? current : { identity, selection: initialCrosswordSelection(board) });
   }, [identity, board]);
   const grid = useRef<HTMLDivElement>(null);
+  const gridViewport = useRef<HTMLDivElement>(null);
+  const clueList = useRef<HTMLElement>(null);
+  const large = Math.max(board.width, board.height) > 7;
   const [announcement, setAnnouncement] = useState("");
   useEffect(() => setAnnouncement(""), [identity]);
 
@@ -59,6 +82,19 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
   const crossing = crossingCrosswordEntry(board, selection);
   const entryId = (clue: NonNullable<typeof entry>) => `${clueId}-${clue.direction}-${clue.number}`;
   const describedBy = [entry, crossing].flatMap(clue => clue ? [entryId(clue)] : []).join(" ");
+  const activeClueId = entry ? entryId(entry) : null;
+  useLayoutEffect(() => {
+    if (!large || disabled) return;
+    const viewport = gridViewport.current;
+    const target = grid.current?.querySelector<HTMLElement>(`[data-crossword-cell="${selection.cell}"]`);
+    if (viewport && target) revealWithin(viewport, target);
+  }, [large, disabled, identity, selection.cell]);
+  useLayoutEffect(() => {
+    if (!large || disabled || !activeClueId) return;
+    const target = clueList.current?.querySelector<HTMLElement>('button[aria-current="true"]');
+    const list = target?.closest("ul");
+    if (target && list) revealWithin(list, target);
+  }, [large, disabled, identity, activeClueId]);
   const solved = isCrosswordComplete(board, progress);
   const filled = !progress.letters.includes(".");
   const incorrect = new Set(checked ? getCrosswordIncorrectCells(board, progress) : []);
@@ -130,8 +166,9 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
 
   return (
     <section class="crossword-surface" aria-label="Crossword">
-      <div class="crossword-play" style={{ "--crossword-columns": board.width, "--crossword-aspect": board.width / board.height } as JSX.CSSProperties}>
+      <div class={`crossword-play${large ? " large" : ""}`} style={{ "--crossword-columns": board.width, "--crossword-aspect": board.width / board.height } as JSX.CSSProperties}>
       <div class="crossword-board-column">
+        <div class="crossword-board-viewport" ref={gridViewport}>
         <div class="crossword-grid" ref={grid} tabIndex={-1} role="group" aria-label="Crossword letter cells"
           aria-describedby={helpId} data-workspace-play-focus>
           {board.blocks.map((block, cell) => {
@@ -156,6 +193,7 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
             </div>;
           })}
         </div>
+        </div>
         <p id={helpId} class="sr-only">Type letters or use the on-screen keyboard to fill the active clue, even before selecting a cell. Filling an empty cell skips existing letters; replacing a letter moves one cell forward. Arrow keys move between cells and set direction. Enter or Space changes direction without moving. Backspace clears a letter. Choose a clue to change the active entry. Tab moves to the next control.</p>
       </div>
       <div class="crossword-action-column">
@@ -172,7 +210,7 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
           : filled && !solved ? "Grid filled — review your answers." : ""}</div>
         {controls}
       </div>
-      <aside class="crossword-clue-list" aria-label="Clues">
+      <aside class="crossword-clue-list" aria-label="Clues" ref={clueList}>
         {directions.map(direction => <section key={direction} aria-label={directionLabel(direction)}>
           <h3>{directionLabel(direction)}</h3>
           <ul>

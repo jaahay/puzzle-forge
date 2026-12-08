@@ -41,7 +41,9 @@ describe("Crossword platform integration", () => {
     expect(rectangularId).not.toBe(generationId);
     expect(rectangularId).not.toBe(encodeGenerationId({ ...rectangular, width: 7, height: 6 }));
     expect(decodeGenerationId("crossword", rectangularId)).toMatchObject({ ok: true, identity: { width: 6, height: 7 } });
-    expect(() => encodeGenerationId({ ...identity, width: 8 })).toThrow();
+    const fullSizeId = encodeGenerationId({ ...identity, width: 15, height: 15 });
+    expect(decodeGenerationId("crossword", fullSizeId)).toMatchObject({ ok: true, identity: { width: 15, height: 15 } });
+    expect(() => encodeGenerationId({ ...identity, width: 16 })).toThrow();
     const decoded = decodeGenerationId("crossword", generationId);
     expect(decoded.ok && generatedPuzzleMatchesIdentity(generate(), decoded.identity)).toBe(true);
     const compactDaily = resolveDailyResource("crossword", "2026-11-25", "");
@@ -52,7 +54,8 @@ describe("Crossword platform integration", () => {
     expect(rectangleDaily.identity.seed).not.toBe(compactDaily.identity.seed);
     expect(makeDailyResourceLocatorPath(rectangleDaily.identity)).toBe("/crossword/daily/2026-11-25?size=6x7");
     expect(resolveDailyResource("crossword", "2026-11-25", "?size=5x5")).toMatchObject({ ok: true, query: "" });
-    expect(resolveDailyResource("crossword", "2026-11-25", "?size=8x5").ok).toBe(false);
+    expect(resolveDailyResource("crossword", "2026-11-25", "?size=15x15")).toMatchObject({ ok: true, identity: { width: 15, height: 15 } });
+    expect(resolveDailyResource("crossword", "2026-11-25", "?size=16x5").ok).toBe(false);
     expect(resolveDailyResource("crossword", "2026-11-25", "?difficulty=hard").ok).toBe(false);
     expect(() => generatePuzzle(identity)).toThrow();
   });

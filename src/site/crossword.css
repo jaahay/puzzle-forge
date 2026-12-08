@@ -306,3 +306,81 @@
     }
   }
 }
+
+
+/* The same solving surface scales beyond the compact formats. Keep a usable
+   cell size when the available viewport cannot show the entire board. */
+.crossword-play.large {
+  --crossword-min-board: calc(1.875rem * var(--crossword-columns));
+  --crossword-preferred-board: calc(2.75rem * var(--crossword-columns));
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto;
+}
+.crossword-play.large .crossword-board-column {
+  grid-column: 1;
+  grid-row: 1;
+  width: 100%;
+}
+.crossword-play.large .crossword-board-viewport {
+  box-sizing: border-box;
+  width: 100%;
+  max-height: max(12rem, calc(100dvh - 12rem));
+  padding: 3px;
+  overflow: auto;
+  scrollbar-width: thin;
+}
+.crossword-play.large .crossword-grid {
+  width: min(100%, 42rem, var(--crossword-preferred-board),
+    max(var(--crossword-min-board), calc((100dvh - 12rem) * var(--crossword-aspect))));
+  min-width: var(--crossword-min-board);
+}
+.crossword-play.large .crossword-action-column {
+  grid-column: 1;
+  grid-row: 2;
+  width: min(100%, 30rem);
+}
+.crossword-play.large .crossword-active-clue {
+  display: block;
+  width: 100%;
+}
+.crossword-play.large .crossword-clue-list {
+  grid-column: 1;
+  grid-row: 3;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-height: none;
+  overflow: visible;
+  margin-block: 0;
+}
+.crossword-play.large .crossword-clue-list ul {
+  max-height: 16rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+.crossword-play.large .crossword-clue-list button {
+  grid-template-columns: 1.5rem minmax(0, 1fr);
+  font-size: 0.9rem;
+}
+@container (min-width: 50rem) {
+  .crossword-play.large {
+    grid-template-columns: minmax(0, min(42rem, 58%)) minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+  }
+  .crossword-play.large .crossword-clue-list {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+  .crossword-play.large .crossword-clue-list ul {
+    max-height: max(12rem, calc(100dvh - 12rem));
+  }
+  .crossword-play.large .crossword-active-clue { display: none; }
+}
+@media (max-height: 48rem) and (max-width: 700px),
+       (max-height: 48rem) and (any-pointer: coarse),
+       (max-height: 48rem) and (hover: none),
+       (max-height: 48rem) and (pointer: none) {
+  .crossword-play.large .crossword-board-viewport {
+    max-height: max(12rem, calc(100dvh - 16rem));
+  }
+  .crossword-play.large .crossword-active-clue { display: block; }
+}
