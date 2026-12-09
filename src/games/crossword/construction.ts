@@ -16,10 +16,22 @@ export const shuffleCrosswordCandidates = <T>(values: readonly T[], random: () =
 
 const suffixes = ["S", "ES", "D", "ED"] as const;
 
+// Explicit, familiar irregular plurals with closely related spellings.
+// Do not infer a relation from a general IS/ES or F/VES substitution:
+// unrelated entries such as PARIS/PARES or MOTIF/MOTIVES can coexist.
+const irregularPairs = [
+  ["AXIS", "AXES"], ["BASIS", "BASES"], ["THESIS", "THESES"], ["ANALYSIS", "ANALYSES"],
+  ["ELF", "ELVES"], ["HALF", "HALVES"], ["LEAF", "LEAVES"], ["SHELF", "SHELVES"],
+  ["THIEF", "THIEVES"], ["LIFE", "LIVES"], ["WIFE", "WIVES"],
+] as const;
+const irregularVariants = new Map<string, string>(
+  irregularPairs.flatMap(([singular, plural]): [string, string][] => [[singular, plural], [plural, singular]]),
+);
+
 // Avoid obvious repeated spelling variants, not all related words or senses.
 export const areNearDuplicateCrosswordAnswers = (a: string, b: string) => {
   const [short, long] = a.length < b.length ? [a, b] : [b, a];
-  return suffixes.some(suffix => long === short + suffix);
+  return irregularVariants.get(a) === b || suffixes.some(suffix => long === short + suffix);
 };
 
 type Crossing = { neighbor: number; position: number; neighborPosition: number };
@@ -185,8 +197,10 @@ const fillPreparedTopology = (
       if (domain.size !== 1 || prior?.size === 1) continue;
       const answer = firstCrosswordDomainAnswer(domain).answer;
       const forbiddenByLength = new Map<number, string[]>();
+      const irregular = irregularVariants.get(answer);
       for (const word of [answer, ...suffixes.map(suffix => answer + suffix),
-        ...suffixes.filter(suffix => answer.endsWith(suffix)).map(suffix => answer.slice(0, -suffix.length))]) {
+        ...suffixes.filter(suffix => answer.endsWith(suffix)).map(suffix => answer.slice(0, -suffix.length)),
+        ...(irregular ? [irregular] : [])]) {
         const group = forbiddenByLength.get(word.length) ?? [];
         group.push(word);
         forbiddenByLength.set(word.length, group);

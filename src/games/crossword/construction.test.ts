@@ -269,6 +269,32 @@ describe("Crossword search correctness", () => {
     expect(fillCrosswordTopology(topology, bank, { remaining: 10_000 })).toBeNull();
   });
 
+  it("recognizes explicit irregular variants without broad spelling substitutions", () => {
+    for (const [a, b] of [["THESIS", "THESES"], ["ANALYSIS", "ANALYSES"],
+      ["LEAF", "LEAVES"], ["WIFE", "WIVES"], ["AXIS", "AXES"]]) {
+      expect(areNearDuplicateCrosswordAnswers(a, b)).toBe(true);
+      expect(areNearDuplicateCrosswordAnswers(b, a)).toBe(true);
+    }
+    for (const [a, b] of [["PARIS", "PARES"], ["MOTIF", "MOTIVES"],
+      ["ROOMY", "ROOMIES"], ["THESIS", "THEMES"]]) {
+      expect(areNearDuplicateCrosswordAnswers(a, b)).toBe(false);
+      expect(areNearDuplicateCrosswordAnswers(b, a)).toBe(false);
+    }
+  });
+
+  it("rejects forced irregular variants even at the same entry length", () => {
+    const topology = buildCrosswordTopology(["......", "......", "......"]);
+    // The three six-letter entries must consume every available six-letter
+    // spelling. This is a structurally fillable grid without variant exclusion.
+    const conflicting = byLength(["THESIS", "THESES", "ABCDEF", "TTA", "HHB", "EEC", "SSD", "IEE", "SSF"]);
+    const budget = { remaining: 100_000 };
+    expect(fillCrosswordTopology(topology, conflicting, budget)).toBeNull();
+    expect(budget.remaining).toBeGreaterThan(0);
+    const control = byLength(["THESIS", "THEMES", "ABCDEF", "TTA", "HHB", "EEC", "SMD", "IEE", "SSF"]);
+    expect(fillCrosswordTopology(topology, control, { remaining: 100_000 })?.solution)
+      .toBe("THESISTHEMESABCDEF");
+  });
+
   it("rejects forced spelling variants across different entry lengths", () => {
     const topology = buildCrosswordTopology(["...", "...", "...", "..."]);
     // This bank can fill the grid as CAT/ARE/TOP/SEE with columns
