@@ -21,8 +21,11 @@ type SparseDomain = DomainBase & { ranks: readonly number[] };
 export type CrosswordDomain = IndexedDomain | SparseDomain;
 
 // A small subset no longer benefits from vocabulary-wide set operations.
+// Scale the crossover with the width of the original postings: inspecting
+// one surviving rank can be cheaper than touching every machine word in a
+// wide posting. Bound the direct representation even for very large banks.
 // Domains only shrink along a branch, so conversion is one-way.
-const sparseLimit = 8;
+const sparseLimit = (index: DomainIndex): number => Math.max(8, Math.min(64, index.units));
 
 type Spend = (units: number) => boolean;
 const letterIndex = (answer: string, position: number) => answer.charCodeAt(position) - 65;
@@ -90,7 +93,7 @@ export const createCrosswordDomain = (records: readonly CrosswordAnswer[]): Cros
     Array.from(posting).reverse().map(word => word.toString(16).padStart(8, "0")).join(""))));
   const index = { records, positions, byAnswer, units };
   const base = { index, size: records.length, masks };
-  return records.length <= sparseLimit
+  return records.length <= sparseLimit(index)
     ? { ...base, ranks: records.map((_, rank) => rank) }
     : { ...base, bits: rankBit(records.length) - 1n };
 };
@@ -129,7 +132,7 @@ const withBits = (
   if (!spend(index.units)) return null;
   let size = 0;
   for (const digit of bits.toString(16)) size += popcounts[Number.parseInt(digit, 16)];
-  if (size <= sparseLimit) return fromRanks(index, [...ranks(bits)], spend);
+  if (size <= sparseLimit(index)) return fromRanks(index, [...ranks(bits)], spend);
   const masks = [...domain.masks];
   for (let position = 0; position < masks.length; position++) {
     if (position === knownPosition || (masks[position] & (masks[position] - 1)) === 0) continue;

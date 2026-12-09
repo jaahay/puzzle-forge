@@ -64,6 +64,28 @@ describe("Crossword candidate domains", () => {
     expect([...crosswordDomainRanks(original)]).toEqual(records.map((_, rank) => rank));
   });
 
+  it("uses direct survivor support for narrowed domains backed by wide postings", () => {
+    const records = Array.from({ length: 2048 }, (_, rank) => record(
+      String.fromCharCode(65 + Math.floor(rank / 676), 65 + Math.floor(rank / 26) % 26, 65 + rank % 26)));
+    const original = createCrosswordDomain(records);
+    const first = restrictCrosswordDomain(original, 0, mask("A"), unlimited)!;
+    const narrowed = restrictCrosswordDomain(first, 1, mask("Z"), unlimited)!;
+    // A 26-word subset of a 2048-word index uses the direct representation.
+    expect("ranks" in narrowed).toBe(true);
+    expect(narrowed.size).toBe(26);
+    expect(narrowed.masks).toEqual([mask("A"), mask("Z"), mask("ABCDEFGHIJKLMNOPQRSTUVWXYZ")]);
+    const reverse = records.map((_, rank) => records.length - 1 - rank);
+    const order = { ranks: reverse, priorities: reverse };
+    expect([...crosswordDomainRanks(narrowed, order)]).toEqual(reverse.filter(rank => rank >= 650 && rank < 676));
+    const reduced = excludeCrosswordDomainAnswers(narrowed, ["AZA", "AZZ", "AAA"], unlimited)!;
+    expect(words(reduced)).toEqual(records.slice(651, 675).map(item => item.answer));
+    expect(reduced.masks).toEqual([mask("A"), mask("Z"), mask("BCDEFGHIJKLMNOPQRSTUVWXY")]);
+    expect(words(restrictCrosswordDomain(reduced, 2, mask("BY"), unlimited)!)).toEqual(["AZB", "AZY"]);
+    expect(original.size).toBe(2048);
+    expect(first.size).toBe(676);
+    expect(narrowed.size).toBe(26);
+  });
+
   it("excludes exact spellings and chooses ranks across a machine-word boundary", () => {
     const records = Array.from({ length: 36 }, (_, i) =>
       record("A" + String.fromCharCode(65 + Math.floor(i / 6)) + String.fromCharCode(65 + i % 6)));
