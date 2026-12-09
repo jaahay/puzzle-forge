@@ -1,5 +1,6 @@
 import { createRandom, normalizeSeed } from "../shared";
 import { prepareCrosswordBank } from "./bank";
+import { fullSizeAnchorTopologies } from "./anchorTopologies";
 import { buildCrosswordTopology, isCrosswordDimension, type CrosswordBoard, type CrosswordAnswer } from "./model";
 import { CrosswordVocabulary, createCrosswordSearchOrder, findCrosswordFill, generateCrosswordPortfolio, shuffleCrosswordCandidates, usesFullSizePortfolio, describeCrosswordTopology, type CrosswordConstruction } from "./construction";
 
@@ -79,6 +80,17 @@ export const generateCrossword = (
     // Only failed procedural constructions receive the additional allowance.
     candidate = retry(":recovery", maxDomainWork, initialWork).fill;
   } else if (candidate && width * height >= 64) {
+    // Give long-entry geometries an independent opportunity without
+    // risking the viable procedural fill or increasing its total budget.
+    if (width === 15 && height === 15 && budget.remaining) {
+      const allowance = Math.min(budget.remaining, initialWork * 4);
+      const local = { remaining: allowance };
+      const anchored = findCrosswordFill(
+        shuffleCrosswordCandidates(fullSizeAnchorTopologies, createRandom(`${generationSeed}:anchors`)),
+        vocabulary, local, initialWork, undefined, order);
+      budget.remaining -= allowance - local.remaining;
+      if (anchored && compositionPreference(anchored) > compositionPreference(candidate)) candidate = anchored;
+    }
     // Spend at most the unused primary allowance, in two bounded attempts.
     // Keep the best valid result even if a subsequent search exhausts its share.
     for (const suffix of [":recovery", ":recovery:2"]) {

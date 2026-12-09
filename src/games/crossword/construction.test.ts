@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { createRandom } from "../shared";
 import { createCrosswordRowMaskSampler } from "./rowTopology";
+import { fullSizeAnchorTopologies } from "./anchorTopologies";
 import { buildCrosswordTopology, buildCrosswordTopologyFromMask, isCrosswordMaskValid, isCrosswordMaskValidAfterBlocking, type CrosswordAnswer } from "./model";
 import { areNearDuplicateCrosswordAnswers, fillCrosswordTopology, findCrosswordFill, generateCrosswordTopologies, generateCrosswordPortfolio, usesFullSizePortfolio, describeCrosswordTopology } from "./construction";
 
@@ -19,6 +20,40 @@ const byLength = (answers: readonly string[]) => {
 };
 
 describe("Rectangular Crossword construction", () => {
+  it("offers distinct full-size anchor layouts with fully checked long entries", () => {
+    expect(fullSizeAnchorTopologies.length).toBeGreaterThan(1);
+    expect(new Set(fullSizeAnchorTopologies.map(layout => layout.blocks.join(","))).size)
+      .toBe(fullSizeAnchorTopologies.length);
+    for (const layout of fullSizeAnchorTopologies) {
+      expect([layout.width, layout.height]).toEqual([15, 15]);
+      expect(isCrosswordMaskValid(layout.blocks, 15, 15)).toBe(true);
+      expect(layout.entries.some(entry => entry.cells.length >= 9)).toBe(true);
+      for (const [cell, blocked] of layout.blocks.entries()) {
+        expect(layout.entries.filter(entry => entry.cells.includes(cell))).toHaveLength(blocked ? 0 : 2);
+      }
+    }
+  });
+
+  it("fills a selected anchor geometry using the ordinary solver", () => {
+    const layout = fullSizeAnchorTopologies[0];
+    const solution = [
+      "#NIT#FROND##ECO", "#EMU#LEVEE##COB", "#TON#ULEMA##HUE",
+      "###DOMINOTHEORY", "#PARSEC##HIRES#", "LILAC####SPADE#",
+      "ALL#ARGUS######", "NEE#REUSE###DAH", "#UGH#STAT##MEGA",
+      "#PEEKAT##USEFUL", "###AILED#NOTYET", "#HORSERADISH###",
+      "HOOTS##NUT#OWNS", "ESPY###TEE#DATE", "YES####ETD##SHE",
+    ].join("");
+    const words = layout.entries.map(entry => entry.cells.map(cell => solution[cell]).join(""));
+    const result = fillCrosswordTopology(layout, byLength(words), { remaining: 1_000_000 });
+    expect(result).not.toBeNull();
+    expect(new Set(result!.answers.map(answer => answer.answer))).toEqual(new Set(words));
+    expect(result!.solution).toHaveLength(225);
+    expect([...result!.solution].map(letter => letter === "#")).toEqual(layout.blocks);
+    layout.entries.forEach((entry, index) => {
+      expect(entry.cells.map(cell => result!.solution[cell]).join("")).toBe(result!.answers[index].answer);
+    });
+  });
+
   it("validates only affected runs without weakening the global geometry invariant", () => {
     const fixtures = [
       { width: 5, height: 5, cuts: [0, 24], valid: true },
