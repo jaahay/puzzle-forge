@@ -82,17 +82,18 @@ export const generateCrossword = (
   } else if (candidate && width * height >= 64) {
     // Give long-entry geometries an independent opportunity without
     // risking the viable procedural fill or increasing its total budget.
-    if (width === 15 && height === 15 && budget.remaining) {
+    if (fullSize && Math.min(width, height) >= 9 && (width % 2 || height % 2) && budget.remaining) {
       const allowance = Math.min(budget.remaining, initialWork * 4);
       const local = { remaining: allowance };
-      const anchored = findCrosswordFill(
+      const squareAnchorPortfolio = width === 15 && height === 15;
+      const anchored = squareAnchorPortfolio ? findCrosswordFill(
         shuffleCrosswordCandidates(fullSizeAnchorTopologies, createRandom(`${generationSeed}:anchors`)),
-        vocabulary, local, initialWork, undefined, order);
+        vocabulary, local, initialWork, undefined, order) : null;
       if (anchored && compositionPreference(anchored) > compositionPreference(candidate)) candidate = anchored;
-      // Preserve the existing successful anchor search. Challenge its result
-      // with procedural symmetry only from the unspent anchor allowance.
-      if (anchored && local.remaining >= initialWork) {
-        for (const topology of generateSymmetricAnchorTopologies(new Set(vocabulary.byLength.keys()), generationSeed)) {
+      // Preserve successful fixed anchors where available. Other eligible
+      // dimensions use procedural challengers directly, within the same budget.
+      if ((!squareAnchorPortfolio || anchored) && local.remaining >= initialWork) {
+        for (const topology of generateSymmetricAnchorTopologies(width, height, new Set(vocabulary.byLength.keys()), generationSeed)) {
           if (local.remaining < initialWork) break;
           const proposal = { remaining: initialWork };
           const challenger = findCrosswordFill([topology], vocabulary, proposal, initialWork, undefined, order);
