@@ -126,6 +126,10 @@ const fillPreparedTopology = (
     return true;
   };
   const initial = entries.map(entry => vocabulary.domain(entry.cells.length));
+  // Contradictions identify difficult entries even when their domains are
+  // restored by backtracking. Retain this bounded evidence within one fill
+  // attempt, not across layouts, seeds or vocabulary instances.
+  const conflictWeights = entries.map(() => 1);
 
   // Domains are immutable values. Backtracking copies only the entry array,
   // and every branch shares the original positional vocabulary postings.
@@ -140,8 +144,15 @@ const fillPreparedTopology = (
     // so multiple pending reductions are compared with the right baseline.
     const propagated: (CrosswordDomain | undefined)[] = previous
       ? [...previous] : Array<CrosswordDomain | undefined>(domains.length).fill(undefined);
-    const replace = (index: number, next: CrosswordDomain | null): boolean => {
-      if (!next) return false;
+    const replace = (index: number, next: CrosswordDomain | null, source: number): boolean => {
+      if (!next) {
+        // A budget interruption is not evidence of a contradictory pair.
+        if (budget.remaining) {
+          conflictWeights[index] = Math.min(9, conflictWeights[index] + 1);
+          conflictWeights[source] = Math.min(9, conflictWeights[source] + 1);
+        }
+        return false;
+      }
       if (next === domains[index]) return true;
       domains[index] = next;
       if (!queued.has(index)) {
@@ -169,7 +180,7 @@ const fillPreparedTopology = (
         if (prior?.masks[crossing.position] === allowed) continue;
         const neighbor = domains[crossing.neighbor];
         if (!replace(crossing.neighbor,
-          restrictCrosswordDomain(neighbor, crossing.neighborPosition, allowed, spend))) return false;
+          restrictCrosswordDomain(neighbor, crossing.neighborPosition, allowed, spend), index)) return false;
       }
       if (domain.size !== 1 || prior?.size === 1) continue;
       const answer = firstCrosswordDomainAnswer(domain).answer;
@@ -183,7 +194,7 @@ const fillPreparedTopology = (
       for (const [length, forbidden] of forbiddenByLength) {
         for (const other of entriesByLength.get(length) ?? []) {
           if (other === index) continue;
-          if (!replace(other, excludeCrosswordDomainAnswers(domains[other], forbidden, spend))) return false;
+          if (!replace(other, excludeCrosswordDomainAnswers(domains[other], forbidden, spend), index)) return false;
         }
       }
     }
@@ -194,7 +205,10 @@ const fillPreparedTopology = (
     if (!spend(1)) return null;
     let next = -1;
     for (let i = 0; i < domains.length; i++) {
-      if (domains[i].size > 1 && (next < 0 || domains[i].size < domains[next].size)) next = i;
+      // Prefer small domains, tempered by the observed difficulty of their
+      // constraints. Cross multiplication compares size/weight exactly.
+      if (domains[i].size > 1 && (next < 0 ||
+          domains[i].size * conflictWeights[next] < domains[next].size * conflictWeights[i])) next = i;
     }
     if (next < 0) return domains.map(firstCrosswordDomainAnswer);
     for (const rank of crosswordDomainRanks(domains[next], order?.(entries[next].cells.length))) {

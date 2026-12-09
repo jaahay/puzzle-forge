@@ -3,7 +3,7 @@ import { createRandom } from "../shared";
 import { createCrosswordRowMaskSampler } from "./rowTopology";
 import { fullSizeAnchorTopologies } from "./anchorTopologies";
 import { buildCrosswordTopology, buildCrosswordTopologyFromMask, isCrosswordMaskValid, isCrosswordMaskValidAfterBlocking, type CrosswordAnswer } from "./model";
-import { areNearDuplicateCrosswordAnswers, fillCrosswordTopology, findCrosswordFill, generateCrosswordTopologies, generateCrosswordPortfolio, usesFullSizePortfolio, describeCrosswordTopology } from "./construction";
+import { CrosswordVocabulary, areNearDuplicateCrosswordAnswers, fillCrosswordTopology, findCrosswordFill, generateCrosswordTopologies, generateCrosswordPortfolio, usesFullSizePortfolio, describeCrosswordTopology } from "./construction";
 
 const record = (answer: string): CrosswordAnswer => ({
   answer,
@@ -195,6 +195,24 @@ describe("Rectangular Crossword construction", () => {
 });
 
 describe("Crossword search correctness", () => {
+  it("keeps conflict history local to each fill attempt", () => {
+    const topology = buildCrosswordTopology(["...", "...", "..."]);
+    const bank = byLength(["AAA", "ABA", "ABD", "ACA", "ADA", "BBC", "BDC",
+      "CAB", "CAD", "CCB", "CCC", "DAA", "DAC", "DBB"]);
+    const vocabulary = new CrosswordVocabulary(bank);
+    const solve = () => findCrosswordFill([topology], vocabulary, { remaining: 100_000 }, 100_000);
+    const first = solve();
+    expect(first).not.toBeNull();
+    const answers = first!.answers.map(answer => answer.answer);
+    expect(new Set(answers).size).toBe(topology.entries.length);
+    topology.entries.forEach((entry, index) => {
+      expect(entry.cells.map(cell => first!.solution[cell]).join("")).toBe(answers[index]);
+      expect(bank.get(3)!.some(answer => answer.answer === answers[index])).toBe(true);
+    });
+    expect(findCrosswordFill([topology], vocabulary, { remaining: 100 }, 100)).toBeNull();
+    expect(solve()).toEqual(first);
+  });
+
   it("rejects incompatible crossings even when each length has enough distinct answers", () => {
     const topology = buildCrosswordTopology(["...", "...", "..."]);
     const bank = byLength(["AAA", "BBB", "CCC", "DDD", "EEE", "FFF"]);
