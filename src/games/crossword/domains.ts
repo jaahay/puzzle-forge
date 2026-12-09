@@ -32,11 +32,16 @@ const letterIndex = (answer: string, position: number) => answer.charCodeAt(posi
 const popcounts = [0, 1, 1, 2, 1, 2, 2, 3, 1, 2, 2, 3, 2, 3, 3, 4];
 const rankBit = (rank: number) => 1n << BigInt(rank);
 
+// BigInt's base-16 representation consists of lowercase ASCII digits.
+const hexNibble = (hex: string, position: number): number => {
+  const code = hex.charCodeAt(position);
+  return code <= 57 ? code - 48 : code - 87;
+};
+
 // Visit set bits in canonical index order.
-function* ranks(bits: bigint): IterableIterator<number> {
-  const hex = bits.toString(16);
+function* ranks(hex: string): IterableIterator<number> {
   for (let i = hex.length - 1; i >= 0; i--) {
-    const nibble = Number.parseInt(hex[i], 16);
+    const nibble = hexNibble(hex, i);
     for (let bit = 0; bit < 4; bit++) {
       if (nibble & (1 << bit)) yield (hex.length - 1 - i) * 4 + bit;
     }
@@ -54,7 +59,7 @@ function* orderedRanks(bits: bigint, order: CrosswordRankOrder): IterableIterato
   const hex = bits.toString(16);
   for (const rank of order.ranks) {
     const position = hex.length - 1 - Math.floor(rank / 4);
-    if (position >= 0 && (Number.parseInt(hex[position], 16) & (1 << (rank & 3)))) yield rank;
+    if (position >= 0 && (hexNibble(hex, position) & (1 << (rank & 3)))) yield rank;
   }
 }
 
@@ -64,7 +69,7 @@ export const crosswordDomainRanks = (
   if ("ranks" in domain) return order
     ? [...domain.ranks].sort((a, b) => order.priorities[a] - order.priorities[b])[Symbol.iterator]()
     : domain.ranks[Symbol.iterator]();
-  return order ? orderedRanks(domain.bits, order) : ranks(domain.bits);
+  return order ? orderedRanks(domain.bits, order) : ranks(domain.bits.toString(16));
 };
 
 // Input is a nonempty length group of unique, approved A-Z grid forms.
@@ -130,9 +135,10 @@ const withBits = (
   if (bits === domain.bits) return domain;
   const { index } = domain;
   if (!spend(index.units)) return null;
+  const hex = bits.toString(16);
   let size = 0;
-  for (const digit of bits.toString(16)) size += popcounts[Number.parseInt(digit, 16)];
-  if (size <= sparseLimit(index)) return fromRanks(index, [...ranks(bits)], spend);
+  for (let i = 0; i < hex.length; i++) size += popcounts[hexNibble(hex, i)];
+  if (size <= sparseLimit(index)) return fromRanks(index, [...ranks(hex)], spend);
   const masks = [...domain.masks];
   for (let position = 0; position < masks.length; position++) {
     if (position === knownPosition || (masks[position] & (masks[position] - 1)) === 0) continue;
