@@ -1,3 +1,25 @@
+export type CrosswordRowPattern = { mask: number; open: number; longest: number };
+
+// Enumerate nonempty row masks from legal maximal runs, in canonical order.
+export const enumerateCrosswordRowPatterns = (
+  columns: number, rowLengths: readonly number[],
+): CrosswordRowPattern[] => {
+  const patterns: CrosswordRowPattern[] = [];
+  const visit = (position: number, mask: number, open: number, longest: number) => {
+    if (position >= columns) {
+      if (open) patterns.push({ mask, open, longest });
+      return;
+    }
+    visit(position + 1, mask, open, longest);
+    for (const length of rowLengths) {
+      if (position + length > columns) break;
+      visit(position + length + 1, mask | (((1 << length) - 1) << position), open + length, Math.max(longest, length));
+    }
+  };
+  visit(0, 0, 0, 0);
+  return patterns;
+};
+
 // Sample whole rows using legal horizontal entry lengths and the unfinished
 // vertical runs. Unlike block cuts, intermediate masks need not be complete
 // connected crosswords; only completed masks are considered for construction.
@@ -15,20 +37,7 @@ export const createCrosswordRowMaskSampler = (
   if (!rowLengths.length) return null;
   const allowed = new Set(lengths);
   const full = (1 << columns) - 1;
-  const patterns: { mask: number; open: number }[] = [];
-  // Enumerate only legal open runs, separated by at least one block.
-  const visit = (position: number, mask: number, open: number) => {
-    if (position >= columns) {
-      if (open) patterns.push({ mask, open });
-      return;
-    }
-    visit(position + 1, mask, open);
-    for (const length of rowLengths) {
-      if (position + length > columns) break;
-      visit(position + length + 1, mask | (((1 << length) - 1) << position), open + length);
-    }
-  };
-  visit(0, 0, 0);
+  const patterns = enumerateCrosswordRowPatterns(columns, rowLengths);
   // For each possible current run length, find its earliest legal end.
   const earliestEnd = Array.from({ length: rows + 2 }, (_, run) =>
     lengths.find(length => length >= run) ?? Infinity);

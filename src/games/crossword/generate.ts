@@ -1,6 +1,6 @@
 import { createRandom, normalizeSeed } from "../shared";
 import { prepareCrosswordBank } from "./bank";
-import { fullSizeAnchorTopologies } from "./anchorTopologies";
+import { fullSizeAnchorTopologies, generateSymmetricAnchorTopologies } from "./anchorTopologies";
 import { buildCrosswordTopology, isCrosswordDimension, type CrosswordBoard, type CrosswordAnswer } from "./model";
 import { CrosswordVocabulary, createCrosswordSearchOrder, findCrosswordFill, generateCrosswordPortfolio, shuffleCrosswordCandidates, usesFullSizePortfolio, describeCrosswordTopology, type CrosswordConstruction } from "./construction";
 
@@ -88,8 +88,20 @@ export const generateCrossword = (
       const anchored = findCrosswordFill(
         shuffleCrosswordCandidates(fullSizeAnchorTopologies, createRandom(`${generationSeed}:anchors`)),
         vocabulary, local, initialWork, undefined, order);
-      budget.remaining -= allowance - local.remaining;
       if (anchored && compositionPreference(anchored) > compositionPreference(candidate)) candidate = anchored;
+      // Preserve the existing successful anchor search. Challenge its result
+      // with procedural symmetry only from the unspent anchor allowance.
+      if (anchored && local.remaining >= initialWork) {
+        for (const topology of generateSymmetricAnchorTopologies(new Set(vocabulary.byLength.keys()), generationSeed)) {
+          if (local.remaining < initialWork) break;
+          const proposal = { remaining: initialWork };
+          const challenger = findCrosswordFill([topology], vocabulary, proposal, initialWork, undefined, order);
+          local.remaining -= initialWork - proposal.remaining;
+          if (challenger && compositionPreference(challenger) > compositionPreference(candidate)) candidate = challenger;
+          if (local.remaining < initialWork) break;
+        }
+      }
+      budget.remaining -= allowance - local.remaining;
     }
     // Spend at most the unused primary allowance, in two bounded attempts.
     // Keep the best valid result even if a subsequent search exhausts its share.

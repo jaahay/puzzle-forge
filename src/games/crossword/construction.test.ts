@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { createRandom } from "../shared";
 import { createCrosswordRowMaskSampler } from "./rowTopology";
-import { fullSizeAnchorTopologies } from "./anchorTopologies";
+import { fullSizeAnchorTopologies, generateSymmetricAnchorTopologies } from "./anchorTopologies";
 import { buildCrosswordTopology, buildCrosswordTopologyFromMask, isCrosswordMaskValid, isCrosswordMaskValidAfterBlocking, type CrosswordAnswer } from "./model";
 import { CrosswordVocabulary, areNearDuplicateCrosswordAnswers, fillCrosswordTopology, findCrosswordFill, generateCrosswordTopologies, generateCrosswordPortfolio, usesFullSizePortfolio, describeCrosswordTopology } from "./construction";
 
@@ -20,6 +20,31 @@ const byLength = (answers: readonly string[]) => {
 };
 
 describe("Rectangular Crossword construction", () => {
+  it("generates bounded, deterministic symmetric long-entry challengers", () => {
+    const lengths = new Set(Array.from({ length: 10 }, (_, index) => index + 3));
+    const seed = "crossword:15x15:symmetric-portfolio-holdout-dec9:0";
+    const sample = () => [...generateSymmetricAnchorTopologies(lengths, seed)];
+    const layouts = sample();
+    expect(layouts).toHaveLength(2);
+    expect(sample()).toEqual(layouts);
+    for (const layout of layouts) {
+      expect([layout.width, layout.height]).toEqual([15, 15]);
+      expect(isCrosswordMaskValid(layout.blocks, 15, 15)).toBe(true);
+      expect(layout.blocks).toEqual([...layout.blocks].reverse());
+      const long = layout.entries.filter(entry => entry.cells.length >= 9);
+      expect(long).toHaveLength(2);
+      expect(long[0].direction).toBe(long[1].direction);
+      expect(long[0].cells).toHaveLength(long[1].cells.length);
+      expect(long[0].cells.map(cell => 224 - cell).reverse()).toEqual(long[1].cells);
+      expect(layout.entries.every(entry => lengths.has(entry.cells.length))).toBe(true);
+      expect(layout.entries.filter(entry => entry.cells.length < 9).every(entry => entry.cells.length <= 6)).toBe(true);
+      expect(layout.blocks.slice(0, 15).some(block => !block)).toBe(true);
+      expect(layout.blocks.some((block, cell) => !block && cell % 15 === 0)).toBe(true);
+    }
+    expect([...generateSymmetricAnchorTopologies(new Set([3, 4, 5, 6]), seed)]).toEqual([]);
+    expect([...generateSymmetricAnchorTopologies(new Set([9, 10, 11, 12]), seed)]).toEqual([]);
+  });
+
   it("offers distinct full-size anchor layouts with fully checked long entries", () => {
     expect(fullSizeAnchorTopologies.length).toBeGreaterThan(1);
     expect(new Set(fullSizeAnchorTopologies.map(layout => layout.blocks.join(","))).size)
