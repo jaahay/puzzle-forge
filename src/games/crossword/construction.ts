@@ -152,7 +152,14 @@ const fillPreparedTopology = (
     };
 
     while (queue.length) {
-      const index = queue.pop()!;
+      // Propagate the most constrained pending entry first, so strong
+      // restrictions can narrow other domains before their next visit.
+      // Preserve stack order on ties; queued domains can shrink in place.
+      let best = queue.length - 1;
+      for (let j = best - 1; j >= 0; j--) {
+        if (domains[queue[j]].size < domains[queue[best]].size) best = j;
+      }
+      const index = queue.splice(best, 1)[0];
       queued.delete(index);
       const domain = domains[index];
       const prior = propagated[index];
