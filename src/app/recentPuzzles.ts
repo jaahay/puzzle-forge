@@ -46,7 +46,7 @@ const formatIdentitySummary = (puzzleId: PuzzleId, generationId: string) => {
       if (identity.requireUniqueSolution) parts.push("Unique");
       break;
     case "crossword":
-      parts.push("Mini");
+      parts.push(`${identity.width}×${identity.height}`);
       break;
     case "word-search":
       parts.push(getWordSearchThemeTitle(identity.wordSearchTheme ?? defaultWordSearchTheme), identity.difficulty);

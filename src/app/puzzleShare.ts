@@ -37,7 +37,7 @@ const getShareIdentity = (puzzle: GeneratedPuzzle): { title: string; lines: stri
   const line = (...parts: (string | undefined)[]) => parts.filter(Boolean).join(" · ");
 
   if (puzzle.kind === "crossword") {
-    return { title: "Mini Crossword", lines: [line(size, `${puzzle.entries.length} clues`)] };
+    return { title: "Crossword", lines: [line(size, `${puzzle.entries.length} clues`)] };
   }
   if (puzzle.kind === "word-search") {
     return { title, lines: [

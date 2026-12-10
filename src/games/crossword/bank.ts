@@ -1,17 +1,42 @@
-import { parseMiniClueBank } from "./clues";
-import type { CrosswordAnswer } from "./model";
+import { decodeCrosswordLengthBank, parseCrosswordClueBank } from "./clues";
+import { CrosswordVocabulary } from "./construction";
+import { isCrosswordDimension, type CrosswordAnswer } from "./model";
 
-let pending: Promise<readonly CrosswordAnswer[]> | undefined;
+export const prepareCrosswordBank = (value: unknown): CrosswordVocabulary => {
+  const byLength = new Map<number, CrosswordAnswer[]>();
+  for (const record of parseCrosswordClueBank(value)) {
+    const length = record.answer.length;
+    const group = byLength.get(length) ?? [];
+    group.push(record);
+    byLength.set(length, group);
+  }
+  return new CrosswordVocabulary(byLength);
+};
 
-// Only the generation worker loads the compiled bank, and failures may retry.
-export const loadCrosswordBank = (): Promise<readonly CrosswordAnswer[]> => {
-  if (pending) return pending;
-  pending = fetch(`${import.meta.env.BASE_URL}lexicon/crossword/mini-clues.json`).then(async response => {
-    if (!response.ok) throw new Error("Crossword clue bank could not be loaded.");
-    return parseMiniClueBank(await response.json());
+// Cache each immutable length group independently. Prepared vocabulary views
+// share the same records and their lazy positional indexes across requests.
+const pendingByLength = new Map<number, Promise<readonly CrosswordAnswer[]>>();
+
+const loadLength = (length: number): Promise<readonly CrosswordAnswer[]> => {
+  const existing = pendingByLength.get(length);
+  if (existing) return existing;
+  const pending = fetch(`${import.meta.env.BASE_URL}lexicon/crossword/banks/${length}.json`).then(async response => {
+    if (!response.ok) throw new Error(`Crossword clue bank for length ${length} could not be loaded.`);
+    return decodeCrosswordLengthBank(await response.json(), length);
   }).catch((reason: unknown) => {
-    pending = undefined;
+    pendingByLength.delete(length);
     throw reason;
   });
+  pendingByLength.set(length, pending);
   return pending;
+};
+
+// Snapshot only the requested lengths, independent of previously played sizes.
+export const loadCrosswordBank = async (width: number, height: number): Promise<CrosswordVocabulary> => {
+  if (!isCrosswordDimension(width) || !isCrosswordDimension(height)) throw new Error("Invalid Crossword dimensions.");
+  const lengths = Array.from({ length: Math.max(width, height) - 2 }, (_, index) => index + 3);
+  const groups = await Promise.all(lengths.map(async length => [length, await loadLength(length)] as const));
+  const byLength = new Map(groups.filter(([, records]) => records.length > 0));
+  if (!byLength.size) throw new Error("Crossword clue bank is empty.");
+  return new CrosswordVocabulary(byLength);
 };

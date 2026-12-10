@@ -13,7 +13,7 @@ workerScope.addEventListener("message", async (event: MessageEvent<PuzzleGenerat
   try {
     const generalWords = generationRequest.puzzleId === "word-search" && generationRequest.wordSearchTheme === "general"
       ? await loadGeneralWordSearchWords() : undefined;
-    const crosswordBank = generationRequest.puzzleId === "crossword" ? await loadCrosswordBank() : undefined;
+    const crosswordBank = generationRequest.puzzleId === "crossword" ? await loadCrosswordBank(generationRequest.width, generationRequest.height) : undefined;
     const response: PuzzleGenerationResponse = {
       requestId,
       puzzle: generatePuzzle(generationRequest, wordGuessAnswers, generalWords, crosswordBank),

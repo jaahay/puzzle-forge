@@ -1,10 +1,12 @@
+import { readCrosswordTestBank } from "./testBank";
 import { readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { buildCrosswordTopology } from "./model";
-import { parseMiniClueBank } from "./clues";
-import { areNearDuplicateCrosswordAnswers, generateMiniCrossword } from "./generate";
+import { parseCrosswordClueBank } from "./clues";
+import { prepareCrosswordBank } from "./bank";
+import { areNearDuplicateCrosswordAnswers, generateCrossword } from "./generate";
 
-const bank = parseMiniClueBank(JSON.parse(readFileSync(new URL("../../../public/lexicon/crossword/mini-clues.json", import.meta.url), "utf8")));
+const bank = parseCrosswordClueBank(readCrosswordTestBank());
 
 describe("Crossword topology", () => {
   it("numbers starts in reading order, sharing a number across directions", () => {
@@ -65,21 +67,21 @@ describe("Crossword clue inventory", () => {
     }
   });
   it("rejects malformed records and duplicate answers, senses or clue formulations", () => {
-    const sense = { meaning: "domestic animal", topics: ["animals"], clues: ["Pet that purrs"] };
+    const sense = { clues: ["Pet that purrs"] };
     const valid = { answer: "CAT", senses: [sense] };
     for (const invalid of [
       null, [], [{ ...valid, answer: "cat" }], [{ ...valid, answer: "AB" }],
       [{ ...valid, senses: [] }], [valid, valid],
       [{ ...valid, senses: [sense, sense] }],
-      [{ ...valid, senses: [sense, { ...sense, meaning: "different" }] }],
-      [{ ...valid, senses: [{ ...sense, topics: [] }] }],
+      [{ ...valid, senses: [sense, { clues: ["Other clue", "Pet that purrs"] }] }],
+      [{ ...valid, senses: [{ clues: [] }] }],
       [{ ...valid, senses: [{ ...sense, clues: [""] }] }],
       [{ ...valid, senses: [{ ...sense, clues: ["Pet", "Pet"] }] }],
-    ]) expect(() => parseMiniClueBank(invalid)).toThrow();
+    ]) expect(() => parseCrosswordClueBank(invalid)).toThrow();
   });
 });
 
-describe("Mini Crossword construction", () => {
+describe("Compact Crossword construction", () => {
   it("rejects simple repeated spelling variants in either order, without banning unrelated shared prefixes", () => {
     for (const [a, b] of [["OWE", "OWES"], ["AGE", "AGED"], ["PASS", "PASSES"], ["CARE", "CARED"]]) {
       expect(areNearDuplicateCrosswordAnswers(a, b)).toBe(true);
@@ -96,7 +98,7 @@ describe("Mini Crossword construction", () => {
     const solutions = new Set<string>();
     const answerSets = new Set<string>();
     for (let i = 0; i < 128; i++) {
-      const board = generateMiniCrossword(`sweep-${i}`, bank);
+      const board = generateCrossword(`sweep-${i}`, 5, 5, bank);
       expect(board.width).toBe(5);
       expect(board.height).toBe(5);
       expect(board.solution).toMatch(/^[A-Z#]{25}$/);
@@ -119,10 +121,10 @@ describe("Mini Crossword construction", () => {
       }
       const reordered = [...bank].reverse().map(record => ({
         ...record, senses: [...record.senses].reverse().map(sense => ({
-          ...sense, topics: [...sense.topics].reverse(), clues: [...sense.clues].reverse(),
+          ...sense, clues: [...sense.clues].reverse(),
         })),
       }));
-      expect(generateMiniCrossword(`sweep-${i}`, reordered)).toEqual(board);
+      expect(generateCrossword(`sweep-${i}`, 5, 5, reordered)).toEqual(board);
       layouts.add(board.blocks.map(block => block ? "#" : ".").join(""));
       solutions.add(board.solution);
       answerSets.add(found.sort().join(","));
@@ -137,31 +139,41 @@ describe("Mini Crossword construction", () => {
       sense.clues.some(clue => selectedClues.get(record.answer)?.has(clue))).length > 1)).toBe(true);
   }, 30_000);
 
+  it("reuses a prepared vocabulary without retaining search state or changing seeded output", () => {
+    const prepared = prepareCrosswordBank(bank);
+    const index = prepared.domain(3);
+    const first = generateCrossword("reused-bank", 5, 5, prepared);
+    generateCrossword("other-seed", 5, 5, prepared);
+    expect(prepared.domain(3)).toBe(index);
+    expect(generateCrossword("reused-bank", 5, 5, prepared)).toEqual(first);
+    expect(generateCrossword("reused-bank", 5, 5, bank)).toEqual(first);
+  });
+
   it("does not weight fill by the number of clues or senses", () => {
     const expanded = bank.map(record => ({
       ...record, senses: [
-        ...record.senses.map(sense => ({ ...sense, clues: [...sense.clues, "Alternate formulation for " + sense.meaning] })),
-        { meaning: "synthetic test sense", topics: ["test"], clues: ["Synthetic test clue"] },
+        ...record.senses.map((sense, index) => ({ ...sense, clues: [...sense.clues, "Synthetic alternate formulation " + index] })),
+        { clues: ["Synthetic test clue"] },
       ],
     }));
     for (let i = 0; i < 12; i++) {
-      expect(generateMiniCrossword(`variant-${i}`, expanded).solution).toBe(generateMiniCrossword(`variant-${i}`, bank).solution);
+      expect(generateCrossword(`variant-${i}`, 5, 5, expanded).solution).toBe(generateCrossword(`variant-${i}`, 5, 5, bank).solution);
     }
   });
 
   it("keeps the progress baseline stable across clue edits", () => {
-    const board = generateMiniCrossword("baseline", bank);
+    const board = generateCrossword("baseline", 5, 5, bank);
     const answer = board.entries[0].cells.map(cell => board.solution[cell]).join("");
-    const revised = generateMiniCrossword("baseline", bank.map(record => record.answer === answer ? {
+    const revised = generateCrossword("baseline", 5, 5, bank.map(record => record.answer === answer ? {
       ...record, senses: record.senses.map(sense => ({ ...sense, clues: sense.clues.map(clue => clue + " (revised)") })),
     } : record));
     expect(revised.solution).toBe(board.solution);
     expect(revised.entries[0].clue).not.toBe(board.entries[0].clue);
-    expect(board.checksum).toBe(JSON.stringify([board.format, board.width, board.height, board.solution]));
+    expect(board.checksum).toBe(JSON.stringify(["crossword", board.width, board.height, board.solution]));
     expect(revised.checksum).toBe(board.checksum);
   });
 
   it("fails explicitly with insufficient fill", () => {
-    expect(() => generateMiniCrossword("impossible", [{ answer: "CAT", senses: [{ meaning: "animal", topics: ["animals"], clues: ["Pet"] }] }])).toThrow("Could not construct");
+    expect(() => generateCrossword("impossible", 5, 5, [{ answer: "CAT", senses: [{ clues: ["Pet"] }] }])).toThrow("Could not construct");
   });
 });

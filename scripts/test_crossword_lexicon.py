@@ -45,7 +45,10 @@ class CandidateProjectionTest(unittest.TestCase):
             with patch.object(compiler, "EDITORIAL", root):
                 bank = compiler.compile_bank([])
                 self.assertEqual([r["answer"] for r in bank], ["CAT", "NODICE"])
-                self.assertEqual([r["answer"] for r in bank if len(r["answer"]) <= 5], ["CAT"])
+                projected = compiler.runtime_banks(bank)
+                self.assertEqual([r["answer"] for r in projected[3]], ["CAT"])
+                self.assertEqual([r["answer"] for r in projected[6]], ["NODICE"])
+                self.assertEqual(projected[5], [])
                 self.assertNotIn("expression", bank[1]["senses"][0])
                 shard.write_text(json.dumps([record("NODICE", "No chance")]), encoding="utf8")
                 with self.assertRaisesRegex(ValueError, "Natural expression"):
@@ -53,6 +56,22 @@ class CandidateProjectionTest(unittest.TestCase):
                 shard.write_text(json.dumps([record("CAT", "cat")]), encoding="utf8")
                 with self.assertRaisesRegex(ValueError, "Duplicate authored answer"):
                     compiler.compile_bank([])
+
+    def test_publish_length_banks_and_verify_exact_projection(self):
+        sense = {"meaning": "test meaning", "topics": ["test"], "clues": ["Test clue"]}
+        corpus = [{"answer": answer, "senses": [sense]} for answer in ["CAT", "NODICE", "A" * 15, "B" * 16]]
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            with patch.object(compiler, "OUTPUT", root):
+                published = compiler.publish_runtime_banks(corpus)
+                self.assertEqual(published, corpus[:3])
+                self.assertEqual(json.loads((root / "6.json").read_text(encoding="utf8")), [["NODICE", [["Test clue"]]]])
+                self.assertEqual(json.loads((root / "4.json").read_text(encoding="utf8")), [])
+                self.assertFalse((root / "16.json").exists())
+                self.assertEqual(compiler.publish_runtime_banks(corpus, verify=True), published)
+                (root / "6.json").write_text("[]", encoding="utf8")
+                with self.assertRaisesRegex(ValueError, "6.json"):
+                    compiler.publish_runtime_banks(corpus, verify=True)
 
     def test_draft_queue_preserves_senses_and_excludes_admitted_forms(self):
         def entry(spelling, synset, pos="n"):

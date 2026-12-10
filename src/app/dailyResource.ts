@@ -130,6 +130,7 @@ const allowedQueryKeys = (puzzleId: PuzzleId): ReadonlySet<string> => {
     case "slitherlink":
       return new Set(["size", "difficulty", "unique"]);
     case "crossword":
+      return new Set(["size"]);
     case "peg-solitaire":
       return new Set();
   }
@@ -152,6 +153,9 @@ const appendCanonicalQuery = (identity: GenerationIdentity) => {
       if (!identity.requireUniqueSolution) values.set("unique", "false");
       break;
     case "crossword":
+      if (identity.width !== definition.defaultWidth || identity.height !== definition.defaultHeight) {
+        values.set("size", `${identity.width}x${identity.height}`);
+      }
       break;
     case "word-search":
       if (identity.difficulty !== defaultPuzzleDifficulty) values.set("difficulty", identity.difficulty.toLowerCase());

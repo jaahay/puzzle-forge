@@ -81,6 +81,9 @@ export const getDailyPuzzleSeedForProfile = (
   dateStamp: string,
   profile: DailyPuzzleGenerationProfile,
 ) => {
+  if (puzzleId === "crossword") {
+    return hashDailySeedMaterial([dailySeedDerivationVersion, puzzleId, dateStamp, `${profile.width}x${profile.height}`].join("|"));
+  }
   const difficulty = profile.difficulty.toLowerCase();
   const parts = [dailySeedDerivationVersion, puzzleId, dateStamp, difficulty];
 

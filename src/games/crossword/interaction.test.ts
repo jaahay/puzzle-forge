@@ -5,7 +5,7 @@ import { activeCrosswordEntry, applyCrosswordKey, initialCrosswordSelection, cro
 
 const topology = buildCrosswordTopology(["##...", "#....", ".....", "....#", "...##"]);
 const board: CrosswordBoard = {
-  ...topology, seed: "test", format: "mini", checksum: "fixture",
+  ...topology, seed: "test", checksum: "fixture",
   solution: "##ACE#KNOWANGLESEED#HER##",
   entries: topology.entries.map(entry => ({ ...entry, clue: "Clue " + entry.number + entry.direction })),
 };

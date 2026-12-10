@@ -372,9 +372,9 @@ const isPersistedGridProgress = (value: Record<string, unknown>): value is Persi
   isGridCellSelection(value.selectedCell) &&
   (value.history === undefined || isPersistedCompactGridHistory(value.history));
 
-const isPersistedPuzzleProgress = (value: unknown): value is PersistedPuzzleProgress => {
+const isPersistedPuzzleProgress = (value: unknown, cellCount: number): value is PersistedPuzzleProgress => {
   if (!isRecord(value)) return false;
-  if (value.kind === "crossword") return typeof value.letters === "string" && /^[#.A-Z]{25}$/.test(value.letters)
+  if (value.kind === "crossword") return typeof value.letters === "string" && value.letters.length === cellCount && !/[^#.A-Z]/.test(value.letters)
     && (value.history === undefined || isCrosswordHistory(value.history, value.letters));
   if (value.kind === "word-search") return Array.isArray(value.found) &&
     value.found.every(word => typeof word === "string") && new Set(value.found).size === value.found.length;
@@ -393,18 +393,19 @@ const isPersistedPuzzleSession = (value: unknown): value is PersistedPuzzleSessi
     typeof value.baselineChecksum !== "string" ||
     value.baselineChecksum.length === 0 ||
     typeof value.updatedAt !== "string" ||
-    (value.completedAt !== undefined && typeof value.completedAt !== "string") ||
-    !isPersistedPuzzleProgress(value.progress)
+    (value.completedAt !== undefined && typeof value.completedAt !== "string")
   ) return false;
 
-  const progress = value.progress as PersistedPuzzleProgress;
+  const decoded = decodeGenerationId(value.puzzleId, value.generationId);
+  if (!decoded.ok || !isPersistedPuzzleProgress(value.progress, decoded.identity.width * decoded.identity.height)) return false;
+  const progress = value.progress;
   if (value.puzzleId === "jigsaw") {
     if (progress.kind !== "jigsaw") return false;
   } else if (progress.kind === "jigsaw") return false;
   if ((value.puzzleId === "crossword") !== (progress.kind === "crossword")) return false;
   if ((value.puzzleId === "word-search") !== (progress.kind === "word-search")) return false;
 
-  return decodeGenerationId(value.puzzleId, value.generationId).ok;
+  return true;
 };
 
 const isStoredResourceKey = (value: unknown): value is string =>

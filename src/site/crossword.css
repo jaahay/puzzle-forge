@@ -20,6 +20,8 @@
 }
 
 .crossword-grid {
+  /* Scale cell typography from the actual board, not the viewport. */
+  container-type: inline-size;
   width: min(100%, 26rem);
   margin-inline: auto;
   box-sizing: border-box;
@@ -56,7 +58,7 @@
   padding: 0;
   background: #f1f5f9;
   color: #0f172a;
-  font-size: clamp(1.3rem, 6vw, 2.5rem);
+  font-size: min(clamp(1.3rem, 6vw, 2.5rem), calc(55cqw / var(--crossword-columns)));
   line-height: 1;
   font-weight: 750;
   cursor: pointer;
@@ -92,9 +94,9 @@
 
 .crossword-cell-number {
   position: absolute;
-  top: 0.24rem;
-  left: 0.25rem;
-  font-size: clamp(0.64rem, 2.6vw, 0.8rem);
+  top: min(0.24rem, calc(6cqw / var(--crossword-columns)));
+  left: min(0.25rem, calc(6cqw / var(--crossword-columns)));
+  font-size: min(clamp(0.64rem, 2.6vw, 0.8rem), calc(20cqw / var(--crossword-columns)));
   font-weight: 650;
   pointer-events: none;
   z-index: 1;
@@ -207,10 +209,10 @@
 
 .crossword-error-mark {
   position: absolute;
-  top: 0.15rem;
-  right: 0.25rem;
+  top: min(0.15rem, calc(5cqw / var(--crossword-columns)));
+  right: min(0.25rem, calc(6cqw / var(--crossword-columns)));
   color: #a11e22;
-  font-size: 0.85rem;
+  font-size: min(0.85rem, calc(20cqw / var(--crossword-columns)));
   font-weight: 750;
   line-height: 1;
   pointer-events: none;
@@ -277,7 +279,7 @@
        (max-height: 48rem) and (any-pointer: coarse),
        (max-height: 48rem) and (hover: none),
        (max-height: 48rem) and (pointer: none) {
-  .crossword-grid { width: min(100%, 26rem, max(12rem, calc(100dvh - 17rem))); }
+  .crossword-grid { width: min(100%, 26rem, max(12rem, calc((100dvh - 17rem) * var(--crossword-aspect)))); }
   @container (min-width: 32rem) {
     .crossword-play {
       grid-template-columns: minmax(12rem, min(26rem, 42%)) minmax(0, 1fr);
@@ -287,13 +289,13 @@
     .crossword-action-column { grid-column: 2; grid-row: 1; }
     .crossword-clue-list { grid-column: 1 / -1; grid-row: 2; max-height: none; overflow: visible; }
     .crossword-active-clue { display: block; }
-    .crossword-grid { width: min(100%, 26rem, max(12rem, calc(100dvh - 8rem))); }
+    .crossword-grid { width: min(100%, 26rem, max(12rem, calc((100dvh - 8rem) * var(--crossword-aspect)))); }
   }
 }
 @media (max-height: 48rem) and (min-width: 701px) and (pointer: fine) and (hover: hover) and (not (any-pointer: coarse)) {
   @container (min-width: 36rem) {
     .crossword-play {
-      grid-template-columns: minmax(0, min(26rem, max(14rem, calc(100dvh - 9rem)))) minmax(0, 1fr);
+      grid-template-columns: minmax(0, min(26rem, max(14rem, calc((100dvh - 9rem) * var(--crossword-aspect))))) minmax(0, 1fr);
     }
     .crossword-active-clue { display: block; }
     .crossword-clue-list {
@@ -301,6 +303,106 @@
       overflow-y: auto;
       overscroll-behavior: contain;
       scrollbar-color: #475569 transparent;
+    }
+  }
+}
+
+
+/* The same solving surface scales beyond the compact formats. Keep a usable
+   cell size when the available viewport cannot show the entire board. */
+.crossword-play.large {
+  --crossword-min-board: calc(1.875rem * var(--crossword-columns));
+  --crossword-preferred-board: calc(2.75rem * var(--crossword-columns));
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto;
+}
+.crossword-play.large .crossword-board-column {
+  grid-column: 1;
+  grid-row: 1;
+  width: 100%;
+}
+.crossword-play.large .crossword-board-viewport {
+  box-sizing: border-box;
+  width: 100%;
+  max-height: max(12rem, calc(100dvh - 12rem));
+  padding: 3px;
+  overflow: auto;
+  scrollbar-width: thin;
+}
+.crossword-play.large .crossword-grid {
+  width: min(100%, 42rem, var(--crossword-preferred-board),
+    max(var(--crossword-min-board), calc((100dvh - 12rem) * var(--crossword-aspect))));
+  min-width: var(--crossword-min-board);
+}
+.crossword-play.large .crossword-action-column {
+  grid-column: 1;
+  grid-row: 2;
+  width: min(100%, 30rem);
+}
+.crossword-play.large .crossword-active-clue {
+  display: block;
+  width: 100%;
+}
+.crossword-play.large .crossword-clue-list {
+  grid-column: 1;
+  grid-row: 3;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-height: none;
+  overflow: visible;
+  margin-block: 0;
+}
+.crossword-play.large .crossword-clue-list ul {
+  max-height: 16rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+.crossword-play.large .crossword-clue-list button {
+  grid-template-columns: 1.5rem minmax(0, 1fr);
+  font-size: 0.9rem;
+}
+@container (min-width: 50rem) {
+  .crossword-play.large {
+    grid-template-columns: minmax(0, min(42rem, 58%)) minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+  }
+  .crossword-play.large .crossword-clue-list {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+  .crossword-play.large .crossword-clue-list ul {
+    max-height: max(12rem, calc(100dvh - 12rem));
+  }
+  .crossword-play.large .crossword-active-clue { display: none; }
+}
+@media (max-height: 48rem) and (max-width: 700px),
+       (max-height: 48rem) and (any-pointer: coarse),
+       (max-height: 48rem) and (hover: none),
+       (max-height: 48rem) and (pointer: none) {
+  .crossword-play.large .crossword-board-viewport {
+    max-height: max(12rem, calc(100dvh - 16rem));
+  }
+  .crossword-play.large .crossword-active-clue { display: block; }
+  /* Landscape touch screens can keep the keypad beside a scrollable grid
+     rather than using most of the available height for a vertical stack. */
+  @container (min-width: 32rem) {
+    .crossword-play.large {
+      grid-template-columns: minmax(0, 52%) minmax(0, 1fr);
+      grid-template-rows: auto auto;
+    }
+    .crossword-play.large .crossword-board-viewport {
+      max-height: max(12rem, calc(100dvh - 8rem));
+    }
+    .crossword-play.large .crossword-action-column {
+      grid-column: 2;
+      grid-row: 1;
+    }
+    .crossword-play.large .crossword-clue-list {
+      grid-column: 1 / -1;
+      grid-row: 2;
+    }
+    .crossword-play.large .crossword-clue-list ul {
+      max-height: 16rem;
     }
   }
 }

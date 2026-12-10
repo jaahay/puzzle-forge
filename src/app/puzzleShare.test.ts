@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { readCrosswordTestBank } from "../games/crossword/testBank";
 import { describe, expect, it, vi } from "vitest";
 import { getPuzzleAvailability } from "../catalog/puzzleAvailability";
 import { getPuzzleDefinition } from "../catalog/puzzleCatalog";
@@ -43,7 +43,7 @@ const identityFor = (puzzleId: PuzzleId, overrides: Partial<GenerationIdentity> 
 };
 const generate = (identity: GenerationIdentity) =>
   withPuzzleProvenance(generatePuzzle(identity, identity.puzzleId === "word-guess" ? ["CRANE", "LEVEL"] : undefined, undefined,
-    identity.puzzleId === "crossword" ? JSON.parse(readFileSync(new URL("../../public/lexicon/crossword/mini-clues.json", import.meta.url), "utf8")) : undefined), identity.provenance);
+    identity.puzzleId === "crossword" ? readCrosswordTestBank() : undefined), identity.provenance);
 const emptyProgress = (): PuzzleShareProgress => ({
   gridCells: null, cardStacks: null, solitaireStats: initialSolitaireStats,
   imageTileRuntime: null, jigsawRuntime: null, wordSearchProgress: null,
@@ -68,7 +68,7 @@ describe("canonical puzzle sharing", () => {
       expect(invitation.native.text).toBe(`${resource!.title} · Puzzle Forge\n${resource!.description}`);
       const size = `${puzzle.width} × ${puzzle.height}`;
       if (puzzle.kind === "crossword") {
-        expect(resource!.title).toBe("Mini Crossword");
+        expect(resource!.title).toBe("Crossword");
         expect(resource!.description).toBe(`${size} · ${puzzle.entries.length} clues`);
       } else if (puzzle.kind === "word-search") {
         expect(resource!.description).toBe(`Mixed · Medium\n${size} · ${puzzle.targets.length} words`);

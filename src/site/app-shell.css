@@ -13,6 +13,11 @@
   margin: 0 auto;
 }
 
+/* Only the larger Crossword workspace needs the full shell width. */
+.catalog-layout:has(.crossword-play.large) {
+  width: 100%;
+}
+
 .catalog-panel,
 .workspace-panel,
 .puzzle-start-panel {

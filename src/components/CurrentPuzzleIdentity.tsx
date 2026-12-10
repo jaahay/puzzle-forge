@@ -72,7 +72,7 @@ export const getCurrentPuzzleIdentity = (
     };
   }
 
-  if (puzzle.kind === "crossword") return { puzzleLabel: definition.title, sourceLabel, details: ["Mini"], difficultyLabel: null };
+  if (puzzle.kind === "crossword") return { puzzleLabel: definition.title, sourceLabel, details: [`${puzzle.width}×${puzzle.height}`], difficultyLabel: null };
 
   if (puzzle.kind === "word-search") return { puzzleLabel: definition.title, sourceLabel, details: [getWordSearchThemeTitle(puzzle.theme)], difficultyLabel };
 

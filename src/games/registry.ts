@@ -1,4 +1,4 @@
-import { generateMiniCrossword } from "./crossword/generate";
+import { generateCrossword } from "./crossword/generate";
 import type { PuzzleGenerator, PuzzleId } from "../catalog/types";
 import { generateFutoshiki } from "./futoshiki/generate";
 import { generateJigsaw } from "./jigsaw/generate";
@@ -40,10 +40,9 @@ export const generatePuzzle = (request: Parameters<PuzzleGenerator>[0], wordGues
       width: board.size, height: board.size, createdAt: new Date().toISOString() };
   }
   if (request.puzzleId === "crossword") {
-    if (request.width !== 5 || request.height !== 5) throw new Error("Invalid Mini Crossword dimensions.");
-    const board = generateMiniCrossword(request.seed, crosswordBank);
+    const board = generateCrossword(request.seed, request.width, request.height, crosswordBank);
     return { ...board, kind: "crossword" as const, puzzleId: "crossword" as const, title: "Crossword",
-      id: `crossword:mini:${board.seed}`, createdAt: new Date().toISOString() };
+      id: `crossword:${board.width}x${board.height}:${board.seed}`, createdAt: new Date().toISOString() };
   }
   const generator = generators[request.puzzleId];
 

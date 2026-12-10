@@ -11,6 +11,7 @@ import type {
   PuzzleDifficulty,
   PuzzleGenerationRequest,
   PuzzleGenerationResponse,
+  PuzzleGenerationWorkerRequest,
   PuzzleId,
   SolitaireVariation,
   SudokuVariation,
@@ -172,27 +173,137 @@ export const makeMissingPuzzleGenerationOptions = ({
     selectedPuzzleId === "jigsaw" ? jigsawSpecialPiecesMode : undefined,
 });
 
-export const usePuzzleGeneration = (onPreparationError: (message: string) => void) => {
-  const [isGenerating, setIsGenerating] = useState(false);
-  const activeRequestId = useRef<string | null>(null);
-  const activeProvenance = useRef<PuzzleProvenance | undefined>(undefined);
-  const worker = useMemo(
-    () => new Worker(new URL("../workers/puzzleWorker.ts", import.meta.url), { type: "module" }),
-    [],
-  );
+// The shared worker is retained while idle, but synchronous generation
+// cannot be interrupted by posting a cancellation message to that worker.
+export type PuzzleGenerationWorker = {
+  postMessage: (request: PuzzleGenerationWorkerRequest) => void;
+  terminate: () => void;
+  onmessage: ((event: MessageEvent<PuzzleGenerationResponse>) => void) | null;
+  onerror: ((event: ErrorEvent) => void) | null;
+  onmessageerror: ((event: MessageEvent) => void) | null;
+};
 
-  useEffect(() => () => {
-    activeRequestId.current = null;
-    worker.terminate();
-  }, [worker]);
-
-  const hasActiveRequest = () => activeRequestId.current !== null;
-
-  const cancelGeneration = () => {
-    activeRequestId.current = null;
-    activeProvenance.current = undefined;
-    setIsGenerating(false);
+export const createPuzzleGenerationLifecycle = (
+  createWorker: () => PuzzleGenerationWorker,
+  onGenerating: (generating: boolean) => void,
+  onResponse: (response: PuzzleGenerationResponse, provenance?: PuzzleProvenance) => void,
+  onError: (message: string) => void,
+) => {
+  type Job = {
+    requestId: string;
+    provenance?: PuzzleProvenance;
+    worker?: PuzzleGenerationWorker;
   };
+  let worker: PuzzleGenerationWorker | null = null;
+  let active: Job | null = null;
+
+  const retireWorker = () => {
+    const previous = worker;
+    worker = null;
+    if (!previous) return;
+    previous.onmessage = null;
+    previous.onerror = null;
+    previous.onmessageerror = null;
+    previous.terminate();
+  };
+
+  const finish = () => {
+    active = null;
+    onGenerating(false);
+  };
+
+  const cancel = () => {
+    const dispatched = Boolean(active?.worker);
+    finish();
+    // A request still preparing on the main thread has not occupied the
+    // worker; keep an idle worker and its immutable caches in that case.
+    if (dispatched) retireWorker();
+  };
+
+  const getWorker = () => {
+    if (worker) return worker;
+    const source = createWorker();
+    worker = source;
+    source.onmessage = event => {
+      if (worker !== source || active?.worker !== source ||
+          !shouldAcceptGenerationResponse(active.requestId, event.data.requestId)) return;
+      const provenance = active.provenance;
+      finish();
+      onResponse(event.data, provenance);
+    };
+    const fail = (message: string) => {
+      if (worker !== source) return;
+      const owned = active?.worker === source;
+      retireWorker();
+      if (owned) {
+        finish();
+        onError(message);
+      }
+    };
+    source.onerror = event => {
+      if (worker !== source) return;
+      event.preventDefault();
+      fail(event.message || "Puzzle generation worker failed.");
+    };
+    source.onmessageerror = () => fail("Could not read the puzzle generation response.");
+    return source;
+  };
+
+  const start = async (
+    request: PuzzleGenerationRequest,
+    provenance: PuzzleProvenance | undefined,
+    prepare: () => PuzzleGenerationWorkerRequest | Promise<PuzzleGenerationWorkerRequest>,
+  ) => {
+    if (active) cancel();
+    const job: Job = { requestId: request.requestId, provenance: provenance ? { ...provenance } : undefined };
+    active = job;
+    onGenerating(true);
+    try {
+      // Let the application establish its pending resource and recovery
+      // state before dispatch or any synchronous preparation failure.
+      await Promise.resolve();
+      if (active !== job) return;
+      const prepared = await prepare();
+      if (active !== job) return;
+      const source = getWorker();
+      job.worker = source;
+      source.postMessage(prepared);
+    } catch (reason: unknown) {
+      if (active !== job) return;
+      cancel();
+      onError(reason instanceof Error ? reason.message : "Could not prepare puzzle generation.");
+    }
+  };
+
+  return {
+    start,
+    cancel,
+    hasActiveRequest: () => active !== null,
+    // Unmount invalidates pending preparation without updating UI state.
+    dispose: () => { active = null; retireWorker(); },
+  };
+};
+
+export const usePuzzleGeneration = (
+  onGenerated: (puzzle: GeneratedPuzzle) => void,
+  onError: (message: string) => void,
+) => {
+  const [isGenerating, setIsGenerating] = useState(false);
+  const callbacks = useRef({ onGenerated, onError });
+  callbacks.current = { onGenerated, onError };
+  const lifecycle = useMemo(() => createPuzzleGenerationLifecycle(
+    () => new Worker(new URL("../workers/puzzleWorker.ts", import.meta.url), { type: "module" }),
+    setIsGenerating,
+    (response, provenance) => {
+      if ("error" in response) callbacks.current.onError(response.error);
+      else callbacks.current.onGenerated(withPuzzleProvenance(response.puzzle, provenance));
+    },
+    message => callbacks.current.onError(message),
+  ), []);
+  useEffect(() => () => lifecycle.dispose(), [lifecycle]);
+
+  const cancelGeneration = lifecycle.cancel;
+  const hasActiveRequest = lifecycle.hasActiveRequest;
 
   const beginGeneration = (
     defaults: PuzzleGenerationDefaults,
@@ -235,49 +346,16 @@ export const usePuzzleGeneration = (onPreparationError: (message: string) => voi
         : undefined,
     };
 
-    activeRequestId.current = request.requestId;
-    activeProvenance.current = options.provenance ? { ...options.provenance } : undefined;
-    setIsGenerating(true);
-    if (puzzleId === "word-guess") {
-      loadWordGuessBank(width).then(bank => {
-        if (!shouldAcceptGenerationResponse(activeRequestId.current, request.requestId)) return;
-        worker.postMessage({ ...request, wordGuessAnswers: bank.answers });
-      }).catch((reason: unknown) => {
-        if (!shouldAcceptGenerationResponse(activeRequestId.current, request.requestId)) return;
-        cancelGeneration();
-        onPreparationError(reason instanceof Error ? reason.message : "Could not load Word Guess word list.");
-      });
-    } else {
-      worker.postMessage(request);
-    }
+    void lifecycle.start(request, options.provenance, async () => {
+      if (puzzleId === "word-guess") {
+        const bank = await loadWordGuessBank(width);
+        return { ...request, wordGuessAnswers: bank.answers };
+      }
+      return request;
+    });
 
     return { kind: "started", request, title: definition.title };
   };
 
-  const handleGenerationMessage = (
-    event: MessageEvent<PuzzleGenerationResponse>,
-    onGenerated: (puzzle: GeneratedPuzzle) => void,
-    onError: (error: string) => void,
-  ) => {
-    if (!shouldAcceptGenerationResponse(activeRequestId.current, event.data.requestId)) return;
-
-    const provenance = activeProvenance.current ? { ...activeProvenance.current } : undefined;
-    cancelGeneration();
-
-    if ("error" in event.data) {
-      onError(event.data.error);
-      return;
-    }
-
-    onGenerated(withPuzzleProvenance(event.data.puzzle, provenance));
-  };
-
-  return {
-    isGenerating,
-    worker,
-    beginGeneration,
-    hasActiveRequest,
-    cancelGeneration,
-    handleGenerationMessage,
-  };
+  return { isGenerating, beginGeneration, hasActiveRequest, cancelGeneration };
 };

@@ -1,10 +1,12 @@
 import { createRandom, normalizeSeed } from "../shared";
-import { parseMiniClueBank } from "./clues";
-import { buildCrosswordTopology, type CrosswordBoard, type CrosswordAnswer, type CrosswordTopology } from "./model";
+import { prepareCrosswordBank } from "./bank";
+import { fullSizeAnchorTopologies, generateSymmetricAnchorTopologies } from "./anchorTopologies";
+import { buildCrosswordTopology, isCrosswordDimension, type CrosswordBoard, type CrosswordAnswer } from "./model";
+import { CrosswordVocabulary, createCrosswordSearchOrder, findCrosswordFill, generateCrosswordPortfolio, shuffleCrosswordCandidates, usesFullSizePortfolio, describeCrosswordTopology, type CrosswordConstruction } from "./construction";
 
 // Distinct connected, fully checked 5×5 geometries with viable curated fills.
 // Do not count transpositions or reflections alone as meaningful variety.
-const miniTopologies = [
+const compactTopologies = [
   ["##...", "#....", ".....", "....#", "...##"],
   ["##...", "##...", ".....", "...##", "...##"],
   ["##...", "##...", ".....", "....#", "...##"],
@@ -13,122 +15,112 @@ const miniTopologies = [
   ["#...#", ".....", ".....", ".....", "#...#"],
   ["##...", ".....", ".....", ".....", "...##"],
 ].map(buildCrosswordTopology);
-const maxSearchNodesPerLayout = 50_000;
+// The small curated portfolio and procedural layouts use one fill solver.
+// Deterministic resource bounds protect interactive generation.
+const compactInitialWorkPerLayout = 6_000_000;
+const proceduralInitialWorkPerLayout = 3_000_000;
+const maxDomainWork = 42_000_000;
+const fullSizeInitialWorkPerLayout = 12_000_000;
+const fullSizeMaxDomainWork = 180_000_000;
 
-const shuffle = <T>(values: readonly T[], random: () => number): T[] => {
-  const result = [...values];
-  for (let i = result.length - 1; i > 0; i--) {
-    const j = Math.floor(random() * (i + 1));
-    [result[i], result[j]] = [result[j], result[i]];
-  }
-  return result;
+// Prefer richer composition among successful alternatives, never reject a
+// valid fill solely because its geometry is less desirable.
+const compositionPreference = (candidate: CrosswordConstruction): number => {
+  const stats = describeCrosswordTopology(candidate.topology);
+  const anchors = candidate.topology.entries.filter(entry => entry.cells.length >= 9).length;
+  return stats.openFraction + (1 - stats.shortFraction) * 0.65 + Math.min(2, anchors) * 0.06
+    + (stats.rotationallySymmetric ? 0.05 : 0);
 };
 
-// Avoid obvious repeated spelling variants (e.g. OWE/OWES) in one grid.
-export const areNearDuplicateCrosswordAnswers = (a: string, b: string) => {
-  const [short, long] = a.length < b.length ? [a, b] : [b, a];
-  return ["S", "ES", "D", "ED"].some(suffix => long === short + suffix);
-};
-
-const fill = (topology: CrosswordTopology, byLength: ReadonlyMap<number, CrosswordAnswer[]>) => {
-  const { entries, blocks } = topology;
-  const letters: string[] = blocks.map(block => block ? "#" : "");
-  const assigned: (CrosswordAnswer | undefined)[] = Array(entries.length).fill(undefined);
-  const used = new Set<string>();
-  // Index each letter position in the original seeded candidate order.
-  const byPosition = new Map<string, CrosswordAnswer[]>();
-  for (const [length, records] of byLength) {
-    for (const record of records) {
-      for (let position = 0; position < length; position++) {
-        const key = `${length}:${position}:${record.answer[position]}`;
-        const bucket = byPosition.get(key);
-        if (bucket) bucket.push(record);
-        else byPosition.set(key, [record]);
-      }
-    }
-  }
-  let remaining = maxSearchNodesPerLayout;
-
-  const search = (): boolean => {
-    if (remaining-- <= 0) return false;
-    if (used.size === entries.length) return true;
-    let next = -1;
-    let domain: CrosswordAnswer[] = [];
-    // Compute the same spelling exclusions once per search node.
-    const excluded = new Set(used);
-    for (const answer of used) {
-      for (const suffix of ["S", "ES", "D", "ED"]) {
-        excluded.add(answer + suffix);
-        if (answer.endsWith(suffix)) excluded.add(answer.slice(0, -suffix.length));
-      }
-    }
-    // Choose the most constrained unfilled entry and reject empty domains.
-    // Start with the smallest indexed bucket, preserving seeded ordering.
-    for (let i = 0; i < entries.length; i++) {
-      if (assigned[i]) continue;
-      const cells = entries[i].cells;
-      let records = byLength.get(cells.length) ?? [];
-      for (let position = 0; position < cells.length; position++) {
-        const letter = letters[cells[position]];
-        if (!letter) continue;
-        const bucket = byPosition.get(`${cells.length}:${position}:${letter}`) ?? [];
-        if (bucket.length < records.length) records = bucket;
-      }
-      const candidates = records.filter(record =>
-        !excluded.has(record.answer) && cells.every((cell, index) => !letters[cell] || letters[cell] === record.answer[index]));
-      if (!candidates.length) return false;
-      if (next < 0 || candidates.length < domain.length) {
-        next = i;
-        domain = candidates;
-      }
-    }
-    if (next < 0) return false;
-    const cells = entries[next].cells;
-    for (const record of domain) {
-      if (remaining <= 0) break;
-      const previous = cells.map(cell => letters[cell]);
-      cells.forEach((cell, index) => { letters[cell] = record.answer[index]; });
-      assigned[next] = record;
-      used.add(record.answer);
-      if (search()) return true;
-      used.delete(record.answer);
-      assigned[next] = undefined;
-      cells.forEach((cell, index) => { letters[cell] = previous[index]; });
-    }
-    return false;
-  };
-
-  return search() ? { solution: letters.join(""), answers: assigned.map(record => record!) } : null;
-};
+export { areNearDuplicateCrosswordAnswers } from "./construction";
 
 // Give each sense an equal opportunity, then select one formulation. A
 // separate seed stream means clue edits cannot change the constructed fill.
 const selectClue = (record: CrosswordAnswer, seed: string): string => {
-  const random = createRandom(`crossword:mini:clue:${seed}:${record.answer}`);
+  const random = createRandom(`${seed}:clue:${record.answer}`);
   const sense = record.senses[Math.floor(random() * record.senses.length)];
   return sense.clues[Math.floor(random() * sense.clues.length)];
 };
 
-export const generateMiniCrossword = (seed: string, bank: unknown): CrosswordBoard => {
+export const generateCrossword = (
+  seed: string, width: number, height: number, bank: unknown,
+): CrosswordBoard => {
+  if (!isCrosswordDimension(width) || !isCrosswordDimension(height)) {
+    throw new Error("Invalid Crossword dimensions.");
+  }
   const normalizedSeed = normalizeSeed(seed);
-  const random = createRandom(`crossword:mini:${normalizedSeed}`);
-  const answers = shuffle(parseMiniClueBank(bank), random);
-  const byLength = new Map<number, CrosswordAnswer[]>();
-  for (const record of answers) {
-    const candidates = byLength.get(record.answer.length) ?? [];
-    candidates.push(record);
-    byLength.set(record.answer.length, candidates);
+  const generationSeed = `crossword:${width}x${height}:${normalizedSeed}`;
+  const vocabulary = bank instanceof CrosswordVocabulary ? bank : prepareCrosswordBank(bank);
+  const order = createCrosswordSearchOrder(vocabulary,
+    length => createRandom(`${generationSeed}:answers:${length}`));
+  const compact = width === 5 && height === 5;
+  const topologies = compact
+    ? shuffleCrosswordCandidates(compactTopologies, createRandom(`${generationSeed}:geometry`))
+    : generateCrosswordPortfolio(width, height, new Set(vocabulary.byLength.keys()), generationSeed);
+  // Procedural portfolios have many more alternatives than the seven
+  // curated compact layouts. Explore more distinct geometries before
+  // exhausting the shared allowance; sparse portfolios can still deepen.
+  const fullSize = usesFullSizePortfolio(width, height);
+  const initialWork = compact ? compactInitialWorkPerLayout
+    : fullSize ? fullSizeInitialWorkPerLayout : proceduralInitialWorkPerLayout;
+  const budget = { remaining: fullSize ? fullSizeMaxDomainWork : maxDomainWork };
+  let candidate = findCrosswordFill(topologies, vocabulary, budget, initialWork, undefined, order);
+  // A deterministic restart explores a different geometry and answer order,
+  // rather than repeating the failed prefix or substituting dimensions.
+  const retry = (suffix: string, allowance: number, perLayout: number) => {
+    const stream = generationSeed + suffix;
+    const remaining = { remaining: allowance };
+    const fill = findCrosswordFill(
+      generateCrosswordPortfolio(width, height, new Set(vocabulary.byLength.keys()), stream),
+      vocabulary, remaining, perLayout, undefined,
+      createCrosswordSearchOrder(vocabulary, length => createRandom(`${stream}:answers:${length}`)));
+    return { fill, spent: allowance - remaining.remaining };
+  };
+  if (!candidate && !compact) {
+    // Only failed procedural constructions receive the additional allowance.
+    candidate = retry(":recovery", maxDomainWork, initialWork).fill;
+  } else if (candidate && width * height >= 64) {
+    // Give long-entry geometries an independent opportunity without
+    // risking the viable procedural fill or increasing its total budget.
+    if (fullSize && Math.min(width, height) >= 9 && (width % 2 || height % 2) && budget.remaining) {
+      const allowance = Math.min(budget.remaining, initialWork * 4);
+      const local = { remaining: allowance };
+      const squareAnchorPortfolio = width === 15 && height === 15;
+      const anchored = squareAnchorPortfolio ? findCrosswordFill(
+        shuffleCrosswordCandidates(fullSizeAnchorTopologies, createRandom(`${generationSeed}:anchors`)),
+        vocabulary, local, initialWork, undefined, order) : null;
+      if (anchored && compositionPreference(anchored) > compositionPreference(candidate)) candidate = anchored;
+      // Preserve successful fixed anchors where available. Other eligible
+      // dimensions use procedural challengers directly, within the same budget.
+      if ((!squareAnchorPortfolio || anchored) && local.remaining >= initialWork) {
+        for (const topology of generateSymmetricAnchorTopologies(width, height, new Set(vocabulary.byLength.keys()), generationSeed)) {
+          if (local.remaining < initialWork) break;
+          const proposal = { remaining: initialWork };
+          const challenger = findCrosswordFill([topology], vocabulary, proposal, initialWork, undefined, order);
+          local.remaining -= initialWork - proposal.remaining;
+          if (challenger && compositionPreference(challenger) > compositionPreference(candidate)) candidate = challenger;
+          if (local.remaining < initialWork) break;
+        }
+      }
+      budget.remaining -= allowance - local.remaining;
+    }
+    // Spend at most the unused primary allowance, in two bounded attempts.
+    // Keep the best valid result even if a subsequent search exhausts its share.
+    for (const suffix of [":recovery", ":recovery:2"]) {
+      const allowance = Math.min(budget.remaining, initialWork * 4);
+      if (!allowance) break;
+      const alternative = retry(suffix, allowance, initialWork);
+      budget.remaining -= alternative.spent;
+      if (alternative.fill && compositionPreference(alternative.fill) > compositionPreference(candidate)) {
+        candidate = alternative.fill;
+      }
+    }
   }
-  for (const topology of shuffle(miniTopologies, random)) {
-    const candidate = fill(topology, byLength);
-    if (!candidate) continue;
-    const { width, height, blocks, numbers, entries } = topology;
-    const { solution } = candidate;
-    const filledEntries = entries.map((entry, index) => ({ ...entry, clue: selectClue(candidate.answers[index], normalizedSeed) }));
-    // Progress depends on the fill and geometry, not on the displayed clues.
-    // The row-major solution includes blocks; entry geometry derives from them.
-    const checksum = JSON.stringify(["mini", width, height, solution]);
-    return { format: "mini", seed: normalizedSeed, width, height, blocks, numbers, entries: filledEntries, solution, checksum };
-  }
-  throw new Error("Could not construct a valid Mini Crossword from the approved clue bank.");
+  if (!candidate) throw new Error(`Could not construct a valid ${width} × ${height} Crossword from the approved clue bank.`);
+  const { blocks, numbers, entries } = candidate.topology;
+  const { solution } = candidate;
+  const filledEntries = entries.map((entry, index) => ({ ...entry, clue: selectClue(candidate.answers[index], generationSeed) }));
+  // Progress depends on fill and geometry, not the displayed clues.
+  const checksum = JSON.stringify(["crossword", width, height, solution]);
+  return { seed: normalizedSeed, width, height, blocks, numbers, entries: filledEntries, solution, checksum };
 };

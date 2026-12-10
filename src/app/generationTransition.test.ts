@@ -21,7 +21,8 @@ describe("generation transition boundaries", () => {
     expect(transition.indexOf("sessions.saveSession(")).toBeLessThan(transition.indexOf("generation.beginGeneration("));
     expect(transition).toContain("fallback,");
     expect(transition).toContain("restoreSession(fallback.session, fallback.route)");
-    expect(app).toContain("generationErrorHandlerRef.current(error)");
+    expect(app).toContain("const generation = usePuzzleGeneration(\n    generated => generatedPuzzleHandlerRef.current(generated),\n    message => generationErrorHandlerRef.current(message),");
+    expect(app).toContain("generationErrorHandlerRef.current = recoverGenerationFailure;");
   });
 
   it("does not save a mounted puzzle under a newly selected resource route", () => {

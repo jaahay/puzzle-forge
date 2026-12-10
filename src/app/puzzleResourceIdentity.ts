@@ -195,7 +195,7 @@ const pushPuzzlePayload = (bytes: number[], identity: GenerationIdentity) => {
       pushByte(bytes, difficultyIndex(identity.difficulty) | (identity.requireUniqueSolution ? 0x04 : 0));
       return;
     case "crossword":
-      if (identity.width !== 5 || identity.height !== 5) throw new Error("Invalid Mini Crossword dimensions.");
+      pushDimensions(bytes, identity);
       return;
     case "word-search": {
       const theme = identity.wordSearchTheme ?? defaultWordSearchTheme;
@@ -332,6 +332,8 @@ export const decodeCanonicalGenerationId = (puzzleId: PuzzleId, generationId: st
         break;
       }
       case "crossword":
+        width = reader.readByte();
+        height = reader.readByte();
         break;
       case "word-search": {
         const decodedDifficulty = difficultyAt(reader.readByte());
