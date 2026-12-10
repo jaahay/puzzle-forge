@@ -1,7 +1,10 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
+import type { PuzzleGenerationRequest, PuzzleGenerationResponse } from "../catalog/types";
 import { getPuzzleDefinition } from "../catalog/puzzleCatalog";
 import { defaultSolitaireVariation } from "../games/solitaire/variation";
 import {
+  createPuzzleGenerationLifecycle,
+  type PuzzleGenerationWorker,
   makeInitialPuzzleGenerationOptions,
   makeMissingPuzzleGenerationOptions,
   shouldAcceptGenerationResponse,
@@ -32,6 +35,140 @@ describe("generation response ownership", () => {
       ...startupSurface,
       hasActiveGenerationRequest: true,
     })).toBe(false);
+  });
+});
+
+describe("generation worker lifecycle", () => {
+  const request = (requestId: string, puzzleId: PuzzleGenerationRequest["puzzleId"] = "crossword"): PuzzleGenerationRequest =>
+    ({ requestId, puzzleId, seed: "test", width: 15, height: 15 });
+
+  const setup = () => {
+    const workers: (PuzzleGenerationWorker & { postMessage: ReturnType<typeof vi.fn>; terminate: ReturnType<typeof vi.fn> })[] = [];
+    const onGenerating = vi.fn();
+    const onResponse = vi.fn();
+    const onError = vi.fn();
+    const lifecycle = createPuzzleGenerationLifecycle(() => {
+      const worker = { postMessage: vi.fn(), terminate: vi.fn(),
+        onmessage: null, onerror: null, onmessageerror: null };
+      workers.push(worker);
+      return worker;
+    }, onGenerating, onResponse, onError);
+    return { lifecycle, workers, onGenerating, onResponse, onError };
+  };
+  const message = (response: PuzzleGenerationResponse) =>
+    ({ data: response } as MessageEvent<PuzzleGenerationResponse>);
+
+  it("terminates abandoned computation and rejects callbacks from its worker after supersession", async () => {
+    const { lifecycle, workers, onResponse, onError } = setup();
+    const first = request("first");
+    await lifecycle.start(first, undefined, () => first);
+    const old = workers[0];
+    const lateMessage = old.onmessage!;
+    const lateError = old.onerror!;
+    const second = request("second", "sudoku");
+    await lifecycle.start(second, undefined, () => second);
+    expect(old.terminate).toHaveBeenCalledOnce();
+    expect(old.onmessage).toBeNull();
+    expect(workers[1].postMessage).toHaveBeenCalledWith(second);
+    lateMessage(message({ requestId: "first", error: "obsolete" }));
+    lateError({ message: "obsolete", preventDefault: vi.fn() } as unknown as ErrorEvent);
+    expect(onResponse).not.toHaveBeenCalled();
+    expect(onError).not.toHaveBeenCalled();
+    expect(lifecycle.hasActiveRequest()).toBe(true);
+    lifecycle.cancel();
+    expect(workers[1].terminate).toHaveBeenCalledOnce();
+    expect(lifecycle.hasActiveRequest()).toBe(false);
+  });
+
+  it("reuses the idle worker after a completed request and never publishes an unrelated response", async () => {
+    const { lifecycle, workers, onResponse, onGenerating } = setup();
+    const first = request("first");
+    const provenance = { source: "daily" as const, dateStamp: "2026-12-09" };
+    await lifecycle.start(first, provenance, () => first);
+    const worker = workers[0];
+    const response: PuzzleGenerationResponse = { requestId: "first", error: "No fill within allowance" };
+    worker.onmessage!(message({ requestId: "unrelated", error: "wrong request" }));
+    expect(lifecycle.hasActiveRequest()).toBe(true);
+    expect(onResponse).not.toHaveBeenCalled();
+    worker.onmessage!(message(response));
+    expect(onResponse).toHaveBeenCalledWith(response, provenance);
+    expect(onGenerating).toHaveBeenLastCalledWith(false);
+    expect(lifecycle.hasActiveRequest()).toBe(false);
+    lifecycle.cancel();
+    const second = request("second");
+    await lifecycle.start(second, undefined, () => second);
+    expect(workers).toHaveLength(1);
+    expect(worker.terminate).not.toHaveBeenCalled();
+    expect(worker.postMessage).toHaveBeenLastCalledWith(second);
+    lifecycle.dispose();
+    expect(worker.terminate).toHaveBeenCalledOnce();
+  });
+
+  it("ignores obsolete asynchronous preparation without discarding an idle worker", async () => {
+    const { lifecycle, workers, onResponse, onError } = setup();
+    const first = request("first");
+    await lifecycle.start(first, undefined, () => first);
+    workers[0].onmessage!(message({ requestId: "first", error: "completed" }));
+    let rejectPreparation!: (reason: Error) => void;
+    const old = request("preparing", "word-guess");
+    const pending = lifecycle.start(old, undefined, () => new Promise((_, reject) => { rejectPreparation = reject; }));
+    await Promise.resolve();
+    lifecycle.cancel();
+    const next = request("next");
+    await lifecycle.start(next, undefined, () => next);
+    rejectPreparation(new Error("obsolete fetch"));
+    await pending;
+    expect(workers).toHaveLength(1);
+    expect(workers[0].postMessage).toHaveBeenCalledTimes(2);
+    expect(workers[0].postMessage).toHaveBeenLastCalledWith(next);
+    expect(workers[0].terminate).not.toHaveBeenCalled();
+    expect(onResponse).toHaveBeenCalledTimes(1);
+    expect(onError).not.toHaveBeenCalled();
+    expect(lifecycle.hasActiveRequest()).toBe(true);
+    lifecycle.dispose();
+  });
+
+  it("does not dispatch a request cancelled before preparation starts or after unmount", async () => {
+    const { lifecycle, workers, onError } = setup();
+    const first = request("first");
+    const prepare = vi.fn(() => first);
+    const pending = lifecycle.start(first, undefined, prepare);
+    lifecycle.cancel();
+    await pending;
+    expect(prepare).not.toHaveBeenCalled();
+    let resolvePreparation!: (value: PuzzleGenerationRequest) => void;
+    const second = request("second");
+    const preparing = lifecycle.start(second, undefined, () => new Promise(resolve => { resolvePreparation = resolve; }));
+    await Promise.resolve();
+    lifecycle.dispose();
+    resolvePreparation(second);
+    await preparing;
+    expect(workers).toHaveLength(0);
+    expect(onError).not.toHaveBeenCalled();
+    expect(lifecycle.hasActiveRequest()).toBe(false);
+  });
+
+  it("recovers from worker failures and reports a current preparation failure once", async () => {
+    const { lifecycle, workers, onError, onGenerating } = setup();
+    const first = request("first");
+    await lifecycle.start(first, undefined, () => first);
+    const worker = workers[0];
+    const preventDefault = vi.fn();
+    worker.onerror!({ message: "worker crashed", preventDefault } as unknown as ErrorEvent);
+    expect(preventDefault).toHaveBeenCalledOnce();
+    expect(worker.terminate).toHaveBeenCalledOnce();
+    expect(onError).toHaveBeenCalledWith("worker crashed");
+    expect(onGenerating).toHaveBeenLastCalledWith(false);
+    const second = request("second");
+    await lifecycle.start(second, undefined, () => { throw new Error("bank failed"); });
+    expect(onError).toHaveBeenLastCalledWith("bank failed");
+    expect(lifecycle.hasActiveRequest()).toBe(false);
+    await lifecycle.start(second, undefined, () => second);
+    expect(workers).toHaveLength(2);
+    workers[1].onmessageerror!({} as MessageEvent);
+    expect(onError).toHaveBeenLastCalledWith("Could not read the puzzle generation response.");
+    expect(workers[1].terminate).toHaveBeenCalledOnce();
+    expect(lifecycle.hasActiveRequest()).toBe(false);
   });
 });
 

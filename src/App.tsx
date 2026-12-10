@@ -183,7 +183,10 @@ export const App = () => {
     setGenerationDefaults((current) => ({ ...current, ...settings }));
   };
 
-  const generation = usePuzzleGeneration(message => generationErrorHandlerRef.current(message));
+  const generation = usePuzzleGeneration(
+    generated => generatedPuzzleHandlerRef.current(generated),
+    message => generationErrorHandlerRef.current(message),
+  );
   const sessions = usePuzzleSessions(initialPersistedSessions);
   const grid = useGridController();
   const solitaire = useSolitaireController({ onStatusMessage: setStatusMessage, solitaireVariation: activeSolitaireVariation });
@@ -689,13 +692,6 @@ export const App = () => {
   }, []);
 
   useEffect(() => {
-    const handleMessage = (event: MessageEvent) => generation.handleGenerationMessage(
-      event,
-      (generatedPuzzle) => generatedPuzzleHandlerRef.current(generatedPuzzle),
-      (error) => generationErrorHandlerRef.current(error),
-    );
-    generation.worker.addEventListener("message", handleMessage);
-
     if (initialRoute.kind === "puzzle") {
       selectPuzzle(initialRoute.puzzleId, { pushHistory: false });
     } else if (initialRoute.kind === "resource") {
@@ -704,8 +700,7 @@ export const App = () => {
       selectUnavailableResource(initialRoute, { pushHistory: false });
     }
 
-    return () => generation.worker.removeEventListener("message", handleMessage);
-  }, [generation.worker]);
+  }, []);
 
   useEffect(() => {
     if (puzzleLinkError) return;
