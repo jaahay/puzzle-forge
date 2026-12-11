@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { buildCrosswordTopology, type CrosswordBoard } from "./model";
 import { createCrosswordProgress, getCrosswordIncorrectCells, isCrosswordComplete, restoreCrosswordProgress, writeCrosswordLetter } from "./progress";
-import { activeCrosswordEntry, applyCrosswordKey, initialCrosswordSelection, crossingCrosswordEntry, selectCrosswordCell, selectCrosswordEntry } from "./interaction";
+import { activeCrosswordEntry, applyCrosswordKey, initialCrosswordSelection, crossingCrosswordEntry, crosswordClueGroups, selectCrosswordCell, selectCrosswordEntry } from "./interaction";
 
 const topology = buildCrosswordTopology(["##...", "#....", ".....", "....#", "...##"]);
 const board: CrosswordBoard = {
@@ -145,8 +145,12 @@ describe("Crossword selection and input", () => {
   });
 
   it("traverses clues in reading order, including across/down boundaries, without editing", () => {
-    const entries = [...board.entries].sort((a, b) => a.direction === b.direction
-      ? a.number - b.number : a.direction === "across" ? -1 : 1);
+    const groups = crosswordClueGroups(board);
+    expect(groups.map(group => [group.direction, group.entries.map(entry => entry.number)])).toEqual([
+      ["across", [1, 4, 5, 6, 7]],
+      ["down", [1, 2, 3, 4, 5]],
+    ]);
+    const entries = groups.flatMap(group => group.entries);
     let current = first;
     for (const target of [...entries.slice(1), entries[0]]) {
       const action = applyCrosswordKey(board, fresh, current, "Enter")!;

@@ -3,6 +3,14 @@ import { isCrosswordCell, isCrosswordComplete, writeCrosswordLetter, type Crossw
 
 export type CrosswordSelection = { cell: number; direction: CrosswordDirection };
 export type CrosswordAction = { selection: CrosswordSelection; progress: CrosswordProgress };
+type CluedEntry = CrosswordBoard["entries"][number];
+
+// Topology emits entries in clue-number order. Preserve that order within
+// each direction, and share the grouping between traversal and presentation.
+export const crosswordClueGroups = (board: CrosswordBoard) =>
+  (["across", "down"] as const).map(direction => ({
+    direction, entries: board.entries.filter(entry => entry.direction === direction),
+  }));
 
 export const initialCrosswordSelection = (board: CrosswordBoard): CrosswordSelection => ({
   cell: board.blocks.findIndex(block => !block), direction: "across",
@@ -26,19 +34,24 @@ export const selectCrosswordCell = (
     : { cell, direction: selection.direction };
 };
 
+const selectionForEntry = (
+  entry: CluedEntry, progress: CrosswordProgress, selection: CrosswordSelection,
+): CrosswordSelection => ({
+  cell: entry.cells.includes(selection.cell)
+    ? selection.cell
+    : entry.cells.find(index => progress.letters[index] === ".") ?? entry.cells[0],
+  direction: entry.direction,
+});
+
 export const selectCrosswordEntry = (
   board: CrosswordBoard, progress: CrosswordProgress, selection: CrosswordSelection,
   number: number, direction: CrosswordDirection,
 ): CrosswordSelection => {
   const entry = board.entries.find(candidate => candidate.number === number && candidate.direction === direction);
-  if (!entry) return selection;
-  const cell = entry.cells.includes(selection.cell)
-    ? selection.cell
-    : entry.cells.find(index => progress.letters[index] === ".") ?? entry.cells[0];
-  return { cell, direction };
+  return entry ? selectionForEntry(entry, progress, selection) : selection;
 };
 
-const moveWithinEntry = (entry: NonNullable<ReturnType<typeof activeCrosswordEntry>>, selection: CrosswordSelection, key: string): CrosswordSelection | null => {
+const moveWithinEntry = (entry: CluedEntry, selection: CrosswordSelection, key: string): CrosswordSelection | null => {
   const direction = key === "ArrowLeft" || key === "ArrowRight" ? "across"
     : key === "ArrowUp" || key === "ArrowDown" ? "down" : null;
   if (!direction) return null;
@@ -48,14 +61,13 @@ const moveWithinEntry = (entry: NonNullable<ReturnType<typeof activeCrosswordEnt
   return cell === undefined ? selection : { ...selection, cell };
 };
 
-const moveBetweenEntries = (board: CrosswordBoard, progress: CrosswordProgress, selection: CrosswordSelection, step: number): CrosswordSelection => {
-  // Clue-list reading order: Across by number, then Down by number.
-  const entries = [...board.entries].sort((a, b) => a.direction === b.direction
-    ? a.number - b.number : a.direction === "across" ? -1 : 1);
-  const index = entries.indexOf(activeCrosswordEntry(board, selection)!);
-  if (index < 0) return selection;
-  const next = entries[(index + step + entries.length) % entries.length];
-  return selectCrosswordEntry(board, progress, selection, next.number, next.direction);
+const moveBetweenEntries = (
+  board: CrosswordBoard, progress: CrosswordProgress, selection: CrosswordSelection,
+  entry: CluedEntry, step: number,
+): CrosswordSelection => {
+  const entries = crosswordClueGroups(board).flatMap(group => group.entries);
+  const index = entries.indexOf(entry);
+  return selectionForEntry(entries[(index + step + entries.length) % entries.length], progress, selection);
 };
 
 // Hardware and puzzle-owned keys share the same transition. Navigation is
@@ -69,7 +81,7 @@ export const applyCrosswordKey = (
   const movement = moveWithinEntry(entry, selection, key);
   if (movement) return { selection: movement, progress };
   if (key === "Enter" || key === "Shift+Enter") {
-    return { selection: moveBetweenEntries(board, progress, selection, key === "Enter" ? 1 : -1), progress };
+    return { selection: moveBetweenEntries(board, progress, selection, entry, key === "Enter" ? 1 : -1), progress };
   }
   if (key === " ") {
     return { selection: { ...selection, direction: opposite(selection.direction) }, progress };

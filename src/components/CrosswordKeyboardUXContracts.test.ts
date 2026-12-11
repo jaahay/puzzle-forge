@@ -1,5 +1,6 @@
 import { readFileSync } from "node:fs";
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { revealWithin } from "./CrosswordBoard";
 
 const source = readFileSync(new URL("./CrosswordBoard.tsx", import.meta.url), "utf8");
 const styles = readFileSync(new URL("../site/crossword.css", import.meta.url), "utf8");
@@ -56,10 +57,7 @@ describe("Crossword keyboard workspace ownership", () => {
     expect(reveal).toContain("revealWithin(list, target)");
     expect(reveal).toContain("revealWithin(root, target)");
     expect(reveal).not.toContain("!large");
-    expect(reveal).toContain("observer.observe(root)");
-    expect(reveal).toContain("observer.observe(list)");
     expect(reveal).toContain("observer.disconnect()");
-    expect(source).toContain('overflow === "auto" || overflow === "scroll"');
   });
 
   it("routes keyboard input from the focused board and its letter cells through one handler", () => {
@@ -76,7 +74,7 @@ describe("Crossword keyboard workspace ownership", () => {
     const select = source.slice(source.indexOf("const select ="), source.indexOf("const applyKey ="));
     expect(effect).toContain("useLayoutEffect(");
     expect(effect).toContain("pendingSelection.current = null");
-    expect(effect).toContain("request.identity !== identity || request.selection !== selection");
+    expect(effect).toContain("pending?.identity === identity && pending.selection === selection");
     expect(effect).toContain("document.activeElement === request.origin");
     expect(effect).toContain("target.focus({ preventScroll: true })");
     expect(select.indexOf("pendingSelection.current = {")).toBeLessThan(select.indexOf("setStored({ identity, selection: next })"));
@@ -89,5 +87,46 @@ describe("Crossword keyboard workspace ownership", () => {
     expect(source).toContain("next.cell === selection.cell && next.direction !== selection.direction");
     expect(source).toContain("changedInPlace ? activeCrosswordEntry(board, next)");
     expect(source).toContain('role="status">{announcement}');
+  });
+});
+
+describe("Crossword selection reveal geometry", () => {
+  afterEach(() => vi.unstubAllGlobals());
+
+  const fixture = (overflowX = "auto", overflowY = "auto") => {
+    const viewport = {
+      clientWidth: 100, clientHeight: 80, clientLeft: 2, clientTop: 2,
+      scrollWidth: 300, scrollHeight: 300, scrollLeft: 50, scrollTop: 50,
+      getBoundingClientRect: () => ({ left: 10, top: 20 }),
+    };
+    vi.stubGlobal("getComputedStyle", () => ({ overflowX, overflowY }));
+    const reveal = (left: number, top: number, width: number, height: number) => {
+      const target = { getBoundingClientRect: () => ({ left, top, right: left + width, bottom: top + height, width, height }) };
+      revealWithin(viewport as unknown as HTMLElement, target as unknown as HTMLElement);
+      return [viewport.scrollLeft, viewport.scrollTop];
+    };
+    return { viewport, reveal };
+  };
+
+  it("leaves an already visible target alone", () => {
+    expect(fixture().reveal(20, 30, 20, 20)).toEqual([50, 50]);
+  });
+
+  it("reveals only the clipped portion on each scrollable axis", () => {
+    expect(fixture().reveal(100, 90, 20, 30)).toEqual([58, 68]);
+    expect(fixture().reveal(5, 10, 20, 20)).toEqual([43, 38]);
+  });
+
+  it("does not scroll a non-scrollable axis or an element without overflow", () => {
+    expect(fixture("hidden", "auto").reveal(100, 90, 20, 30)).toEqual([50, 68]);
+    const { viewport, reveal } = fixture();
+    viewport.scrollWidth = viewport.clientWidth;
+    viewport.scrollHeight = viewport.clientHeight;
+    expect(reveal(100, 90, 20, 30)).toEqual([50, 50]);
+  });
+
+  it("reveals the beginning of a clue taller than its viewport", () => {
+    expect(fixture().reveal(20, 40, 20, 100)).toEqual([50, 68]);
+    expect(fixture().reveal(20, 10, 20, 100)).toEqual([50, 38]);
   });
 });
