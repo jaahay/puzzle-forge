@@ -192,7 +192,8 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
             const letter = progress.letters[cell] === "." ? "" : progress.letters[cell];
             const number = board.numbers[cell];
             const selected = cell === selection.cell;
-            return <div key={cell} class={`crossword-cell${selected ? ` selected direction-${selection.direction}` : ""}${incorrect.has(cell) ? " incorrect" : ""}`}>
+            const inActiveEntry = entry?.cells.includes(cell);
+            return <div key={cell} class={`crossword-cell${inActiveEntry ? " active-entry" : ""}${selected ? ` selected direction-${selection.direction}` : ""}${incorrect.has(cell) ? " incorrect" : ""}`}>
               {number !== null && <span class="crossword-cell-number" aria-hidden="true">{number}</span>}
               <button type="button" data-crossword-cell={cell} disabled={disabled} tabIndex={selected ? 0 : -1}
                 aria-label={`Row ${Math.floor(cell / board.width) + 1}, column ${cell % board.width + 1}${number !== null ? ", number " + number : ""}, ${letter || "empty"}${incorrect.has(cell) ? ", incorrect" : ""}`}

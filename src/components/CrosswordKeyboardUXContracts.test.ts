@@ -42,3 +42,15 @@ describe("Crossword keyboard workspace ownership", () => {
     expect(source).toContain("event.stopPropagation()");
   });
 });
+
+describe("Crossword selection presentation", () => {
+  it("highlights the active entry independently of the selected cell", () => {
+    expect(source).toContain("const entry = activeCrosswordEntry(board, selection)");
+    expect(source).toContain("const inActiveEntry = entry?.cells.includes(cell)");
+    expect(source).toContain('inActiveEntry ? " active-entry" : ""');
+    expect(styles).toMatch(/\.crossword-cell\.active-entry\s*\{[^}]*background:/);
+    expect(styles).toMatch(/\.crossword-cell\.selected\s*\{[^}]*background:[^}]*box-shadow:/);
+    expect(styles.indexOf(".crossword-cell.active-entry {")).toBeLessThan(styles.indexOf(".crossword-cell.selected {"));
+    expect(styles).toMatch(/\.crossword-clue-list button\.active\s*\{[^}]*background:/);
+  });
+});

@@ -65,9 +65,13 @@
   touch-action: manipulation;
 }
 
+.crossword-cell.active-entry {
+  background: #cfe4ff;
+}
+
 .crossword-cell.selected {
-  background: #e7edf2;
-  box-shadow: inset 0 0 0 2px #64748b;
+  background: #a9d0ff;
+  box-shadow: inset 0 0 0 2px #1d4ed8;
 }
 
 .crossword-cell button {
@@ -155,13 +159,15 @@
 
 .crossword-clue-list button.active {
   color: #f8fafc;
+  background: #1e3a5f;
+  border-color: #60a5fa;
   font-weight: 700;
 }
 
 .crossword-cell.selected::after {
   content: "";
   position: absolute;
-  background: #64748b;
+  background: #1d4ed8;
   border-radius: 2px;
   pointer-events: none;
 }
