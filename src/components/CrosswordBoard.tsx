@@ -2,7 +2,7 @@ import type { ComponentChildren, JSX } from "preact";
 import { useEffect, useId, useLayoutEffect, useRef, useState } from "preact/hooks";
 import type { CrosswordBoard as Board, CrosswordDirection } from "../games/crossword/model";
 import {
-  activeCrosswordEntry, applyCrosswordKey, initialCrosswordSelection, crossingCrosswordEntry, selectCrosswordCell, selectCrosswordEntry,
+  activeCrosswordEntry, applyCrosswordKey, initialCrosswordSelection, crossingCrosswordEntry, crosswordClueGroups, selectCrosswordCell, selectCrosswordEntry,
   type CrosswordSelection,
 } from "../games/crossword/interaction";
 import { getCrosswordIncorrectCells, isCrosswordComplete, type CrosswordHistoryAction, type CrosswordProgress } from "../games/crossword/progress";
@@ -24,12 +24,11 @@ type Props = {
   completionPhase: CompletionPresentationPhase;
 };
 
-const directions: readonly CrosswordDirection[] = ["across", "down"];
 const directionLabel = (direction: CrosswordDirection) => direction === "across" ? "Across" : "Down";
 
 // Reveal a selection inside its own scrolling surface, without moving the
 // page, stealing keypad focus, or disturbing the other clue list.
-const revealWithin = (viewport: HTMLElement, target: HTMLElement) => {
+export const revealWithin = (viewport: HTMLElement, target: HTMLElement) => {
   if (!viewport.clientWidth || !viewport.clientHeight) return;
   const { overflowX, overflowY } = getComputedStyle(viewport);
   const scrolls = (overflow: string) => overflow === "auto" || overflow === "scroll";
@@ -90,17 +89,18 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
   useLayoutEffect(() => {
     if (!large || disabled) return;
     const viewport = gridViewport.current;
-    const target = grid.current?.querySelector<HTMLElement>(`[data-crossword-cell="${selection.cell}"]`);
-    if (!viewport || !target) return;
-    const reveal = () => revealWithin(viewport, target);
-    reveal();
-    // Orientation, expanded display and responsive layout can change the
-    // visible rectangle without changing the selected cell.
-    const observer = new ResizeObserver(reveal);
+    const boardElement = grid.current;
+    if (!viewport || !boardElement) return;
+    // Resize independently of selection; read the current rendered cell
+    // rather than replacing the observer for each navigation step.
+    const observer = new ResizeObserver(() => {
+      const target = boardElement.querySelector<HTMLElement>('button[aria-current="true"]');
+      if (target) revealWithin(viewport, target);
+    });
     observer.observe(viewport);
-    if (grid.current) observer.observe(grid.current);
+    observer.observe(boardElement);
     return () => observer.disconnect();
-  }, [large, disabled, identity, selection.cell]);
+  }, [large, disabled, identity]);
   useLayoutEffect(() => {
     if (disabled || !activeClueId) return;
     const root = clueList.current;
@@ -124,22 +124,22 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
   // accessible clue associations have rendered. Native focus alone never
   // queues a request; a stale request cannot attach to a replacement board.
   useLayoutEffect(() => {
-    const request = pendingSelection.current;
-    if (!request) return;
+    const pending = pendingSelection.current;
     pendingSelection.current = null;
-    if (request.identity !== identity || request.selection !== selection || disabled || isPuzzleModalOpen()) return;
+    if (disabled || isPuzzleModalOpen()) return;
+    const request = pending?.identity === identity && pending.selection === selection ? pending : null;
     const target = grid.current?.querySelector<HTMLButtonElement>(`[data-crossword-cell="${selection.cell}"]`);
     if (!target) return;
     // Preserve a later deliberate focus change, but allow focus recovery when
     // completion disables the keypad button that initiated the final letter.
-    if (request.focus && document.activeElement !== target
+    if (request?.focus && document.activeElement !== target
         && (document.activeElement === request.origin || document.activeElement === document.body)) {
       target.focus({ preventScroll: true });
     }
     if (large && gridViewport.current) {
-      if (request.scroll) gridViewport.current.scrollIntoView({ block: "nearest", inline: "nearest" });
+      if (request?.scroll) gridViewport.current.scrollIntoView({ block: "nearest", inline: "nearest" });
       revealWithin(gridViewport.current, target);
-    } else if (request.scroll) {
+    } else if (request?.scroll) {
       target.scrollIntoView({ block: "nearest", inline: "nearest" });
     }
   }, [stored, identity, large, disabled, selection]);
@@ -272,10 +272,10 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
         {controls}
       </div>
       <aside class="crossword-clue-list" aria-label="Clues" ref={clueList}>
-        {directions.map(direction => <section key={direction} aria-label={directionLabel(direction)}>
+        {crosswordClueGroups(board).map(({ direction, entries }) => <section key={direction} aria-label={directionLabel(direction)}>
           <h3>{directionLabel(direction)}</h3>
           <ul>
-            {board.entries.filter(candidate => candidate.direction === direction).map(candidate => {
+            {entries.map(candidate => {
               const active = candidate === entry;
               const intersects = candidate === crossing;
               return <li key={candidate.number}>
