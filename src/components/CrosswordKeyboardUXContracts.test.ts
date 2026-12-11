@@ -60,6 +60,16 @@ describe("Crossword keyboard workspace ownership", () => {
     expect(reveal).toContain("observer.disconnect()");
   });
 
+  it("uses the existing clue transitions and discloses the same list without losing cell descriptions", () => {
+    expect(source).toContain('onClick={() => applyKey("Shift+Enter")}');
+    expect(source).toContain('onClick={() => applyKey("Enter")}');
+    expect(source).toContain("aria-expanded={cluesOpen} aria-controls={clueListId}");
+    expect(source).toContain("hidden={!cluesOpen}");
+    expect(source).toContain('id={`${clueId}-active`} class="sr-only"');
+    expect(source).toContain('id={`${clueId}-crossing`} class="sr-only"');
+    expect(styles).toContain(".crossword-clue-list[hidden] { display: none; }");
+  });
+
   it("routes keyboard input from the focused board and its letter cells through one handler", () => {
     const handler = source.slice(source.indexOf("const onGridKeyDown"), source.indexOf("const onScreenKey"));
     expect(source).toContain("data-workspace-play-focus onKeyDown={onGridKeyDown}");
