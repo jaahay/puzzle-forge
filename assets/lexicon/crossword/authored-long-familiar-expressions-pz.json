@@ -1,0 +1,1800 @@
+[
+  {
+    "answer": "INDOORSWIMMING",
+    "senses": [
+      {
+        "expression": "indoor swimming",
+        "meaning": "swimming in an enclosed facility",
+        "topics": [
+          "recreation"
+        ],
+        "clues": [
+          "Aquatic exercise at a covered pool (2 wds.)",
+          "Activity a swimmer can practice despite a downpour outside (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LEATHERWALLET",
+    "senses": [
+      {
+        "expression": "leather wallet",
+        "meaning": "wallet made of leather",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Folded holder for bills and cards made from tanned hide (2 wds.)",
+          "Pocket accessory that may acquire a patina over years of use (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MAINENTRANCE",
+    "senses": [
+      {
+        "expression": "main entrance",
+        "meaning": "principal point of entry to a place",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Doorway most visitors are expected to use (2 wds.)",
+          "Primary way into a public building (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "OUTDOORSWIMMING",
+    "senses": [
+      {
+        "expression": "outdoor swimming",
+        "meaning": "swimming in open air",
+        "topics": [
+          "recreation"
+        ],
+        "clues": [
+          "Activity enjoyed at an open-air pool or in a lake (2 wds.)",
+          "Aquatic recreation under the sky (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PACKINGMATERIAL",
+    "senses": [
+      {
+        "expression": "packing material",
+        "meaning": "material used to cushion or protect shipped goods",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Bubble wrap or foam peanuts, for example (2 wds.)",
+          "What keeps a fragile item from rattling around in a shipping box (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PADDLETENNIS",
+    "senses": [
+      {
+        "expression": "paddle tennis",
+        "meaning": "racket sport played with solid paddles",
+        "topics": [
+          "recreation"
+        ],
+        "clues": [
+          "Court sport played with solid bats and a net (2 wds.)",
+          "Game played with a depressurized tennis ball on a smaller court than usual (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PAPERAIRPLANE",
+    "senses": [
+      {
+        "expression": "paper airplane",
+        "meaning": "folded paper model designed to glide",
+        "topics": [
+          "recreation"
+        ],
+        "clues": [
+          "Origami-like creation launched across a classroom (2 wds.)",
+          "Toy glider made from a sheet of stationery (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PAPERSHREDDER",
+    "senses": [
+      {
+        "expression": "paper shredder",
+        "meaning": "machine cutting documents into strips or particles",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Office appliance that destroys confidential documents (2 wds.)",
+          "Device that turns old bills into tiny scraps (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PARTYINVITATION",
+    "senses": [
+      {
+        "expression": "party invitation",
+        "meaning": "request to attend a social gathering",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Message that might ask guests to RSVP (2 wds.)",
+          "Card announcing a celebration and its location (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PASSPORTCONTROL",
+    "senses": [
+      {
+        "expression": "passport control",
+        "meaning": "checkpoint or process for checking travel documents",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Airport checkpoint where travel documents are examined (2 wds.)",
+          "Border procedure that may involve a stamp in a booklet (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PATCHWORKQUILT",
+    "senses": [
+      {
+        "expression": "patchwork quilt",
+        "meaning": "quilt made from pieces of fabric sewn together",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Bed covering made from stitched fabric squares (2 wds.)",
+          "Blanket assembled from many small pieces of cloth (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PAYMENTMETHOD",
+    "senses": [
+      {
+        "expression": "payment method",
+        "meaning": "means of making a payment",
+        "topics": [
+          "finance"
+        ],
+        "clues": [
+          "Cash or credit card, for example (2 wds.)",
+          "Choice a shopper makes at checkout (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PEANUTBUTTER",
+    "senses": [
+      {
+        "expression": "peanut butter",
+        "meaning": "spread made from ground peanuts",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Spread often paired with jelly (2 wds.)",
+          "Creamy or crunchy filling for a sandwich (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PEPPERGRINDER",
+    "senses": [
+      {
+        "expression": "pepper grinder",
+        "meaning": "device for crushing peppercorns",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Table accessory that releases freshly crushed seasoning (2 wds.)",
+          "Kitchen mill filled with dried peppercorns (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PERSONALTRAINER",
+    "senses": [
+      {
+        "expression": "personal trainer",
+        "meaning": "person guiding an individual's exercise",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Professional who designs workouts for a client (2 wds.)",
+          "Coach who may correct someone's lifting technique (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PHONECHARGER",
+    "senses": [
+      {
+        "expression": "phone charger",
+        "meaning": "device supplying power to a phone battery",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Accessory plugged in when a mobile battery runs low (2 wds.)",
+          "Bedside gadget that supplies power to a handset (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PICNICBASKET",
+    "senses": [
+      {
+        "expression": "picnic basket",
+        "meaning": "container for carrying food to a picnic",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Wicker carrier filled with sandwiches, perhaps (2 wds.)",
+          "What may accompany a blanket on a grassy outing (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PINBALLMACHINE",
+    "senses": [
+      {
+        "expression": "pinball machine",
+        "meaning": "arcade game with a ball, flippers, and targets",
+        "topics": [
+          "recreation"
+        ],
+        "clues": [
+          "Arcade cabinet with flippers and bumpers (2 wds.)",
+          "Game in which a steel sphere ricochets around a tilted playfield (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PINEAPPLEJUICE",
+    "senses": [
+      {
+        "expression": "pineapple juice",
+        "meaning": "juice extracted from pineapples",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Tropical drink from a spiky fruit (2 wds.)",
+          "Sweet-tart beverage often used in a piña colada (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PLACESETTING",
+    "senses": [
+      {
+        "expression": "place setting",
+        "meaning": "arrangement of dishes and utensils for one diner",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Arrangement of cutlery and dishes for one guest (2 wds.)",
+          "What a host prepares at each seat around a dinner table (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PLASTICSURGEON",
+    "senses": [
+      {
+        "expression": "plastic surgeon",
+        "meaning": "physician specializing in reconstructive or cosmetic surgery",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Medical specialist who may reconstruct damaged tissue (2 wds.)",
+          "Doctor who performs operations to restore or alter physical appearance (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PLAYINGCARDS",
+    "senses": [
+      {
+        "expression": "playing cards",
+        "meaning": "cards used for games",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Items divided into four suits in a standard deck (2 wds.)",
+          "What a magician might shuffle before a trick (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "POLICESTATION",
+    "senses": [
+      {
+        "expression": "police station",
+        "meaning": "building housing police operations",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Place where an officer may take a witness statement (2 wds.)",
+          "Local headquarters for law enforcement (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PORTABLESPEAKER",
+    "senses": [
+      {
+        "expression": "portable speaker",
+        "meaning": "speaker designed to be carried",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Battery-powered audio device taken to a picnic, perhaps (2 wds.)",
+          "Gadget that plays music from a paired phone (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "POSTALADDRESS",
+    "senses": [
+      {
+        "expression": "postal address",
+        "meaning": "address for delivery of mail",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Information that tells a letter carrier where to deliver an envelope (2 wds.)",
+          "Destination details printed beneath a recipient's name (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "POSTOFFICEBOX",
+    "senses": [
+      {
+        "expression": "post office box",
+        "meaning": "locked compartment at a post office for receiving mail",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Numbered compartment where a customer collects mail (3 wds.)",
+          "Alternative delivery destination to a street address (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "POTATOPEELER",
+    "senses": [
+      {
+        "expression": "potato peeler",
+        "meaning": "tool for removing potato skins",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Kitchen utensil with a swiveling blade for removing a tuber's skin (2 wds.)",
+          "Gadget for stripping the skin from a spud (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "POWERADAPTER",
+    "senses": [
+      {
+        "expression": "power adapter",
+        "meaning": "device converting electrical power for equipment",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Accessory that supplies suitable voltage to a device (2 wds.)",
+          "What may sit between a laptop and a wall socket (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PRICECOMPARISON",
+    "senses": [
+      {
+        "expression": "price comparison",
+        "meaning": "comparison of prices for goods or services",
+        "topics": [
+          "finance"
+        ],
+        "clues": [
+          "Shopping exercise involving the costs at different stores (2 wds.)",
+          "What a bargain hunter may perform before buying (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PRINTINGPRESS",
+    "senses": [
+      {
+        "expression": "printing press",
+        "meaning": "machine for printing text or images",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Machine that transfers ink onto paper in quantity (2 wds.)",
+          "Equipment historically used to produce books and newspapers (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PRIVATEPROPERTY",
+    "senses": [
+      {
+        "expression": "private property",
+        "meaning": "property owned by individuals or private entities",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Land or possessions not publicly owned (2 wds.)",
+          "What a sign may warn visitors not to trespass on (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PUBLICLIBRARY",
+    "senses": [
+      {
+        "expression": "public library",
+        "meaning": "library open to members of the public",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Community institution that lends books to residents (2 wds.)",
+          "Place to borrow a novel without buying it (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PUBLICSPEAKING",
+    "senses": [
+      {
+        "expression": "public speaking",
+        "meaning": "practice of addressing an audience",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Skill exercised by someone delivering a speech (2 wds.)",
+          "Activity that may involve standing at a lectern before a crowd (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "QUALITYCONTROL",
+    "senses": [
+      {
+        "expression": "quality control",
+        "meaning": "process ensuring products meet standards",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Manufacturing activity that checks products against specifications (2 wds.)",
+          "Inspection process intended to catch defects (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "QUESTIONMARK",
+    "senses": [
+      {
+        "expression": "question mark",
+        "meaning": "punctuation mark ending a direct question",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Curved punctuation symbol above a dot (2 wds.)",
+          "What usually ends an interrogative sentence (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RACECARDRIVER",
+    "senses": [
+      {
+        "expression": "race car driver",
+        "meaning": "person who drives a car in racing competition",
+        "topics": [
+          "recreation"
+        ],
+        "clues": [
+          "Competitor who may celebrate with a checkered flag (3 wds.)",
+          "Athlete who steers through a series of laps (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "READINGGLASSES",
+    "senses": [
+      {
+        "expression": "reading glasses",
+        "meaning": "spectacles aiding near vision",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Spectacles worn to bring a book's print into focus (2 wds.)",
+          "Pair of lenses often needed for close-up text (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "REALESTATEAGENT",
+    "senses": [
+      {
+        "expression": "real estate agent",
+        "meaning": "person who represents buyers or sellers of real property",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Professional who may arrange a home viewing (3 wds.)",
+          "Person who helps negotiate the sale of a house (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RECYCLINGCENTER",
+    "senses": [
+      {
+        "expression": "recycling center",
+        "meaning": "facility accepting materials for recycling",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Place to drop off used cardboard and glass (2 wds.)",
+          "Facility where reusable waste materials may be collected and sorted (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RENTALAGREEMENT",
+    "senses": [
+      {
+        "expression": "rental agreement",
+        "meaning": "contract specifying the terms of a rental",
+        "topics": [
+          "finance"
+        ],
+        "clues": [
+          "Document setting out a tenant's obligations (2 wds.)",
+          "Contract signed before taking temporary possession of property (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RESTAURANTMENU",
+    "senses": [
+      {
+        "expression": "restaurant menu",
+        "meaning": "list of food and drink available at a restaurant",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "List of dishes a diner can order (2 wds.)",
+          "What a waiter may hand to a newly seated guest (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RETIREMENTHOME",
+    "senses": [
+      {
+        "expression": "retirement home",
+        "meaning": "residential community for older people",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Residence for people who have left the workforce (2 wds.)",
+          "Housing community catering to older adults (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RICEPUDDING",
+    "senses": [
+      {
+        "expression": "rice pudding",
+        "meaning": "dessert made from rice and milk or other liquid",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Creamy dessert made with cooked grains and milk (2 wds.)",
+          "Sweet dish often sprinkled with cinnamon (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RIDINGBOOTS",
+    "senses": [
+      {
+        "expression": "riding boots",
+        "meaning": "boots designed for horseback riding",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Footwear worn with stirrups (2 wds.)",
+          "Tall footwear suitable for an equestrian outing (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ROLLERCOASTER",
+    "senses": [
+      {
+        "expression": "roller coaster",
+        "meaning": "amusement ride with cars traveling along steep or curved tracks",
+        "topics": [
+          "recreation"
+        ],
+        "clues": [
+          "Amusement park ride with steep drops (2 wds.)",
+          "Attraction where passengers may scream as a train dives (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RUNNINGSHOES",
+    "senses": [
+      {
+        "expression": "running shoes",
+        "meaning": "shoes designed for running",
+        "topics": [
+          "recreation"
+        ],
+        "clues": [
+          "Athletic footwear designed for jogging (2 wds.)",
+          "What a marathon participant may lace up before the start (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SALADDRESSING",
+    "senses": [
+      {
+        "expression": "salad dressing",
+        "meaning": "sauce used to flavor salad",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Vinaigrette or ranch, for example (2 wds.)",
+          "What may be drizzled over a bowl of lettuce (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SANDWICHSHOP",
+    "senses": [
+      {
+        "expression": "sandwich shop",
+        "meaning": "shop specializing in sandwiches",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Lunch spot offering subs and wraps (2 wds.)",
+          "Eatery where customers may choose their bread and fillings (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SCHOOLBUSDRIVER",
+    "senses": [
+      {
+        "expression": "school bus driver",
+        "meaning": "person driving a school bus",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Worker who transports pupils along a regular route (3 wds.)",
+          "Person behind the wheel of a yellow vehicle full of students, in the US (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SCHOOLCAFETERIA",
+    "senses": [
+      {
+        "expression": "school cafeteria",
+        "meaning": "school dining facility",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Place where students collect lunch on trays (2 wds.)",
+          "Dining room that may have a lunch queue between classes (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SCIENCEFICTION",
+    "senses": [
+      {
+        "expression": "science fiction",
+        "meaning": "fiction based on imagined scientific or technological developments",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Genre featuring futuristic technology or imagined worlds (2 wds.)",
+          "Literary genre in which interstellar travel may be commonplace (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SCREENPROTECTOR",
+    "senses": [
+      {
+        "expression": "screen protector",
+        "meaning": "covering protecting a display screen",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Thin transparent layer placed over a phone display (2 wds.)",
+          "Accessory that helps prevent scratches on a touchscreen (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SCREWDRIVERBIT",
+    "senses": [
+      {
+        "expression": "screwdriver bit",
+        "meaning": "replaceable tip for driving screws",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Interchangeable tip that fits a drill or driver (2 wds.)",
+          "Small tool attachment selected to match a fastener's head (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SEATBELTBUCKLE",
+    "senses": [
+      {
+        "expression": "seat belt buckle",
+        "meaning": "clasp fastening a seat belt",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Clasp that clicks shut before a drive (3 wds.)",
+          "Car safety fitting released by pressing a button (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SECURITYCAMERA",
+    "senses": [
+      {
+        "expression": "security camera",
+        "meaning": "camera used for monitoring premises",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Device recording activity at a building entrance (2 wds.)",
+          "Surveillance equipment often mounted high on a wall (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SECURITYGUARD",
+    "senses": [
+      {
+        "expression": "security guard",
+        "meaning": "person employed to protect premises or people",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Person who may patrol a building after closing (2 wds.)",
+          "Worker checking passes at an entrance, perhaps (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHOPPINGCART",
+    "senses": [
+      {
+        "expression": "shopping cart",
+        "meaning": "wheeled basket for carrying purchases",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Wheeled carrier pushed through a supermarket (2 wds.)",
+          "What a shopper may fill before joining a checkout line (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SHOPPINGMALL",
+    "senses": [
+      {
+        "expression": "shopping mall",
+        "meaning": "complex containing many retail stores",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Indoor retail complex with a food court, often (2 wds.)",
+          "Destination where shoppers can visit many stores under one roof (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SKATINGRINK",
+    "senses": [
+      {
+        "expression": "skating rink",
+        "meaning": "surface prepared for skating",
+        "topics": [
+          "recreation"
+        ],
+        "clues": [
+          "Venue where people glide on blades or wheels (2 wds.)",
+          "Place where you may rent a pair of ice boots with blades (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SLEEPINGBAG",
+    "senses": [
+      {
+        "expression": "sleeping bag",
+        "meaning": "portable insulated bag for sleeping",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Insulated bedding that rolls up for camping (2 wds.)",
+          "What a hiker may crawl into inside a tent (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SMOKEDETECTOR",
+    "senses": [
+      {
+        "expression": "smoke detector",
+        "meaning": "device detecting smoke and sounding an alarm",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Ceiling-mounted device that warns of a possible fire (2 wds.)",
+          "Safety device whose low battery may cause periodic chirping (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SOAPDISPENSER",
+    "senses": [
+      {
+        "expression": "soap dispenser",
+        "meaning": "device dispensing soap",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Pump container found beside a sink (2 wds.)",
+          "Bathroom fixture that releases cleanser when pressed (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SOCCERPLAYER",
+    "senses": [
+      {
+        "expression": "soccer player",
+        "meaning": "person who plays soccer",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Athlete who may score with a header (2 wds.)",
+          "Competitor who generally cannot use their hands on the field (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SOCIALWORKER",
+    "senses": [
+      {
+        "expression": "social worker",
+        "meaning": "professional helping people deal with social and personal challenges",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Professional who connects vulnerable people with support services (2 wds.)",
+          "Caseworker who may help a family find community resources (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SOUNDEFFECTS",
+    "senses": [
+      {
+        "expression": "sound effects",
+        "meaning": "artificially created or recorded sounds for media",
+        "topics": [
+          "arts"
+        ],
+        "clues": [
+          "Added noises in a movie or radio drama (2 wds.)",
+          "Footsteps, thunder and door creaks added to a production (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SOUPKITCHEN",
+    "senses": [
+      {
+        "expression": "soup kitchen",
+        "meaning": "place providing free meals to people in need",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Facility serving meals to people who cannot afford them (2 wds.)",
+          "Charitable dining service that may rely on volunteers (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SPEECHTHERAPIST",
+    "senses": [
+      {
+        "expression": "speech therapist",
+        "meaning": "clinician treating communication and swallowing disorders",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Clinician who may help a child articulate sounds (2 wds.)",
+          "Specialist helping patients regain communication skills after a stroke (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SPELLINGBEE",
+    "senses": [
+      {
+        "expression": "spelling bee",
+        "meaning": "competition in spelling words",
+        "topics": [
+          "education"
+        ],
+        "clues": [
+          "Contest in which contestants recite letters in order (2 wds.)",
+          "Competition where asking for a word's origin may help (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SPIDERPLANT",
+    "senses": [
+      {
+        "expression": "spider plant",
+        "meaning": "houseplant with narrow leaves and hanging plantlets",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Houseplant that sends out dangling baby plants (2 wds.)",
+          "Common hanging houseplant with arching ribbonlike leaves (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SPORTSANNOUNCER",
+    "senses": [
+      {
+        "expression": "sports announcer",
+        "meaning": "person commentating on sporting events",
+        "topics": [
+          "recreation"
+        ],
+        "clues": [
+          "Voice providing play-by-play coverage of a game (2 wds.)",
+          "Broadcaster who may describe the winning goal (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STAGEFRIGHT",
+    "senses": [
+      {
+        "expression": "stage fright",
+        "meaning": "anxiety about performing before an audience",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Nervousness before stepping in front of an audience (2 wds.)",
+          "Feeling that can give a performer shaky knees (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STAIRRAILING",
+    "senses": [
+      {
+        "expression": "stair railing",
+        "meaning": "rail providing support on a staircase",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Support one may grip while descending steps (2 wds.)",
+          "Safety feature along a flight of steps (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STANDINGDESK",
+    "senses": [
+      {
+        "expression": "standing desk",
+        "meaning": "desk designed for working while standing",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Workstation used without a chair (2 wds.)",
+          "Office furniture that lets a worker remain upright (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STEREOSYSTEM",
+    "senses": [
+      {
+        "expression": "stereo system",
+        "meaning": "audio system reproducing separate sound channels",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Audio setup with left and right channels (2 wds.)",
+          "Equipment for playing music through separated speakers (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STORAGELOCKER",
+    "senses": [
+      {
+        "expression": "storage locker",
+        "meaning": "lockable compartment for storing possessions",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Secure compartment rented at a station, perhaps (2 wds.)",
+          "Place to leave belongings behind a locked door (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STORMSHELTER",
+    "senses": [
+      {
+        "expression": "storm shelter",
+        "meaning": "structure providing refuge from severe weather",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Protected space used during a tornado warning (2 wds.)",
+          "Reinforced place to seek safety from destructive winds (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STREETADDRESS",
+    "senses": [
+      {
+        "expression": "street address",
+        "meaning": "address identifying a building by street and number",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "House number and road name, collectively (2 wds.)",
+          "Location details needed for a home delivery (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "STREETPERFORMER",
+    "senses": [
+      {
+        "expression": "street performer",
+        "meaning": "person entertaining in a public place",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Busker entertaining passersby (2 wds.)",
+          "Musician or juggler who may collect tips on a sidewalk (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SUGARSUBSTITUTE",
+    "senses": [
+      {
+        "expression": "sugar substitute",
+        "meaning": "substance used instead of sugar to sweeten foods",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Sweetening agent that can replace sucrose (2 wds.)",
+          "What a packet of stevia provides (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SUITCASEHANDLE",
+    "senses": [
+      {
+        "expression": "suitcase handle",
+        "meaning": "part of a suitcase used for carrying or pulling",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Retractable grip used to pull wheeled luggage (2 wds.)",
+          "Part of a travel case grasped when lifting it (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SUNGLASSESCASE",
+    "senses": [
+      {
+        "expression": "sunglasses case",
+        "meaning": "protective container for sunglasses",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Container that protects tinted eyewear (2 wds.)",
+          "Hard shell for carrying shades without scratching them (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "SWIMMINGLESSON",
+    "senses": [
+      {
+        "expression": "swimming lesson",
+        "meaning": "instruction in swimming",
+        "topics": [
+          "recreation"
+        ],
+        "clues": [
+          "Class in which a pupil may learn the breaststroke (2 wds.)",
+          "Session that may help a beginner become confident in water (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "TAPEDISPENSER",
+    "senses": [
+      {
+        "expression": "tape dispenser",
+        "meaning": "device holding and cutting adhesive tape",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Desktop holder with a serrated cutting edge (2 wds.)",
+          "Office accessory used when sealing an envelope (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "TELEPHONEBOOTH",
+    "senses": [
+      {
+        "expression": "telephone booth",
+        "meaning": "small enclosure containing a public telephone",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Street enclosure once used for making calls (2 wds.)",
+          "Place a fictional superhero famously changed clothes, sometimes (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "TENNISRACKET",
+    "senses": [
+      {
+        "expression": "tennis racket",
+        "meaning": "strung implement used to hit a tennis ball",
+        "topics": [
+          "recreation"
+        ],
+        "clues": [
+          "Strung implement swung by a Wimbledon competitor (2 wds.)",
+          "Sports equipment with a grip and an oval head (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "TIMECAPSULE",
+    "senses": [
+      {
+        "expression": "time capsule",
+        "meaning": "container preserving objects for future discovery",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Sealed container intended to be opened years later (2 wds.)",
+          "Collection of present-day artifacts buried for posterity (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "TOOLBOXDRAWER",
+    "senses": [
+      {
+        "expression": "toolbox drawer",
+        "meaning": "drawer in a chest for tools",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Sliding compartment containing wrenches and sockets, perhaps (2 wds.)",
+          "Workshop storage space for hand tools (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "TRAINCONDUCTOR",
+    "senses": [
+      {
+        "expression": "train conductor",
+        "meaning": "railway employee responsible for train operations and passengers",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Railway employee who may collect fares (2 wds.)",
+          "Crew member who may announce the next stop (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "TRAVELINSURANCE",
+    "senses": [
+      {
+        "expression": "travel insurance",
+        "meaning": "insurance covering specified risks while traveling",
+        "topics": [
+          "transportation"
+        ],
+        "clues": [
+          "Coverage that may reimburse a canceled trip (2 wds.)",
+          "Policy bought to protect against certain losses away from home (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "TREASURECHEST",
+    "senses": [
+      {
+        "expression": "treasure chest",
+        "meaning": "box for valuables or treasure",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Pirate's imagined container of gold (2 wds.)",
+          "Container that might be buried on a deserted island (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "TREESURGEON",
+    "senses": [
+      {
+        "expression": "tree surgeon",
+        "meaning": "professional caring for trees, especially through pruning",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "British term for a specialist who prunes and cares for trees (2 wds.)",
+          "Professional who may remove a hazardous limb from an oak (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "TRUCKDRIVER",
+    "senses": [
+      {
+        "expression": "truck driver",
+        "meaning": "person who drives a truck",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Worker who may haul freight across the country (2 wds.)",
+          "Person behind the wheel of a semi, perhaps (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "TUNASANDWICH",
+    "senses": [
+      {
+        "expression": "tuna sandwich",
+        "meaning": "sandwich filled with tuna",
+        "topics": [
+          "food"
+        ],
+        "clues": [
+          "Lunch item often made with canned fish and mayonnaise (2 wds.)",
+          "Deli order that might include celery mixed with fish (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "UMBRELLASTAND",
+    "senses": [
+      {
+        "expression": "umbrella stand",
+        "meaning": "receptacle for storing umbrellas upright",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Container in a hallway for wet parasols (2 wds.)",
+          "Entryway fixture for storing long-handled rain gear (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "UTILITYBILL",
+    "senses": [
+      {
+        "expression": "utility bill",
+        "meaning": "bill for services such as electricity or water",
+        "topics": [
+          "finance"
+        ],
+        "clues": [
+          "Household invoice for electricity, gas or water (2 wds.)",
+          "Monthly expense that may rise when the air conditioning runs (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "VACUUMCLEANER",
+    "senses": [
+      {
+        "expression": "vacuum cleaner",
+        "meaning": "appliance for removing dirt by suction",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Household appliance that sucks up dust (2 wds.)",
+          "What may leave tidy stripes on a carpet (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "VEGETABLEGARDEN",
+    "senses": [
+      {
+        "expression": "vegetable garden",
+        "meaning": "plot where vegetables are grown",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Plot where carrots and tomatoes may grow (2 wds.)",
+          "Part of a yard devoted to edible plants (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "VENDINGMACHINE",
+    "senses": [
+      {
+        "expression": "vending machine",
+        "meaning": "automated machine dispensing goods in exchange for payment",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Device that sells snacks without a cashier (2 wds.)",
+          "What may dispense a soda after accepting a payment (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "VIDEOCONFERENCE",
+    "senses": [
+      {
+        "expression": "video conference",
+        "meaning": "meeting using video communication",
+        "topics": [
+          "technology"
+        ],
+        "clues": [
+          "Meeting where participants see each other on screens (2 wds.)",
+          "Remote gathering that may involve muting a microphone (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "WALKINGSTICK",
+    "senses": [
+      {
+        "expression": "walking stick",
+        "meaning": "stick used for support while walking",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Support carried by some hikers (2 wds.)",
+          "Staff that can aid a person traveling on foot (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "WALLPAPERPASTE",
+    "senses": [
+      {
+        "expression": "wallpaper paste",
+        "meaning": "adhesive used to attach wallpaper",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Adhesive for covering walls with decorative sheets (2 wds.)",
+          "What may be applied before smoothing a patterned wall covering (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "WASHINGMACHINE",
+    "senses": [
+      {
+        "expression": "washing machine",
+        "meaning": "machine for washing laundry",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Appliance that spins wet clothes (2 wds.)",
+          "Device that may offer a delicate cycle (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "WATERFOUNTAIN",
+    "senses": [
+      {
+        "expression": "water fountain",
+        "meaning": "fixture supplying drinking water",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Fixture where someone may take a drink in a hallway (2 wds.)",
+          "Place to quench your thirst between classes (2 wds.)"
+        ]
+      },
+      {
+        "expression": "water fountain",
+        "meaning": "ornamental structure with flowing or spraying water",
+        "topics": [
+          "architecture"
+        ],
+        "clues": [
+          "Structure with jets that can decorate a public square (2 wds.)",
+          "Garden feature with a basin and an arching spray, perhaps (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "WATERHEATER",
+    "senses": [
+      {
+        "expression": "water heater",
+        "meaning": "appliance heating water for domestic use",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Appliance supplying hot showers (2 wds.)",
+          "Household equipment that provides a hot supply to faucets (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "WEATHERFORECAST",
+    "senses": [
+      {
+        "expression": "weather forecast",
+        "meaning": "prediction of atmospheric conditions",
+        "topics": [
+          "nature"
+        ],
+        "clues": [
+          "Prediction that may call for showers tomorrow (2 wds.)",
+          "What a meteorologist presents before an approaching storm (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "WEDDINGCAKE",
+    "senses": [
+      {
+        "expression": "wedding cake",
+        "meaning": "cake served at a wedding",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Tiered dessert a newly married couple may cut together (2 wds.)",
+          "Celebration dessert often topped with figurines of a couple (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "WHEELCHAIRRAMP",
+    "senses": [
+      {
+        "expression": "wheelchair ramp",
+        "meaning": "inclined surface enabling wheelchair access",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Sloping access route alongside steps (2 wds.)",
+          "Inclined entrance feature that improves mobility access (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "WINDOWCLEANER",
+    "senses": [
+      {
+        "expression": "window cleaner",
+        "meaning": "worker who cleans windows",
+        "topics": [
+          "work"
+        ],
+        "clues": [
+          "Worker who may use a squeegee on glass (2 wds.)",
+          "Person who may work on a suspended platform outside an office tower (2 wds.)"
+        ]
+      },
+      {
+        "expression": "window cleaner",
+        "meaning": "cleaning product formulated for glass panes",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Spray used to remove fingerprints from glass (2 wds.)",
+          "Product for achieving streak-free panes (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "WINDOWSCREEN",
+    "senses": [
+      {
+        "expression": "window screen",
+        "meaning": "mesh covering a window to exclude insects",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Mesh barrier that lets fresh air in but keeps bugs out (2 wds.)",
+          "What can keep mosquitoes out of a room while the sash is raised (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "WOODENSPOON",
+    "senses": [
+      {
+        "expression": "wooden spoon",
+        "meaning": "spoon made of wood",
+        "topics": [
+          "everyday life"
+        ],
+        "clues": [
+          "Kitchen utensil that will not scratch most nonstick pans (2 wds.)",
+          "Stirring implement traditionally carved from timber (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "YOGAINSTRUCTOR",
+    "senses": [
+      {
+        "expression": "yoga instructor",
+        "meaning": "person who teaches yoga",
+        "topics": [
+          "health"
+        ],
+        "clues": [
+          "Teacher who guides students through poses and breathing (2 wds.)",
+          "Person who may demonstrate a downward-facing dog (2 wds.)"
+        ]
+      }
+    ]
+  }
+]
