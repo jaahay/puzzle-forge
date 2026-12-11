@@ -85,6 +85,18 @@ describe("Crossword keyboard workspace ownership", () => {
     expect(styles).not.toContain(".clues-open");
   });
 
+  it("dismisses the native picker after focus leaves both clue surfaces without transferring focus", () => {
+    const dismissal = source.slice(source.indexOf("const dismissOnFocus"), source.indexOf("const pendingSelection"));
+    expect(source).toContain('class="crossword-clue-navigator" ref={clueNavigator}');
+    expect(dismissal).toContain('list?.matches(":popover-open")');
+    expect(dismissal).toContain("!clueNavigator.current?.contains(target) && !list.contains(target)");
+    expect(dismissal).toContain("list.hidePopover()");
+    expect(dismissal).toContain('document.addEventListener("focusin", dismissOnFocus)');
+    expect(dismissal).toContain('document.removeEventListener("focusin", dismissOnFocus)');
+    expect(dismissal).not.toContain(".focus(");
+    expect(dismissal).not.toContain("scrollIntoView");
+  });
+
   it("accepts editing keys without consuming the navigator's native activation or scroll keys", () => {
     for (const key of ["a", "Z", "Backspace", "Delete"]) expect(isCrosswordNavigatorInput(key)).toBe(true);
     for (const key of ["Enter", " ", "Tab", "Escape", "ArrowLeft", "ArrowDown", "Home", "End", "ß"]) {

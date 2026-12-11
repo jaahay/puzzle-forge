@@ -64,12 +64,26 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
   }, [identity, board]);
   const grid = useRef<HTMLDivElement>(null);
   const gridViewport = useRef<HTMLDivElement>(null);
+  const clueNavigator = useRef<HTMLDivElement>(null);
   const clueList = useRef<HTMLElement>(null);
   const closeClues = () => {
     const list = clueList.current;
     if (list?.matches(":popover-open")) list.hidePopover();
   };
   useLayoutEffect(closeClues, [identity, disabled]);
+  useLayoutEffect(() => {
+    // Native light dismissal does not cover Tab traversal. Close only after
+    // focus reaches a destination outside both clue surfaces, so the browser
+    // has no reason to restore the invoker or move the page.
+    const dismissOnFocus = (event: FocusEvent) => {
+      const list = clueList.current;
+      const target = event.target;
+      if (!list?.matches(":popover-open") || !(target instanceof Node)) return;
+      if (!clueNavigator.current?.contains(target) && !list.contains(target)) list.hidePopover();
+    };
+    document.addEventListener("focusin", dismissOnFocus);
+    return () => document.removeEventListener("focusin", dismissOnFocus);
+  }, []);
   const pendingSelection = useRef<{ identity: string; selection: CrosswordSelection; focus: boolean; scroll: boolean; origin: Element | null } | null>(null);
   const large = Math.max(board.width, board.height) > 7;
   const [announcement, setAnnouncement] = useState("");
@@ -297,7 +311,7 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
         <p id={helpId} class="sr-only">Type letters or use the on-screen keyboard to fill the active clue, even before selecting a cell. Filling an empty cell skips existing letters; replacing a letter moves one cell forward. Arrow keys move within the active answer; a perpendicular arrow changes direction without moving. Space changes direction. Enter and Shift+Enter select the next and previous clues. Backspace clears a letter. Choose a clue to change the active entry. Tab moves to the next control.</p>
       </div>
       <div class="crossword-action-column">
-        {entry ? <div class="crossword-clue-navigator" role="group" aria-label="Clue navigation" onKeyDown={onNavigatorKeyDown}>
+        {entry ? <div class="crossword-clue-navigator" ref={clueNavigator} role="group" aria-label="Clue navigation" onKeyDown={onNavigatorKeyDown}>
           <div class="crossword-clue-heading">
             <button type="button" class="crossword-clue-step" aria-label="Previous clue" title="Previous clue"
               disabled={disabled} onClick={() => traverseClue("Shift+Enter")}>‹</button>
