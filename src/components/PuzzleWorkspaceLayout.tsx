@@ -194,7 +194,7 @@ export const PuzzleWorkspaceLayout = ({
           document.fullscreenElement || transitionRef.current) return;
       // Puzzle gestures, dialogs and menus own Escape before display mode.
       if (event.defaultPrevented || isPuzzleModalOpen() || workspaceRef.current?.querySelector(
-        '.new-puzzle-options[open], .jigsaw-tools-toggle[aria-expanded="true"]',
+        '.new-puzzle-options[open], .jigsaw-tools-toggle[aria-expanded="true"], [popover]:popover-open',
       )) return;
       event.preventDefault();
       if (document.activeElement?.matches(".workspace-fullscreen-action")) {

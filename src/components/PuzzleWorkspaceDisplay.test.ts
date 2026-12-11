@@ -99,12 +99,17 @@ describe("universal workspace display composition", () => {
     expect(wordSearch).toContain("calc(70cqw / var(--word-search-size))");
   });
 
-  it("provides a wide Crossword clue layout and touch input without a fullscreen-only composition", () => {
+  it("provides Crossword clue navigation and responsive touch input without a fullscreen-only composition", () => {
     const crossword = read("../site/crossword.css");
     const wordGuess = read("../site/word-guess.css");
-    expect(crossword).toContain("@container (min-width: 36rem)");
+    expect(crossword).toContain("@container (min-width: 32rem)");
+    expect(crossword).toContain(".crossword-clue-list:popover-open");
+    expect(crossword).toContain("position: fixed");
     const crosswordBoard = read("./CrosswordBoard.tsx");
-    expect(crosswordBoard.indexOf('class="crossword-grid"')).toBeLessThan(crosswordBoard.indexOf('class="crossword-active-clue"'));
+    const grid = crosswordBoard.indexOf('class="crossword-grid"');
+    const navigator = crosswordBoard.indexOf('class="crossword-clue-navigator"');
+    expect(grid).toBeGreaterThanOrEqual(0);
+    expect(navigator).toBeGreaterThan(grid);
     const keypad = read("../site/alphabetic-keypad.css");
     expect(keypad).toContain("@media (any-pointer: coarse)");
     expect(keypad).toContain(".alphabetic-keypad { display: grid; }");
