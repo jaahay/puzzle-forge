@@ -38,7 +38,17 @@ describe("Crossword keyboard workspace ownership", () => {
     expect(source).toContain("if (disabled || solved) return;");
     expect(pageHandler).toContain('document.addEventListener("keydown", onPageKeyDown)');
     expect(pageHandler).toContain('document.removeEventListener("keydown", onPageKeyDown)');
-    expect(source).toContain("if (applyKey(event.key, true, { ...selection, cell }))");
+    expect(source).toContain('if (applyKey(event.shiftKey && event.key === "Enter" ? "Shift+Enter" : event.key, true, { ...selection, cell }))');
     expect(source).toContain("event.stopPropagation()");
+  });
+
+  it("derives entry highlighting and direction activation from the same selection", () => {
+    expect(source).toContain("entry?.cells.includes(cell)");
+    expect(source).toContain('inEntry ? " active-entry" : ""');
+    expect(source).toContain("selectCrosswordCell(board, selection, cell, true)");
+    expect(source).toContain('leadingAction={{ key: " "');
+    expect(styles).toContain(".crossword-cell.active-entry");
+    expect(styles).toContain(".crossword-cell.selected");
+    expect(styles).not.toContain(".crossword-cell.selected::after");
   });
 });

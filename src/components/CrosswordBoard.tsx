@@ -154,12 +154,12 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
       return;
     }
     if (event.ctrlKey || event.metaKey || event.altKey) return;
-    if (event.shiftKey && !/^[A-Z]$/.test(event.key)) return;
+    if (event.shiftKey && event.key !== "Enter" && !/^[A-Z]$/.test(event.key)) return;
     if (event.repeat && (event.key === "Enter" || event.key === " ")) {
       event.preventDefault();
       return;
     }
-    if (applyKey(event.key, true, { ...selection, cell })) {
+    if (applyKey(event.shiftKey && event.key === "Enter" ? "Shift+Enter" : event.key, true, { ...selection, cell })) {
       event.preventDefault();
       event.stopPropagation();
     }
@@ -176,7 +176,7 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
       const editedCell = key === "Backspace" ? next.cell : selection.cell;
       const position = (cell: number) => `row ${Math.floor(cell / board.width) + 1}, column ${cell % board.width + 1}`;
       const edit = key === "Backspace" && action.progress !== progress ? `Cleared ${position(editedCell)}. ` : /^[A-Z]$/.test(key) ? `${key} at ${position(editedCell)}. ` : "";
-      setAnnouncement(`${edit}${nextEntry ? nextEntry.number + " " + directionLabel(nextEntry.direction) + ". " + (key === "Enter" ? nextEntry.clue + ". " : "") : ""}${position(next.cell)}, ${letter === "." ? "empty" : letter}.`);
+      setAnnouncement(`${edit}${nextEntry ? nextEntry.number + " " + directionLabel(nextEntry.direction) + ". " + (key === " " ? nextEntry.clue + ". " : "") : ""}${position(next.cell)}, ${letter === "." ? "empty" : letter}.`);
     }
   };
 
@@ -192,7 +192,9 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
             const letter = progress.letters[cell] === "." ? "" : progress.letters[cell];
             const number = board.numbers[cell];
             const selected = cell === selection.cell;
-            return <div key={cell} class={`crossword-cell${selected ? ` selected direction-${selection.direction}` : ""}${incorrect.has(cell) ? " incorrect" : ""}`}>
+            // Pointer activation preserves pre-click selection; focus alone never toggles direction.
+            const inEntry = entry?.cells.includes(cell);
+            return <div key={cell} class={`crossword-cell${inEntry ? " active-entry" : ""}${selected ? " selected" : ""}${incorrect.has(cell) ? " incorrect" : ""}`}>
               {number !== null && <span class="crossword-cell-number" aria-hidden="true">{number}</span>}
               <button type="button" data-crossword-cell={cell} disabled={disabled} tabIndex={selected ? 0 : -1}
                 aria-label={`Row ${Math.floor(cell / board.width) + 1}, column ${cell % board.width + 1}${number !== null ? ", number " + number : ""}, ${letter || "empty"}${incorrect.has(cell) ? ", incorrect" : ""}`}
@@ -203,14 +205,15 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
                     return { identity, selection: selectCrosswordCell(board, previous, cell) };
                   });
                 }}
-                onClick={() => { if (!isPuzzleModalOpen()) select(selectCrosswordCell(board, selection, cell)); }}
+                onPointerDown={event => { if (event.isPrimary && event.button === 0) event.preventDefault(); }}
+                onClick={() => { if (!disabled && !isPuzzleModalOpen()) select(selectCrosswordCell(board, selection, cell, true)); }}
                 onKeyDown={event => onCellKeyDown(event, cell)}>{letter}</button>
               {incorrect.has(cell) && <span class="crossword-error-mark" aria-hidden="true">×</span>}
             </div>;
           })}
         </div>
         </div>
-        <p id={helpId} class="sr-only">Type letters or use the on-screen keyboard to fill the active clue, even before selecting a cell. Filling an empty cell skips existing letters; replacing a letter moves one cell forward. Arrow keys move between cells and set direction. Enter or Space changes direction without moving. Backspace clears a letter. Choose a clue to change the active entry. Tab moves to the next control.</p>
+        <p id={helpId} class="sr-only">Type letters or use the on-screen keyboard to fill the active clue, even before selecting a cell. Filling an empty cell skips existing letters; replacing a letter moves one cell forward. Arrow keys move within the active answer; a perpendicular arrow changes direction without moving. Space changes direction. Enter and Shift+Enter select the next and previous clues. Backspace clears a letter. Choose a clue to change the active entry. Tab moves to the next control.</p>
       </div>
       <div class="crossword-action-column">
         {entry ? <p class="crossword-active-clue" key={entryId(entry)} aria-hidden="true">
@@ -219,7 +222,7 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
         <div class="sr-only" role="status">{announcement}</div>
         {!solved || completionPhase !== "completed" ? <AlphabeticKeypad label="Crossword on-screen keyboard"
           disabled={disabled || solved} onKey={onScreenKey}
-          leadingAction={{ key: "Enter", label: selection.direction === "across" ? "Down" : "Across",
+          leadingAction={{ key: " ", label: selection.direction === "across" ? "Down" : "Across",
             ariaLabel: `Switch to ${selection.direction === "across" ? "Down" : "Across"}` }} /> : null}
         <div class="crossword-feedback" role="status">{checked && !solved
           ? incorrect.size ? `${incorrect.size} ${incorrect.size === 1 ? "letter" : "letters"} to review.` : "All entered letters are correct."

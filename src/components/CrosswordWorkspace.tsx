@@ -58,7 +58,7 @@ export const CrosswordWorkspace = ({
       </label>
     </div>}
     onSeedLoadInputChange={onSeedLoadInputChange} onNewPuzzle={onNewPuzzle} onToday={onToday} onLoadSeed={onLoadSeed}
-    info={<p>Select a clue to set the typing direction, or use Enter or Space on the grid to switch direction. Typing into a blank skips filled letters; typing over an existing letter advances one cell at a time. Entry stops within the selected clue.</p>} />;
+    info={<p>Select a clue to set the typing direction. On the grid, select the active cell again, press Space, or use a perpendicular arrow to switch direction. Aligned arrows move within the answer; Enter and Shift+Enter choose the next and previous clues. Typing into a blank skips filled letters; typing over an existing letter advances one cell at a time. Entry stops within the selected clue.</p>} />;
   const controls = board && progress ? (
     <div class="completion-control-stage crossword-controls" data-phase={completion.phase}>
       <div class="completion-control-layer completion-control-playing" inert={solved} aria-hidden={solved || undefined}>
