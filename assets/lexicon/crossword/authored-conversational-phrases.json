@@ -1,0 +1,978 @@
+[
+  {
+    "answer": "ASYOUWISH",
+    "senses": [
+      {
+        "expression": "as you wish",
+        "meaning": "expression of agreement to another's preference",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Polite acceptance of another person's request (3 wds.)",
+          "Response that leaves the decision to someone else (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "BETTERNOT",
+    "senses": [
+      {
+        "expression": "better not",
+        "meaning": "advice against an action",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Cautious advice against doing something (2 wds.)",
+          "Maybe we shouldn't, more tersely (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CANITWAIT",
+    "senses": [
+      {
+        "expression": "can it wait",
+        "meaning": "request to postpone a matter",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Question from someone too busy to deal with something now (3 wds.)",
+          "Inquiry about whether a matter requires immediate attention (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CANTSAYWHY",
+    "senses": [
+      {
+        "expression": "can't say why",
+        "meaning": "be unable to explain a reason",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Be unable to put one's reasons into words (3 wds.)",
+          "Admission from someone with an inexplicable preference (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "CANTWAIT",
+    "senses": [
+      {
+        "expression": "can't wait",
+        "meaning": "be eager for something to happen",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Be impatient with excitement (2 wds.)",
+          "Enthusiastic response to an upcoming vacation (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "COMERIGHTIN",
+    "senses": [
+      {
+        "expression": "come right in",
+        "meaning": "invitation to enter",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Welcoming words at an open front door (3 wds.)",
+          "Invitation not to remain standing on the doorstep (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DONTASKME",
+    "senses": [
+      {
+        "expression": "don't ask me",
+        "meaning": "expression of inability or unwillingness to answer",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Disavowal of knowledge in response to a question (3 wds.)",
+          "What one might say when someone else is better placed to explain (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DONTBESILLY",
+    "senses": [
+      {
+        "expression": "don't be silly",
+        "meaning": "gentle dismissal of something unreasonable",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Playful rebuke of an unreasonable suggestion (3 wds.)",
+          "What one might say to a friend who insists on apologizing for nothing (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DONTBOTHER",
+    "senses": [
+      {
+        "expression": "don't bother",
+        "meaning": "request not to expend effort",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Never mind, no need to go to the trouble (2 wds.)",
+          "Reassurance to someone about to make an unnecessary trip (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DONTRUSHME",
+    "senses": [
+      {
+        "expression": "don't rush me",
+        "meaning": "request not to be hurried",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Protest from someone being hurried (3 wds.)",
+          "What a person might say while trying to finish carefully (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "DONTTEMPTME",
+    "senses": [
+      {
+        "expression": "don't tempt me",
+        "meaning": "response to an enticing offer one is trying to resist",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Playful warning to someone offering an indulgence (3 wds.)",
+          "What a dieter might say when offered a second dessert (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ENJOYTHERIDE",
+    "senses": [
+      {
+        "expression": "enjoy the ride",
+        "meaning": "encouragement to appreciate an experience as it unfolds",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Advice to appreciate a journey rather than merely its destination (3 wds.)",
+          "What one might say to someone embarking on an adventure (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FORALLIKNOW",
+    "senses": [
+      {
+        "expression": "for all I know",
+        "meaning": "qualification indicating uncertainty",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Qualification indicating the speaker's lack of relevant information (4 wds.)",
+          "___, the package could already be on the porch (4 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "FROMNOWON",
+    "senses": [
+      {
+        "expression": "from now on",
+        "meaning": "starting at the present and continuing into the future",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Beginning with the present moment (3 wds.)",
+          "Time phrase introducing a new habit or rule (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GETOUTOFHERE",
+    "senses": [
+      {
+        "expression": "get out of here",
+        "meaning": "expression of disbelief or surprise",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Informal response to an astonishing piece of news (4 wds.)",
+          "Playful exclamation of disbelief that sounds like an order to leave (4 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GETOVERIT",
+    "senses": [
+      {
+        "expression": "get over it",
+        "meaning": "move on emotionally from something",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Blunt advice to stop dwelling on a disappointment (3 wds.)",
+          "Dismissive suggestion to put an upsetting episode behind oneself (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GOODFORYOU",
+    "senses": [
+      {
+        "expression": "good for you",
+        "meaning": "expression of approval or congratulation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words congratulating someone on an accomplishment (3 wds.)",
+          "Response to a friend's news of a promotion (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GOODTOKNOW",
+    "senses": [
+      {
+        "expression": "good to know",
+        "meaning": "expression of appreciation for useful information",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Response to a helpful piece of information (3 wds.)",
+          "What one might say after learning where the spare key is kept (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "GUESSWHAT",
+    "senses": [
+      {
+        "expression": "guess what",
+        "meaning": "expression introducing news or inviting a guess",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Two-word lead-in to surprising news (2 wds.)",
+          "Question from someone eager to share a secret (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HARDTOSAY",
+    "senses": [
+      {
+        "expression": "hard to say",
+        "meaning": "expression indicating uncertainty",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Not easy to determine, as an answer to a question (3 wds.)",
+          "Response when asked to predict a close contest (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HAVEAGOODONE",
+    "senses": [
+      {
+        "expression": "have a good one",
+        "meaning": "informal farewell wishing someone well",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Casual farewell from a shop assistant, perhaps (4 wds.)",
+          "Friendly parting wish that leaves the occasion unspecified (4 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HAVENOIDEA",
+    "senses": [
+      {
+        "expression": "have no idea",
+        "meaning": "lack any knowledge or answer",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Be completely unable to answer a question (3 wds.)",
+          "Be at a loss when asked for an explanation (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "HEREYOUARE",
+    "senses": [
+      {
+        "expression": "here you are",
+        "meaning": "expression accompanying handing something to someone",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words accompanying the delivery of a requested item (3 wds.)",
+          "What a server might say while placing a menu on the table (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "IGETTHEPOINT",
+    "senses": [
+      {
+        "expression": "I get the point",
+        "meaning": "expression of understanding",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Acknowledgment that a message has been understood (4 wds.)",
+          "What someone might say to stop an unnecessary further explanation (4 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "IHADNOIDEA",
+    "senses": [
+      {
+        "expression": "I had no idea",
+        "meaning": "expression of previously lacking knowledge",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Response to a surprising revelation (4 wds.)",
+          "Words admitting that something was previously unknown (4 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "IHEARYOU",
+    "senses": [
+      {
+        "expression": "I hear you",
+        "meaning": "expression of acknowledgment or understanding",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Conversational acknowledgment of someone's concern (3 wds.)",
+          "Words that convey understanding without necessarily agreeing (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "INTHATCASE",
+    "senses": [
+      {
+        "expression": "in that case",
+        "meaning": "expression introducing a consequence of given circumstances",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Given what you've just said (3 wds.)",
+          "Transition before changing plans in response to new information (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ITCANTHURT",
+    "senses": [
+      {
+        "expression": "it can't hurt",
+        "meaning": "expression that an action poses little risk",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Reassurance that a trial carries little downside (3 wds.)",
+          "Response to a harmless suggestion that may or may not help (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ITGOESTOSHOW",
+    "senses": [
+      {
+        "expression": "it goes to show",
+        "meaning": "expression indicating that something demonstrates a conclusion",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Lead-in to a lesson drawn from an example (4 wds.)",
+          "___ that practice pays off (4 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ITISWHATITIS",
+    "senses": [
+      {
+        "expression": "it is what it is",
+        "meaning": "expression of resignation to unchangeable circumstances",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Resigned acknowledgment that a situation must be accepted (5 wds.)",
+          "A verbal shrug in five words (5 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ITOLDYOUSO",
+    "senses": [
+      {
+        "expression": "I told you so",
+        "meaning": "expression of having predicted an outcome",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Gloating reminder of a prior warning (4 wds.)",
+          "Words heard after ignoring someone's accurate prediction (4 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ITTAKESTIME",
+    "senses": [
+      {
+        "expression": "it takes time",
+        "meaning": "expression that something cannot be achieved immediately",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Reassurance that progress will not be instantaneous (3 wds.)",
+          "Words reminding an impatient beginner that results are gradual (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "JUSTAMINUTE",
+    "senses": [
+      {
+        "expression": "just a minute",
+        "meaning": "request for a brief delay",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Request to wait momentarily (3 wds.)",
+          "What someone may call from behind a closed door (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "KEEPITSIMPLE",
+    "senses": [
+      {
+        "expression": "keep it simple",
+        "meaning": "instruction to avoid unnecessary complexity",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Advice against overcomplicating a task (3 wds.)",
+          "Instruction to stick to the essentials rather than add elaborate details (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "KEEPYOURCOOL",
+    "senses": [
+      {
+        "expression": "keep your cool",
+        "meaning": "remain calm under pressure",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Stay composed when provoked (3 wds.)",
+          "Advice to a player facing a tense situation (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "KNOCKITOFF",
+    "senses": [
+      {
+        "expression": "knock it off",
+        "meaning": "request to stop irritating behavior",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Informal command to stop an annoying activity (3 wds.)",
+          "What an exasperated parent might say to squabbling children (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LEAVEMEALONE",
+    "senses": [
+      {
+        "expression": "leave me alone",
+        "meaning": "request not to be disturbed",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Request for privacy or solitude (3 wds.)",
+          "What someone might say when they want an interruption to end (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LETMEKNOW",
+    "senses": [
+      {
+        "expression": "let me know",
+        "meaning": "request to be informed",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Request to be told when something is decided (3 wds.)",
+          "What one might say to a friend considering a proposed time (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LIGHTENUP",
+    "senses": [
+      {
+        "expression": "lighten up",
+        "meaning": "become less serious or tense",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Advice to stop taking things so seriously (2 wds.)",
+          "Informal request to relax and take a joke (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "LISTENTOME",
+    "senses": [
+      {
+        "expression": "listen to me",
+        "meaning": "request for someone's attention to speech",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Appeal for someone to pay attention to one's words (3 wds.)",
+          "What someone might insist when their advice is being ignored (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "MAKEITQUICK",
+    "senses": [
+      {
+        "expression": "make it quick",
+        "meaning": "request for brevity or speed",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Request not to take up much time (3 wds.)",
+          "What a busy person might say before granting a brief interruption (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NEVERYOUMIND",
+    "senses": [
+      {
+        "expression": "never you mind",
+        "meaning": "expression refusing to give an explanation",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Dismissal of an inquisitive question (3 wds.)",
+          "Old-fashioned brush-off of a request for details (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NOTINTHEMOOD",
+    "senses": [
+      {
+        "expression": "not in the mood",
+        "meaning": "not disposed to do something",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Feeling disinclined to participate (4 wds.)",
+          "What a person may say when offered an outing after a tiring day (4 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "NOTMYPROBLEM",
+    "senses": [
+      {
+        "expression": "not my problem",
+        "meaning": "expression disavowing responsibility",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Dismissive claim that an issue is someone else's responsibility (3 wds.)",
+          "Unhelpful response to a complaint passed to the wrong person (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "OFFYOUGO",
+    "senses": [
+      {
+        "expression": "off you go",
+        "meaning": "instruction or permission to depart",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words sending someone on their way (3 wds.)",
+          "What a parent might say after fastening a child's coat (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ONEATATIME",
+    "senses": [
+      {
+        "expression": "one at a time",
+        "meaning": "individually rather than simultaneously",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Individually, rather than all together (4 wds.)",
+          "Instruction to several people trying to speak simultaneously (4 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "ONEMORETHING",
+    "senses": [
+      {
+        "expression": "one more thing",
+        "meaning": "expression introducing an additional point",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Words announcing a final addition to a discussion (3 wds.)",
+          "___ before you leave: remember your keys (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "PUTITTHISWAY",
+    "senses": [
+      {
+        "expression": "put it this way",
+        "meaning": "expression introducing a restatement",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Lead-in to a more pointed formulation (4 wds.)",
+          "Words preceding a different explanation of the same idea (4 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "RIGHTYOUARE",
+    "senses": [
+      {
+        "expression": "right you are",
+        "meaning": "expression of agreement or acknowledgment",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Affirmation that someone is correct (3 wds.)",
+          "Cheerful acknowledgment of an instruction, especially in British usage (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "TAKEAGUESS",
+    "senses": [
+      {
+        "expression": "take a guess",
+        "meaning": "offer an estimate or uncertain answer",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Attempt to answer without knowing for sure (3 wds.)",
+          "What a quiz host might encourage an uncertain contestant to do (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "TAKEMYWORD",
+    "senses": [
+      {
+        "expression": "take my word",
+        "meaning": "accept what I say without further proof",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Believe what I tell you without further evidence (3 wds.)",
+          "___ for it, the shortcut is faster (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "THATSENOUGH",
+    "senses": [
+      {
+        "expression": "that's enough",
+        "meaning": "expression indicating that no more is wanted",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Request to stop because the desired amount has been reached (2 wds.)",
+          "What one might say while a server is pouring a drink (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "THATSTHEIDEA",
+    "senses": [
+      {
+        "expression": "that's the idea",
+        "meaning": "expression confirming understanding of an approach",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Approval of someone correctly grasping the intended approach (3 wds.)",
+          "What an instructor might say as a pupil begins to get a technique right (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "THINKITOVER",
+    "senses": [
+      {
+        "expression": "think it over",
+        "meaning": "consider something carefully before deciding",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Give a proposal some careful consideration (3 wds.)",
+          "What one might do before accepting an important offer (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "TOBEHONEST",
+    "senses": [
+      {
+        "expression": "to be honest",
+        "meaning": "expression introducing a frank statement",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Lead-in to a candid admission (3 wds.)",
+          "Phrase preceding an opinion the speaker might otherwise keep private (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "TOOBADFORYOU",
+    "senses": [
+      {
+        "expression": "too bad for you",
+        "meaning": "expression of unsympathetic dismissal",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Unkind response to someone else's disappointment (4 wds.)",
+          "What a person might say when refusing to accommodate a complaint (4 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "WHATARELIEF",
+    "senses": [
+      {
+        "expression": "what a relief",
+        "meaning": "expression of relief",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Exclamation after learning that a feared outcome did not occur (3 wds.)",
+          "What someone might say upon finding a misplaced passport (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "WHATCANISAY",
+    "senses": [
+      {
+        "expression": "what can I say",
+        "meaning": "expression of resignation or inability to explain",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Rhetorical question from someone at a loss for words (4 wds.)",
+          "Shrugging response when no explanation seems adequate (4 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "WITHPLEASURE",
+    "senses": [
+      {
+        "expression": "with pleasure",
+        "meaning": "expression of willing agreement",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Gracious acceptance of a request (2 wds.)",
+          "What someone might say when delighted to help (2 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "WORKITOUT",
+    "senses": [
+      {
+        "expression": "work it out",
+        "meaning": "resolve a problem or disagreement",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Find a solution to a problem (3 wds.)",
+          "What two people might do to settle a disagreement (3 wds.)"
+        ]
+      }
+    ]
+  },
+  {
+    "answer": "YOUGOTTHIS",
+    "senses": [
+      {
+        "expression": "you got this",
+        "meaning": "expression of encouragement",
+        "topics": [
+          "language"
+        ],
+        "clues": [
+          "Casual reassurance before a challenge (3 wds.)",
+          "Encouragement from the sidelines, when a friend is nervous (3 wds.)"
+        ]
+      }
+    ]
+  }
+]
