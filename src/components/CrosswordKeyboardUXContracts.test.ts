@@ -53,7 +53,7 @@ describe("Crossword keyboard workspace ownership", () => {
     expect(styles).not.toContain(".crossword-cell.selected::after");
   });
   it("reveals the active clue within both responsive scroll surfaces", () => {
-    const reveal = source.slice(source.indexOf("if (disabled || !activeClueId)"), source.indexOf("const solved"));
+    const reveal = source.slice(source.indexOf("if (disabled || !cluesOpen || !activeClueId)"), source.indexOf("const solved"));
     expect(reveal).toContain("revealWithin(list, target)");
     expect(reveal).toContain("revealWithin(root, target)");
     expect(reveal).not.toContain("!large");
