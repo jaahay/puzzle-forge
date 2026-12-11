@@ -65,7 +65,6 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
   const grid = useRef<HTMLDivElement>(null);
   const gridViewport = useRef<HTMLDivElement>(null);
   const clueList = useRef<HTMLElement>(null);
-  const clueText = useRef<HTMLDivElement>(null);
   const closeClues = () => {
     const list = clueList.current;
     if (list?.matches(":popover-open")) list.hidePopover();
@@ -112,9 +111,6 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
     observer.observe(boardElement);
     return () => observer.disconnect();
   }, [large, disabled, identity]);
-  useLayoutEffect(() => {
-    if (clueText.current) clueText.current.scrollTop = 0;
-  }, [identity, activeClueId]);
   useLayoutEffect(() => {
     const root = clueList.current;
     if (!root || disabled || !activeClueId) return;
@@ -303,7 +299,7 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
       <div class="crossword-action-column">
         {entry ? <div class="crossword-clue-navigator" role="group" aria-label="Clue navigation" onKeyDown={onNavigatorKeyDown}>
           <div class="crossword-clue-heading">
-            <button type="button" class="crossword-clue-step" aria-label="Previous clue" title="Previous clue (Shift+Enter)"
+            <button type="button" class="crossword-clue-step" aria-label="Previous clue" title="Previous clue"
               disabled={disabled} onClick={() => traverseClue("Shift+Enter")}>‹</button>
             <button type="button" class="crossword-clue-trigger" {...{ popovertarget: clueListId }}
               aria-controls={clueListId} aria-describedby={clueTextId}
@@ -313,11 +309,10 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
               }}>
               <strong>{entry.number} {directionLabel(entry.direction)}</strong><span aria-hidden="true">▾</span>
             </button>
-            <button type="button" class="crossword-clue-step" aria-label="Next clue" title="Next clue (Enter)"
+            <button type="button" class="crossword-clue-step" aria-label="Next clue" title="Next clue"
               disabled={disabled} onClick={() => traverseClue("Enter")}>›</button>
           </div>
-          <div class="crossword-clue-text" id={clueTextId} ref={clueText} tabIndex={0}
-            role="group" aria-label="Current clue text">{entry.clue}</div>
+          <p class="crossword-clue-text" id={clueTextId}>{entry.clue}</p>
         </div> : null}
         <div class="sr-only" role="status">{announcement}</div>
         {!solved || completionPhase !== "completed" ? <AlphabeticKeypad label="Crossword on-screen keyboard"

@@ -74,7 +74,13 @@ describe("Crossword keyboard workspace ownership", () => {
     expect(source).toContain('popover: "auto"');
     expect(source).toContain('id={`${clueId}-active`} class="sr-only"');
     expect(source).toContain('id={`${clueId}-crossing`} class="sr-only"');
-    expect(source).toContain("clueText.current.scrollTop = 0");
+    expect(source).toContain('<p class="crossword-clue-text" id={clueTextId}>{entry.clue}</p>');
+    expect(source).toContain("aria-describedby={clueTextId}");
+    const readingStyle = styles.slice(styles.indexOf(".crossword-clue-text {"), styles.indexOf(".crossword-clue-filled {"));
+    expect(readingStyle).toContain("white-space: normal");
+    expect(readingStyle).toContain("overflow-wrap: anywhere");
+    expect(readingStyle).not.toContain("overflow-y:");
+    expect(readingStyle).not.toMatch(/\n\s*(?:max-)?block-size:/);
     expect(styles).toContain(".crossword-clue-list:popover-open");
     expect(styles).not.toContain(".clues-open");
   });

@@ -254,8 +254,7 @@
   color: #8f151b;
 }
 
-/* Separate the stationary clue identity and navigation from its text.
-   Long clues may scroll within the reading lane, never move the board. */
+/* Keep navigation stationary above naturally wrapping clue text. */
 .crossword-clue-navigator {
   display: grid;
   gap: 0.35rem;
@@ -294,15 +293,14 @@
 }
 
 .crossword-clue-text {
-  box-sizing: border-box;
-  block-size: 4.5em;
-  overflow-y: auto;
-  scrollbar-width: thin;
-  overscroll-behavior: contain;
+  margin: 0;
+  min-block-size: 3em;
+  min-width: 0;
   padding-inline: 0.25rem;
   text-align: center;
   line-height: 1.5;
   font-size: 0.95rem;
+  white-space: normal;
   overflow-wrap: anywhere;
   user-select: text;
 }
@@ -313,8 +311,7 @@
   font-weight: 400;
 }
 
-.crossword-clue-navigator button:focus-visible,
-.crossword-clue-text:focus-visible {
+.crossword-clue-navigator button:focus-visible {
   outline: 2px solid #93c5fd;
   outline-offset: 2px;
 }
