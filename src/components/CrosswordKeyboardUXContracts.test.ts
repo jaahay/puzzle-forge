@@ -51,4 +51,21 @@ describe("Crossword keyboard workspace ownership", () => {
     expect(styles).toContain(".crossword-cell.selected");
     expect(styles).not.toContain(".crossword-cell.selected::after");
   });
+  it("reveals the active clue within both responsive scroll surfaces", () => {
+    const reveal = source.slice(source.indexOf("if (disabled || !activeClueId)"), source.indexOf("const solved"));
+    expect(reveal).toContain("revealWithin(list, target)");
+    expect(reveal).toContain("revealWithin(root, target)");
+    expect(reveal).not.toContain("!large");
+    expect(reveal).toContain("observer.observe(root)");
+    expect(reveal).toContain("observer.observe(list)");
+    expect(reveal).toContain("observer.disconnect()");
+    expect(source).toContain('overflow === "auto" || overflow === "scroll"');
+  });
+
+  it("announces changed direction when cell focus remains unchanged", () => {
+    expect(source).toContain("document.activeElement === target");
+    expect(source).toContain("next.cell === selection.cell && next.direction !== selection.direction");
+    expect(source).toContain("changedInPlace ? activeCrosswordEntry(board, next)");
+    expect(source).toContain('role="status">{announcement}');
+  });
 });
