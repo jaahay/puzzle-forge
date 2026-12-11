@@ -3,6 +3,14 @@ import { isCrosswordCell, isCrosswordComplete, writeCrosswordLetter, type Crossw
 
 export type CrosswordSelection = { cell: number; direction: CrosswordDirection };
 export type CrosswordAction = { selection: CrosswordSelection; progress: CrosswordProgress };
+type CluedEntry = CrosswordBoard["entries"][number];
+
+// Topology emits entries in clue-number order. Preserve that order within
+// each direction, and share the grouping between traversal and presentation.
+export const crosswordClueGroups = (board: CrosswordBoard) =>
+  (["across", "down"] as const).map(direction => ({
+    direction, entries: board.entries.filter(entry => entry.direction === direction),
+  }));
 
 export const initialCrosswordSelection = (board: CrosswordBoard): CrosswordSelection => ({
   cell: board.blocks.findIndex(block => !block), direction: "across",
@@ -18,42 +26,48 @@ export const crossingCrosswordEntry = (board: CrosswordBoard, selection: Crosswo
   activeCrosswordEntry(board, { ...selection, direction: opposite(selection.direction) });
 
 export const selectCrosswordCell = (
-  board: CrosswordBoard, selection: CrosswordSelection, cell: number,
+  board: CrosswordBoard, selection: CrosswordSelection, cell: number, toggleOnReselect = false,
 ): CrosswordSelection => {
   if (!isCrosswordCell(board, cell)) return selection;
-  return cell === selection.cell ? selection : { cell, direction: selection.direction };
+  return cell === selection.cell
+    ? toggleOnReselect ? { cell, direction: opposite(selection.direction) } : selection
+    : { cell, direction: selection.direction };
 };
+
+const selectionForEntry = (
+  entry: CluedEntry, progress: CrosswordProgress, selection: CrosswordSelection,
+): CrosswordSelection => ({
+  cell: entry.cells.includes(selection.cell)
+    ? selection.cell
+    : entry.cells.find(index => progress.letters[index] === ".") ?? entry.cells[0],
+  direction: entry.direction,
+});
 
 export const selectCrosswordEntry = (
   board: CrosswordBoard, progress: CrosswordProgress, selection: CrosswordSelection,
   number: number, direction: CrosswordDirection,
 ): CrosswordSelection => {
   const entry = board.entries.find(candidate => candidate.number === number && candidate.direction === direction);
-  if (!entry) return selection;
-  const cell = entry.cells.includes(selection.cell)
-    ? selection.cell
-    : entry.cells.find(index => progress.letters[index] === ".") ?? entry.cells[0];
-  return { cell, direction };
+  return entry ? selectionForEntry(entry, progress, selection) : selection;
 };
 
-const moveSpatially = (board: CrosswordBoard, selection: CrosswordSelection, key: string): CrosswordSelection | null => {
-  const { width, height } = board;
-  const column = selection.cell % width;
-  const row = Math.floor(selection.cell / width);
-  let dx = 0, dy = 0;
-  switch (key) {
-    case "ArrowLeft": dx = -1; break;
-    case "ArrowRight": dx = 1; break;
-    case "ArrowUp": dy = -1; break;
-    case "ArrowDown": dy = 1; break;
-    default: return null;
-  }
-  const direction = dx ? "across" : "down";
-  for (let x = column + dx, y = row + dy; x >= 0 && x < width && y >= 0 && y < height; x += dx, y += dy) {
-    const cell = y * width + x;
-    if (isCrosswordCell(board, cell)) return { cell, direction };
-  }
-  return selection;
+const moveWithinEntry = (entry: CluedEntry, selection: CrosswordSelection, key: string): CrosswordSelection | null => {
+  const direction = key === "ArrowLeft" || key === "ArrowRight" ? "across"
+    : key === "ArrowUp" || key === "ArrowDown" ? "down" : null;
+  if (!direction) return null;
+  if (direction !== selection.direction) return { ...selection, direction };
+  const step = key === "ArrowLeft" || key === "ArrowUp" ? -1 : 1;
+  const cell = entry.cells[entry.cells.indexOf(selection.cell) + step];
+  return cell === undefined ? selection : { ...selection, cell };
+};
+
+const moveBetweenEntries = (
+  board: CrosswordBoard, progress: CrosswordProgress, selection: CrosswordSelection,
+  entry: CluedEntry, step: number,
+): CrosswordSelection => {
+  const entries = crosswordClueGroups(board).flatMap(group => group.entries);
+  const index = entries.indexOf(entry);
+  return selectionForEntry(entries[(index + step + entries.length) % entries.length], progress, selection);
 };
 
 // Hardware and puzzle-owned keys share the same transition. Navigation is
@@ -64,9 +78,12 @@ export const applyCrosswordKey = (
   if (progress.baselineChecksum !== board.checksum || !isCrosswordCell(board, selection.cell)) return null;
   const entry = activeCrosswordEntry(board, selection);
   if (!entry) return null;
-  const movement = moveSpatially(board, selection, key);
+  const movement = moveWithinEntry(entry, selection, key);
   if (movement) return { selection: movement, progress };
-  if (key === " " || key === "Enter") {
+  if (key === "Enter" || key === "Shift+Enter") {
+    return { selection: moveBetweenEntries(board, progress, selection, entry, key === "Enter" ? 1 : -1), progress };
+  }
+  if (key === " ") {
     return { selection: { ...selection, direction: opposite(selection.direction) }, progress };
   }
   if (key === "Home" || key === "End") {

@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { buildCrosswordTopology, type CrosswordBoard } from "./model";
 import { createCrosswordProgress, getCrosswordIncorrectCells, isCrosswordComplete, restoreCrosswordProgress, writeCrosswordLetter } from "./progress";
-import { activeCrosswordEntry, applyCrosswordKey, initialCrosswordSelection, crossingCrosswordEntry, selectCrosswordCell, selectCrosswordEntry } from "./interaction";
+import { activeCrosswordEntry, applyCrosswordKey, initialCrosswordSelection, crossingCrosswordEntry, crosswordClueGroups, selectCrosswordCell, selectCrosswordEntry } from "./interaction";
 
 const topology = buildCrosswordTopology(["##...", "#....", ".....", "....#", "...##"]);
 const board: CrosswordBoard = {
@@ -61,7 +61,9 @@ describe("Crossword selection and input", () => {
     expect(activeCrosswordEntry(board, down)?.cells).toEqual([2, 7, 12, 17, 22]);
     expect(selectCrosswordCell(board, down, 3)).toEqual({ cell: 3, direction: "down" });
     expect(selectCrosswordCell(board, down, 1)).toBe(down);
-    expect(applyCrosswordKey(board, fresh, first, "Enter")?.selection).toEqual(down);
+    expect(applyCrosswordKey(board, fresh, first, " ")?.selection).toEqual(down);
+    expect(selectCrosswordCell(board, first, 2, true)).toEqual(down);
+    expect(selectCrosswordCell(board, first, 3, true)).toEqual({ cell: 3, direction: "across" });
   });
 
   it("types into one shared crossing, advances along the active direction and stops at its end", () => {
@@ -119,19 +121,49 @@ describe("Crossword selection and input", () => {
     expect(applyCrosswordKey(board, typed.progress, typed.selection, "Delete")?.progress).toBe(typed.progress);
   });
 
-  it("uses spatial arrows without wrapping or editing, and selects clues by number and direction", () => {
+  it("switches direction before moving, traverses filled cells, and stops at entry boundaries", () => {
+    const down = { cell: 2, direction: "down" };
     expect(applyCrosswordKey(board, fresh, first, "ArrowLeft")?.selection).toEqual(first);
-    expect(applyCrosswordKey(board, fresh, first, "ArrowUp")?.selection).toEqual(first);
+    expect(applyCrosswordKey(board, fresh, first, "ArrowUp")?.selection).toEqual(down);
+    const switched = applyCrosswordKey(board, fresh, first, "ArrowDown")!;
+    expect(switched.selection).toEqual(down);
+    expect(switched.progress).toBe(fresh);
+    const partial = writeCrosswordLetter(board, fresh, 7, "N");
+    const lower = applyCrosswordKey(board, partial, switched.selection, "ArrowDown")!;
+    expect(lower.selection).toEqual({ cell: 7, direction: "down" });
+    expect(lower.progress).toBe(partial);
+    const across = applyCrosswordKey(board, fresh, lower.selection, "ArrowLeft")!;
+    expect(across.selection).toEqual({ cell: 7, direction: "across" });
+    expect(applyCrosswordKey(board, fresh, across.selection, "ArrowLeft")?.selection.cell).toBe(6);
+    expect(applyCrosswordKey(board, fresh, { cell: 6, direction: "across" }, "ArrowLeft")?.selection.cell).toBe(6);
     expect(applyCrosswordKey(board, fresh, { cell: 4, direction: "across" }, "ArrowRight")?.selection.cell).toBe(4);
     expect(applyCrosswordKey(board, fresh, { cell: 22, direction: "down" }, "ArrowDown")?.selection.cell).toBe(22);
-    const lower = applyCrosswordKey(board, fresh, first, "ArrowDown")!;
-    expect(lower.selection).toEqual({ cell: 7, direction: "down" });
-    expect(lower.progress).toBe(fresh);
-    expect(applyCrosswordKey(board, fresh, lower.selection, "ArrowLeft")?.selection).toEqual({ cell: 6, direction: "across" });
     expect(selectCrosswordEntry(board, fresh, lower.selection, 1, "across")).toEqual(first);
     expect(selectCrosswordEntry(board, fresh, lower.selection, 999, "down")).toBe(lower.selection);
     expect(applyCrosswordKey(board, fresh, first, "Tab")).toBeNull();
     expect(applyCrosswordKey(board, fresh, first, "ß")).toBeNull();
+  });
+
+  it("traverses clues in reading order, including across/down boundaries, without editing", () => {
+    const groups = crosswordClueGroups(board);
+    expect(groups.map(group => [group.direction, group.entries.map(entry => entry.number)])).toEqual([
+      ["across", [1, 4, 5, 6, 7]],
+      ["down", [1, 2, 3, 4, 5]],
+    ]);
+    const entries = groups.flatMap(group => group.entries);
+    let current = first;
+    for (const target of [...entries.slice(1), entries[0]]) {
+      const action = applyCrosswordKey(board, fresh, current, "Enter")!;
+      expect(activeCrosswordEntry(board, action.selection)).toBe(target);
+      expect(action.progress).toBe(fresh);
+      current = action.selection;
+    }
+    for (const target of [...entries].reverse()) {
+      const action = applyCrosswordKey(board, fresh, current, "Shift+Enter")!;
+      expect(activeCrosswordEntry(board, action.selection)).toBe(target);
+      expect(action.progress).toBe(fresh);
+      current = action.selection;
+    }
   });
 
   it("selects the crossing without moving the cell, and jumps to the first blank in other entries", () => {

@@ -49,6 +49,11 @@ Preview the production bundle locally:
 pnpm preview
 ```
 
+## Design and engineering principles
+
+- [Interaction Engineering](docs/principles/interaction-engineering.md): feedback, responsive behavior, state ownership, simplicity and behavioral validation.
+- [Control Communication](docs/principles/control-communication.md): clear, accessible controls and a quiet playing surface.
+
 ## Site shell
 
 Document metadata lives in `index.html`. The static shell declares the app description, author and canonical links, social preview metadata, theme color, and the inline SVG favicon.
