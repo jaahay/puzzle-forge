@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { revealWithin } from "./CrosswordBoard";
+import { isCrosswordNavigatorInput, revealWithin } from "./CrosswordBoard";
 
 const source = readFileSync(new URL("./CrosswordBoard.tsx", import.meta.url), "utf8");
 const styles = readFileSync(new URL("../site/crossword.css", import.meta.url), "utf8");
@@ -24,7 +24,7 @@ describe("Crossword keyboard workspace ownership", () => {
     expect(source).not.toContain("<input");
     expect(source).toContain('<button type="button" data-crossword-cell={cell}');
     expect(source).toContain("<AlphabeticKeypad");
-    expect(source).toContain("applyKey(key, !retainFocus, selection, false)");
+    expect(source).toContain("applyKey(key, !retainFocus, selection, false, true)");
     expect(source).toContain('!solved || completionPhase !== "completed"');
     expect(styles).toContain("(max-height: 48rem) and (any-pointer: coarse)");
   });
@@ -39,7 +39,7 @@ describe("Crossword keyboard workspace ownership", () => {
     expect(source).toContain("if (disabled || solved) return;");
     expect(pageHandler).toContain('document.addEventListener("keydown", onPageKeyDown)');
     expect(pageHandler).toContain('document.removeEventListener("keydown", onPageKeyDown)');
-    expect(source).toContain('if (applyKey(event.shiftKey && event.key === "Enter" ? "Shift+Enter" : event.key, true, { ...selection, cell }))');
+    expect(source).toContain('if (applyKey(event.shiftKey && event.key === "Enter" ? "Shift+Enter" : event.key, true, selection))');
     expect(source).toContain("event.stopPropagation()");
   });
 
@@ -53,21 +53,37 @@ describe("Crossword keyboard workspace ownership", () => {
     expect(styles).not.toContain(".crossword-cell.selected::after");
   });
   it("reveals the active clue within both responsive scroll surfaces", () => {
-    const reveal = source.slice(source.indexOf("if (disabled || !cluesOpen || !activeClueId)"), source.indexOf("const solved"));
+    const reveal = source.slice(source.indexOf("if (!root || disabled || !activeClueId)"), source.indexOf("// Complete explicit selection requests"));
     expect(reveal).toContain("revealWithin(list, target)");
     expect(reveal).toContain("revealWithin(root, target)");
     expect(reveal).not.toContain("!large");
     expect(reveal).toContain("observer.disconnect()");
   });
 
-  it("uses the existing clue transitions and discloses the same list without losing cell descriptions", () => {
-    expect(source).toContain('onClick={() => applyKey("Shift+Enter")}');
-    expect(source).toContain('onClick={() => applyKey("Enter")}');
-    expect(source).toContain("aria-expanded={cluesOpen} aria-controls={clueListId}");
-    expect(source).toContain("hidden={!cluesOpen}");
+  it("keeps clue navigation separate from page scrolling and focus transfer", () => {
+    expect(source).toContain('onClick={() => traverseClue("Shift+Enter")}');
+    expect(source).toContain('onClick={() => traverseClue("Enter")}');
+    const traverse = source.slice(source.indexOf("const traverseClue"), source.indexOf("const onNavigatorKeyDown"));
+    expect(traverse).toContain("applyKey(key, false, selection, false)");
+    expect(traverse).toContain("announceClue(action.selection)");
+    expect(source).toContain("select(next, false, false)");
+  });
+
+  it("uses native popover disclosure, separate readable text and independent cell descriptions", () => {
+    expect(source).toContain("popovertarget: clueListId");
+    expect(source).toContain('popover: "auto"');
     expect(source).toContain('id={`${clueId}-active`} class="sr-only"');
     expect(source).toContain('id={`${clueId}-crossing`} class="sr-only"');
-    expect(styles).toContain(".crossword-clue-list[hidden] { display: none; }");
+    expect(source).toContain("clueText.current.scrollTop = 0");
+    expect(styles).toContain(".crossword-clue-list:popover-open");
+    expect(styles).not.toContain(".clues-open");
+  });
+
+  it("accepts editing keys without consuming the navigator's native activation or scroll keys", () => {
+    for (const key of ["a", "Z", "Backspace", "Delete"]) expect(isCrosswordNavigatorInput(key)).toBe(true);
+    for (const key of ["Enter", " ", "Tab", "Escape", "ArrowLeft", "ArrowDown", "Home", "End", "ß"]) {
+      expect(isCrosswordNavigatorInput(key)).toBe(false);
+    }
   });
 
   it("routes keyboard input from the focused board and its letter cells through one handler", () => {
