@@ -4,6 +4,8 @@ import { describe, expect, it } from "vitest";
 import { buildCrosswordTopology } from "./model";
 import { parseCrosswordClueBank } from "./clues";
 import { prepareCrosswordBank } from "./bank";
+import { createRandom } from "../shared";
+import { createCrosswordSearchOrder, describeCrosswordTopology, findCrosswordFill, generateCrosswordPortfolio } from "./construction";
 import { areNearDuplicateCrosswordAnswers, generateCrossword } from "./generate";
 
 const bank = parseCrosswordClueBank(readCrosswordTestBank());
@@ -175,5 +177,76 @@ describe("Compact Crossword construction", () => {
 
   it("fails explicitly with insufficient fill", () => {
     expect(() => generateCrossword("impossible", 5, 5, [{ answer: "CAT", senses: [{ clues: ["Pet"] }] }])).toThrow("Could not construct");
+  });
+});
+
+describe("Medium Crossword composition", () => {
+  const recordsFor = (boards: readonly (readonly string[])[]) => {
+    const answers = new Set<string>();
+    for (const rows of boards) {
+      const solution = rows.join("");
+      const topology = buildCrosswordTopology(rows.map(row => row.replace(/[A-Z]/g, ".")));
+      for (const entry of topology.entries) {
+        answers.add(entry.cells.map(cell => solution[cell]).join(""));
+      }
+    }
+    return [...answers].map(answer => ({ answer, senses: [{ clues: ["Fixture clue for " + answer] }] }));
+  };
+
+  it("prefers a richer valid challenger while retaining a viable primary fill", () => {
+    const primary = [
+      "BAD#IDO", "RBI#NEW", "ROSETTE", "#LAYER#", "LIBERAL", "ESL#ICU", "THE#MTV",
+    ];
+    const richer = [
+      "###ARTY", "###LARA", "##DATUM", "WORRIES", "ALAMO##", "RAKE###", "DYED###",
+    ];
+    const fallback = generateCrossword("review-b", 7, 7, recordsFor([primary]));
+    expect(fallback.solution).toBe(primary.join(""));
+    const bank = recordsFor([primary, richer]);
+    const improved = generateCrossword("review-b", 7, 7, bank);
+    expect(improved.solution).toBe(richer.join(""));
+    expect(generateCrossword("review-b", 7, 7, [...bank].reverse())).toEqual(improved);
+    expect(improved.checksum).toBe(JSON.stringify(["crossword", 7, 7, richer.join("")]));
+    expect(improved.checksum).not.toBe(fallback.checksum);
+  });
+
+  it("retains the primary fill when a lower short-entry proportion disguises shorter answers", () => {
+    const primary = [
+      "AMP##ANY", "PAR##NEE", "PREVENTS", "##CIAO##", "IHEARYOU", "ROD##ERR", "EWE##DEN",
+    ];
+    const weaker = [
+      "PEP##IPA", "HALF#NBA", "DRAB#ASH", "##NIGH##", "URN#READ", "ROE#RATE", "LCD##PEW",
+    ];
+    // Both have 44 playable cells and 18 three-letter entries; the
+    // challenger has more entries overall and thus a lower proportion,
+    // but its mean length falls from 88/23 to 88/25.
+    const seed = "pr462-review-fresh:1";
+    const combined = recordsFor([primary, weaker]);
+    const vocabulary = prepareCrosswordBank(combined);
+    const lengths = new Set(vocabulary.byLength.keys());
+    const stream = "crossword:8x7:" + seed;
+    const search = (key: string, budget: { remaining: number }) => findCrosswordFill(
+      generateCrosswordPortfolio(8, 7, lengths, key), vocabulary, budget, 3_000_000, undefined,
+      createCrosswordSearchOrder(vocabulary, length => createRandom(key + ":answers:" + length)),
+    );
+    // Establish both candidates with the same vocabulary and production
+    // streams: adding records can change the primary answer permutation.
+    const budget = { remaining: 42_000_000 };
+    const first = search(stream, budget);
+    const challenger = search(stream + ":recovery", { remaining: Math.min(budget.remaining, 6_000_000) });
+    if (!first || !challenger) throw new Error("Expected two viable composition fixtures");
+    expect(first.solution).toBe(primary.join(""));
+    expect(challenger.solution).toBe(weaker.join(""));
+    const before = describeCrosswordTopology(first.topology);
+    const after = describeCrosswordTopology(challenger.topology);
+    expect(before.entryLengths[3]).toBe(18);
+    expect(after.entryLengths[3]).toBe(18);
+    expect(after.shortFraction).toBeLessThan(before.shortFraction);
+    expect(after.meanLength).toBeLessThan(before.meanLength);
+
+    const result = generateCrossword(seed, 8, 7, combined);
+    expect(result.solution).toBe(first.solution);
+    expect(result.checksum).toBe(JSON.stringify(["crossword", 8, 7, first.solution]));
+    expect(generateCrossword("pr462-review-fresh:1", 8, 7, [...combined].reverse())).toEqual(result);
   });
 });
