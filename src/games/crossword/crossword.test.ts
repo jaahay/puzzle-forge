@@ -2,7 +2,7 @@ import { readCrosswordTestBank } from "./testBank";
 import { readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { buildCrosswordTopology } from "./model";
-import { parseCrosswordClueBank } from "./clues";
+import { parseCrosswordClueBank, selectCrosswordClues } from "./clues";
 import { prepareCrosswordBank } from "./bank";
 import { createRandom } from "../shared";
 import { createCrosswordSearchOrder, describeCrosswordTopology, findCrosswordFill, generateCrosswordPortfolio } from "./construction";
@@ -248,5 +248,52 @@ describe("Medium Crossword composition", () => {
     expect(result.solution).toBe(first.solution);
     expect(result.checksum).toBe(JSON.stringify(["crossword", 8, 7, first.solution]));
     expect(generateCrossword("pr462-review-fresh:1", 8, 7, [...combined].reverse())).toEqual(result);
+  });
+});
+
+describe("Whole-puzzle Crossword clue selection", () => {
+  it("uses a same-sense alternative to avoid the repeated wording in review-a", () => {
+    const records = [
+      { answer: "OKAYS", senses: [{ clues: ["Gives the go-ahead to"] }] },
+      { answer: "LET", senses: [
+        { clues: ["Give permission to", "Give the go-ahead to"] },
+        { clues: ["Make a property available to a tenant"] },
+      ] },
+    ];
+    const seed = "crossword:15x15:review-a";
+    expect(selectCrosswordClues([records[1]], seed)).toEqual(["Give the go-ahead to"]);
+    expect(selectCrosswordClues(records, seed)).toEqual(["Gives the go-ahead to", "Give permission to"]);
+    expect(selectCrosswordClues(records, seed)).toEqual(selectCrosswordClues(records, seed));
+    expect(selectCrosswordClues([...records].reverse(), seed)).toEqual(["Give permission to", "Gives the go-ahead to"]);
+  });
+
+  it("retains a selected sense when another formulation would introduce a new repetition", () => {
+    const records = [
+      { answer: "ALPHA", senses: [{ clues: ["A shared phrase here!"] }] },
+      { answer: "BRAVO", senses: [
+        { clues: ["A shared phrase here", "Another clue already used"] },
+        { clues: ["Totally different meaning"] },
+      ] },
+      { answer: "CHARLIE", senses: [{ clues: ["a shared phrase here."] }] },
+      { answer: "DELTA", senses: [{ clues: ["Another clue already used"] }] },
+    ];
+    const seed = "clue-fixture:1";
+    const original = records.map(record => selectCrosswordClues([record], seed)[0]);
+    expect(original[1]).toBe("A shared phrase here");
+    expect(selectCrosswordClues(records, seed)).toEqual(original);
+    // Removing the competing alternative's conflict permits the repair.
+    expect(selectCrosswordClues(records.slice(0, 3), seed)[1]).toBe("Another clue already used");
+  });
+
+  it("does not rewrite independent clues merely for sharing vocabulary or a short inflection", () => {
+    const records = [
+      { answer: "ALPHA", senses: [{ clues: ["Give permission"] }] },
+      { answer: "BRAVO", senses: [{ clues: ["Gives permission", "Something different"] }] },
+      { answer: "DELTA", senses: [{ clues: ["Permission to leave a meeting"] }] },
+    ];
+    const seed = "clue-fixture:1";
+    const original = records.map(record => selectCrosswordClues([record], seed)[0]);
+    expect(original[1]).toBe("Gives permission");
+    expect(selectCrosswordClues(records, seed)).toEqual(original);
   });
 });

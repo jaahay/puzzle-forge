@@ -1,7 +1,8 @@
 import { createRandom, normalizeSeed } from "../shared";
 import { prepareCrosswordBank } from "./bank";
+import { selectCrosswordClues } from "./clues";
 import { fullSizeAnchorTopologies, generateSymmetricAnchorTopologies } from "./anchorTopologies";
-import { buildCrosswordTopology, isCrosswordDimension, type CrosswordBoard, type CrosswordAnswer } from "./model";
+import { buildCrosswordTopology, isCrosswordDimension, type CrosswordBoard } from "./model";
 import { CrosswordVocabulary, createCrosswordSearchOrder, findCrosswordFill, generateCrosswordPortfolio, shuffleCrosswordCandidates, usesFullSizePortfolio, describeCrosswordTopology, type CrosswordConstruction } from "./construction";
 
 // Distinct connected, fully checked 5×5 geometries with viable curated fills.
@@ -33,14 +34,6 @@ const compositionPreference = (candidate: CrosswordConstruction): number => {
 };
 
 export { areNearDuplicateCrosswordAnswers } from "./construction";
-
-// Give each sense an equal opportunity, then select one formulation. A
-// separate seed stream means clue edits cannot change the constructed fill.
-const selectClue = (record: CrosswordAnswer, seed: string): string => {
-  const random = createRandom(`${seed}:clue:${record.answer}`);
-  const sense = record.senses[Math.floor(random() * record.senses.length)];
-  return sense.clues[Math.floor(random() * sense.clues.length)];
-};
 
 export const generateCrossword = (
   seed: string, width: number, height: number, bank: unknown,
@@ -132,7 +125,8 @@ export const generateCrossword = (
   if (!candidate) throw new Error(`Could not construct a valid ${width} × ${height} Crossword from the approved clue bank.`);
   const { blocks, numbers, entries } = candidate.topology;
   const { solution } = candidate;
-  const filledEntries = entries.map((entry, index) => ({ ...entry, clue: selectClue(candidate.answers[index], generationSeed) }));
+  const clues = selectCrosswordClues(candidate.answers, generationSeed);
+  const filledEntries = entries.map((entry, index) => ({ ...entry, clue: clues[index] }));
   // Progress depends on fill and geometry, not the displayed clues.
   const checksum = JSON.stringify(["crossword", width, height, solution]);
   return { seed: normalizedSeed, width, height, blocks, numbers, entries: filledEntries, solution, checksum };
