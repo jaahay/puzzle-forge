@@ -79,7 +79,7 @@ export const generateCrossword = (
   if (!candidate && !compact) {
     // Only failed procedural constructions receive the additional allowance.
     candidate = retry(":recovery", maxDomainWork, initialWork).fill;
-  } else if (candidate && width * height >= 64) {
+  } else if (candidate && !compact) {
     // Give long-entry geometries an independent opportunity without
     // risking the viable procedural fill or increasing its total budget.
     if (fullSize && Math.min(width, height) >= 9 && (width % 2 || height % 2) && budget.remaining) {
@@ -104,14 +104,20 @@ export const generateCrossword = (
       }
       budget.remaining -= allowance - local.remaining;
     }
-    // Spend at most the unused primary allowance, in two bounded attempts.
-    // Keep the best valid result even if a subsequent search exhausts its share.
-    for (const suffix of [":recovery", ":recovery:2"]) {
-      const allowance = Math.min(budget.remaining, initialWork * 4);
+    // Spend at most the unused primary allowance. Larger boards retain two
+    // challengers; a smaller noncompact board dominated by three-letter
+    // entries receives one smaller challenger. Keep its original fill unless
+    // the alternative reduces that dependence and improves composition.
+    const larger = width * height >= 64;
+    const shortFraction = describeCrosswordTopology(candidate.topology).shortFraction;
+    const streams = larger ? [":recovery", ":recovery:2"] : shortFraction > 0.5 ? [":recovery"] : [];
+    for (const suffix of streams) {
+      const allowance = Math.min(budget.remaining, initialWork * (larger ? 4 : 2));
       if (!allowance) break;
       const alternative = retry(suffix, allowance, initialWork);
       budget.remaining -= alternative.spent;
-      if (alternative.fill && compositionPreference(alternative.fill) > compositionPreference(candidate)) {
+      if (alternative.fill && (larger || describeCrosswordTopology(alternative.fill.topology).shortFraction < shortFraction)
+          && compositionPreference(alternative.fill) > compositionPreference(candidate)) {
         candidate = alternative.fill;
       }
     }

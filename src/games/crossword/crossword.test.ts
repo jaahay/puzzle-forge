@@ -177,3 +177,33 @@ describe("Compact Crossword construction", () => {
     expect(() => generateCrossword("impossible", 5, 5, [{ answer: "CAT", senses: [{ clues: ["Pet"] }] }])).toThrow("Could not construct");
   });
 });
+
+describe("Medium Crossword composition", () => {
+  it("prefers a richer valid challenger while retaining a viable primary fill", () => {
+    const primary = [
+      "BAD#IDO", "RBI#NEW", "ROSETTE", "#LAYER#", "LIBERAL", "ESL#ICU", "THE#MTV",
+    ];
+    const richer = [
+      "###ARTY", "###LARA", "##DATUM", "WORRIES", "ALAMO##", "RAKE###", "DYED###",
+    ];
+    const recordsFor = (boards: readonly (readonly string[])[]) => {
+      const answers = new Set<string>();
+      for (const rows of boards) {
+        const solution = rows.join("");
+        const topology = buildCrosswordTopology(rows.map(row => row.replace(/[A-Z]/g, ".")));
+        for (const entry of topology.entries) {
+          answers.add(entry.cells.map(cell => solution[cell]).join(""));
+        }
+      }
+      return [...answers].map(answer => ({ answer, senses: [{ clues: ["Fixture clue for " + answer] }] }));
+    };
+    const fallback = generateCrossword("review-b", 7, 7, recordsFor([primary]));
+    expect(fallback.solution).toBe(primary.join(""));
+    const bank = recordsFor([primary, richer]);
+    const improved = generateCrossword("review-b", 7, 7, bank);
+    expect(improved.solution).toBe(richer.join(""));
+    expect(generateCrossword("review-b", 7, 7, [...bank].reverse())).toEqual(improved);
+    expect(improved.checksum).toBe(JSON.stringify(["crossword", 7, 7, richer.join("")]));
+    expect(improved.checksum).not.toBe(fallback.checksum);
+  });
+});
