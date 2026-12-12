@@ -179,6 +179,18 @@ describe("Compact Crossword construction", () => {
 });
 
 describe("Medium Crossword composition", () => {
+  const recordsFor = (boards: readonly (readonly string[])[]) => {
+    const answers = new Set<string>();
+    for (const rows of boards) {
+      const solution = rows.join("");
+      const topology = buildCrosswordTopology(rows.map(row => row.replace(/[A-Z]/g, ".")));
+      for (const entry of topology.entries) {
+        answers.add(entry.cells.map(cell => solution[cell]).join(""));
+      }
+    }
+    return [...answers].map(answer => ({ answer, senses: [{ clues: ["Fixture clue for " + answer] }] }));
+  };
+
   it("prefers a richer valid challenger while retaining a viable primary fill", () => {
     const primary = [
       "BAD#IDO", "RBI#NEW", "ROSETTE", "#LAYER#", "LIBERAL", "ESL#ICU", "THE#MTV",
@@ -186,17 +198,6 @@ describe("Medium Crossword composition", () => {
     const richer = [
       "###ARTY", "###LARA", "##DATUM", "WORRIES", "ALAMO##", "RAKE###", "DYED###",
     ];
-    const recordsFor = (boards: readonly (readonly string[])[]) => {
-      const answers = new Set<string>();
-      for (const rows of boards) {
-        const solution = rows.join("");
-        const topology = buildCrosswordTopology(rows.map(row => row.replace(/[A-Z]/g, ".")));
-        for (const entry of topology.entries) {
-          answers.add(entry.cells.map(cell => solution[cell]).join(""));
-        }
-      }
-      return [...answers].map(answer => ({ answer, senses: [{ clues: ["Fixture clue for " + answer] }] }));
-    };
     const fallback = generateCrossword("review-b", 7, 7, recordsFor([primary]));
     expect(fallback.solution).toBe(primary.join(""));
     const bank = recordsFor([primary, richer]);
@@ -205,5 +206,24 @@ describe("Medium Crossword composition", () => {
     expect(generateCrossword("review-b", 7, 7, [...bank].reverse())).toEqual(improved);
     expect(improved.checksum).toBe(JSON.stringify(["crossword", 7, 7, richer.join("")]));
     expect(improved.checksum).not.toBe(fallback.checksum);
+  });
+
+  it("retains the primary fill when a lower short-entry proportion disguises shorter answers", () => {
+    const primary = [
+      "AMP##ANY", "PAR##NEE", "PREVENTS", "##CIAO##", "IHEARYOU", "ROD##ERR", "EWE##DEN",
+    ];
+    const weaker = [
+      "PEP##IPA", "HALF#NBA", "DRAB#ASH", "##NIGH##", "URN#READ", "ROE#RATE", "LCD##PEW",
+    ];
+    // Both have 44 playable cells and 18 three-letter entries; the
+    // challenger has more entries overall and thus a lower proportion,
+    // but its mean length falls from 88/23 to 88/25.
+    const primaryOnly = generateCrossword("pr462-review-fresh:1", 8, 7, recordsFor([primary]));
+    expect(primaryOnly.solution).toBe(primary.join(""));
+    const combined = recordsFor([primary, weaker]);
+    const result = generateCrossword("pr462-review-fresh:1", 8, 7, combined);
+    expect(result.solution).toBe(primaryOnly.solution);
+    expect(result.checksum).toBe(primaryOnly.checksum);
+    expect(generateCrossword("pr462-review-fresh:1", 8, 7, [...combined].reverse())).toEqual(result);
   });
 });

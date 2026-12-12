@@ -107,17 +107,24 @@ export const generateCrossword = (
     // Spend at most the unused primary allowance. Larger boards retain two
     // challengers; a smaller noncompact board dominated by three-letter
     // entries receives one smaller challenger. Keep its original fill unless
-    // the alternative reduces that dependence and improves composition.
+    // the alternative genuinely reduces short-entry dependence without
+    // sacrificing mean entry length, and improves composition.
     const larger = width * height >= 64;
-    const shortFraction = describeCrosswordTopology(candidate.topology).shortFraction;
-    const streams = larger ? [":recovery", ":recovery:2"] : shortFraction > 0.5 ? [":recovery"] : [];
+    const primaryStats = describeCrosswordTopology(candidate.topology);
+    const streams = larger ? [":recovery", ":recovery:2"] : primaryStats.shortFraction > 0.5 ? [":recovery"] : [];
     for (const suffix of streams) {
       const allowance = Math.min(budget.remaining, initialWork * (larger ? 4 : 2));
       if (!allowance) break;
       const alternative = retry(suffix, allowance, initialWork);
       budget.remaining -= alternative.spent;
-      if (alternative.fill && (larger || describeCrosswordTopology(alternative.fill.topology).shortFraction < shortFraction)
-          && compositionPreference(alternative.fill) > compositionPreference(candidate)) {
+      if (!alternative.fill) continue;
+      if (!larger) {
+        const stats = describeCrosswordTopology(alternative.fill.topology);
+        if (stats.shortFraction >= primaryStats.shortFraction ||
+            (stats.entryLengths[3] ?? 0) >= (primaryStats.entryLengths[3] ?? 0) ||
+            stats.meanLength < primaryStats.meanLength) continue;
+      }
+      if (compositionPreference(alternative.fill) > compositionPreference(candidate)) {
         candidate = alternative.fill;
       }
     }
