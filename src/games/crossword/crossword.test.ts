@@ -4,6 +4,8 @@ import { describe, expect, it } from "vitest";
 import { buildCrosswordTopology } from "./model";
 import { parseCrosswordClueBank } from "./clues";
 import { prepareCrosswordBank } from "./bank";
+import { createRandom } from "../shared";
+import { createCrosswordSearchOrder, describeCrosswordTopology, findCrosswordFill, generateCrosswordPortfolio } from "./construction";
 import { areNearDuplicateCrosswordAnswers, generateCrossword } from "./generate";
 
 const bank = parseCrosswordClueBank(readCrosswordTestBank());
@@ -218,12 +220,33 @@ describe("Medium Crossword composition", () => {
     // Both have 44 playable cells and 18 three-letter entries; the
     // challenger has more entries overall and thus a lower proportion,
     // but its mean length falls from 88/23 to 88/25.
-    const primaryOnly = generateCrossword("pr462-review-fresh:1", 8, 7, recordsFor([primary]));
-    expect(primaryOnly.solution).toBe(primary.join(""));
+    const seed = "pr462-review-fresh:1";
     const combined = recordsFor([primary, weaker]);
-    const result = generateCrossword("pr462-review-fresh:1", 8, 7, combined);
-    expect(result.solution).toBe(primaryOnly.solution);
-    expect(result.checksum).toBe(primaryOnly.checksum);
+    const vocabulary = prepareCrosswordBank(combined);
+    const lengths = new Set(vocabulary.byLength.keys());
+    const stream = "crossword:8x7:" + seed;
+    const search = (key: string, budget: { remaining: number }) => findCrosswordFill(
+      generateCrosswordPortfolio(8, 7, lengths, key), vocabulary, budget, 3_000_000, undefined,
+      createCrosswordSearchOrder(vocabulary, length => createRandom(key + ":answers:" + length)),
+    );
+    // Establish both candidates with the same vocabulary and production
+    // streams: adding records can change the primary answer permutation.
+    const budget = { remaining: 42_000_000 };
+    const first = search(stream, budget);
+    const challenger = search(stream + ":recovery", { remaining: Math.min(budget.remaining, 6_000_000) });
+    if (!first || !challenger) throw new Error("Expected two viable composition fixtures");
+    expect(first.solution).toBe(primary.join(""));
+    expect(challenger.solution).toBe(weaker.join(""));
+    const before = describeCrosswordTopology(first.topology);
+    const after = describeCrosswordTopology(challenger.topology);
+    expect(before.entryLengths[3]).toBe(18);
+    expect(after.entryLengths[3]).toBe(18);
+    expect(after.shortFraction).toBeLessThan(before.shortFraction);
+    expect(after.meanLength).toBeLessThan(before.meanLength);
+
+    const result = generateCrossword(seed, 8, 7, combined);
+    expect(result.solution).toBe(first.solution);
+    expect(result.checksum).toBe(JSON.stringify(["crossword", 8, 7, first.solution]));
     expect(generateCrossword("pr462-review-fresh:1", 8, 7, [...combined].reverse())).toEqual(result);
   });
 });
