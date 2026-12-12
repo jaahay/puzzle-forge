@@ -1,3 +1,4 @@
+import { createRandom } from "../shared";
 import type { CrosswordAnswer, CrosswordSense } from "./model";
 
 const text = (value: unknown): value is string =>
@@ -52,4 +53,54 @@ export const decodeCrosswordLengthBank = (value: unknown, length: number): Cross
     throw new Error(`Crossword clue bank contains an incorrect answer length: ${length}.`);
   }
   return answers;
+};
+
+// Compare whole wording, not shared topics or substrings. In a longer
+// formulation, a single regular plural/verb inflection may disguise repetition.
+const clueTokens = (clue: string): string[] => clue.toUpperCase().match(/[\p{L}\p{N}]+/gu) ?? [];
+const repeatsClue = (a: readonly string[], b: readonly string[]): boolean => {
+  if (!a.length || a.length !== b.length) return false;
+  let changes = 0;
+  for (let i = 0; i < a.length; i++) {
+    if (a[i] === b[i]) continue;
+    const [short, long] = a[i].length < b[i].length ? [a[i], b[i]] : [b[i], a[i]];
+    if (a.length < 4 || short.length < 3 || ++changes > 1 ||
+        (long !== short + "S" && long !== short + "ES")) return false;
+  }
+  return true;
+};
+
+// Keep the original independently seeded sense and formulation unless a
+// same-sense alternative removes repetition without creating another pair.
+// This bounded pass is a preference, not an editorial validity requirement.
+export const selectCrosswordClues = (records: readonly CrosswordAnswer[], seed: string): string[] => {
+  const chosen = records.map(record => {
+    const random = createRandom(seed + ":clue:" + record.answer);
+    const { clues } = record.senses[Math.floor(random() * record.senses.length)];
+    const index = Math.floor(random() * clues.length);
+    return { clues, index, tokens: clueTokens(clues[index]) };
+  });
+  for (let i = 0; i < chosen.length; i++) {
+    const item = chosen[i];
+    if (item.clues.length < 2) continue;
+    const conflicts = (tokens: readonly string[]) =>
+      chosen.map((other, j) => i !== j && repeatsClue(tokens, other.tokens));
+    const before = conflicts(item.tokens);
+    let best = before.filter(Boolean).length;
+    if (!best) continue;
+    const start = item.index;
+    for (let offset = 1; offset < item.clues.length; offset++) {
+      const index = (start + offset) % item.clues.length;
+      const tokens = clueTokens(item.clues[index]);
+      const after = conflicts(tokens);
+      const count = after.filter(Boolean).length;
+      if (count < best && after.every((conflict, j) => !conflict || before[j])) {
+        item.index = index;
+        item.tokens = tokens;
+        best = count;
+        if (!best) break;
+      }
+    }
+  }
+  return chosen.map(item => item.clues[item.index]);
 };
