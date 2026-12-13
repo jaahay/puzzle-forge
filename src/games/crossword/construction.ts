@@ -68,7 +68,7 @@ type Vocabulary = ReadonlyMap<number, readonly CrosswordAnswer[]>;
 const initialDomains = new WeakMap<readonly CrosswordAnswer[], CrosswordDomain>();
 
 export class CrosswordVocabulary {
-  constructor(readonly byLength: Vocabulary) {}
+  constructor(readonly byLength: Vocabulary, readonly familiarity?: ReadonlyMap<string, number>) {}
 
   domain(length: number): CrosswordDomain {
     const records = this.byLength.get(length)!;
@@ -87,13 +87,19 @@ export type CrosswordSearchOrder = (length: number) => CrosswordRankOrder;
 // it. Repeated layouts and retries use the same order without rebuilding it.
 export const createCrosswordSearchOrder = (
   vocabulary: CrosswordVocabulary, randomForLength: (length: number) => () => number,
+  rankPenalty?: (answer: string) => number,
 ): CrosswordSearchOrder => {
   const orders = new Map<number, CrosswordRankOrder>();
   return length => {
     let order = orders.get(length);
     if (!order) {
-      const count = vocabulary.byLength.get(length)!.length;
-      const ranks = shuffleCrosswordCandidates(Array.from({ length: count }, (_, rank) => rank), randomForLength(length));
+      const records = vocabulary.byLength.get(length)!;
+      const count = records.length;
+      let ranks = shuffleCrosswordCandidates(Array.from({ length: count }, (_, rank) => rank), randomForLength(length));
+      // A preference shifts seeded priority without removing any candidate.
+      if (rankPenalty) ranks = ranks.map((rank, priority) => ({
+        rank, score: priority + count * rankPenalty(records[rank].answer),
+      })).sort((a, b) => a.score - b.score).map(item => item.rank);
       const priorities = Array<number>(count);
       ranks.forEach((rank, priority) => { priorities[rank] = priority; });
       order = { ranks, priorities };

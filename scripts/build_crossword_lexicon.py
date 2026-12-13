@@ -119,6 +119,32 @@ def publish_runtime_banks(corpus, verify=False):
     return [record for records in banks.values() for record in records]
 
 
+def read_familiarity_band(band):
+    raw = (ROOT / band["path"]).read_bytes()
+    if hashlib.sha256(raw).hexdigest() != band["sha256"]:
+        raise ValueError("Familiarity source digest mismatch.")
+    return json.loads(raw)["words"]
+
+
+def publish_runtime_familiarity(manifest, verify=False):
+    """Project existing familiarity evidence without filtering the clue bank."""
+    bands = {
+        band["tier"]: {word.upper() for word in read_familiarity_band(band)
+                       if isinstance(word, str) and re.fullmatch(r"[a-z]{3,15}", word)}
+        for band in manifest["familiarity"]["bands"]
+    }
+    everyday = bands["everyday"]
+    common = bands["common"] - everyday
+    encoded = (json.dumps([sorted(everyday), sorted(common)], separators=(",", ":")) + "\n").encode("utf8")
+    path = OUTPUT.parent / "familiarity.json"
+    if verify:
+        if path.read_bytes() != encoded:
+            raise ValueError("Compiled Crossword asset differs: familiarity.json; regenerate it.")
+    else:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(encoded)
+
+
 def draft_queue(entries, synsets, familiarity, admitted_forms):
     """Yield source-grounded editorial work, never automatically approved clues.
 
@@ -223,11 +249,7 @@ def inspect_archive(archive, manifest, rows, candidates, drafts=None, admitted_f
 
     familiarity = set()
     for band in manifest["familiarity"]["bands"]:
-        path = ROOT / band["path"]
-        raw = path.read_bytes()
-        if hashlib.sha256(raw).hexdigest() != band["sha256"]:
-            raise ValueError("Familiarity source digest mismatch.")
-        familiarity.update(w.upper() for w in json.loads(raw)["words"] if isinstance(w, str))
+        familiarity.update(w.upper() for w in read_familiarity_band(band) if isinstance(w, str))
     by_length = {}
     expressions_by_answer = {}
     for record in entries.values():
@@ -297,6 +319,7 @@ def main():
                         {record["answer"] for record in corpus})
     print(f"{len(corpus)} distinct editorial grid forms across all lengths.")
     bank = publish_runtime_banks(corpus, verify=args.verify)
+    publish_runtime_familiarity(manifest, verify=args.verify)
     print(f"{len(bank)} answers, {sum(len(r['senses']) for r in bank)} senses, "
           f"{sum(len(s['clues']) for r in bank for s in r['senses'])} clues.")
 

@@ -1,6 +1,7 @@
 import { createRandom, normalizeSeed } from "../shared";
 import { prepareCrosswordBank } from "./bank";
 import { selectCrosswordClues } from "./clues";
+import { preferFamiliarCrosswordFill } from "./fillQuality";
 import { fullSizeAnchorTopologies, generateSymmetricAnchorTopologies } from "./anchorTopologies";
 import { buildCrosswordTopology, isCrosswordDimension, type CrosswordBoard } from "./model";
 import { CrosswordVocabulary, createCrosswordSearchOrder, findCrosswordFill, generateCrosswordPortfolio, shuffleCrosswordCandidates, usesFullSizePortfolio, describeCrosswordTopology, type CrosswordConstruction } from "./construction";
@@ -58,6 +59,7 @@ export const generateCrossword = (
     : fullSize ? fullSizeInitialWorkPerLayout : proceduralInitialWorkPerLayout;
   const budget = { remaining: fullSize ? fullSizeMaxDomainWork : maxDomainWork };
   let candidate = findCrosswordFill(topologies, vocabulary, budget, initialWork, undefined, order);
+  const primarySucceeded = candidate !== null;
   // A deterministic restart explores a different geometry and answer order,
   // rather than repeating the failed prefix or substituting dimensions.
   const retry = (suffix: string, allowance: number, perLayout: number) => {
@@ -123,6 +125,7 @@ export const generateCrossword = (
     }
   }
   if (!candidate) throw new Error(`Could not construct a valid ${width} × ${height} Crossword from the approved clue bank.`);
+  if (primarySucceeded) candidate = preferFamiliarCrosswordFill(candidate, vocabulary, budget, initialWork / 2, generationSeed);
   const { blocks, numbers, entries } = candidate.topology;
   const { solution } = candidate;
   const clues = selectCrosswordClues(candidate.answers, generationSeed);
