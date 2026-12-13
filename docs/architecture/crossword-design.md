@@ -88,6 +88,8 @@ Treat these as interacting design dimensions, not an initial wall of configurati
 
 ## Construction model
 
+The [generator intended end state](crossword-generator-design.md) defines the proposed engineering capabilities, scope and completion criteria. The construction record below preserves implementation decisions and experimental evidence.
+
 ### Domain and invariants
 
 A generated crossword has an immutable topology (dimensions and blocks), a solution letter per playable cell, and clue-bearing entries. Numbering and entry cell paths derive from geometry. Mutable progress consists of the player's letters, together with selection state only where useful. Correctness and completion can be derived from player letters against the baseline. Keep this model distinct from Word Search paths, Word Guess histories and numeric-grid solving semantics.
