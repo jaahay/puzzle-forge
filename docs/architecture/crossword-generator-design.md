@@ -97,6 +97,21 @@ The eventual generator should support recognizable composition profiles without 
 
 A profile can influence three different decisions: which grid forms are proposed, which senses of those forms are intended, and which approved clue formulations are selected. Use the natural written expression for form-sensitive choices, the actual sense for subject or register, and the formulation for clue style and directness. A thematic spelling alone is not enough: CELL can refer to biology, incarceration or a battery. The sense actually clued must carry the intended association. Do not duplicate grid forms in the solver to represent several senses.
 
+### Composition dimensions and audience
+
+Profiles are recognizable bundles of preferences, not mutually exclusive primitive categories. Subject matter, expression type, cultural context, educational exposure, clue treatment, thematic cohesion, challenge and geometry can influence one another without requiring a numerical weight vector or a separate public control for each. A Wordplay puzzle can be internationally accessible and linguistically demanding; a Knowledge puzzle can use simple English while requiring specialist knowledge.
+
+Distinguish the following sources of challenge:
+
+- Linguistic demand: comprehension of vocabulary, idioms, grammar and register.
+- Factual prerequisites: knowledge of people, literature, places, jurisdictions, institutions, history, science and other subjects. Cultural familiarity is one component of these prerequisites, not a proxy for intelligence or English proficiency.
+- Educational exposure: concepts and vocabulary encountered through education. Foundational, school-level and advanced are provisional broad bands; a particular grade or curriculum requires appropriate evidence and jurisdictional context. Age, readability, word frequency and grade-level knowledge are not interchangeable.
+- Clue treatment and crossing support: direct recall, inference, ambiguity, wordplay and the ability to recover unfamiliar answers from other entries.
+
+General should be internationally considerate without excluding distinctive regional knowledge. A regional or educational composition can deliberately favor particular references, without assuming every solver shares them. Assess the knowledge demanded by the actual selected clue and sense rather than the answer spelling or nationality of an entity. For example, MERCURY can be clued through a familiar planet, a chemical element or Roman mythology. Two independently difficult factual references at the same crossing are a potential fairness concern, not an automatic validity violation; seek approachable crossing support or an approved alternate clue.
+
+Educational profiles may reinforce vocabulary or subject knowledge rather than merely reduce difficulty. Begin with a limited, curated educational scope and evaluate complete puzzles with representative solvers. Do not promise a validated school grade without curricular evidence. A profile may combine several dimensions, but do not create a Cartesian product of settings or infer a player's cultural background from location. Any exposed audience preference is an explicit material generation input when it affects the returned puzzle. See [#430](https://github.com/jaahay/puzzle-forge/issues/430#issuecomment-7680658400) for the accessibility direction.
+
 ### Proposed profile family
 
 | Profile | Experience | Construction direction | Initial limits |
@@ -107,8 +122,9 @@ A profile can influence three different decisions: which grid forms are proposed
 | Knowledge | A rewarding mixture of science, history, geography, culture and other general knowledge | Favor meaning-specific informative entries and well-grounded clues across subjects | Avoid concentrated obscure trivia; no subject quotas; not inherently Hard |
 | Wordplay | Clues that invite a second interpretation, associations and light wit | Favor approved playful formulations; choose answer/sense opportunities when they help | Ordinary American-style clues, not a separate cryptic grammar; retain direct footholds |
 | Themed | A small number of meaningfully related featured answers, with supporting fill | Select compatible anchor senses, place or constrain them, fill around them; use topic-compatible clues where appropriate | Begin with a few curated subject pools and larger boards; no requirement that every answer belong to the theme |
+| Educational | Reinforce vocabulary or subject knowledge at an appropriate level | Prefer relevant approved senses and accessible formulations; use ordinary supporting entries and appropriate crossing support | Begin with a bounded subject and broad educational band; no unvalidated grade-level promises |
 
-Names and number of public presets are provisional. Do not expose all six just because they are described here. The first useful contrast is General versus a modest subject/knowledge or expression-led composition, together with an independent direct-clue versus playful-clue experiment on identical fills. Themed anchor examples should follow the existing #459 investigation. Everyday is only worthwhile if accessibility is supported by the actual clues and crossings rather than the rejected assumption that band membership proves quality. Difficulty is a separate #430 concern; a science puzzle can be approachable and an Everyday puzzle can be challenging.
+Names and number of public presets are provisional. Do not expose all seven just because they are described here. Cultural context and educational exposure can qualify any profile; neither requires an independent public preset. The first useful contrast is General versus a modest subject/knowledge or expression-led composition, together with an independent direct-clue versus playful-clue experiment on identical fills. Themed anchor examples should follow the existing #459 investigation. Everyday is only worthwhile if accessibility is supported by the actual clues and crossings rather than the rejected assumption that band membership proves quality. Difficulty is a separate #430 concern; a science puzzle can be approachable and an Everyday puzzle can be challenging.
 
 ### Implementation backlog
 
@@ -121,7 +137,7 @@ These are bounded deliverables linked to existing work items, not a mandate to i
 | Clue-style pilot | Curate a modest set of direct, associative, fill-in-the-blank and playful alternatives; compare complete clue sets on identical fills; prove approved same-sense selection and stable checksum | #460 |
 | Answer-preference pilot | Compare General with one expressive or knowledge-oriented profile using soft seeded ordering and actual clue-bearing results; preserve unrestricted supporting inventory and bounded search | #461 / #443 |
 | Anchor-led pilot | Constrain a small compatible group of featured answers and their senses; evaluate several topic pools, placement feasibility and supporting fill at larger sizes | #459 |
-| Difficulty calibration | Investigate clue directness, answer knowledge and crossing support independently of subject/style; compare actual solving experiences | #430 |
+| Audience and difficulty calibration | Compare actual clues requiring ordinary language, regional factual recall and educational subject knowledge; evaluate alternatives on the same fill and crossing support with representative solvers. Explore one bounded educational composition and culturally broad General; keep overall challenge separate from subject and audience | #430 / #443 |
 | Profile integration | Expose only demonstrated distinct experiences through a simple prospective preset in New Crossword; encode material inputs in resource identity; validate sharing, deterministic restoration and recoverable generation failures | #443 |
 
 The first pilot need not classify every answer or introduce a universal numeric rating, taxonomy, schema framework or user-defined weight vector. Missing editorial evidence is unknown, not evidence of unsuitability. Reuse a modest curated projection from existing sources and enrich only the relevant coverage. Do not infer clue style or sense from spelling or arbitrary token matches. Preserve approved clues, provenance and deterministic ordering.
