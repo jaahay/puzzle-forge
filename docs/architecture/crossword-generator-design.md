@@ -83,13 +83,50 @@ Prefer improvements with interpretable evidence: richer entry-length substance, 
 
 Keep approved distinctive vocabulary available, including names, phrases, informal expressions and specialist knowledge. The solver may use defensible candidate-order preferences to find solutions, but distinguish proposal efficiency from final editorial selection. A familiarity inventory's absence of HURL or RHINE does not establish that those answers are obscure. Do not introduce a universal editorial score, a mandatory familiarity target, hard subject quotas, or repeated full-board searches simply to improve a proxy. [#464](https://github.com/jaahay/puzzle-forge/pull/464) is an unmerged experiment, not the target design. Meaningful semantic selection needs appropriate editorial evidence and representative full clue-bearing puzzles.
 
-The end state is a generous General generator with rewarding variation, not one that systematically removes character. Difficulty tiers and theme/style controls are optional extensions, separately justified by playtesting ([#430](https://github.com/jaahay/puzzle-forge/issues/430), [#443](https://github.com/jaahay/puzzle-forge/issues/443)).
+The end state is a generous General generator with rewarding variation, not one that systematically removes character. Difficulty tiers and theme/style controls are separately justified by playtesting; configurable composition is an eventual capability, described below, rather than a baseline completion gate ([#430](https://github.com/jaahay/puzzle-forge/issues/430), [#443](https://github.com/jaahay/puzzle-forge/issues/443)).
 
 ### 5. Assign clues coherently
 
 For General, independently seed the sense and formulation selection after fill. Preserve the existing same-sense alternative pass that avoids repeated wording where possible. Clue selection may consider the full set to avoid clear accidental disclosures or redundant phrasing when an approved equally appropriate alternative exists; do not infer disclosure from arbitrary shared words or invent clues at runtime. When no suitable alternative exists, improve editorial coverage separately. Legitimate cross-references and ordinary clue ambiguity are not blanket defects.
 
 Keep spelling, natural expression, sense and clue distinct. The offline corpus can expand toward 100,000+ approved forms; the browser need only consume relevant construction lengths and genuinely useful runtime evidence. A larger corpus is useful input, not a generator completion gate. Maintain reproducible static derivatives and notices under [Language assets](language-assets.md).
+
+## Configurable composition
+
+The eventual generator should support recognizable composition profiles without creating separate engines, disjoint dictionaries or a control for every heuristic. A profile expresses the kind of puzzle wanted; size and difficulty remain independent. General is the baseline and default. Profiles are a proposed product capability, not a condition for completing core algorithm work.
+
+A profile can influence three different decisions: which grid forms are proposed, which senses of those forms are intended, and which approved clue formulations are selected. Use the natural written expression for form-sensitive choices, the actual sense for subject or register, and the formulation for clue style and directness. A thematic spelling alone is not enough: CELL can refer to biology, incarceration or a battery. The sense actually clued must carry the intended association. Do not duplicate grid forms in the solver to represent several senses.
+
+### Proposed profile family
+
+| Profile | Experience | Construction direction | Initial limits |
+| --- | --- | --- | --- |
+| General | A varied general-interest crossword with moments of recognition and discovery | Existing broad inventory; improve geometry and fill without systematic semantic filtering | Default at all supported dimensions |
+| Everyday | Relaxed, approachable solving through familiar situations and natural expressions | Favor broadly accessible senses and direct clues; allow distinctive vocabulary supported by fair crossings | Not merely a word-frequency cutoff or a synonym for Easy |
+| Language & Expressions | Delight in idioms, turns of phrase, colloquialisms and expressive words | Prefer natural multiword forms and longer expressive entries; choose clues that invite linguistic recognition | Include ordinary supporting fill; literary references are welcome but not required |
+| Knowledge | A rewarding mixture of science, history, geography, culture and other general knowledge | Favor meaning-specific informative entries and well-grounded clues across subjects | Avoid concentrated obscure trivia; no subject quotas; not inherently Hard |
+| Wordplay | Clues that invite a second interpretation, associations and light wit | Favor approved playful formulations; choose answer/sense opportunities when they help | Ordinary American-style clues, not a separate cryptic grammar; retain direct footholds |
+| Themed | A small number of meaningfully related featured answers, with supporting fill | Select compatible anchor senses, place or constrain them, fill around them; use topic-compatible clues where appropriate | Begin with a few curated subject pools and larger boards; no requirement that every answer belong to the theme |
+
+Names and number of public presets are provisional. Do not expose all six just because they are described here. The first useful contrast is General versus a modest subject/knowledge or expression-led composition, together with an independent direct-clue versus playful-clue experiment on identical fills. Themed anchor examples should follow the existing #459 investigation. Everyday is only worthwhile if accessibility is supported by the actual clues and crossings rather than the rejected assumption that band membership proves quality. Difficulty is a separate #430 concern; a science puzzle can be approachable and an Everyday puzzle can be challenging.
+
+### Implementation backlog
+
+These are bounded deliverables linked to existing work items, not a mandate to implement every possible combination or tag the entire corpus before testing anything.
+
+| Work | Deliverable and completion evidence | Ownership |
+| --- | --- | --- |
+| Core construction | Improve actual fill reliability, geometry and cost without semantic dependencies; retain a valid fallback | This design, #458 |
+| Sense-aware evidence | Inspect existing offline topics and expressions; select a few useful subject/form distinctions; compile only information consumed by the first experiment, preserving sense-to-clue association | #201 / #443 |
+| Clue-style pilot | Curate a modest set of direct, associative, fill-in-the-blank and playful alternatives; compare complete clue sets on identical fills; prove approved same-sense selection and stable checksum | #460 |
+| Answer-preference pilot | Compare General with one expressive or knowledge-oriented profile using soft seeded ordering and actual clue-bearing results; preserve unrestricted supporting inventory and bounded search | #461 / #443 |
+| Anchor-led pilot | Constrain a small compatible group of featured answers and their senses; evaluate several topic pools, placement feasibility and supporting fill at larger sizes | #459 |
+| Difficulty calibration | Investigate clue directness, answer knowledge and crossing support independently of subject/style; compare actual solving experiences | #430 |
+| Profile integration | Expose only demonstrated distinct experiences through a simple prospective preset in New Crossword; encode material inputs in resource identity; validate sharing, deterministic restoration and recoverable generation failures | #443 |
+
+The first pilot need not classify every answer or introduce a universal numeric rating, taxonomy, schema framework or user-defined weight vector. Missing editorial evidence is unknown, not evidence of unsuitability. Reuse a modest curated projection from existing sources and enrich only the relevant coverage. Do not infer clue style or sense from spelling or arbitrary token matches. Preserve approved clues, provenance and deterministic ordering.
+
+Implement preference as a soft bias in seeded proposal ordering, compatible sense/formulation choice, or comparison of valid results, according to the nature of the feature. Hard constraints are appropriate only for a genuinely required property, such as a promised featured answer. For a soft profile a valid ordinary supporting fill is acceptable, but repeated inability to produce the promised recognizable character means the preset is not ready to ship. Do not silently substitute General for a profile that promises specific anchors; recover within the same request or report failure. Test complete puzzles, not topic counts alone. Keep all experiments internal until there is evidence of distinct, sustainable play. Profile changes must not alter the fundamental crossing constraints or require more expensive default generation.
 
 ## Runtime and identity
 
@@ -119,4 +156,4 @@ Use the existing benchmark for controlled investigations; extend it to measure c
 4. Address remaining ordinary-generation reliability problems with bounded recovery, then reassess whether a certified reserve is necessary.
 5. Keep editorial improvements ([#201](https://github.com/jaahay/puzzle-forge/issues/201), [#460](https://github.com/jaahay/puzzle-forge/issues/460), [#461](https://github.com/jaahay/puzzle-forge/issues/461)) separate from core solver work. Do not block algorithmic improvements on speculative semantic modeling.
 
-These priorities are not a mandatory sequential implementation program. Stop adding algorithmic machinery when remaining changes are marginal, speculative, or more costly than the problem they solve. Maintain one understandable generator that reliably constructs the intended puzzle. New conventions such as rebuses, unchecked letters, cryptic systems or nonrectangular grids, public style controls, and exhaustive optimization are outside this baseline end state.
+These priorities are not a mandatory sequential implementation program. Stop adding algorithmic machinery when remaining changes are marginal, speculative, or more costly than the problem they solve. Maintain one understandable generator that reliably constructs the intended puzzle. New conventions such as rebuses, unchecked letters, cryptic systems or nonrectangular grids, public style controls before demonstrated distinct experiences, and exhaustive optimization are outside the baseline construction milestone.
