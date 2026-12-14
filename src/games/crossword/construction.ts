@@ -440,8 +440,10 @@ export function* generateCrosswordPortfolio(
   }
   function* boundedRows(cap: number): IterableIterator<CrosswordTopology> {
     const random = createRandom(`${seed}:geometry:cap${cap}`);
+    // Narrow bounded layouts need room to terminate vertical runs; the
+    // unrestricted stream and wider boards retain their usual preference.
     const sampler = createCrosswordRowMaskSampler(width, height,
-      new Set([...availableLengths].filter(length => length <= cap)));
+      new Set([...availableLengths].filter(length => length <= cap)), Math.min(width, height) <= 8);
     if (!sampler) return;
     for (let attempt = 0; attempt < maxAttempts; attempt++) {
       const mask = sampler(random);

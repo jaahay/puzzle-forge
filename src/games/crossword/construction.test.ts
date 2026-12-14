@@ -239,6 +239,45 @@ describe("Rectangular Crossword construction", () => {
     expect([...generateCrosswordPortfolio(15, 15, new Set([16]), seed, 8)]).toEqual([]);
   });
 
+  it.each([
+    [15, 7, true], [7, 15, true], [8, 13, true], [13, 8, true],
+    [8, 14, true], [14, 8, true], [8, 15, true], [15, 8, true],
+    [9, 15, false], [15, 9, false],
+  ] as const)("interleaves bounded and unrestricted proposals at %i × %i (relaxed: %s)", (width, height, relaxed) => {
+    const lengths = new Set(Array.from({ length: 13 }, (_, index) => index + 3));
+    const seed = `crossword:${width}x${height}:coverage-v1`;
+    const expected = [8, 7, 6].map(cap => {
+      const random = createRandom(`${seed}:geometry:cap${cap}`);
+      const sample = createCrosswordRowMaskSampler(width, height,
+        new Set([...lengths].filter(length => length <= cap)), relaxed)!;
+      for (let attempt = 0; attempt < 256; attempt++) {
+        const mask = sample(random);
+        if (mask && isCrosswordMaskValid(mask, width, height)) return buildCrosswordTopologyFromMask(mask, width, height);
+      }
+      throw new Error("Expected a bounded-row proposal");
+    });
+    expected.push(generateCrosswordTopologies(width, height, lengths, createRandom(`${seed}:geometry`)).next().value!);
+    const sample = () => {
+      const portfolio = generateCrosswordPortfolio(width, height, lengths, seed);
+      return expected.map(() => portfolio.next().value);
+    };
+    const layouts = sample();
+    expect(layouts).toEqual(expected);
+    expect(sample()).toEqual(layouts);
+    expect(new Set(expected.map(layout => layout.blocks.join(","))).size).toBe(4);
+    expect(expected.every(layout => isCrosswordMaskValid(layout.blocks, width, height))).toBe(true);
+    expect(expected.slice(0, 3).every((layout, index) =>
+      layout.entries.every(entry => entry.cells.length <= [8, 7, 6][index]))).toBe(true);
+    expect(expected[3].entries.some(entry => entry.cells.length > 8)).toBe(true);
+  });
+
+  it.each([[7, 14], [14, 7]] as const)("preserves the ordinary portfolio at %i × %i", (width, height) => {
+    const lengths = new Set(Array.from({ length: 13 }, (_, index) => index + 3));
+    const seed = `crossword:${width}x${height}:coverage-v1`;
+    expect([...generateCrosswordPortfolio(width, height, lengths, seed, 8)]).toEqual(
+      [...generateCrosswordTopologies(width, height, lengths, createRandom(`${seed}:geometry`), 8)]);
+  });
+
   it("does not return geometries with unsupported entry lengths", () => {
     expect([...generateCrosswordTopologies(6, 7, new Set([20]), createRandom("unsupported"), 8)]).toEqual([]);
   });
