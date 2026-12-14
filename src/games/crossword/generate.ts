@@ -73,6 +73,9 @@ export const generateCrossword = (
     // Only failed procedural constructions receive the additional allowance.
     candidate = retry(":recovery", maxDomainWork, initialWork).fill;
   } else if (candidate && !compact) {
+    // Bound all optional composition work together once a valid fill exists.
+    // Keep the initial construction and failed-primary recovery allowances intact.
+    budget.remaining = Math.min(budget.remaining, initialWork * 4);
     // Give long-entry geometries an independent opportunity without
     // risking the viable procedural fill or increasing its total budget.
     if (fullSize && Math.min(width, height) >= 9 && (width % 2 || height % 2) && budget.remaining) {
