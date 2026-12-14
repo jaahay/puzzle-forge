@@ -26,7 +26,7 @@ Letters belong to cells, not to entries: editing a crossing changes both answers
 
 ### Formats
 
-Crossword is a single puzzle type with independently configurable integer width and height. The rectangular prototype exposes 5–15 cells on each axis, including even and non-square dimensions, with 5 × 5 as the default for a compact, approachable solving session. All sizes use the same clue, entry, crossing and cell-editing mechanics. The full range is available in the prototype for playtesting; construction reliability, fill quality and browser/device usability remain under investigation.
+Crossword is a single puzzle type with independently configurable integer width and height. The Playable Crossword exposes 5–15 cells on each axis, including even and non-square dimensions, with 5 × 5 as the default for a compact, approachable solving session. All sizes use the same clue, entry, crossing and cell-editing mechanics. The full range is available for play; construction reliability, fill quality and browser/device usability remain under investigation.
 
 The initial construction policy requires connected playable cells, fully checked letters (every letter belongs to both directions), a minimum entry length of three, and distinct answer spellings. Geometry defines entry starts and lengths. Rotational symmetry is a useful aesthetic convention, not a universal requirement. Multiword expressions and names are eligible expansion content when their natural form maps unambiguously to ordinary A–Z cells. Rebus cells, digits, unchecked letters, cryptic clue systems and other grid conventions remain separate extensions.
 
@@ -87,6 +87,8 @@ Difficulty is not synonymous with grid size. A compact crossword can be quite ch
 Treat these as interacting design dimensions, not an initial wall of configuration controls. Do not expose named difficulty tiers until corpus and playtesting evidence support a perceptible distinction. Prefer increasingly rewarding inference over increasingly obscure answers.
 
 ## Construction model
+
+The [generator intended end state](crossword-generator-design.md) defines the proposed engineering capabilities, scope and completion criteria. The construction record below preserves implementation decisions and experimental evidence.
 
 ### Domain and invariants
 
