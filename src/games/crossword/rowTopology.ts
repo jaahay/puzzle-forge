@@ -24,7 +24,7 @@ export const enumerateCrosswordRowPatterns = (
 // vertical runs. Unlike block cuts, intermediate masks need not be complete
 // connected crosswords; only completed masks are considered for construction.
 export const createCrosswordRowMaskSampler = (
-  width: number, height: number, availableLengths: ReadonlySet<number>,
+  width: number, height: number, availableLengths: ReadonlySet<number>, relaxedOpenness = false,
 ): ((random: () => number) => boolean[] | null) | null => {
   const columns = Math.min(width, height);
   const rows = Math.max(width, height);
@@ -58,7 +58,7 @@ export const createCrosswordRowMaskSampler = (
       if (mustOpen & ~mayOpen) return null;
       // A soft per-row openness preference produces a variety of masks.
       // It never overrides vertical feasibility or adjacent-row connection.
-      const target = Math.round(columns * (0.65 + random() * 0.20));
+      const target = Math.round(columns * (relaxedOpenness ? 0.50 + random() * 0.35 : 0.65 + random() * 0.20));
       const previous = selected.at(-1);
       let distance = Infinity;
       const best: number[] = [];
