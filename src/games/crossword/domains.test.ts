@@ -64,6 +64,28 @@ describe("Crossword candidate domains", () => {
     expect([...crosswordDomainRanks(original)]).toEqual(records.map((_, rank) => rank));
   });
 
+  it("enumerates every nibble pattern in ascending rank order, including gaps", () => {
+    const records = Array.from({ length: 80 }, (_, rank) =>
+      record("A" + String.fromCharCode(65 + Math.floor(rank / 26), 65 + rank % 26)));
+    const original = createCrosswordDomain(records);
+    // Preserve the indexed representation while covering zero, singleton,
+    // mixed, and full nibbles across machine-word boundaries.
+    const keep = records.map((_, rank) => rank).filter(rank =>
+      (Math.floor(rank / 4) % 16 & (1 << (rank % 4))) !== 0);
+    const excluded = records.filter((_, rank) => !keep.includes(rank)).map(item => item.answer);
+    const indexed = excludeCrosswordDomainAnswers(original, excluded, unlimited)!;
+    expect("bits" in indexed).toBe(true);
+    expect([...crosswordDomainRanks(indexed)]).toEqual(keep);
+
+    // The same enumeration also materializes the surviving sparse ranks.
+    // Leave gaps of several zero nibbles and a partial leading nibble.
+    const tail = [4, 30, 35, 63, 68, 77];
+    const sparse = excludeCrosswordDomainAnswers(indexed,
+      keep.filter(rank => !tail.includes(rank)).map(rank => records[rank].answer), unlimited)!;
+    expect("ranks" in sparse).toBe(true);
+    expect([...crosswordDomainRanks(sparse)]).toEqual(tail);
+  });
+
   it("uses direct survivor support for narrowed domains backed by wide postings", () => {
     const records = Array.from({ length: 2048 }, (_, rank) => record(
       String.fromCharCode(65 + Math.floor(rank / 676), 65 + Math.floor(rank / 26) % 26, 65 + rank % 26)));

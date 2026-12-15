@@ -41,9 +41,12 @@ const hexNibble = (hex: string, position: number): number => {
 // Visit set bits in canonical index order.
 function* ranks(hex: string): IterableIterator<number> {
   for (let i = hex.length - 1; i >= 0; i--) {
-    const nibble = hexNibble(hex, i);
-    for (let bit = 0; bit < 4; bit++) {
-      if (nibble & (1 << bit)) yield (hex.length - 1 - i) * 4 + bit;
+    let nibble = hexNibble(hex, i);
+    const base = (hex.length - 1 - i) * 4;
+    while (nibble) {
+      const bit = nibble & -nibble;
+      yield base + 31 - Math.clz32(bit);
+      nibble &= nibble - 1;
     }
   }
 }
