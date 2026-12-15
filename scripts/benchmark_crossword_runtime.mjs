@@ -93,7 +93,8 @@ const server = createHttpServer(async (req, res) => {
     const path = resolve(dist, "." + pathname);
     if (!path.startsWith(dist + sep)) { res.writeHead(403).end(); return; }
     const type = { ".js": "text/javascript", ".json": "application/json" }[extname(path)] ?? "application/octet-stream";
-    res.writeHead(200, { "Content-Type": type, "Cache-Control": "no-store" }).end(await readFile(path));
+    const data = await readFile(path);
+    res.writeHead(200, { "Content-Type": type, "Cache-Control": "no-store" }).end(data);
   } catch {
     res.writeHead(404).end();
   }
@@ -101,25 +102,34 @@ const server = createHttpServer(async (req, res) => {
 await new Promise((resolve, reject) => { server.once("error", reject); server.listen(0, "127.0.0.1", resolve); });
 const origin = "http://127.0.0.1:" + server.address().port;
 const profileDir = await mkdtemp(join(tmpdir(), "crossword-browser-"));
+// Reserve a local debugging endpoint, then release it before Chrome binds.
+const probe = createHttpServer();
+await new Promise((resolve, reject) => { probe.once("error", reject); probe.listen(0, "127.0.0.1", resolve); });
+const port = probe.address().port;
+await new Promise(resolve => probe.close(resolve));
 const chrome = spawn(process.env.CHROME_PATH ?? "google-chrome", [
   "--headless=new", "--no-sandbox", "--disable-dev-shm-usage", "--disable-background-timer-throttling",
-  "--remote-debugging-port=0", "--user-data-dir=" + profileDir, origin,
-], { stdio: "ignore" });
+  "--disable-gpu", "--no-first-run", "--no-default-browser-check", "--remote-debugging-address=127.0.0.1",
+  "--remote-debugging-port=" + port, "--user-data-dir=" + profileDir, origin,
+], { stdio: ["ignore", "ignore", "pipe"] });
+let diagnostics = "";
+chrome.stderr.on("data", data => { diagnostics = (diagnostics + data.toString()).slice(-4000); });
 let chromeError;
 chrome.on("error", error => { chromeError = error; });
 let socket;
 try {
-  let port;
-  for (let i = 0; i < 100; i++) {
+  let tab;
+  for (let i = 0; i < 150; i++) {
     if (chromeError) throw chromeError;
-    if (chrome.exitCode !== null) throw new Error("Chromium exited before startup");
-    try { port = (await readFile(join(profileDir, "DevToolsActivePort"), "utf8")).split("\n")[0]; break; } catch {}
-    await delay(100);
+    if (chrome.exitCode !== null) throw new Error("Chromium exited before startup: " + diagnostics);
+    try {
+      const tabs = await (await fetch("http://127.0.0.1:" + port + "/json/list", { signal: AbortSignal.timeout(1000) })).json();
+      tab = tabs.find(tab => tab.type === "page" && tab.url.startsWith(origin));
+      if (tab) break;
+    } catch {}
+    await delay(200);
   }
-  if (!port) throw new Error("Chromium debugging port unavailable");
-  const tabs = await (await fetch("http://127.0.0.1:" + port + "/json/list")).json();
-  const tab = tabs.find(tab => tab.type === "page" && tab.url.startsWith(origin));
-  if (!tab) throw new Error("Benchmark tab not available");
+  if (!tab) throw new Error("Chromium debugging tab unavailable: " + diagnostics);
   socket = new WebSocket(tab.webSocketDebuggerUrl);
   await new Promise((resolve, reject) => { socket.addEventListener("open", resolve, { once: true }); socket.addEventListener("error", reject, { once: true }); });
   let nextId = 0;
