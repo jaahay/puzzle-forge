@@ -196,7 +196,7 @@ export const GridPuzzlePreview = ({
 
         return (
           <button
-            aria-label={getGridCellAriaLabel(cell, killerCage)}
+            aria-label={`${getGridCellAriaLabel(cell, killerCage)}${isNonogram && cell.tone === "hint" ? ", mark needs attention" : ""}`}
             aria-pressed={isNonogram ? cell.value === FILLED_NONOGRAM_CELL : isSelected}
             class={cellClass}
             data-grid-cell-column={isNumericGridPuzzle ? cell.column : undefined}

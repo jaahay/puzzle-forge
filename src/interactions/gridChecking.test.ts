@@ -202,6 +202,72 @@ describe("shared answer-key checking", () => {
 });
 
 describe("Nonogram grid checking feedback", () => {
+  const makeCrossPuzzle = (uniqueSolution: boolean): GridGeneratedPuzzle => ({
+    ...makeNonogramPuzzle(),
+    width: 3,
+    height: 3,
+    uniqueSolution,
+    answerKey: ["", "", "■", "", "", "■", "■", "■", "■"],
+    clues: { rows: [[1], [1], [3]], columns: [[1], [1], [3]] },
+  });
+
+  const crossCells = (marks: Record<number, string>) =>
+    Array.from({ length: 9 }, (_, index) => makeCell(Math.floor(index / 3), index % 3, marks[index] ?? ""));
+
+  it("finds incorrect filled and empty marks without blaming correct marks", () => {
+    const puzzle = makeCrossPuzzle(true);
+    const result = checkGridAnswer(puzzle, crossCells({ 0: "■", 2: "×", 8: "■" }));
+    expect(result.feedbackTone).toBe("error");
+    expect(result.message).toBe("2 marks need attention.");
+    expect(result.cells.map((cell) => cell.tone)).toEqual([
+      "hint", "empty", "hint", "empty", "empty", "empty", "empty", "empty", "accent",
+    ]);
+    expect(result.cells.map((cell) => cell.value)).toEqual(crossCells({ 0: "■", 2: "×", 8: "■" }).map((cell) => cell.value));
+
+    const locallyFeasibleMistake = checkGridAnswer(puzzle, crossCells({ 0: "■" }));
+    expect(locallyFeasibleMistake.feedbackTone).toBe("error");
+    expect(locallyFeasibleMistake.message).toBe("1 mark needs attention.");
+  });
+
+  it("leaves correct marks and untouched squares alone on a unique but incomplete board", () => {
+    const result = checkGridAnswer(makeCrossPuzzle(true), crossCells({ 0: "×", 2: "■" }));
+    expect(result.feedbackTone).toBe("progress");
+    expect(result.message).toBe("Looks good so far.");
+    expect(result.cells.map((cell) => cell.tone)).toEqual([
+      "empty", "empty", "accent", "empty", "empty", "empty", "empty", "empty", "empty",
+    ]);
+  });
+
+  it("accepts completion without requiring crosses on all unfilled squares", () => {
+    const result = checkGridAnswer(makeCrossPuzzle(true), crossCells({ 2: "■", 5: "■", 6: "■", 7: "■", 8: "■" }));
+    expect(result.feedbackTone).toBe("success");
+  });
+
+  it("detects a globally impossible open board even if every individual line is feasible", () => {
+    const result = checkGridAnswer(makeCrossPuzzle(false), crossCells({ 0: "■" }));
+    expect(result.feedbackTone).toBe("error");
+    expect(result.message).toBe("No solution fits these marks.");
+    expect(result.cells[0].tone).toBe("accent");
+  });
+
+  it("accepts progress and completion toward a different valid answer in open mode", () => {
+    const puzzle: GridGeneratedPuzzle = {
+      ...makeNonogramPuzzle(),
+      width: 2,
+      height: 2,
+      uniqueSolution: false,
+      answerKey: ["■", "", "", "■"],
+      clues: { rows: [[1], [1]], columns: [[1], [1]] },
+    };
+    const partial = [makeCell(0, 0, "×"), makeCell(0, 1, "■"), makeCell(1, 0, ""), makeCell(1, 1, "")];
+    const result = checkGridAnswer(puzzle, partial);
+    expect(result.feedbackTone).toBe("progress");
+    expect(result.cells.map((cell) => cell.tone)).toEqual(["empty", "accent", "empty", "empty"]);
+    expect(checkGridAnswer(puzzle, [
+      ...partial.slice(0, 2), makeCell(1, 0, "■"), makeCell(1, 1, ""),
+    ]).feedbackTone).toBe("success");
+  });
+
   it("treats a feasible partial board as progress without decorating it as wrong", () => {
     const result = checkGridAnswer(makeNonogramPuzzle(), [
       makeCell(0, 0, "■"),
