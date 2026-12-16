@@ -70,6 +70,9 @@ const checkWordGuess = (currentPuzzle: GridGeneratedPuzzle, cells: PuzzleCell[])
   return makeGridCheckResult(nextCells, `Not solved yet. ${pluralize(currentPuzzle.height - completeGuessCount, "attempt")} remain.`, "progress");
 };
 
+export const canCheckNonogramMarksExactly = (puzzle: GridGeneratedPuzzle) =>
+  puzzle.uniqueSolution === true && puzzle.answerKey?.length === puzzle.width * puzzle.height;
+
 const checkNonogram = (currentPuzzle: GridGeneratedPuzzle, cells: PuzzleCell[]): GridCheckResult => {
   const answerKey = currentPuzzle.answerKey;
   const nextCellTone = (cell: PuzzleCell, needsAttention: boolean): PuzzleCell =>
@@ -90,7 +93,7 @@ const checkNonogram = (currentPuzzle: GridGeneratedPuzzle, cells: PuzzleCell[]):
 
   // Only a proven unique solution makes the generated answer key authoritative
   // for identifying individual mistakes. Untouched cells are not guesses.
-  if (currentPuzzle.uniqueSolution === true && answerKey?.length === currentPuzzle.width * currentPuzzle.height) {
+  if (canCheckNonogramMarksExactly(currentPuzzle)) {
     const incorrectCount = cells.filter((cell) => isIncorrectMark(cell)).length;
     const nextCells = cells.map((cell) => nextCellTone(cell, isIncorrectMark(cell)));
     if (incorrectCount > 0) {

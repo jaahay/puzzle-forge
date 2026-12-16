@@ -8,8 +8,9 @@ type CountSolutionsOptions = {
   clues: Required<GridPuzzleClues>;
   maxSolutions?: number;
   maxSearchNodes?: number;
-  cells?: readonly PuzzleCell[];
 };
+
+type SearchOptions = CountSolutionsOptions & { cells?: readonly PuzzleCell[] };
 
 export const summarizeNonogramRuns = (values: boolean[]) => {
   const runs: number[] = [];
@@ -105,7 +106,7 @@ const searchNonogramSolutions = ({
   maxSolutions = 2,
   maxSearchNodes = 30000,
   cells = [],
-}: CountSolutionsOptions) => {
+}: SearchOptions) => {
   const matchesMarks = (pattern: boolean[], marks: readonly PuzzleCell[], index: (cell: PuzzleCell) => number) =>
     marks.every((cell) => cell.value === FILLED_NONOGRAM_CELL
       ? pattern[index(cell)] === true
@@ -135,6 +136,7 @@ const searchNonogramSolutions = ({
     }
 
     for (const rowPattern of rowPatterns[row] ?? []) {
+      if (solutionCount >= maxSolutions || visitedNodes >= maxSearchNodes) break;
       const nextColumnCandidates: number[][] = [];
       let rowCanFit = true;
 
@@ -162,7 +164,7 @@ const searchNonogramSolutions = ({
   return { solutionCount, searchLimitReached: visitedNodes >= maxSearchNodes };
 };
 
-export const countNonogramSolutions = (options: Omit<CountSolutionsOptions, "cells">) => {
+export const countNonogramSolutions = (options: CountSolutionsOptions) => {
   const maxSolutions = options.maxSolutions ?? 2;
   const { solutionCount, searchLimitReached } = searchNonogramSolutions(options);
   return searchLimitReached && solutionCount < maxSolutions ? maxSolutions : solutionCount;
@@ -173,7 +175,12 @@ export const countNonogramSolutions = (options: Omit<CountSolutionsOptions, "cel
 export const assessNonogramMarkFeasibility = (options: Omit<CountSolutionsOptions, "maxSolutions"> & {
   cells: readonly PuzzleCell[];
 }): "possible" | "impossible" | "unknown" => {
-  const { solutionCount, searchLimitReached } = searchNonogramSolutions({ ...options, maxSolutions: 1 });
+  const { solutionCount, searchLimitReached } = searchNonogramSolutions({
+    // Check runs on the UI thread; leave the larger generation budget unchanged.
+    maxSearchNodes: 5000,
+    ...options,
+    maxSolutions: 1,
+  });
   return solutionCount > 0 ? "possible" : searchLimitReached ? "unknown" : "impossible";
 };
 
