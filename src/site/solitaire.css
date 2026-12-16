@@ -1,3 +1,9 @@
+/* The centered shared play surface cannot infer a width from an inline-size
+   container's contents. Give the board slot the available play width first. */
+.solitaire-workspace .workspace-layout-board {
+  width: 100%;
+}
+
 .cards-layout {
   container: solitaire-board / inline-size;
   min-width: 0;
