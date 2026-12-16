@@ -89,6 +89,13 @@ describe("universal workspace display composition", () => {
     expect(css).toContain('scroll-padding-block-start: calc(var(--workspace-crown-height');
   });
 
+  it("gives Solitaire's inline-size query container a non-intrinsic board width", () => {
+    const solitaire = read("../site/solitaire.css");
+    expect(solitaire).toMatch(/\.solitaire-workspace \.workspace-layout-board\s*\{[^}]*width: 100%;/);
+    expect(solitaire).toMatch(/\.cards-layout\s*\{[^}]*container: solitaire-board \/ inline-size;/);
+    expect(solitaire).toMatch(/\.solitaire-workspace \.cards-layout\s*\{[^}]*width: min\(100%, 64rem\);/);
+  });
+
   it("keeps Word Search centered in one play column across display modes", () => {
     const wordSearch = read("../site/word-search.css");
     const playRules = [...wordSearch.matchAll(/\.word-search-play\s*\{([^}]+)\}/g)];
