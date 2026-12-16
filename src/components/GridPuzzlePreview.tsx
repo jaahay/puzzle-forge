@@ -1,6 +1,6 @@
 import type { GridGeneratedPuzzle, PuzzleCell } from "../catalog/types";
 import { FILLED_NONOGRAM_CELL } from "../games/nonogram/solve";
-import { isGridAnswerCompleteAndCorrect } from "../interactions/gridChecking";
+import { canCheckNonogramMarksExactly, isGridAnswerCompleteAndCorrect } from "../interactions/gridChecking";
 import { getGridInputMode, isSelectedGridCell, type GridCellSelection } from "../interactions/gridRules";
 import { BoardViewport } from "./BoardViewport";
 import type { CompletionPresentationPhase } from "./usePuzzleCompletionPresentation";
@@ -114,6 +114,7 @@ export const GridPuzzlePreview = ({
   const isDiagonalSudoku = isSudoku && puzzle.sudokuVariation === "diagonal";
   const isZeroKillerSudoku = isSudoku && puzzle.sudokuVariation === "zero-killer";
   const isNonogram = puzzle.puzzleId === "nonogram";
+  const checksUniqueNonogramMarks = isNonogram && canCheckNonogramMarksExactly(puzzle);
   const interactionDisabled = disabled || isSudokuSolved;
   const showSudokuCompletionEffect = isSudokuSolved && completionPhase === "celebrating";
   const selectedCell = interactionDisabled ? undefined : numericSelectedCell;
@@ -196,7 +197,7 @@ export const GridPuzzlePreview = ({
 
         return (
           <button
-            aria-label={getGridCellAriaLabel(cell, killerCage)}
+            aria-label={`${getGridCellAriaLabel(cell, killerCage)}${isNonogram && cell.tone === "hint" ? (checksUniqueNonogramMarks ? ", incorrect mark" : ", mark in conflicting clue line") : ""}`}
             aria-pressed={isNonogram ? cell.value === FILLED_NONOGRAM_CELL : isSelected}
             class={cellClass}
             data-grid-cell-column={isNumericGridPuzzle ? cell.column : undefined}
@@ -237,7 +238,7 @@ export const GridPuzzlePreview = ({
         rowClueSlots={getMaxClueSlots(puzzle.clues?.rows)}
         columnClueSlots={getMaxClueSlots(puzzle.clues?.columns)}
       >
-        <section class="nonogram-board" aria-label="Nonogram puzzle with adjacent row and column clues">
+        <section class={`nonogram-board${checksUniqueNonogramMarks ? "" : " open-nonogram"}`} aria-label="Nonogram puzzle with adjacent row and column clues">
           <div class="nonogram-corner" aria-hidden="true">
             Clues
           </div>

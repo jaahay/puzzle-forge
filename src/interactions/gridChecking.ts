@@ -1,7 +1,7 @@
 import type { GridGeneratedPuzzle, PuzzleCell } from "../catalog/types";
 import { pluralize } from "../app/runtime";
 import { scoreWordGuess, wordGuessMarkToTone } from "../games/wordGuess/feedback";
-import { buildNonogramCluesFromCells, isNonogramLineFeasible, sameNonogramClue, FILLED_NONOGRAM_CELL } from "../games/nonogram/solve";
+import { assessNonogramMarkFeasibility, buildNonogramCluesFromCells, isNonogramLineFeasible, sameNonogramClue, FILLED_NONOGRAM_CELL } from "../games/nonogram/solve";
 import { cloneGridCell } from "./gridRules";
 
 export type GridCheckFeedbackTone = "progress" | "success" | "error";
@@ -70,14 +70,47 @@ const checkWordGuess = (currentPuzzle: GridGeneratedPuzzle, cells: PuzzleCell[])
   return makeGridCheckResult(nextCells, `Not solved yet. ${pluralize(currentPuzzle.height - completeGuessCount, "attempt")} remain.`, "progress");
 };
 
+export const canCheckNonogramMarksExactly = (puzzle: GridGeneratedPuzzle) =>
+  puzzle.uniqueSolution === true && puzzle.answerKey?.length === puzzle.width * puzzle.height;
+
 const checkNonogram = (currentPuzzle: GridGeneratedPuzzle, cells: PuzzleCell[]): GridCheckResult => {
-  const targetRows = currentPuzzle.clues?.rows ?? [];
-  const targetColumns = currentPuzzle.clues?.columns ?? [];
-  const actualClues = buildNonogramCluesFromCells(cells, currentPuzzle.width, currentPuzzle.height);
-  const rowMatches = Array.from({ length: currentPuzzle.height }, (_, row) => sameNonogramClue(actualClues.rows[row] ?? [], targetRows[row] ?? []));
-  const columnMatches = Array.from({ length: currentPuzzle.width }, (_, column) =>
-    sameNonogramClue(actualClues.columns[column] ?? [], targetColumns[column] ?? []),
-  );
+  const answerKey = currentPuzzle.answerKey;
+  const nextCellTone = (cell: PuzzleCell, needsAttention: boolean): PuzzleCell =>
+    cell.locked || cell.tone === "disabled" ? cell : {
+      ...cell,
+      tone: needsAttention ? "hint" : cell.value === FILLED_NONOGRAM_CELL ? "accent" : "empty",
+    };
+
+  if (isGridPuzzleSolved(currentPuzzle, cells)) {
+    return makeGridCheckResult(cells.map((cell) => nextCellTone(cell, false)), "Solved.", "success");
+  }
+
+  const isIncorrectMark = (cell: PuzzleCell) => {
+    const expected = answerKey?.[cell.row * currentPuzzle.width + cell.column];
+    return (cell.value === FILLED_NONOGRAM_CELL && expected === "") ||
+      (cell.value === "×" && expected === FILLED_NONOGRAM_CELL);
+  };
+
+  // Only a proven unique solution makes the generated answer key authoritative
+  // for identifying individual mistakes. Untouched cells are not guesses.
+  if (canCheckNonogramMarksExactly(currentPuzzle)) {
+    const incorrectCount = cells.filter((cell) => isIncorrectMark(cell)).length;
+    const nextCells = cells.map((cell) => nextCellTone(cell, isIncorrectMark(cell)));
+    if (incorrectCount > 0) {
+      return makeGridCheckResult(nextCells,
+        `${pluralize(incorrectCount, "mark")} ${incorrectCount === 1 ? "needs" : "need"} attention.`, "error");
+    }
+    return makeGridCheckResult(nextCells, "Looks good so far.", "progress");
+  }
+
+  const targetRows = currentPuzzle.clues?.rows;
+  const targetColumns = currentPuzzle.clues?.columns;
+  if (targetRows?.length !== currentPuzzle.height || targetColumns?.length !== currentPuzzle.width) {
+    return makeGridCheckResult(cells, "No checker is available for this Nonogram.", "error");
+  }
+
+  // For open puzzles, local conflicts identify lines to revisit, not
+  // necessarily which particular mark is wrong.
   const rowFeasible = Array.from({ length: currentPuzzle.height }, (_, row) =>
     isNonogramLineFeasible(
       currentPuzzle.width,
@@ -104,29 +137,25 @@ const checkNonogram = (currentPuzzle: GridGeneratedPuzzle, cells: PuzzleCell[]):
   );
   const incorrectRowCount = rowFeasible.filter((feasible) => !feasible).length;
   const incorrectColumnCount = columnFeasible.filter((feasible) => !feasible).length;
-  const nextCells = cells.map((cell): PuzzleCell => {
-    if (cell.tone === "disabled" || cell.locked) {
-      return cell;
-    }
-
-    const isFilled = cell.value === FILLED_NONOGRAM_CELL;
-    const isMarkedEmpty = cell.value === "×";
-    const crossesImpossibleLine = rowFeasible[cell.row] === false || columnFeasible[cell.column] === false;
-
-    return {
-      ...cell,
-      tone: crossesImpossibleLine && (isFilled || isMarkedEmpty)
-        ? "hint"
-        : isFilled ? "accent" : "empty",
-    };
-  });
-
-  if (rowMatches.every(Boolean) && columnMatches.every(Boolean)) {
-    return makeGridCheckResult(nextCells, "Solved. All clues match.", "success");
-  }
+  const nextCells = cells.map((cell) => nextCellTone(cell,
+    Boolean(cell.value) && (rowFeasible[cell.row] === false || columnFeasible[cell.column] === false),
+  ));
 
   if (incorrectRowCount === 0 && incorrectColumnCount === 0) {
-    return makeGridCheckResult(nextCells, "Looks good so far.", "progress");
+    // The generated grid is one known completion; only search when it cannot
+    // witness the current marks. Other completions must remain acceptable.
+    const feasibility = answerKey?.length === currentPuzzle.width * currentPuzzle.height &&
+      !cells.some(isIncorrectMark) ? "possible" : assessNonogramMarkFeasibility({
+        width: currentPuzzle.width,
+        height: currentPuzzle.height,
+        clues: { rows: targetRows, columns: targetColumns },
+        cells,
+      });
+    if (feasibility === "impossible") {
+      return makeGridCheckResult(nextCells, "No solution fits these marks.", "error");
+    }
+    return makeGridCheckResult(nextCells,
+      feasibility === "possible" ? "Looks good so far." : "No clue conflicts found; completion not verified.", "progress");
   }
 
   const incorrectClueCount = incorrectRowCount + incorrectColumnCount;

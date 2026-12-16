@@ -16,6 +16,8 @@ These mutate or inspect the puzzle being played:
 - Reset
 - puzzle-specific actions such as Draw or Auto foundation
 
+Check should distinguish an incomplete but valid position from a mistake. When multiple solutions are permitted, assess compatibility with the puzzle rules rather than treating the generator's example answer as authoritative. If validation establishes a conflict but cannot identify an individual incorrect mark, report the conflict without claiming a particular mark is wrong.
+
 ### New-puzzle actions
 
 These create another puzzle from prospective settings:
