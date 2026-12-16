@@ -10,6 +10,8 @@ type CountSolutionsOptions = {
   maxSearchNodes?: number;
 };
 
+type SearchOptions = CountSolutionsOptions & { cells?: readonly PuzzleCell[] };
+
 export const summarizeNonogramRuns = (values: boolean[]) => {
   const runs: number[] = [];
   let currentRun = 0;
@@ -97,15 +99,26 @@ export const isNonogramLineFeasible = (
   );
 };
 
-export const countNonogramSolutions = ({
+const searchNonogramSolutions = ({
   width,
   height,
   clues,
   maxSolutions = 2,
   maxSearchNodes = 30000,
-}: CountSolutionsOptions) => {
-  const rowPatterns = clues.rows.map((rowClues) => enumerateLinePatterns(width, rowClues));
-  const columnPatterns = clues.columns.map((columnClues) => enumerateLinePatterns(height, columnClues));
+  cells = [],
+}: SearchOptions) => {
+  const matchesMarks = (pattern: boolean[], marks: readonly PuzzleCell[], index: (cell: PuzzleCell) => number) =>
+    marks.every((cell) => cell.value === FILLED_NONOGRAM_CELL
+      ? pattern[index(cell)] === true
+      : cell.value === "×" ? pattern[index(cell)] === false : true);
+  const rowPatterns = clues.rows.map((rowClues, row) => {
+    const marks = cells.filter((cell) => cell.row === row);
+    return enumerateLinePatterns(width, rowClues).filter((pattern) => matchesMarks(pattern, marks, (cell) => cell.column));
+  });
+  const columnPatterns = clues.columns.map((columnClues, column) => {
+    const marks = cells.filter((cell) => cell.column === column);
+    return enumerateLinePatterns(height, columnClues).filter((pattern) => matchesMarks(pattern, marks, (cell) => cell.row));
+  });
   const initialColumnCandidates = columnPatterns.map((patterns) => patterns.map((_, index) => index));
   let solutionCount = 0;
   let visitedNodes = 0;
@@ -123,6 +136,7 @@ export const countNonogramSolutions = ({
     }
 
     for (const rowPattern of rowPatterns[row] ?? []) {
+      if (solutionCount >= maxSolutions || visitedNodes >= maxSearchNodes) break;
       const nextColumnCandidates: number[][] = [];
       let rowCanFit = true;
 
@@ -147,7 +161,27 @@ export const countNonogramSolutions = ({
 
   search(0, initialColumnCandidates);
 
-  return visitedNodes >= maxSearchNodes && solutionCount < maxSolutions ? maxSolutions : solutionCount;
+  return { solutionCount, searchLimitReached: visitedNodes >= maxSearchNodes };
+};
+
+export const countNonogramSolutions = (options: CountSolutionsOptions) => {
+  const maxSolutions = options.maxSolutions ?? 2;
+  const { solutionCount, searchLimitReached } = searchNonogramSolutions(options);
+  return searchLimitReached && solutionCount < maxSolutions ? maxSolutions : solutionCount;
+};
+
+// An unfinished open puzzle can have many valid completions. Distinguish a
+// proven contradiction from a search that simply ran out of its node budget.
+export const assessNonogramMarkFeasibility = (options: Omit<CountSolutionsOptions, "maxSolutions"> & {
+  cells: readonly PuzzleCell[];
+}): "possible" | "impossible" | "unknown" => {
+  const { solutionCount, searchLimitReached } = searchNonogramSolutions({
+    // Check runs on the UI thread; leave the larger generation budget unchanged.
+    maxSearchNodes: 5000,
+    ...options,
+    maxSolutions: 1,
+  });
+  return solutionCount > 0 ? "possible" : searchLimitReached ? "unknown" : "impossible";
 };
 
 export const hasUniqueNonogramSolution = (options: Omit<CountSolutionsOptions, "maxSolutions">) =>

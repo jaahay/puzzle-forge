@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { isNonogramLineFeasible } from "./solve";
+import { assessNonogramMarkFeasibility, isNonogramLineFeasible } from "./solve";
 
 describe("Nonogram positive and negative clue feasibility", () => {
   it("accepts player deductions consistent with a clue arrangement", () => {
@@ -17,5 +17,13 @@ describe("Nonogram positive and negative clue feasibility", () => {
     expect(isNonogramLineFeasible(4, [1], [], [-1])).toBe(false);
     expect(isNonogramLineFeasible(4, [1], [], [4])).toBe(false);
     expect(isNonogramLineFeasible(4, [1], [5])).toBe(false);
+  });
+});
+
+describe("Nonogram whole-board feasibility", () => {
+  const options = { width: 2, height: 2, clues: { rows: [[1], [1]], columns: [[1], [1]] }, cells: [] };
+  it("does not confuse a search limit with proof that a board is solvable or impossible", () => {
+    expect(assessNonogramMarkFeasibility({ ...options, maxSearchNodes: 1 })).toBe("unknown");
+    expect(assessNonogramMarkFeasibility(options)).toBe("possible");
   });
 });
