@@ -1,13 +1,12 @@
-import type { CardStack, PlayingCard } from "../catalog/types";
+import type { CardStack } from "../catalog/types";
 import {
   canMoveToFoundation,
   canMoveToTableau,
   canSelectWasteCard,
   canSelectFromStack,
   findFoundationIndexForCard,
-  getTopCard,
+  getVisibleWasteStartIndex,
   isTableauRun,
-  rankValues,
   revealTopTableauCard,
   type CardSelection,
   type CardSelectionRules,
@@ -174,76 +173,46 @@ export const moveSingleCardToFoundationInStacks = (
   };
 };
 
-// An ace or two no longer needs to support tableau building; for higher
-// ranks, keep the card available until both opposite-color foundations
-// contain the next-lower rank. This is a conservative tableau heuristic,
-// not a guarantee that a deal can be won (particularly in Draw 3).
-const isConservativeFoundationMove = (card: PlayingCard, stacks: CardStack[]): boolean => {
-  const rank = rankValues[card.rank];
-  if (rank <= 2) return true;
-  return stacks.filter((stack) => {
-    if (stack.role !== "foundation") return false;
-    const top = getTopCard(stack);
-    return top && top.color !== card.color && rankValues[top.rank] >= rank - 1;
-  }).length === 2;
+// A deliberate batch command uses the same legality rules as an individual
+// foundation move. It is not a strategy recommendation or a solver.
+const moveNextCardToFoundation = (stacks: CardStack[], rules: CardSelectionRules): SolitaireMoveResult | null => {
+  for (const stack of stacks) {
+    if ((stack.role !== "tableau" && stack.role !== "waste") || stack.cards.length === 0) continue;
+
+    const firstIndex = stack.role === "waste" && rules.wasteMode === "relaxed"
+      ? getVisibleWasteStartIndex(stack, rules)
+      : stack.cards.length - 1;
+    for (let index = stack.cards.length - 1; index >= firstIndex; index -= 1) {
+      const result = moveSingleCardToFoundationInStacks(stacks, stack, index, rules);
+      if (result.didMove) return result;
+    }
+  }
+  return null;
 };
 
-export const autoMoveToFoundationsInStacks = (stacks: CardStack[]): SolitaireMoveResult => {
+export const autoMoveToFoundationsInStacks = (
+  stacks: CardStack[],
+  rules: CardSelectionRules = {},
+): SolitaireMoveResult => {
   let nextStacks = stacks;
   let movedCardCount = 0;
-  let lastMovedLabel = "";
+  let lastMessage = "";
 
   while (true) {
-    const sourceIndex = nextStacks.findIndex((stack) => {
-      const topCard = getTopCard(stack);
-      return (
-        (stack.role === "waste" || stack.role === "tableau") &&
-        Boolean(topCard?.faceUp) &&
-        topCard !== undefined &&
-        findFoundationIndexForCard(topCard, nextStacks) >= 0 &&
-        isConservativeFoundationMove(topCard, nextStacks)
-      );
-    });
-
-    if (sourceIndex < 0) {
-      break;
-    }
-
-    const source = nextStacks[sourceIndex];
-    const movingCard = getTopCard(source);
-
-    if (!movingCard) {
-      break;
-    }
-
-    const foundationIndex = findFoundationIndexForCard(movingCard, nextStacks);
-    const foundation = nextStacks[foundationIndex];
-
-    if (!foundation) {
-      break;
-    }
-
-    const sourceCards = source.cards.slice(0, -1);
-    const nextSource = source.role === "tableau" ? revealTopTableauCard({ ...source, cards: sourceCards }) : { ...source, cards: sourceCards };
-    const nextFoundation = { ...foundation, cards: [...foundation.cards, movingCard] };
-
-    nextStacks = [...nextStacks];
-    nextStacks[sourceIndex] = nextSource;
-    nextStacks[foundationIndex] = nextFoundation;
+    const result = moveNextCardToFoundation(nextStacks, rules);
+    if (!result) break;
+    nextStacks = result.stacks;
     movedCardCount += 1;
-    lastMovedLabel = movingCard.code;
+    lastMessage = result.message;
   }
 
   if (movedCardCount === 0) {
-    return { stacks, message: "No automatic foundation moves available. Other legal moves may remain." };
+    return { stacks, message: "No legal foundation moves available." };
   }
 
   return {
     stacks: nextStacks,
-    message:
-      movedCardCount === 1
-        ? `Auto-moved ${lastMovedLabel} to a foundation.`
-        : `Auto-moved ${movedCardCount} cards to foundations.`,
+    message: movedCardCount === 1 ? lastMessage : `Auto-moved ${movedCardCount} cards to foundations.`,
     didMove: true,
     moveCountDelta: movedCardCount,
     autoMoveCountDelta: movedCardCount,

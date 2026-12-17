@@ -242,7 +242,7 @@ export const useSolitaireController = ({ onStatusMessage, solitaireVariation }: 
     if (!cardStacks) return;
 
     const workingStacks = cardStacks.map(cloneStack);
-    const result = autoMoveToFoundationsInStacks(workingStacks);
+    const result = autoMoveToFoundationsInStacks(workingStacks, solitaireVariation);
     commitStackUpdate(workingStacks, { ...result, statsDelta: moveResultStatsDelta(result) }, { clearSelection: true });
   };
 
