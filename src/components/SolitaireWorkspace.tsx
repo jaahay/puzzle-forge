@@ -117,9 +117,9 @@ export const SolitaireWorkspace = ({
       <CardPuzzlePreview
         stacks={cardStacks}
         selectedCard={selectedCard}
-        stats={solitaireStats}
         stockAction={stockAction}
-        toolbar={actionControls}
+        toolbar={isSolved ? undefined : actionControls}
+        footer={isSolved ? actionControls : undefined}
         variation={solitairePuzzle.solitaireVariation}
         disabled={isSolved || isGenerating}
         onCardClick={onCardClick}

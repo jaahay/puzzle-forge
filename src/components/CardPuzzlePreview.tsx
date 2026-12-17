@@ -12,13 +12,6 @@ import {
   type CardSelection,
 } from "../interactions/cardRules";
 
-type SolitaireStats = {
-  moveCount: number;
-  drawCount: number;
-  recycleCount: number;
-  autoMoveCount: number;
-};
-
 type LastCardClick = {
   stackId: string;
   cardIndex: number;
@@ -247,9 +240,9 @@ const renderCardStack = ({ stack, stacks, selectedCard, variation, disabled, las
 type CardPuzzlePreviewProps = {
   stacks: CardStack[];
   selectedCard: CardSelection | null;
-  stats: SolitaireStats;
   stockAction: SolitaireStockAction;
   toolbar?: ComponentChildren;
+  footer?: ComponentChildren;
   variation?: SolitaireVariation;
   disabled?: boolean;
   onCardClick: (stack: CardStack, cardIndex: number) => void;
@@ -260,9 +253,9 @@ type CardPuzzlePreviewProps = {
 export const CardPuzzlePreview = ({
   stacks,
   selectedCard,
-  stats,
   stockAction,
   toolbar,
+  footer,
   variation = defaultSolitaireVariation,
   disabled = false,
   onCardClick,
@@ -298,7 +291,6 @@ export const CardPuzzlePreview = ({
         <div class="solitaire-summary-metrics">
           <span aria-label={`${foundationCardCount} of 52 cards on foundations`}>♣ {foundationCardCount}/52</span>
           <span aria-label={`${hiddenTableauCardCount} hidden tableau cards`}>◐ {hiddenTableauCardCount}</span>
-          <span aria-label={`${stats.moveCount} moves`}>↻ {stats.moveCount}</span>
         </div>
       </div>
       <div class="card-board-top-row">
@@ -306,6 +298,7 @@ export const CardPuzzlePreview = ({
         <div class="card-row foundation-row">{foundations.map(renderStack)}</div>
       </div>
       <div class="card-row tableau-row">{tableau.map(renderStack)}</div>
+      {footer}
     </div>
   );
 };

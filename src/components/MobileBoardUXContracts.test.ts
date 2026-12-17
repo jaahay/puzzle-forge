@@ -6,12 +6,20 @@ const read = (path: string) => readFileSync(new URL(path, import.meta.url), "utf
 describe("mobile board composition", () => {
   it("fits all seven Solitaire tableau columns without required horizontal scrolling", () => {
     const css = read("../site/solitaire.css");
-    const compact = css.slice(css.indexOf("@container solitaire-board (max-width: 58.75rem)"), css.indexOf("@container solitaire-board (max-width: 43.75rem)"));
-    expect(compact).toContain("grid-template-columns: repeat(7, minmax(0, 1fr));");
-    expect(compact).toContain("overflow-x: visible;");
-    expect(compact).toContain(".tableau-row .card-stack");
-    expect(compact).not.toContain("min-width: 37rem;");
-    expect(compact).not.toContain("min-width: 29rem;");
+    expect(css).toMatch(/\.card-board-top-row,\s*\.tableau-row\s*\{\s*grid-template-columns: repeat\(7, minmax\(0, 1fr\)\);/);
+    expect(css).toMatch(/\.stock-row\s*\{[^}]*grid-column: span 3;/);
+    expect(css).toMatch(/\.foundation-row\s*\{[^}]*grid-column: span 4;/);
+    expect(css).toMatch(/\.waste\s*\{[^}]*grid-column: span 2;/);
+    expect(css).not.toContain("overflow-x: auto;");
+  });
+
+  it("keeps the completion controls below the cards and omits the live move counter", () => {
+    const board = read("./CardPuzzlePreview.tsx");
+    const workspace = read("./SolitaireWorkspace.tsx");
+    expect(workspace).toContain("toolbar={isSolved ? undefined : actionControls}");
+    expect(workspace).toContain("footer={isSolved ? actionControls : undefined}");
+    expect(board.indexOf('class="card-row tableau-row"')).toBeLessThan(board.indexOf("{footer}"));
+    expect(board).not.toContain("stats.moveCount");
   });
 
   it("uses the configured Word Guess column count and exposes consistency outside analysis", () => {
