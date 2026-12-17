@@ -18,7 +18,7 @@
 }
 
 .stock-row {
-  grid-template-columns: repeat(2, minmax(6rem, 1fr));
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
 }
 
 .foundation-row {
@@ -190,7 +190,7 @@
 
 .card-board-top-row {
   display: grid;
-  grid-template-columns: minmax(10rem, 0.55fr) minmax(16rem, 1fr);
+  grid-template-columns: minmax(0, 3fr) minmax(0, 4fr);
   gap: 0.75rem;
   align-items: start;
 }
@@ -215,20 +215,20 @@
   display: flex;
   align-items: stretch;
   justify-content: flex-start;
-  min-width: 6.65rem;
-  padding-right: 1.2rem;
+  min-width: 0;
+  gap: 0;
 }
 
 .waste .playing-card {
   position: relative;
-  flex: 0 0 clamp(3rem, 6vw, 3.85rem);
+  flex: 0 0 48%;
   min-width: 0;
   box-shadow: 0 0.55rem 1.2rem rgba(15, 23, 42, 0.2);
   transition: transform 160ms ease, opacity 160ms ease, box-shadow 160ms ease;
 }
 
 .waste .playing-card + .playing-card {
-  margin-left: -1.3rem;
+  margin-left: -24%;
 }
 
 .waste .playing-card:nth-child(1) {
@@ -344,11 +344,11 @@
     min-width: 0;
   }
 
-  /* Six top slots and seven tableau columns fit compact play widths;
-     card overlap remains vertical rather than introducing horizontal scrolling. */
+  /* Reserve two card widths for the waste fan, leaving room for all
+     seven tableau columns without horizontal scrolling. */
   .card-board-top-row {
     min-width: 0;
-    grid-template-columns: minmax(0, 2fr) minmax(0, 4fr);
+    grid-template-columns: minmax(0, 3fr) minmax(0, 4fr);
     gap: 0.28rem;
   }
 
@@ -356,10 +356,6 @@
   .foundation-row {
     min-width: 0;
     gap: 0.18rem;
-  }
-
-  .stock-row {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .foundation-row {
@@ -390,19 +386,6 @@
     min-height: 0;
   }
 
-  .waste .playing-card-list {
-    min-width: 0;
-    padding-right: 0;
-  }
-
-  .waste .playing-card {
-    flex: 0 0 72%;
-  }
-
-  .waste .playing-card + .playing-card {
-    margin-left: -59%;
-  }
-
   .tableau .playing-card-list {
     grid-auto-rows: clamp(0.75rem, 2vw, 1rem);
     padding-bottom: clamp(3.5rem, 12vw, 5rem);
@@ -420,7 +403,12 @@
   }
 
   .card-corner {
-    font-size: clamp(0.58rem, 2cqw, 0.72rem);
+    font-size: clamp(0.65rem, 2cqw, 0.72rem);
+  }
+
+  .tableau .card-corner {
+    grid-auto-flow: column;
+    gap: 0.1rem;
   }
 
   .card-corner-top {
