@@ -13,6 +13,16 @@ describe("mobile board composition", () => {
     expect(css).not.toContain("overflow-x: auto;");
   });
 
+  it("uses the available mobile width and compacts hidden cards without clipping tall stacks", () => {
+    const workspace = read("./SolitaireWorkspace.tsx");
+    const css = read("../site/solitaire.css");
+    expect(workspace).toContain("puzzle-panel solitaire-board-panel");
+    expect(css).toMatch(/\.solitaire-workspace \.solitaire-board-panel\s*\{[^}]*padding: 0;[^}]*overflow: visible;/);
+    expect(css).toMatch(/\.tableau \.playing-card\.face-down \+ \.playing-card\s*\{[^}]*var\(--tableau-hidden-step\)/);
+    expect(css).toContain("--tableau-hidden-step: 0.65rem;");
+    expect(css).toMatch(/@media \(orientation: landscape\) and \(max-height: 32rem\)\s*\{\s*\.solitaire-workspace \.cards-layout\s*\{[^}]*width: min\(100%, clamp\(23rem, 125dvh, 39rem\)\);/);
+  });
+
   it("keeps the completion controls below the cards and omits the live move counter", () => {
     const board = read("./CardPuzzlePreview.tsx");
     const workspace = read("./SolitaireWorkspace.tsx");
@@ -22,6 +32,19 @@ describe("mobile board composition", () => {
     expect(board).not.toContain("stats.moveCount");
     expect(board).not.toContain("toolbar");
     expect(board).not.toContain("footer");
+  });
+
+  it("uses the same primary and secondary action row for Sudoku and Solitaire", () => {
+    for (const workspace of [read("./SudokuWorkspace.tsx"), read("./SolitaireWorkspace.tsx")]) {
+      expect(workspace).toContain('class="gameplay-primary-secondary-actions"');
+      expect(workspace).toContain('class="gameplay-primary-action"');
+      expect(workspace).toContain('class="gameplay-secondary-action"');
+    }
+    const css = read("../site/workspace-hierarchy.css");
+    expect(css).toMatch(/\.gameplay-primary-secondary-actions\s*\{[^}]*align-items: stretch;/);
+    expect(css).toMatch(/\.gameplay-primary-secondary-actions \.gameplay-primary-action\s*\{[^}]*background: linear-gradient\(180deg, #bae6fd, #7dd3fc\);/);
+    expect(css).toMatch(/\.gameplay-primary-secondary-actions \.gameplay-secondary-action\s*\{[^}]*background: linear-gradient\(180deg, #365f8c, #254569\);/);
+    expect(css.slice(css.indexOf("@media (max-width: 700px)"))).toMatch(/\.gameplay-primary-secondary-actions button,\s*\.nonogram-current-actions button\s*\{[^}]*flex: 1 1 0;[^}]*min-width: 0;/);
   });
 
   it("uses the configured Word Guess column count and exposes consistency outside analysis", () => {

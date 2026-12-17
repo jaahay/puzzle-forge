@@ -212,6 +212,7 @@
    No fixed bottom padding is required, even for an empty tableau. */
 .tableau .playing-card-list {
   --tableau-step: calc(clamp(0.95rem, 2.35vw, 1.42rem) + 0.28rem);
+  --tableau-hidden-step: var(--tableau-step);
   display: flex;
   flex-direction: column;
   gap: 0;
@@ -225,8 +226,12 @@
   margin-top: calc(var(--tableau-step) - 100% / 0.72);
 }
 
+.tableau .playing-card.face-down + .playing-card {
+  margin-top: calc(var(--tableau-hidden-step) - 100% / 0.72);
+}
+
 .tableau .playing-card.face-down + .playing-card.face-up {
-  margin-top: calc(var(--tableau-step) - 100% / 0.72 + 0.15rem);
+  margin-top: calc(var(--tableau-hidden-step) - 100% / 0.72 + 0.15rem);
 }
 
 .playing-card.face-up {
@@ -345,5 +350,40 @@
   }
   .tableau .playing-card-list {
     --tableau-step: calc(clamp(0.85rem, 2.7dvh, 1.25rem) + 0.28rem);
+  }
+}
+
+/* Use the play column directly on phones and short landscape displays.
+   Hidden cards need less exposed space than selectable face-up cards. */
+@media (max-width: 700px), (orientation: landscape) and (max-height: 32rem) {
+  .solitaire-workspace .solitaire-board-panel {
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+  }
+
+  .solitaire-workspace .cards-layout {
+    gap: 0.55rem;
+  }
+
+  .card-row,
+  .card-board-top-row {
+    --card-column-gap: clamp(0.25rem, 1.1cqw, 0.5rem);
+  }
+
+  .tableau .playing-card-list {
+    --tableau-hidden-step: 0.65rem;
+  }
+}
+
+/* Avoid enormous cards on a short, wide viewport. Preserve a readable
+   minimum and let exceptionally long runs scroll rather than clipping them. */
+@media (orientation: landscape) and (max-height: 32rem) {
+  .solitaire-workspace .cards-layout {
+    width: min(100%, clamp(23rem, 125dvh, 39rem));
+  }
+
+  .tableau .playing-card-list {
+    --tableau-step: clamp(1rem, 3.6cqw, 1.18rem);
   }
 }

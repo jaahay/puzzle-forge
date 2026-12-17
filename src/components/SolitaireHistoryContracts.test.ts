@@ -41,7 +41,9 @@ describe("Solitaire shared history integration", () => {
 
     expect(workspaceSource).not.toContain("Undo Solitaire move");
     expect(workspaceSource).not.toContain("Redo Solitaire move");
-    expect(actionControls).toContain('class="puzzle-actions"');
+    expect(actionControls).toContain('class="gameplay-primary-secondary-actions"');
+    expect(actionControls).toContain('class="gameplay-primary-action" type="button" onClick={onAutoMoveToFoundations}');
+    expect(actionControls).toContain('class="gameplay-secondary-action" type="button" onClick={() => onReset()}');
     expect(actionControls).toContain("onAutoMoveToFoundations");
     expect(actionControls).toContain('title="Move all currently legal cards to foundations"');
     expect(actionControls).toContain(">Auto-move to foundations</button>");

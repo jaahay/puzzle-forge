@@ -114,9 +114,9 @@ export const SolitaireWorkspace = ({
       onNextPuzzle={() => onNewPuzzle()}
     />
   ) : (
-    <div class="puzzle-actions" aria-label="Solitaire controls">
-      <button type="button" onClick={onAutoMoveToFoundations} title="Move all currently legal cards to foundations" disabled={isGenerating}>Auto-move to foundations</button>
-      <button type="button" onClick={() => onReset()} disabled={isGenerating}>Reset</button>
+    <div class="gameplay-primary-secondary-actions" aria-label="Solitaire controls">
+      <button class="gameplay-primary-action" type="button" onClick={onAutoMoveToFoundations} title="Move all currently legal cards to foundations" disabled={isGenerating}>Auto-move to foundations</button>
+      <button class="gameplay-secondary-action" type="button" onClick={() => onReset()} disabled={isGenerating}>Reset</button>
     </div>
   );
 
@@ -130,7 +130,7 @@ export const SolitaireWorkspace = ({
   const board = solitairePuzzle && cardStacks ? (
     <section
       key={puzzleArrivalIdentity ?? undefined}
-      class={`puzzle-panel${isPuzzleArriving ? " puzzle-arrival" : ""}`}
+      class={`puzzle-panel solitaire-board-panel${isPuzzleArriving ? " puzzle-arrival" : ""}`}
       aria-label="Generated puzzle preview"
       inert={isGenerating}
       ref={boardRef}
