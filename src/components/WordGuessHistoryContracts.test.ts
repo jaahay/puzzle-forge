@@ -18,8 +18,8 @@ describe("Word Guess history integration", () => {
 
     expect(submitIndex).toBeGreaterThan(-1);
     expect(commitIndex).toBeGreaterThan(submitIndex);
-    expect(gameSource.slice(0, submitIndex)).toContain("if (!isValidWordGuess(guess, wordBank))");
-    expect(gameSource.slice(0, submitIndex)).toContain("if (hardMode && submittedGuesses.length > 0");
+    expect(gameSource.slice(0, submitIndex)).toContain("getWordGuessRejection(guess, answer, submittedGuesses, wordBank, hardMode)");
+    expect(gameSource.slice(0, submitIndex)).toMatch(/if \(rejectionMessage\) \{[\s\S]*?return;/);
   });
 
   it("does not manufacture reversible submitted guesses while restoring saved progress", () => {

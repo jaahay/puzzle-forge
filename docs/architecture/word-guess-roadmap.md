@@ -48,7 +48,7 @@ That means it is not primarily a solver workbench. Analysis should support playe
 - Make the answer bank feel curated enough for daily use.
 - Accept a broad set of ordinary, valid English guesses; keep the answer list selectively familiar and substantially smaller.
 - Preserve deterministic answer selection by seed and word length.
-- Show or record a clear difficulty label based on the generated answer or analysis metrics.
+- A future difficulty estimate must reflect the selected puzzle and attempt allowance, not merely the average effectiveness of one opening guess across the entire bank.
 - Avoid surprising obscure answers in the default daily path.
 
 ### Implementation notes
@@ -62,8 +62,8 @@ That means it is not primarily a solver workbench. Analysis should support playe
 
 - Same seed and dimensions produce the same answer.
 - Default 5-letter play uses curated answers while ordinary correct guesses are not rejected due to a tiny hard-coded bank.
-- Difficulty label is stable for a given generated puzzle.
-- Tests cover deterministic generation and difficulty classification.
+- Opening-guess statistics describe the vocabulary bank, not the difficulty of the current answer.
+- Tests cover deterministic generation and candidate analysis.
 
 ## Phase 2: Completion feedback and analysis summary
 
@@ -74,7 +74,6 @@ After a game ends, show a compact summary such as:
 - solved/lost status;
 - guess count;
 - answer;
-- difficulty label;
 - candidate reduction summary or best-starter note;
 - share action.
 
@@ -132,7 +131,7 @@ Automated:
 
 - Preserve duplicate-letter scoring tests.
 - Preserve reducer win/loss and invalid-word tests.
-- Add tests for any new difficulty labels or word-bank selection behavior.
+- Add tests for submission feedback, any new difficulty model or word-bank selection behavior.
 - Add tests for any new post-game share/history formatter.
 
 Manual QA:

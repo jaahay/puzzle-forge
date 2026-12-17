@@ -6,19 +6,13 @@ import type { WorkspaceProgressReport } from "../app/abandonmentPolicy";
 import { getWordGuessAnalysis } from "../games/wordGuess/analysis";
 import { scoreWordGuess } from "../games/wordGuess/feedback";
 import { readWordGuessProgress, writeWordGuessProgress, type WordGuessProgressStatus } from "../games/wordGuess/progress";
+import { getWordGuessRejection } from "../games/wordGuess/state";
 import { formatWordGuessShareText } from "../games/wordGuess/share";
 import { AlphabeticKeypad } from "./AlphabeticKeypad";
 import { isPuzzleModalOpen, shouldHandlePuzzleShortcut } from "../interactions/keyboardOwnership";
-import { isValidWordGuess, isWordGuessAnswer, loadWordGuessBank, normalizeWordGuessWord, type WordGuessWordBank } from "../games/wordGuess/words";
+import { isWordGuessAnswer, loadWordGuessBank, normalizeWordGuessWord, type WordGuessWordBank } from "../games/wordGuess/words";
 import { PuzzleTerminalDock } from "./PuzzleTerminalDock";
 import { usePuzzleShareProgress } from "./PuzzleShare";
-
-const difficultyLabels = {
-  gentle: "Gentle",
-  steady: "Steady",
-  sharp: "Sharp",
-  severe: "Severe",
-} as const;
 
 const markRank = {
   absent: 1,
@@ -98,7 +92,7 @@ export const getWordGuessActionPresentation = (status: WordGuessProgressStatus, 
 });
 
 const formatRemainingAttempts = (count: number) =>
-  `${count} ${count === 1 ? "attempt" : "attempts"} remain.`;
+  `${count} ${count === 1 ? "attempt remains" : "attempts remain"}.`;
 
 export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSubmitGuess, onCommitCurrentGuess, onReset, onNewPuzzle, onProgressChange, disabled = false }: WordGuessGameProps) => {
   const answer = puzzle.answerKey?.join("").toUpperCase() ?? "";
@@ -126,13 +120,17 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
   const rows = useMemo(() => getRows(cells, puzzle.height), [cells, puzzle.height]);
   const [submittedRows, setSubmittedRows] = useState(0);
   const [status, setStatus] = useState<WordGuessProgressStatus>("playing");
-  const [message, setMessage] = useState(`Type a ${puzzle.width}-letter word.`);
+  const [rejection, setRejection] = useState<{ row: number; guess: string; hardMode: boolean; message: string } | null>(null);
   const [hardMode, setHardMode] = useState(false);
   const restoredPuzzleId = useRef<string | null>(null);
   const skipNextSave = useRef(false);
   const activeRow = status === "playing" ? submittedRows : -1;
-  const rowGuesses = rows.map(getGuess);
-  const submittedGuesses = rowGuesses.slice(0, submittedRows).filter((guess) => guess.length === puzzle.width);
+  const rowGuesses = useMemo(() => rows.map(getGuess), [rows]);
+  const submittedGuesses = useMemo(() => rowGuesses.slice(0, submittedRows).filter((guess) => guess.length === puzzle.width), [rowGuesses, submittedRows, puzzle.width]);
+  const message = status === "won" ? `Solved in ${submittedRows}/${puzzle.height}.`
+    : status === "lost" ? `No match. The word was ${answer}.`
+    : rejection && rejection.row === activeRow && rejection.guess === rowGuesses[activeRow] && rejection.hardMode === hardMode
+      ? rejection.message : formatRemainingAttempts(puzzle.height - submittedRows);
   const submittedGuessKey = submittedGuesses.join("|");
   const analysis = useMemo(() => solverOpen && wordBank ? getWordGuessAnalysis(answer, submittedGuesses, wordBank) : null, [answer, submittedGuessKey, wordBank, solverOpen]);
   const letterMarks = useMemo(() => getLetterMarks(answer, submittedGuesses), [answer, submittedGuessKey]);
@@ -151,7 +149,7 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
     skipNextSave.current = true;
     setSubmittedRows(0);
     setStatus("playing");
-    setMessage(`Type a ${puzzle.width}-letter word.`);
+    setRejection(null);
     setHardMode(false);
 
     const saved = readWordGuessProgress(puzzle.id, puzzle.checksum);
@@ -181,15 +179,6 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
 
       setSubmittedRows(restoredSubmittedRows);
       setStatus(saved.status);
-      setMessage(
-        saved.status === "won"
-          ? `Solved in ${restoredSubmittedRows}/${puzzle.height}.`
-          : saved.status === "lost"
-            ? `No match. The word was ${answer}.`
-            : restoredSubmittedRows > 0
-              ? formatRemainingAttempts(puzzle.height - restoredSubmittedRows)
-              : `Type a ${puzzle.width}-letter word.`,
-      );
     }
 
     window.setTimeout(() => {
@@ -212,7 +201,7 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
       currentInput: currentInput || undefined,
       status,
     });
-  }, [puzzle.id, puzzle.height, puzzle.width, rowGuesses, status, submittedGuesses, submittedRows]);
+  }, [puzzle.id, puzzle.checksum, puzzle.height, puzzle.width, rowGuesses, status, submittedGuesses, submittedRows]);
 
   useEffect(() => {
     onProgressChange?.({
@@ -229,25 +218,13 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
     const rowCells = rows[activeRow] ?? [];
     const guess = getGuess(rowCells);
 
-    if (guess.length !== puzzle.width) {
-      setMessage(`Enter ${puzzle.width} letters before submitting.`);
+    const rejectionMessage = getWordGuessRejection(guess, answer, submittedGuesses, wordBank, hardMode);
+    if (rejectionMessage) {
+      setRejection({ row: activeRow, guess, hardMode, message: rejectionMessage });
       return;
     }
 
-    if (!isValidWordGuess(guess, wordBank)) {
-      setMessage(`${guess} is not in the ${wordBank.length}-letter word list.`);
-      return;
-    }
-
-    if (hardMode && submittedGuesses.length > 0 && submittedGuesses.some((previous) => {
-      const required = scoreWordGuess(answer, previous);
-      const hypothetical = scoreWordGuess(guess, previous);
-      return required.some((mark, index) => mark !== hypothetical[index]);
-    })) {
-      setMessage(`Hard mode: ${guess} is ruled out by previous feedback.`);
-      return;
-    }
-
+    setRejection(null);
     onSubmitGuess();
     onCommitCurrentGuess();
 
@@ -260,7 +237,6 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
     if (won || lost) boardShell.current?.focus({ preventScroll: true });
     setSubmittedRows(nextSubmittedRows);
     setStatus(won ? "won" : lost ? "lost" : "playing");
-    setMessage(won ? `Solved in ${nextSubmittedRows}/${puzzle.height}.` : lost ? `No match. The word was ${answer}.` : formatRemainingAttempts(puzzle.height - nextSubmittedRows));
   };
 
   const boardShell = useRef<HTMLDivElement>(null);
@@ -280,7 +256,7 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
     }
 
     onCellInput(nextCell, letter);
-    setMessage(`Type a ${puzzle.width}-letter word.`);
+    setRejection(null);
   };
 
   const backspace = () => {
@@ -294,25 +270,25 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
 
     if (previousCell) {
       onCellInput(previousCell, "");
+      setRejection(null);
     }
-
   };
 
   const resetGame = () => {
     onReset(() => {
       skipNextSave.current = true;
-    setSubmittedRows(0);
-    setStatus("playing");
-    setMessage(`Type a ${puzzle.width}-letter word.`);
-    setHardMode(false);
-    writeWordGuessProgress({
-      puzzleId: puzzle.id,
-      baselineChecksum: puzzle.checksum,
-      wordLength: puzzle.width,
-      maxGuesses: puzzle.height,
-      guesses: [],
-      status: "playing",
-    });
+      setSubmittedRows(0);
+      setStatus("playing");
+      setRejection(null);
+      setHardMode(false);
+      writeWordGuessProgress({
+        puzzleId: puzzle.id,
+        baselineChecksum: puzzle.checksum,
+        wordLength: puzzle.width,
+        maxGuesses: puzzle.height,
+        guesses: [],
+        status: "playing",
+      });
       window.setTimeout(() => {
         skipNextSave.current = false;
       }, 0);
@@ -437,7 +413,7 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
         />
       ) : (
         <div class="word-guess-actions">
-          <button type="button" onClick={submitGuess} disabled={disabled || !dictionaryReady}>
+          <button type="button" onClick={() => { focusBoard(); submitGuess(); }} disabled={disabled || !dictionaryReady}>
             Submit
           </button>
           <button type="button" onClick={resetGame} disabled={disabled || incompatibleAnswer}>
@@ -461,14 +437,10 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
             <strong>{analysis.candidateCount}</strong>
             <span>possible answer{analysis.candidateCount === 1 ? "" : "s"}</span>
           </div>
-          <div>
-            <strong>{difficultyLabels[analysis.difficultyBand]}</strong>
-            <span>difficulty estimate</span>
-          </div>
-          <div>
+          {submittedRows === 0 ? <div>
             <strong>{analysis.bestStarter.guess || "—"}</strong>
-            <span>suggested starter</span>
-          </div>
+            <span>suggested first guess</span>
+          </div> : null}
         </div>
 
         {analysis.steps.length > 0 ? (
