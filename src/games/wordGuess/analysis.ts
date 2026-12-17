@@ -14,14 +14,11 @@ export type WordGuessStarterRank = {
   worstBucket: number;
 };
 
-export type WordGuessDifficultyBand = "gentle" | "steady" | "sharp" | "severe";
-
 export type WordGuessAnalysis = {
   candidateCount: number;
   currentCandidates: string[];
   steps: WordGuessCandidateStep[];
   bestStarter: WordGuessStarterRank;
-  difficultyBand: WordGuessDifficultyBand;
 };
 
 const getPatternKey = (answer: string, guess: string) => scoreWordGuess(answer, guess).join("");
@@ -67,26 +64,6 @@ export const getBestWordGuessStarter = (bank: WordGuessWordBank): WordGuessStart
   worstBucket: bank.starter.worstBucket,
 });
 
-export const getWordGuessDifficultyBand = (bestStarter: WordGuessStarterRank, bank: WordGuessWordBank): WordGuessDifficultyBand => {
-  const answerCount = Math.max(1, bank.answers.length);
-  const averageRatio = bestStarter.averageRemaining / answerCount;
-  const worstRatio = bestStarter.worstBucket / answerCount;
-
-  if (averageRatio <= 0.18 && worstRatio <= 0.35) {
-    return "gentle";
-  }
-
-  if (averageRatio <= 0.3 && worstRatio <= 0.5) {
-    return "steady";
-  }
-
-  if (averageRatio <= 0.45 && worstRatio <= 0.68) {
-    return "sharp";
-  }
-
-  return "severe";
-};
-
 export const getWordGuessAnalysis = (answer: string, guesses: readonly string[], bank: WordGuessWordBank): WordGuessAnalysis => {
   const { candidates: currentCandidates, steps } = analyzeCandidates(answer, guesses, bank);
   const bestStarter = getBestWordGuessStarter(bank);
@@ -96,6 +73,5 @@ export const getWordGuessAnalysis = (answer: string, guesses: readonly string[],
     currentCandidates,
     steps,
     bestStarter,
-    difficultyBand: getWordGuessDifficultyBand(bestStarter, bank),
   };
 };

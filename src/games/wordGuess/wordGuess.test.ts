@@ -1,11 +1,11 @@
 import { describe, expect, it, vi } from "vitest";
 import { readFileSync } from "node:fs";
-import { getWordGuessAnalysis, getWordGuessCandidateSteps, getWordGuessCandidates, getWordGuessDifficultyBand, rankWordGuessStarter } from "./analysis";
+import { getWordGuessAnalysis, getWordGuessCandidateSteps, getWordGuessCandidates, rankWordGuessStarter } from "./analysis";
 import { getWordGuessDailyLabel, getWordGuessDailySeed } from "./daily";
 import { scoreWordGuess, wordGuessMarkToEmoji } from "./feedback";
 import { readWordGuessProgress, writeWordGuessProgress } from "./progress";
 import { formatWordGuessShareText } from "./share";
-import { createWordGuessState, reduceWordGuess } from "./state";
+import { createWordGuessState, getWordGuessRejection, reduceWordGuess } from "./state";
 import { isValidWordGuess, isWordGuessAnswer, loadWordGuessBank, parseWordGuessBank, type WordGuessWordBank } from "./words";
 
 const makeTinyBank = (): WordGuessWordBank => ({
@@ -105,14 +105,13 @@ describe("Word Guess analysis", () => {
     ]);
   });
 
-  it("ranks starters and returns a difficulty band", () => {
+  it("ranks the first guess against the bank", () => {
     const bank = makeTinyBank();
     const rank = rankWordGuessStarter("SLATE", bank);
     const analysis = getWordGuessAnalysis("CRANE", [], bank);
 
     expect(rank.guess).toBe("SLATE");
     expect(rank.averageRemaining).toBeGreaterThan(0);
-    expect(["gentle", "steady", "sharp", "severe"]).toContain(getWordGuessDifficultyBand(rank, bank));
     expect(analysis.bestStarter.guess).toBe(bank.starter.guess);
     expect(bank.validGuesses).toContain(analysis.bestStarter.guess);
     expect(analysis.currentCandidates).toEqual(bank.answers);
@@ -214,5 +213,31 @@ describe("Word Guess reducer", () => {
     state = reduceWordGuess(state, { type: "submit" }, rules);
     expect(state.status).toBe("won");
     expect(state.message).toBe("Solved in 2/6.");
+  });
+});
+
+describe("Word Guess submission feedback", () => {
+  it("rejects incomplete, unknown and repeated guesses without consuming an attempt", () => {
+    const bank = makeTinyBank();
+    expect(getWordGuessRejection("CRA", "CRANE", [], bank)).toContain("5 letters");
+    expect(getWordGuessRejection("ZZZZZ", "CRANE", [], bank)).toContain("not in");
+    expect(getWordGuessRejection("SLATE", "CRANE", ["SLATE"], bank)).toContain("already guessed");
+    expect(getWordGuessRejection("TRACE", "CRANE", ["SLATE"], bank)).toBeNull();
+    const rules = { answer: "CRANE", maxGuesses: 6, wordBank: bank };
+    const first = reduceWordGuess({ ...createWordGuessState("CRANE"), currentInput: "SLATE" }, { type: "submit" }, rules);
+    const repeated = reduceWordGuess({ ...first, currentInput: "SLATE" }, { type: "submit" }, rules);
+    expect(repeated.guesses).toEqual(first.guesses);
+    expect(repeated.currentInput).toBe("SLATE");
+    expect(repeated.status).toBe("playing");
+    expect(repeated.message).toContain("already guessed");
+  });
+
+  it("preserves ordinary exploratory guesses and checks whole feedback in hard mode", () => {
+    const bank = makeTinyBank();
+    expect(getWordGuessRejection("TRACE", "CRANE", ["SLATE"], bank, true)).toContain("ruled out");
+    expect(getWordGuessRejection("CRANE", "CRANE", ["SLATE"], bank, true)).toBeNull();
+    const repeatedLetterBank = { ...bank, answers: ["LEVEL"], validGuesses: ["LEVEL", "LELEE", "LEVER"] };
+    expect(getWordGuessRejection("LEVER", "LEVEL", ["LELEE"], repeatedLetterBank, true)).toContain("ruled out");
+    expect(getWordGuessRejection("LEVEL", "LEVEL", ["LELEE"], repeatedLetterBank, true)).toBeNull();
   });
 });

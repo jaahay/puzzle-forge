@@ -41,6 +41,22 @@ const normalizeLetterInput = (letter: string) => {
   return letters[letters.length - 1] ?? "";
 };
 
+// An accepted guess must provide new information. Hard mode additionally
+// requires consistency with the complete duplicate-aware feedback history.
+export const getWordGuessRejection = (
+  guess: string, answer: string, previousGuesses: readonly string[], bank: WordGuessWordBank, hardMode = false,
+): string | null => {
+  if (guess.length !== bank.length) return `Enter ${bank.length} letters before submitting.`;
+  if (!isValidWordGuess(guess, bank)) return `${guess} is not in the ${bank.length}-letter word list.`;
+  if (previousGuesses.includes(guess)) return `You already guessed ${guess}.`;
+  if (hardMode && previousGuesses.some(previous => {
+    const required = scoreWordGuess(answer, previous);
+    const hypothetical = scoreWordGuess(guess, previous);
+    return required.some((mark, index) => mark !== hypothetical[index]);
+  })) return `Hard mode: ${guess} is ruled out by previous feedback.`;
+  return null;
+};
+
 export const reduceWordGuess = (state: WordGuessState, action: WordGuessAction, rules: WordGuessRules): WordGuessState => {
   if (action.type === "reset") {
     return createWordGuessState(action.answer);
@@ -66,13 +82,8 @@ export const reduceWordGuess = (state: WordGuessState, action: WordGuessAction, 
 
   const guess = state.currentInput.toUpperCase();
 
-  if (guess.length !== rules.wordBank.length) {
-    return { ...state, message: `Enter ${rules.wordBank.length} letters.` };
-  }
-
-  if (!isValidWordGuess(guess, rules.wordBank)) {
-    return { ...state, message: `${guess} is not in the ${rules.wordBank.length}-letter guess list.` };
-  }
+  const rejection = getWordGuessRejection(guess, rules.answer, state.guesses.map(entry => entry.guess), rules.wordBank);
+  if (rejection) return { ...state, message: rejection };
 
   const nextGuess: WordGuessGuess = {
     guess,
