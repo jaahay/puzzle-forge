@@ -1,11 +1,13 @@
-import type { CardStack } from "../catalog/types";
+import type { CardStack, PlayingCard } from "../catalog/types";
 import {
   canMoveToFoundation,
   canMoveToTableau,
   canSelectWasteCard,
+  canSelectFromStack,
   findFoundationIndexForCard,
   getTopCard,
   isTableauRun,
+  rankValues,
   revealTopTableauCard,
   type CardSelection,
   type CardSelectionRules,
@@ -46,6 +48,18 @@ const canMoveFromWasteOrFoundation = (source: CardStack, cardIndex: number, rule
   return true;
 };
 
+// Only tests immediate legal moves. It cannot distinguish cycles or
+// determine whether a shuffled deal is winnable.
+export const hasLegalSolitaireCardMove = (stacks: CardStack[], rules: CardSelectionRules = {}): boolean =>
+  stacks.some((source) => source.cards.some((card, cardIndex) => {
+    if (!canSelectFromStack(source, cardIndex, rules)) return false;
+    const movingCount = source.role === "tableau" ? source.cards.length - cardIndex : 1;
+    return stacks.some((target) => target.id !== source.id && (
+      (target.role === "tableau" && canMoveToTableau(card, target)) ||
+      (target.role === "foundation" && movingCount === 1 && canMoveToFoundation(card, target))
+    ));
+  }));
+
 export const moveSelectedCardToStackInStacks = (
   stacks: CardStack[],
   selectedCard: CardSelection,
@@ -68,7 +82,7 @@ export const moveSelectedCardToStackInStacks = (
   const movingCards = getMovingCards(source, selectedCard.cardIndex, rules);
   const movingCard = movingCards[0];
 
-  if (!movingCard?.faceUp) {
+  if (source.role === "stock" || !movingCard?.faceUp) {
     return { stacks, message: "Only face-up cards can be moved." };
   }
 
@@ -121,8 +135,12 @@ export const moveSingleCardToFoundationInStacks = (
     return { stacks, message: "Selected source stack no longer exists." };
   }
 
-  if ((source.role === "waste" || source.role === "foundation") && !canMoveFromWasteOrFoundation(source, cardIndex, rules)) {
-    return { stacks, message: source.role === "waste" ? "Only visible waste cards can move to foundations." : "Only a top card can move to a foundation." };
+  if (source.role !== "waste" && source.role !== "tableau") {
+    return { stacks, message: "Only waste or tableau cards can move directly to foundations." };
+  }
+
+  if (source.role === "waste" && !canMoveFromWasteOrFoundation(source, cardIndex, rules)) {
+    return { stacks, message: "Only visible waste cards can move to foundations." };
   }
 
   if (source.role === "tableau" && cardIndex !== source.cards.length - 1) {
@@ -156,6 +174,20 @@ export const moveSingleCardToFoundationInStacks = (
   };
 };
 
+// An ace or two no longer needs to support tableau building; for higher
+// ranks, keep the card available until both opposite-color foundations
+// contain the next-lower rank. This is a conservative tableau heuristic,
+// not a guarantee that a deal can be won (particularly in Draw 3).
+const isConservativeFoundationMove = (card: PlayingCard, stacks: CardStack[]): boolean => {
+  const rank = rankValues[card.rank];
+  if (rank <= 2) return true;
+  return stacks.filter((stack) => {
+    if (stack.role !== "foundation") return false;
+    const top = getTopCard(stack);
+    return top && top.color !== card.color && rankValues[top.rank] >= rank - 1;
+  }).length === 2;
+};
+
 export const autoMoveToFoundationsInStacks = (stacks: CardStack[]): SolitaireMoveResult => {
   let nextStacks = stacks;
   let movedCardCount = 0;
@@ -168,7 +200,8 @@ export const autoMoveToFoundationsInStacks = (stacks: CardStack[]): SolitaireMov
         (stack.role === "waste" || stack.role === "tableau") &&
         Boolean(topCard?.faceUp) &&
         topCard !== undefined &&
-        findFoundationIndexForCard(topCard, nextStacks) >= 0
+        findFoundationIndexForCard(topCard, nextStacks) >= 0 &&
+        isConservativeFoundationMove(topCard, nextStacks)
       );
     });
 
@@ -202,7 +235,7 @@ export const autoMoveToFoundationsInStacks = (stacks: CardStack[]): SolitaireMov
   }
 
   if (movedCardCount === 0) {
-    return { stacks, message: "No legal foundation moves are available." };
+    return { stacks, message: "No automatic foundation moves available. Other legal moves may remain." };
   }
 
   return {

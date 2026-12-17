@@ -1,5 +1,7 @@
 import { solvedTerminalState } from "../app/puzzleTerminalState";
 import { isSolitaireSolved } from "../app/solitaireTerminal";
+import { hasLegalSolitaireCardMove } from "../app/solitaireMoves";
+import { getSolitaireStockAction } from "../app/solitaireStock";
 import { CardPuzzlePreview } from "./CardPuzzlePreview";
 import { CurrentPuzzleHeader, getPuzzleArrivalIdentity, usePuzzleArrival } from "./CurrentPuzzleIdentity";
 import { PuzzleHistoryActions } from "./PuzzleHistoryActions";
@@ -39,6 +41,16 @@ export const SolitaireWorkspace = ({
   const puzzleArrivalIdentity = solitairePuzzle ? getPuzzleArrivalIdentity(solitairePuzzle) : null;
   const isPuzzleArriving = usePuzzleArrival(puzzleArrivalIdentity);
   const isSolved = isSolitaireSolved(cardStacks);
+  const variation = solitairePuzzle?.solitaireVariation;
+  const stockAction = cardStacks ? getSolitaireStockAction(cardStacks, {
+    recycleCount: solitaireStats.recycleCount,
+    variation,
+  }) : "missing";
+  const noLegalMoves = Boolean(cardStacks && !isSolved && (stockAction === "empty" || stockAction === "limit") &&
+    !hasLegalSolitaireCardMove(cardStacks, variation));
+  const visibleStatus = noLegalMoves
+    ? "No legal moves remain. Undo, reset, or start a new deal."
+    : statusMessage;
   const newPuzzleControl = solitairePuzzle ? (
     <SolitaireNewPuzzleControl
       currentSeed={solitairePuzzle.seed}
@@ -83,7 +95,7 @@ export const SolitaireWorkspace = ({
     />
   ) : (
     <div class="solitaire-action-row" aria-label="Solitaire controls">
-      <button type="button" onClick={onAutoMoveToFoundations} title="Automatically move all currently legal cards to foundations" disabled={isGenerating}>Move to foundations</button>
+      <button type="button" onClick={onAutoMoveToFoundations} title="Automatically move cards to foundations while preserving useful tableau supports" disabled={isGenerating}>Move to foundations</button>
       <button type="button" onClick={() => onReset()} disabled={isGenerating}>Reset</button>
     </div>
   );
@@ -106,6 +118,7 @@ export const SolitaireWorkspace = ({
         stacks={cardStacks}
         selectedCard={selectedCard}
         stats={solitaireStats}
+        stockAction={stockAction}
         toolbar={actionControls}
         variation={solitairePuzzle.solitaireVariation}
         disabled={isSolved || isGenerating}
@@ -120,7 +133,7 @@ export const SolitaireWorkspace = ({
     <PuzzleWorkspaceLayout
       className="solitaire-workspace"
       crown={crown}
-      status={!isGenerating && statusMessage ? <p class="status-line" aria-live="polite">{statusMessage}</p> : null}
+      status={!isGenerating && visibleStatus ? <p class="status-line" aria-live="polite">{visibleStatus}</p> : null}
       pendingReplacement={isGenerating && Boolean(solitairePuzzle && cardStacks)}
       board={board}
     />

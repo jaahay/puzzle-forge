@@ -1,6 +1,7 @@
 import type { ComponentChildren } from "preact";
 import { useRef, type MutableRef } from "preact/hooks";
 import type { CardStack, PlayingCard, SolitaireVariation } from "../catalog/types";
+import type { SolitaireStockAction } from "../app/solitaireStock";
 import { defaultSolitaireVariation } from "../games/solitaire/variation";
 import {
   canMoveToFoundation,
@@ -34,6 +35,7 @@ type CardStackProps = {
   variation: SolitaireVariation;
   disabled: boolean;
   lastCardClick: MutableRef<LastCardClick | null>;
+  stockAction: SolitaireStockAction;
   onCardClick: (stack: CardStack, cardIndex: number) => void;
   onCardDoubleClick: (stack: CardStack, cardIndex: number) => void;
   onStackClick: (stack: CardStack) => void;
@@ -187,17 +189,21 @@ const renderPlayingCard = (
           </span>
         </>
       ) : (
-        <span class="card-back-mark">PF</span>
+        <span class="card-back-mark">{stack.role === "stock" ? stack.cards.length : "PF"}</span>
       )}
     </button>
   );
 };
 
-const renderCardStack = ({ stack, stacks, selectedCard, variation, disabled, lastCardClick, onCardClick, onCardDoubleClick, onStackClick }: CardStackProps) => {
+const renderCardStack = ({ stack, stacks, selectedCard, variation, disabled, lastCardClick, stockAction, onCardClick, onCardDoubleClick, onStackClick }: CardStackProps) => {
   const { cards: cardsToRender, firstRenderedIndex } = getRenderedCards(stack, variation);
   const targetState = disabled ? null : getTargetState(stack, stacks, selectedCard);
+  const stockCanRedeal = stockAction === "redeal";
   const placeholderLabel =
-    stack.role === "foundation" ? getFoundationPlaceholder(stack) : stack.role === "stock" ? "↻" : stack.role === "tableau" ? "K" : "";
+    stack.role === "foundation" ? getFoundationPlaceholder(stack) : stack.role === "stock" ? (stockCanRedeal ? "↻" : "—") : stack.role === "tableau" ? "K" : "";
+  const placeholderDescription = stack.role === "stock"
+    ? stockCanRedeal ? "Redeal waste into stock" : stockAction === "limit" ? "Redeal limit reached" : "Stock and waste are empty"
+    : `${stack.title} is empty${targetState === "valid" ? "; valid target" : targetState === "invalid" ? "; invalid target" : ""}`;
   const topCardIndex = stack.cards.length - 1;
 
   return (
@@ -217,8 +223,9 @@ const renderCardStack = ({ stack, stacks, selectedCard, variation, disabled, las
         ) : (
           <button
             class={`playing-card placeholder ${targetState === "valid" ? "drop-target valid-target-card" : ""} ${targetState === "invalid" ? "invalid-target-card" : ""}`}
-            aria-label={`${stack.title} is empty${targetState === "valid" ? "; valid target" : targetState === "invalid" ? "; invalid target" : ""}`}
-            disabled={disabled}
+            aria-label={placeholderDescription}
+            title={placeholderDescription}
+            disabled={disabled || stack.role === "waste" || (stack.role === "stock" && !stockCanRedeal)}
             onClick={() => { lastCardClick.current = null; onStackClick(stack); }}
             type="button"
           >
@@ -234,6 +241,7 @@ type CardPuzzlePreviewProps = {
   stacks: CardStack[];
   selectedCard: CardSelection | null;
   stats: SolitaireStats;
+  stockAction: SolitaireStockAction;
   toolbar?: ComponentChildren;
   variation?: SolitaireVariation;
   disabled?: boolean;
@@ -246,6 +254,7 @@ export const CardPuzzlePreview = ({
   stacks,
   selectedCard,
   stats,
+  stockAction,
   toolbar,
   variation = defaultSolitaireVariation,
   disabled = false,
@@ -269,6 +278,7 @@ export const CardPuzzlePreview = ({
     variation,
     disabled,
     lastCardClick,
+    stockAction,
     onCardClick,
     onCardDoubleClick,
     onStackClick,
