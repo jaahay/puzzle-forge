@@ -37,7 +37,7 @@ export const puzzleCatalog: PuzzleDefinition[] = [
     tagline: "Letter-position deduction with seeded answers.",
     description: "Generate a seeded answer, type letter guesses, and check duplicate-aware exact and present letters across configurable word lengths and attempt counts.",
     category: "word",
-    status: "prototype",
+    status: "playable",
     tags: ["word", "deduction", "daily"],
     defaultWidth: 5,
     defaultHeight: 6,
