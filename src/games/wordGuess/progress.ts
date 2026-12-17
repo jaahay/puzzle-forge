@@ -7,6 +7,7 @@ export type SavedWordGuessProgress = {
   maxGuesses: number;
   guesses: string[];
   currentInput?: string;
+  requireConsistentGuesses?: boolean;
   status: WordGuessProgressStatus;
 };
 
@@ -26,6 +27,7 @@ const isSavedWordGuessProgress = (value: unknown): value is SavedWordGuessProgre
     Array.isArray(candidate.guesses) &&
     candidate.guesses.every((guess) => typeof guess === "string") &&
     (candidate.currentInput === undefined || typeof candidate.currentInput === "string") &&
+    (candidate.requireConsistentGuesses === undefined || typeof candidate.requireConsistentGuesses === "boolean") &&
     (candidate.status === "playing" || candidate.status === "won" || candidate.status === "lost")
   );
 };

@@ -18,8 +18,15 @@ describe("Word Guess history integration", () => {
 
     expect(submitIndex).toBeGreaterThan(-1);
     expect(commitIndex).toBeGreaterThan(submitIndex);
-    expect(gameSource.slice(0, submitIndex)).toContain("getWordGuessRejection(guess, answer, submittedGuesses, wordBank, hardMode)");
+    expect(gameSource.slice(0, submitIndex)).toContain("getWordGuessRejection(guess, answer, submittedGuesses, wordBank, requireConsistentGuesses)");
     expect(gameSource.slice(0, submitIndex)).toMatch(/if \(rejectionMessage\) \{[\s\S]*?return;/);
+  });
+
+  it("resumes the puzzle's consistency preference and preserves it on Retry", () => {
+    expect(gameSource).toContain("setRequireConsistentGuesses(saved.requireConsistentGuesses === true)");
+    const reset = gameSource.slice(gameSource.indexOf("const resetGame ="), gameSource.indexOf("const onKeyDown"));
+    expect(reset).toContain("requireConsistentGuesses,");
+    expect(reset).not.toContain("setRequireConsistentGuesses(false)");
   });
 
   it("does not manufacture reversible submitted guesses while restoring saved progress", () => {

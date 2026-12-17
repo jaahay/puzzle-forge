@@ -41,19 +41,19 @@ const normalizeLetterInput = (letter: string) => {
   return letters[letters.length - 1] ?? "";
 };
 
-// An accepted guess must provide new information. Hard mode additionally
+// An accepted guess must not repeat a submitted guess. The optional constraint
 // requires consistency with the complete duplicate-aware feedback history.
 export const getWordGuessRejection = (
-  guess: string, answer: string, previousGuesses: readonly string[], bank: WordGuessWordBank, hardMode = false,
+  guess: string, answer: string, previousGuesses: readonly string[], bank: WordGuessWordBank, requireConsistentGuesses = false,
 ): string | null => {
   if (guess.length !== bank.length) return `Enter ${bank.length} letters before submitting.`;
   if (!isValidWordGuess(guess, bank)) return `${guess} is not in the ${bank.length}-letter word list.`;
   if (previousGuesses.includes(guess)) return `You already guessed ${guess}.`;
-  if (hardMode && previousGuesses.some(previous => {
+  if (requireConsistentGuesses && previousGuesses.some(previous => {
     const required = scoreWordGuess(answer, previous);
     const hypothetical = scoreWordGuess(guess, previous);
     return required.some((mark, index) => mark !== hypothetical[index]);
-  })) return `Hard mode: ${guess} is ruled out by previous feedback.`;
+  })) return `${guess} is ruled out by previous feedback.`;
   return null;
 };
 

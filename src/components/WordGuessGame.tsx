@@ -107,7 +107,7 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
   const wordBank = incompatibleAnswer ? null : loadedBank;
   const dictionaryReady = wordBank !== null;
   const dictionaryError = lexicon.length === puzzle.width && lexicon.error;
-  const [solverOpen, setSolverOpen] = useState(false);
+  const [analysisOpen, setAnalysisOpen] = useState(false);
 
   useEffect(() => {
     let active = true;
@@ -120,8 +120,8 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
   const rows = useMemo(() => getRows(cells, puzzle.height), [cells, puzzle.height]);
   const [submittedRows, setSubmittedRows] = useState(0);
   const [status, setStatus] = useState<WordGuessProgressStatus>("playing");
-  const [rejection, setRejection] = useState<{ row: number; guess: string; hardMode: boolean; message: string } | null>(null);
-  const [hardMode, setHardMode] = useState(false);
+  const [rejection, setRejection] = useState<{ row: number; guess: string; requireConsistentGuesses: boolean; message: string } | null>(null);
+  const [requireConsistentGuesses, setRequireConsistentGuesses] = useState(false);
   const restoredPuzzleId = useRef<string | null>(null);
   const skipNextSave = useRef(false);
   const activeRow = status === "playing" ? submittedRows : -1;
@@ -129,10 +129,10 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
   const submittedGuesses = useMemo(() => rowGuesses.slice(0, submittedRows).filter((guess) => guess.length === puzzle.width), [rowGuesses, submittedRows, puzzle.width]);
   const message = status === "won" ? `Solved in ${submittedRows}/${puzzle.height}.`
     : status === "lost" ? `No match. The word was ${answer}.`
-    : rejection && rejection.row === activeRow && rejection.guess === rowGuesses[activeRow] && rejection.hardMode === hardMode
+    : rejection && rejection.row === activeRow && rejection.guess === rowGuesses[activeRow] && rejection.requireConsistentGuesses === requireConsistentGuesses
       ? rejection.message : formatRemainingAttempts(puzzle.height - submittedRows);
   const submittedGuessKey = submittedGuesses.join("|");
-  const analysis = useMemo(() => solverOpen && wordBank ? getWordGuessAnalysis(answer, submittedGuesses, wordBank) : null, [answer, submittedGuessKey, wordBank, solverOpen]);
+  const analysis = useMemo(() => analysisOpen && wordBank ? getWordGuessAnalysis(answer, submittedGuesses, wordBank) : null, [answer, submittedGuessKey, wordBank, analysisOpen]);
   const letterMarks = useMemo(() => getLetterMarks(answer, submittedGuesses), [answer, submittedGuessKey]);
   const terminalState = getWordGuessTerminalState(
     status,
@@ -150,7 +150,8 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
     setSubmittedRows(0);
     setStatus("playing");
     setRejection(null);
-    setHardMode(false);
+    setRequireConsistentGuesses(false);
+    setAnalysisOpen(false);
 
     const saved = readWordGuessProgress(puzzle.id, puzzle.checksum);
 
@@ -179,6 +180,7 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
 
       setSubmittedRows(restoredSubmittedRows);
       setStatus(saved.status);
+      setRequireConsistentGuesses(saved.requireConsistentGuesses === true);
     }
 
     window.setTimeout(() => {
@@ -199,9 +201,10 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
       maxGuesses: puzzle.height,
       guesses: submittedGuesses,
       currentInput: currentInput || undefined,
+      requireConsistentGuesses,
       status,
     });
-  }, [puzzle.id, puzzle.checksum, puzzle.height, puzzle.width, rowGuesses, status, submittedGuesses, submittedRows]);
+  }, [puzzle.id, puzzle.checksum, puzzle.height, puzzle.width, rowGuesses, status, submittedGuesses, submittedRows, requireConsistentGuesses]);
 
   useEffect(() => {
     onProgressChange?.({
@@ -218,9 +221,9 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
     const rowCells = rows[activeRow] ?? [];
     const guess = getGuess(rowCells);
 
-    const rejectionMessage = getWordGuessRejection(guess, answer, submittedGuesses, wordBank, hardMode);
+    const rejectionMessage = getWordGuessRejection(guess, answer, submittedGuesses, wordBank, requireConsistentGuesses);
     if (rejectionMessage) {
-      setRejection({ row: activeRow, guess, hardMode, message: rejectionMessage });
+      setRejection({ row: activeRow, guess, requireConsistentGuesses, message: rejectionMessage });
       return;
     }
 
@@ -280,13 +283,13 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
       setSubmittedRows(0);
       setStatus("playing");
       setRejection(null);
-      setHardMode(false);
       writeWordGuessProgress({
         puzzleId: puzzle.id,
         baselineChecksum: puzzle.checksum,
         wordLength: puzzle.width,
         maxGuesses: puzzle.height,
         guesses: [],
+        requireConsistentGuesses,
         status: "playing",
       });
       window.setTimeout(() => {
@@ -390,7 +393,7 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
 
       {status === "playing" ? <AlphabeticKeypad label="Word Guess on-screen keyboard" marks={letterMarks}
         disabled={disabled || !dictionaryReady}
-        leadingAction={{ label: "Enter", key: "Enter" }}
+        leadingAction={{ label: "Submit", key: "Enter" }}
         onKey={(key, retainFocus) => {
           if (!retainFocus) focusBoard();
           if (key === "Enter") submitGuess();
@@ -413,7 +416,7 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
         />
       ) : (
         <div class="word-guess-actions">
-          <button type="button" onClick={() => { focusBoard(); submitGuess(); }} disabled={disabled || !dictionaryReady}>
+          <button class="word-guess-submit" type="button" onClick={() => { focusBoard(); submitGuess(); }} disabled={disabled || !dictionaryReady}>
             Submit
           </button>
           <button type="button" onClick={resetGame} disabled={disabled || incompatibleAnswer}>
@@ -422,15 +425,18 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
         </div>
       )}
 
-      <div class="word-guess-play-options">
-        <label class="word-guess-hard-mode">
-          <input type="checkbox" checked={hardMode} onChange={(event) => setHardMode(event.currentTarget.checked)} disabled={status !== "playing" && submittedRows > 0} />
-          <span>Hard mode</span>
+      {status === "playing" ? <div class="word-guess-play-options">
+        <label class="word-guess-consistency-option">
+          <input type="checkbox" checked={requireConsistentGuesses} onChange={(event) => {
+            setRequireConsistentGuesses(event.currentTarget.checked);
+            setRejection(null);
+          }} disabled={disabled || !dictionaryReady} />
+          <span>Require consistent guesses</span>
         </label>
-      </div>
+      </div> : null}
 
-      {wordBank ? <details class="word-guess-solver-details" open={solverOpen} onToggle={event => setSolverOpen(event.currentTarget.open)}>
-        <summary>Solver</summary>
+      {wordBank ? <details class="word-guess-analysis-details" open={analysisOpen} onToggle={event => setAnalysisOpen(event.currentTarget.open)}>
+        <summary>Analysis</summary>
         {analysis ? <>
         <div class="word-guess-analysis-header">
           <div>
@@ -453,12 +459,11 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
               </li>
             ))}
           </ol>
-        ) : (
-          <p class="word-guess-analysis-note">
-            Dictionary: {wordBank.dictionaryId}. {wordBank.answers.length} answers, {wordBank.validGuesses.length} guesses.{" "}
-            <a href={`${import.meta.env.BASE_URL}lexicon/NOTICE.txt`}>Word list credits</a>.
-          </p>
-        )}
+        ) : null}
+        <p class="word-guess-analysis-note">
+          {wordBank.answers.length.toLocaleString()} eligible answers · {wordBank.validGuesses.length.toLocaleString()} accepted guesses.{" "}
+          <a href={`${import.meta.env.BASE_URL}lexicon/NOTICE.txt`}>Word list credits</a>.
+        </p>
         </> : null}
       </details> : null}
 

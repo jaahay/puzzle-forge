@@ -56,7 +56,8 @@ That means it is not primarily a solver workbench. Analysis should support playe
 - Eligible answers are compiled into `assets/lexicon/word-guess-answers.json` from pinned everyday/common familiarity bands plus the original reviewed editorial seeds. Accepted guesses come from pinned ESDB data via `scripts/build_word_guess_lexicon.py`; no broad dictionary entry becomes a possible answer merely because it is spelled correctly.
 - Keep runtime word assets separate from the initial application bundle. Load one coherent bank per word length, with distinct accepted guesses and eligible answers, and supply that bank's answer pool explicitly to generation. Precompute starter statistics offline and perform candidate analysis only when requested. If a restored answer is incompatible with the loaded bank, offer a fresh puzzle without silently reusing its progress.
 - Existing canonical resource URLs already carry the seed. Do not introduce runtime dictionary/generator version control; ensure Word Guess baseline checksums include the solution so incompatible saved progress cannot silently attach to a changed answer.
-- If difficulty is analysis-derived, keep the function deterministic and tested.
+- Word length and attempt allowance are explicit challenge dimensions; a longer word is not necessarily harder, and a strict deduction rule may actually help some players. The optional **Require consistent guesses** play constraint rejects guesses incompatible with all previous duplicate-aware feedback. It accepts any compatible dictionary guess, not just eligible answers, can be changed during play, and persists with the local puzzle progress through resume and Retry. A fresh puzzle defaults to unrestricted exploratory guesses. It does not change resource identity or represent a difficulty tier.
+- Before exposing a difficulty tier, establish that an answer-level measure predicts meaningful challenge for the selected attempt allowance. A bounded offline experiment could measure outcomes under a fixed guessing strategy and distinguish ambiguity from lexical familiarity; strategy results alone do not establish human difficulty. Avoid disclosing answer-dependent information before play, or introducing runtime search merely to assign a label.
 
 ### Acceptance criteria
 
@@ -83,7 +84,7 @@ Keep this summary spoiler-safe until the game is complete.
 
 - Reuse `analysis.ts` rather than adding duplicate candidate logic in the component.
 - Keep the main board clean while playing.
-- Post-game analysis should be concise and optional, not a wall of solver data.
+- Analysis is available on deliberate disclosure and describes remaining eligible answers, not all accepted guesses. Keep the opening suggestion before the first attempt; emphasize candidate reduction after play begins. Do not automatically reveal an answer or recommend a guess based on hidden knowledge.
 
 ### Acceptance criteria
 

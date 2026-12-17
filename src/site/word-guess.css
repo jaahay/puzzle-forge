@@ -93,7 +93,8 @@
   font-weight: 900;
 }
 
-.word-guess-actions button:first-child {
+.word-guess-actions .word-guess-submit {
+  display: none;
   color: #0f172a;
   background: #a7f3d0;
 }
@@ -105,13 +106,13 @@
 
 .word-guess-actions button:hover:not(:disabled),
 .word-guess-actions button:focus-visible,
-.word-guess-solver-details summary:hover,
-.word-guess-solver-details summary:focus-visible {
+.word-guess-analysis-details summary:hover,
+.word-guess-analysis-details summary:focus-visible {
   box-shadow: 0 0 0 3px rgba(167, 243, 208, 0.28);
   outline: none;
 }
 
-.word-guess-solver-details {
+.word-guess-analysis-details {
   display: grid;
   gap: 0.75rem;
   max-width: 46rem;
@@ -123,7 +124,7 @@
   background: rgba(15, 23, 42, 0.42);
 }
 
-.word-guess-solver-details summary {
+.word-guess-analysis-details summary {
   width: fit-content;
   border-radius: 999px;
   padding: 0.35rem 0.65rem;
@@ -133,7 +134,7 @@
   font-weight: 800;
 }
 
-.word-guess-solver-details[open] summary {
+.word-guess-analysis-details[open] summary {
   margin-bottom: 0.75rem;
 }
 
@@ -158,7 +159,7 @@
 
 .word-guess-analysis-header span,
 .word-guess-analysis-note,
-.word-guess-hard-mode span,
+.word-guess-consistency-option span,
 .word-guess-candidate-steps span {
   color: #94a3b8;
   font-size: 0.85rem;
@@ -170,7 +171,7 @@
   width: 100%;
 }
 
-.word-guess-hard-mode {
+.word-guess-consistency-option {
   display: flex;
   gap: 0.55rem;
   align-items: center;
@@ -181,7 +182,7 @@
   background: rgba(15, 23, 42, 0.42);
 }
 
-.word-guess-hard-mode input {
+.word-guess-consistency-option input {
   width: 1rem;
   height: 1rem;
 }
@@ -228,10 +229,14 @@
         calc((100dvh - var(--word-guess-input-reserve)) / var(--word-guess-rows) * var(--word-guess-columns))));
   }
 }
+/* Use the same visibility conditions as the shared alphabetic keypad:
+   its Submit key is the submission path whenever that keypad is available. */
 @media (min-width: 701px) and (pointer: fine) and (hover: hover) {
   .word-guess-board-shell { --word-guess-input-reserve: 9rem; }
+  .word-guess-actions .word-guess-submit { display: inline-flex; }
 }
 /* A connected mouse does not remove the touch input path on hybrid devices. */
 @media (any-pointer: coarse) {
   .word-guess-board-shell { --word-guess-input-reserve: 16rem; }
+  .word-guess-actions .word-guess-submit { display: none; }
 }
