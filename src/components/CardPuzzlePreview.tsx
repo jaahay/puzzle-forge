@@ -1,4 +1,3 @@
-import type { ComponentChildren } from "preact";
 import { useRef, type MutableRef } from "preact/hooks";
 import type { CardStack, PlayingCard, SolitaireVariation } from "../catalog/types";
 import type { SolitaireStockAction } from "../app/solitaireStock";
@@ -12,14 +11,8 @@ import {
   type CardSelection,
 } from "../interactions/cardRules";
 
-type SolitaireStats = {
-  moveCount: number;
-  drawCount: number;
-  recycleCount: number;
-  autoMoveCount: number;
-};
-
 type LastCardClick = {
+  board: readonly CardStack[];
   stackId: string;
   cardIndex: number;
   code: string;
@@ -41,7 +34,24 @@ type CardStackProps = {
   onStackClick: (stack: CardStack) => void;
 };
 
-const repeatedCardClickThresholdMs = 260;
+// Keep the first tap immediate, while allowing an unhurried second tap.
+const repeatedCardClickThresholdMs = 600;
+
+export const isRepeatedCardClick = (
+  previous: LastCardClick | null,
+  current: LastCardClick | null,
+  selectedCard: CardSelection | null,
+): boolean => Boolean(
+  previous && current &&
+  previous.board === current.board &&
+  selectedCard?.stackId === current.stackId &&
+  selectedCard.cardIndex === current.cardIndex &&
+  previous.stackId === current.stackId &&
+  previous.cardIndex === current.cardIndex &&
+  previous.code === current.code &&
+  current.clickedAt >= previous.clickedAt &&
+  current.clickedAt - previous.clickedAt <= repeatedCardClickThresholdMs
+);
 
 const getNow = () => (typeof performance === "undefined" ? Date.now() : performance.now());
 const suitFromCode = (card: PlayingCard) => card.code.slice(-1);
@@ -124,6 +134,7 @@ const getTargetState = (stack: CardStack, stacks: CardStack[], selectedCard: Car
 const renderPlayingCard = (
   card: PlayingCard,
   stack: CardStack,
+  stacks: CardStack[],
   index: number,
   selectedCard: CardSelection | null,
   variation: SolitaireVariation,
@@ -152,24 +163,15 @@ const renderPlayingCard = (
           return;
         }
 
-        const clickedAt = getNow();
-        const previous = lastCardClick.current;
-        const isRepeatedCardClick =
-          event.detail > 0 &&
-          selectedCard?.stackId === stack.id &&
-          selectedCard.cardIndex === index &&
-          previous?.stackId === stack.id &&
-          previous.cardIndex === index &&
-          previous.code === card.code &&
-          clickedAt - previous.clickedAt <= repeatedCardClickThresholdMs;
+        const currentClick = event.detail > 0 ? { board: stacks, stackId: stack.id, cardIndex: index, code: card.code, clickedAt: getNow() } : null;
 
-        if (isRepeatedCardClick) {
+        if (isRepeatedCardClick(lastCardClick.current, currentClick, selectedCard)) {
           lastCardClick.current = null;
           onCardDoubleClick(stack, index);
           return;
         }
 
-        lastCardClick.current = event.detail > 0 ? { stackId: stack.id, cardIndex: index, code: card.code, clickedAt } : null;
+        lastCardClick.current = currentClick;
         onCardClick(stack, index);
       }}
       type="button"
@@ -218,7 +220,7 @@ const renderCardStack = ({ stack, stacks, selectedCard, variation, disabled, las
             const renderedCardIndex = firstRenderedIndex + index;
             const renderedTargetState = renderedCardIndex === topCardIndex ? targetState : null;
 
-            return renderPlayingCard(card, stack, renderedCardIndex, selectedCard, variation, renderedTargetState, disabled, lastCardClick, onCardClick, onCardDoubleClick);
+            return renderPlayingCard(card, stack, stacks, renderedCardIndex, selectedCard, variation, renderedTargetState, disabled, lastCardClick, onCardClick, onCardDoubleClick);
           })
         ) : (
           <button
@@ -240,9 +242,7 @@ const renderCardStack = ({ stack, stacks, selectedCard, variation, disabled, las
 type CardPuzzlePreviewProps = {
   stacks: CardStack[];
   selectedCard: CardSelection | null;
-  stats: SolitaireStats;
   stockAction: SolitaireStockAction;
-  toolbar?: ComponentChildren;
   variation?: SolitaireVariation;
   disabled?: boolean;
   onCardClick: (stack: CardStack, cardIndex: number) => void;
@@ -253,9 +253,7 @@ type CardPuzzlePreviewProps = {
 export const CardPuzzlePreview = ({
   stacks,
   selectedCard,
-  stats,
   stockAction,
-  toolbar,
   variation = defaultSolitaireVariation,
   disabled = false,
   onCardClick,
@@ -263,6 +261,7 @@ export const CardPuzzlePreview = ({
   onStackClick,
 }: CardPuzzlePreviewProps) => {
   const lastCardClick = useRef<LastCardClick | null>(null);
+  if (disabled) lastCardClick.current = null;
   const stockAndWaste = stacks.filter((stack) => stack.role === "stock" || stack.role === "waste");
   const foundations = stacks.filter((stack) => stack.role === "foundation");
   const tableau = stacks.filter((stack) => stack.role === "tableau");
@@ -286,13 +285,9 @@ export const CardPuzzlePreview = ({
 
   return (
     <div class="cards-layout">
-      <div class="solitaire-summary" aria-label="Solitaire progress summary">
-        {toolbar ? <div class="solitaire-toolbar">{toolbar}</div> : null}
-        <div class="solitaire-summary-metrics">
-          <span aria-label={`${foundationCardCount} of 52 cards on foundations`}>♣ {foundationCardCount}/52</span>
-          <span aria-label={`${hiddenTableauCardCount} hidden tableau cards`}>◐ {hiddenTableauCardCount}</span>
-          <span aria-label={`${stats.moveCount} moves`}>↻ {stats.moveCount}</span>
-        </div>
+      <div class="solitaire-summary-metrics" aria-label="Solitaire progress summary">
+        <span aria-label={`${foundationCardCount} of 52 cards on foundations`}>♣ {foundationCardCount}/52</span>
+        <span aria-label={`${hiddenTableauCardCount} hidden tableau cards`}>◐ {hiddenTableauCardCount}</span>
       </div>
       <div class="card-board-top-row">
         <div class="card-row stock-row">{stockAndWaste.map(renderStack)}</div>

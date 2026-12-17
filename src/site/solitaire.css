@@ -9,25 +9,37 @@
   min-width: 0;
   width: 100%;
   display: grid;
-  gap: 0.65rem;
+  gap: 0.9rem;
 }
 
-.card-row {
+/* Both board rows share seven equal tracks. The waste spans two tracks
+   to accommodate Draw 3 without changing card widths. */
+.card-row,
+.card-board-top-row {
+  --card-column-gap: clamp(0.35rem, 1.5cqw, 0.7rem);
   display: grid;
-  gap: 0.6rem;
+  gap: var(--card-column-gap);
+  min-width: 0;
+  align-items: start;
+}
+
+.card-board-top-row,
+.tableau-row {
+  grid-template-columns: repeat(7, minmax(0, 1fr));
 }
 
 .stock-row {
-  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  grid-column: span 3;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.waste {
+  grid-column: span 2;
 }
 
 .foundation-row {
-  grid-template-columns: repeat(4, minmax(4.4rem, 1fr));
-}
-
-.tableau-row {
-  grid-template-columns: repeat(7, minmax(4.1rem, 1fr));
-  align-items: start;
+  grid-column: span 4;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
 .card-stack {
@@ -41,14 +53,18 @@
 
 .playing-card-list {
   display: grid;
+  min-width: 0;
   gap: 0.28rem;
 }
 
 .playing-card {
   position: relative;
   display: grid;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
   aspect-ratio: 0.72;
-  min-height: 4.75rem;
+  min-height: 0;
   place-items: center;
   overflow: hidden;
   border: 1px solid #cbd5e1;
@@ -124,51 +140,6 @@
   transform: translateY(-4px);
 }
 
-.solitaire-action-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem;
-  justify-content: flex-start;
-  margin: 0;
-}
-
-.solitaire-action-row button {
-  min-width: 2.45rem;
-  min-height: 2.05rem;
-  border-radius: 999px;
-  padding: 0.35rem 0.62rem;
-  color: #0f172a;
-  background: #a7f3d0;
-  cursor: pointer;
-  font-size: 0.92rem;
-  font-weight: 900;
-}
-
-.solitaire-action-row button:nth-child(2) {
-  color: #e5e7eb;
-  background: #334155;
-}
-
-.solitaire-action-row button:nth-child(3) {
-  color: #f8fafc;
-  background: #0f766e;
-}
-
-.solitaire-action-row button:disabled {
-  cursor: not-allowed;
-  opacity: 0.48;
-}
-
-.solitaire-summary {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem;
-  margin-bottom: 0.55rem;
-}
-
-.solitaire-toolbar,
 .solitaire-summary-metrics {
   display: flex;
   flex-wrap: wrap;
@@ -176,7 +147,7 @@
   align-items: center;
 }
 
-.solitaire-summary span {
+.solitaire-summary-metrics span {
   border: 1px solid rgba(167, 243, 208, 0.22);
   border-radius: 999px;
   padding: 0.28rem 0.52rem;
@@ -188,32 +159,9 @@
   text-transform: uppercase;
 }
 
-.card-board-top-row {
-  display: grid;
-  grid-template-columns: minmax(0, 3fr) minmax(0, 4fr);
-  gap: 0.75rem;
-  align-items: start;
-}
-
-.tableau-row {
-  overflow-x: auto;
-  padding: 0.15rem 0.15rem 4.35rem;
-  scrollbar-color: #475569 transparent;
-}
-
-.tableau-row .card-stack {
-  min-width: 4.7rem;
-}
-
-.stock .playing-card-list,
-.waste .playing-card-list,
-.foundation .playing-card-list {
-  min-height: 4.75rem;
-}
-
 .waste .playing-card-list {
   display: flex;
-  align-items: stretch;
+  align-items: flex-start;
   justify-content: flex-start;
   min-width: 0;
   gap: 0;
@@ -221,14 +169,14 @@
 
 .waste .playing-card {
   position: relative;
-  flex: 0 0 48%;
+  flex: 0 0 calc((100% - var(--card-column-gap)) / 2);
   min-width: 0;
   box-shadow: 0 0.55rem 1.2rem rgba(15, 23, 42, 0.2);
   transition: transform 160ms ease, opacity 160ms ease, box-shadow 160ms ease;
 }
 
 .waste .playing-card + .playing-card {
-  margin-left: -24%;
+  margin-left: calc(-25% + 0.75 * var(--card-column-gap));
 }
 
 .waste .playing-card:nth-child(1) {
@@ -260,18 +208,25 @@
   opacity: 0.68;
 }
 
+/* Overlap cards while allowing the final card to occupy its full height.
+   No fixed bottom padding is required, even for an empty tableau. */
 .tableau .playing-card-list {
-  display: grid;
-  grid-auto-rows: clamp(0.95rem, 2.35vw, 1.42rem);
-  padding-bottom: clamp(4.75rem, 12vw, 6.5rem);
+  --tableau-step: calc(clamp(0.95rem, 2.35vw, 1.42rem) + 0.28rem);
+  display: flex;
+  flex-direction: column;
+  gap: 0;
 }
 
 .tableau .playing-card {
-  width: 100%;
+  flex-shrink: 0;
 }
 
-.playing-card.face-down + .playing-card.face-up {
-  margin-top: 0.15rem;
+.tableau .playing-card + .playing-card {
+  margin-top: calc(var(--tableau-step) - 100% / 0.72);
+}
+
+.tableau .playing-card.face-down + .playing-card.face-up {
+  margin-top: calc(var(--tableau-step) - 100% / 0.72 + 0.15rem);
 }
 
 .playing-card.face-up {
@@ -332,78 +287,17 @@
 }
 
 @container solitaire-board (max-width: 58.75rem) {
-  .solitaire-summary {
-    align-items: stretch;
-  }
-
-  .solitaire-action-row,
   .solitaire-summary-metrics {
     display: grid;
-    width: 100%;
-  }
-
-  .solitaire-action-row {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .solitaire-summary-metrics {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-  .solitaire-action-row button,
   .solitaire-summary-metrics span {
     min-width: 0;
   }
 
-  /* Reserve two card widths for the waste fan, leaving room for all
-     seven tableau columns without horizontal scrolling. */
-  .card-board-top-row {
-    min-width: 0;
-    grid-template-columns: minmax(0, 3fr) minmax(0, 4fr);
-    gap: 0.28rem;
-  }
-
-  .stock-row,
-  .foundation-row {
-    min-width: 0;
-    gap: 0.18rem;
-  }
-
-  .foundation-row {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-
-  .tableau-row {
-    min-width: 0;
-    grid-template-columns: repeat(7, minmax(0, 1fr));
-    gap: 0.2rem;
-    overflow-x: visible;
-    padding: 0.15rem 0.05rem 3.8rem;
-  }
-
-  .tableau-row .card-stack {
-    min-width: 0;
-  }
-
-  .playing-card {
-    width: 100%;
-    min-height: 0;
-    aspect-ratio: 0.72;
-  }
-
-  .stock .playing-card-list,
-  .waste .playing-card-list,
-  .foundation .playing-card-list {
-    min-height: 0;
-  }
-
   .tableau .playing-card-list {
-    grid-auto-rows: clamp(0.75rem, 2vw, 1rem);
-    padding-bottom: clamp(3.5rem, 12vw, 5rem);
-  }
-
-  .solitaire-action-row button {
-    min-height: 2.75rem;
+    --tableau-step: calc(clamp(0.75rem, 2vw, 1rem) + 0.28rem);
   }
 }
 
@@ -450,6 +344,6 @@
     width: min(100%, max(39rem, calc(100dvh * 1.5)));
   }
   .tableau .playing-card-list {
-    grid-auto-rows: clamp(0.85rem, 2.7dvh, 1.25rem);
+    --tableau-step: calc(clamp(0.85rem, 2.7dvh, 1.25rem) + 0.28rem);
   }
 }

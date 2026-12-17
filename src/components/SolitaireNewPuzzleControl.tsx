@@ -53,7 +53,7 @@ export const SolitaireNewPuzzleControl = ({
         <>
           <p>Draw, redeal, and waste rules configure the next deal only. Changing them here does not alter the deal currently being played.</p>
           <p>Random, Today, and ordinary seed loads all use the selected rules. Shuffled deals are not guaranteed winnable.</p>
-          <p>Move to foundations uses a conservative strategy to keep cards available for building tableau runs. You can still move any legal card manually.</p>
+          <p>Auto-move to foundations moves all currently legal cards, including newly exposed cards. This may move cards that are still useful in the tableau; Before completion, Undo reverses the batch. Double-tap an individual card to move it to its foundation when legal.</p>
         </>
       )}
       settings={<SolitaireSettings variation={variation} onVariationChange={onVariationChange} />}

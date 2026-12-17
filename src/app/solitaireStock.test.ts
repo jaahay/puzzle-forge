@@ -119,22 +119,57 @@ describe("Solitaire assistance", () => {
     suit,
   });
 
-  it("preserves a legal higher foundation card that may support tableau moves", () => {
-    const three = suitedCard("spades", "3");
+  it("moves the four of clubs even when the hearts foundation is empty", () => {
+    const four = suitedCard("clubs", "4");
+    const hidden = { ...suitedCard("hearts", "7"), faceUp: false };
     const piles = [
+      foundation("clubs", [suitedCard("clubs", "ace"), suitedCard("clubs", "2"), suitedCard("clubs", "3")]),
+      foundation("diamonds", [suitedCard("diamonds", "ace"), suitedCard("diamonds", "2"), suitedCard("diamonds", "3")]),
+      foundation("hearts"),
       foundation("spades", [suitedCard("spades", "ace"), suitedCard("spades", "2")]),
-      foundation("hearts"), foundation("diamonds"), foundation("clubs"),
-      column("tableau-1", [three]),
+      column("tableau-7", [hidden, four]),
     ];
-    expect(hasLegalSolitaireCardMove(piles)).toBe(true);
+    const result = autoMoveToFoundationsInStacks(piles);
+    expect(result.moveCountDelta).toBe(1);
+    expect(result.autoMoveCountDelta).toBe(1);
+    expect(result.stacks[0].cards.slice(-1)).toEqual([four]);
+    expect(result.stacks[4].cards).toEqual([{ ...hidden, faceUp: true }]);
+    expect(piles[4].cards).toEqual([hidden, four]);
+    expect(autoMoveToFoundationsInStacks(result.stacks).stacks).toBe(result.stacks);
+  });
+
+  it("honors the visibility and selection rules of each waste variation", () => {
+    const ace = suitedCard("spades", "ace");
+    const blocker = suitedCard("clubs", "9");
+    const hidden = suitedCard("hearts", "ace");
+    const stock = makeStacks([{ ...suitedCard("clubs", "king"), faceUp: false }])[0];
+    const piles = [
+      stock,
+      makeStacks([], [hidden, ace, blocker, suitedCard("diamonds", "8")])[1],
+      foundation("spades"), foundation("hearts"),
+    ];
+    const standard = variation({ drawMode: "draw-3", wasteMode: "standard" });
+    expect(autoMoveToFoundationsInStacks(piles, standard).stacks).toBe(piles);
+
+    const relaxed = variation({ drawMode: "draw-3", wasteMode: "relaxed" });
+    const result = autoMoveToFoundationsInStacks(piles, relaxed);
+    // The ace of hearts becomes visible only after moving the ace of spades.
+    expect(result.moveCountDelta).toBe(2);
+    expect(result.stacks[0]).toBe(stock);
+    expect(result.stacks[1].cards).toEqual([blocker, suitedCard("diamonds", "8")]);
+    expect(result.stacks[2].cards).toEqual([ace]);
+    expect(result.stacks[3].cards).toEqual([hidden]);
+  });
+
+  it("does not move face-down, covered, wrong-suit, or out-of-sequence cards", () => {
+    const piles = [
+      foundation("spades", [suitedCard("spades", "ace")]),
+      foundation("clubs"),
+      column("tableau-1", [{ ...suitedCard("spades", "2"), faceUp: false }]),
+      column("tableau-2", [suitedCard("clubs", "2"), suitedCard("spades", "3")]),
+      column("tableau-3", [suitedCard("clubs", "3")]),
+    ];
     expect(autoMoveToFoundationsInStacks(piles).stacks).toBe(piles);
-    expect(moveSelectedCardToStackInStacks(piles, { stackId: "tableau-1", cardIndex: 0 }, "foundation-spades").didMove).toBe(true);
-    expect(autoMoveToFoundationsInStacks([
-      piles[0],
-      foundation("hearts", [suitedCard("hearts", "ace"), suitedCard("hearts", "2")]),
-      foundation("diamonds", [suitedCard("diamonds", "ace"), suitedCard("diamonds", "2")]),
-      piles[3], piles[4],
-    ]).moveCountDelta).toBe(1);
   });
 
   it("moves aces and twos automatically, including a newly revealed card", () => {
