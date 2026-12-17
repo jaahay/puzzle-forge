@@ -81,6 +81,27 @@ describe("Word Guess hardening", () => {
     });
   });
 
+  it("round-trips the puzzle's optional consistency preference", () => {
+    withMockStorage((storage) => {
+      const progress = {
+        puzzleId: "word-guess-5x6-preference",
+        baselineChecksum: "word-guess-test",
+        wordLength: 5,
+        maxGuesses: 6,
+        guesses: ["SLATE"],
+        status: "playing" as const,
+      };
+      for (const requireConsistentGuesses of [true, false]) {
+        writeWordGuessProgress({ ...progress, requireConsistentGuesses });
+        expect(readWordGuessProgress(progress.puzzleId, progress.baselineChecksum)).toEqual({ ...progress, requireConsistentGuesses });
+      }
+      writeWordGuessProgress(progress);
+      expect(readWordGuessProgress(progress.puzzleId, progress.baselineChecksum)?.requireConsistentGuesses).toBeUndefined();
+      storage.set(`puzzle-forge:word-guess:${progress.puzzleId}`, JSON.stringify({ ...progress, requireConsistentGuesses: "yes" }));
+      expect(readWordGuessProgress(progress.puzzleId, progress.baselineChecksum)).toBeNull();
+    });
+  });
+
   it("ignores malformed active row input in stored progress", () => {
     withMockStorage((storage) => {
       storage.set(
