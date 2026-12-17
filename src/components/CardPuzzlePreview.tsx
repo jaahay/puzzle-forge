@@ -41,7 +41,23 @@ type CardStackProps = {
   onStackClick: (stack: CardStack) => void;
 };
 
-const repeatedCardClickThresholdMs = 260;
+// Keep the first tap immediate, while allowing an unhurried second tap.
+const repeatedCardClickThresholdMs = 600;
+
+export const isRepeatedCardClick = (
+  previous: LastCardClick | null,
+  current: LastCardClick | null,
+  selectedCard: CardSelection | null,
+): boolean => Boolean(
+  previous && current &&
+  selectedCard?.stackId === current.stackId &&
+  selectedCard.cardIndex === current.cardIndex &&
+  previous.stackId === current.stackId &&
+  previous.cardIndex === current.cardIndex &&
+  previous.code === current.code &&
+  current.clickedAt >= previous.clickedAt &&
+  current.clickedAt - previous.clickedAt <= repeatedCardClickThresholdMs
+);
 
 const getNow = () => (typeof performance === "undefined" ? Date.now() : performance.now());
 const suitFromCode = (card: PlayingCard) => card.code.slice(-1);
@@ -152,24 +168,15 @@ const renderPlayingCard = (
           return;
         }
 
-        const clickedAt = getNow();
-        const previous = lastCardClick.current;
-        const isRepeatedCardClick =
-          event.detail > 0 &&
-          selectedCard?.stackId === stack.id &&
-          selectedCard.cardIndex === index &&
-          previous?.stackId === stack.id &&
-          previous.cardIndex === index &&
-          previous.code === card.code &&
-          clickedAt - previous.clickedAt <= repeatedCardClickThresholdMs;
+        const currentClick = event.detail > 0 ? { stackId: stack.id, cardIndex: index, code: card.code, clickedAt: getNow() } : null;
 
-        if (isRepeatedCardClick) {
+        if (isRepeatedCardClick(lastCardClick.current, currentClick, selectedCard)) {
           lastCardClick.current = null;
           onCardDoubleClick(stack, index);
           return;
         }
 
-        lastCardClick.current = event.detail > 0 ? { stackId: stack.id, cardIndex: index, code: card.code, clickedAt } : null;
+        lastCardClick.current = currentClick;
         onCardClick(stack, index);
       }}
       type="button"

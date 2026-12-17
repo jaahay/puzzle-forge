@@ -44,7 +44,7 @@ describe("Solitaire shared history integration", () => {
     expect(actionControls).toContain('class="solitaire-action-row"');
     expect(actionControls).toContain("onAutoMoveToFoundations");
     expect(actionControls).toContain('title="Automatically move cards to foundations while preserving useful tableau supports"');
-    expect(actionControls).toContain(">Move to foundations</button>");
+    expect(actionControls).toContain(">Auto-move to foundations</button>");
     expect(actionControls).toContain("onClick={() => onReset()}");
     expect(actionControls).not.toContain("onClick={onReset}");
     expect(actionControls).toContain(">Reset</button>");

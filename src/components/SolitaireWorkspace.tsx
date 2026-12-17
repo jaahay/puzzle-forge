@@ -95,7 +95,7 @@ export const SolitaireWorkspace = ({
     />
   ) : (
     <div class="solitaire-action-row" aria-label="Solitaire controls">
-      <button type="button" onClick={onAutoMoveToFoundations} title="Automatically move cards to foundations while preserving useful tableau supports" disabled={isGenerating}>Move to foundations</button>
+      <button type="button" onClick={onAutoMoveToFoundations} title="Automatically move cards to foundations while preserving useful tableau supports" disabled={isGenerating}>Auto-move to foundations</button>
       <button type="button" onClick={() => onReset()} disabled={isGenerating}>Reset</button>
     </div>
   );

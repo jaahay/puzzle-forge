@@ -95,7 +95,8 @@ export const useSolitaireController = ({ onStatusMessage, solitaireVariation }: 
   ) => {
     const didChange = stacks !== baseStacks;
     const isSolved = isSolitaireSolved(stacks);
-    const nextMessage = isSolved ? "Solved. All cards are on foundations." : message;
+    // The board and its completion dock already show successful transitions.
+    const nextMessage = didChange ? "" : message;
 
     updateSolitaireState((current) => {
       const historyEntry = current.cardStacks
@@ -197,7 +198,7 @@ export const useSolitaireController = ({ onStatusMessage, solitaireVariation }: 
       solitaireUndoStack: transition.undoStack,
       solitaireRedoStack: transition.redoStack,
     }));
-    setStatusMessage(action === "undo" ? "Undid last Solitaire move." : "Redid last Solitaire move.");
+    setStatusMessage("");
     return true;
   };
 
@@ -256,7 +257,7 @@ export const useSolitaireController = ({ onStatusMessage, solitaireVariation }: 
       return;
     }
 
-    setStatusMessage(`${stack.title} is empty.`);
+    setStatusMessage("");
   };
 
   const handleCardClick = (stack: CardStack, cardIndex: number) => {
@@ -269,7 +270,7 @@ export const useSolitaireController = ({ onStatusMessage, solitaireVariation }: 
 
     if (selectedCard?.stackId === stack.id && selectedCard.cardIndex === cardIndex) {
       clearCardInteraction();
-      setStatusMessage("Card selection cleared.");
+      setStatusMessage("");
       return;
     }
 
@@ -278,13 +279,8 @@ export const useSolitaireController = ({ onStatusMessage, solitaireVariation }: 
       return;
     }
 
-    const card = stack.cards[cardIndex];
     setSelectedCard({ stackId: stack.id, cardIndex });
-    setStatusMessage(
-      stack.role === "tableau"
-        ? `Selected ${card.code} and ${stack.cards.length - cardIndex - 1} ${stack.cards.length - cardIndex - 1 === 1 ? "card" : "cards"} below it.`
-        : `Selected ${card.code}.`,
-    );
+    setStatusMessage("");
   };
 
   const checkSolitaire = () => {
