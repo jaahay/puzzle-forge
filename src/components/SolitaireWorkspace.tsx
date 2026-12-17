@@ -1,3 +1,5 @@
+import type { JSX } from "preact";
+import { useLayoutEffect, useRef } from "preact/hooks";
 import { solvedTerminalState } from "../app/puzzleTerminalState";
 import { isSolitaireSolved } from "../app/solitaireTerminal";
 import { hasLegalSolitaireCardMove } from "../app/solitaireMoves";
@@ -41,6 +43,24 @@ export const SolitaireWorkspace = ({
   const puzzleArrivalIdentity = solitairePuzzle ? getPuzzleArrivalIdentity(solitairePuzzle) : null;
   const isPuzzleArriving = usePuzzleArrival(puzzleArrivalIdentity);
   const isSolved = isSolitaireSolved(cardStacks);
+  const boardRef = useRef<HTMLElement>(null);
+  const gameplayRef = useRef<HTMLDivElement>(null);
+  const focusAfterCompletion = useRef(false);
+
+  // Record focus before the final move disables or removes its control.
+  const recordPlayFocus = (event: JSX.TargetedMouseEvent<HTMLElement>) => {
+    focusAfterCompletion.current = !isSolved && event.currentTarget.contains(document.activeElement);
+  };
+
+  useLayoutEffect(() => {
+    const shouldRestore = focusAfterCompletion.current;
+    focusAfterCompletion.current = false;
+    if (!isSolved || !shouldRestore) return;
+    const active = document.activeElement;
+    if (!active || active === document.body || boardRef.current?.contains(active) || gameplayRef.current?.contains(active)) {
+      gameplayRef.current?.focus({ preventScroll: true });
+    }
+  });
   const variation = solitairePuzzle?.solitaireVariation;
   const stockAction = cardStacks ? getSolitaireStockAction(cardStacks, {
     recycleCount: solitaireStats.recycleCount,
@@ -94,7 +114,7 @@ export const SolitaireWorkspace = ({
       onNextPuzzle={() => onNewPuzzle()}
     />
   ) : (
-    <div class="solitaire-action-row" aria-label="Solitaire controls">
+    <div class="puzzle-actions" aria-label="Solitaire controls">
       <button type="button" onClick={onAutoMoveToFoundations} title="Move all currently legal cards to foundations" disabled={isGenerating}>Auto-move to foundations</button>
       <button type="button" onClick={() => onReset()} disabled={isGenerating}>Reset</button>
     </div>
@@ -113,13 +133,13 @@ export const SolitaireWorkspace = ({
       class={`puzzle-panel${isPuzzleArriving ? " puzzle-arrival" : ""}`}
       aria-label="Generated puzzle preview"
       inert={isGenerating}
+      ref={boardRef}
+      onClickCapture={recordPlayFocus}
     >
       <CardPuzzlePreview
         stacks={cardStacks}
         selectedCard={selectedCard}
         stockAction={stockAction}
-        toolbar={isSolved ? undefined : actionControls}
-        footer={isSolved ? actionControls : undefined}
         variation={solitairePuzzle.solitaireVariation}
         disabled={isSolved || isGenerating}
         onCardClick={onCardClick}
@@ -136,6 +156,12 @@ export const SolitaireWorkspace = ({
       status={!isGenerating && visibleStatus ? <p class="status-line" aria-live="polite">{visibleStatus}</p> : null}
       pendingReplacement={isGenerating && Boolean(solitairePuzzle && cardStacks)}
       board={board}
+      gameplay={solitairePuzzle && cardStacks ? (
+        <div class="gameplay-control-stack" role="group" aria-label="Solitaire gameplay controls" tabIndex={-1}
+          ref={gameplayRef} onClickCapture={recordPlayFocus}>
+          {actionControls}
+        </div>
+      ) : null}
     />
   );
 };

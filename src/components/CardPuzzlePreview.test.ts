@@ -1,7 +1,9 @@
 import { describe, expect, it } from "vitest";
 import { isRepeatedCardClick } from "./CardPuzzlePreview";
+import type { CardStack } from "../catalog/types";
 
-const first = { stackId: "tableau-1", cardIndex: 0, code: "A♠", clickedAt: 100 };
+const board: CardStack[] = [];
+const first = { board, stackId: "tableau-1", cardIndex: 0, code: "A♠", clickedAt: 100 };
 const selection = { stackId: first.stackId, cardIndex: first.cardIndex };
 
 describe("Solitaire repeated card taps", () => {
@@ -9,6 +11,10 @@ describe("Solitaire repeated card taps", () => {
     expect(isRepeatedCardClick(first, { ...first, clickedAt: 550 }, selection)).toBe(true);
     expect(isRepeatedCardClick(first, { ...first, clickedAt: 700 }, selection)).toBe(true);
     expect(isRepeatedCardClick(first, { ...first, clickedAt: 701 }, selection)).toBe(false);
+  });
+
+  it("rejects a tap from before a move, reset or restored history state", () => {
+    expect(isRepeatedCardClick(first, { ...first, board: [...board], clickedAt: 300 }, selection)).toBe(false);
   });
 
   it("requires the same selected card and two pointer activations", () => {

@@ -1,4 +1,3 @@
-import type { ComponentChildren } from "preact";
 import { useRef, type MutableRef } from "preact/hooks";
 import type { CardStack, PlayingCard, SolitaireVariation } from "../catalog/types";
 import type { SolitaireStockAction } from "../app/solitaireStock";
@@ -13,6 +12,7 @@ import {
 } from "../interactions/cardRules";
 
 type LastCardClick = {
+  board: readonly CardStack[];
   stackId: string;
   cardIndex: number;
   code: string;
@@ -43,6 +43,7 @@ export const isRepeatedCardClick = (
   selectedCard: CardSelection | null,
 ): boolean => Boolean(
   previous && current &&
+  previous.board === current.board &&
   selectedCard?.stackId === current.stackId &&
   selectedCard.cardIndex === current.cardIndex &&
   previous.stackId === current.stackId &&
@@ -133,6 +134,7 @@ const getTargetState = (stack: CardStack, stacks: CardStack[], selectedCard: Car
 const renderPlayingCard = (
   card: PlayingCard,
   stack: CardStack,
+  stacks: CardStack[],
   index: number,
   selectedCard: CardSelection | null,
   variation: SolitaireVariation,
@@ -161,7 +163,7 @@ const renderPlayingCard = (
           return;
         }
 
-        const currentClick = event.detail > 0 ? { stackId: stack.id, cardIndex: index, code: card.code, clickedAt: getNow() } : null;
+        const currentClick = event.detail > 0 ? { board: stacks, stackId: stack.id, cardIndex: index, code: card.code, clickedAt: getNow() } : null;
 
         if (isRepeatedCardClick(lastCardClick.current, currentClick, selectedCard)) {
           lastCardClick.current = null;
@@ -218,7 +220,7 @@ const renderCardStack = ({ stack, stacks, selectedCard, variation, disabled, las
             const renderedCardIndex = firstRenderedIndex + index;
             const renderedTargetState = renderedCardIndex === topCardIndex ? targetState : null;
 
-            return renderPlayingCard(card, stack, renderedCardIndex, selectedCard, variation, renderedTargetState, disabled, lastCardClick, onCardClick, onCardDoubleClick);
+            return renderPlayingCard(card, stack, stacks, renderedCardIndex, selectedCard, variation, renderedTargetState, disabled, lastCardClick, onCardClick, onCardDoubleClick);
           })
         ) : (
           <button
@@ -241,8 +243,6 @@ type CardPuzzlePreviewProps = {
   stacks: CardStack[];
   selectedCard: CardSelection | null;
   stockAction: SolitaireStockAction;
-  toolbar?: ComponentChildren;
-  footer?: ComponentChildren;
   variation?: SolitaireVariation;
   disabled?: boolean;
   onCardClick: (stack: CardStack, cardIndex: number) => void;
@@ -254,8 +254,6 @@ export const CardPuzzlePreview = ({
   stacks,
   selectedCard,
   stockAction,
-  toolbar,
-  footer,
   variation = defaultSolitaireVariation,
   disabled = false,
   onCardClick,
@@ -263,6 +261,7 @@ export const CardPuzzlePreview = ({
   onStackClick,
 }: CardPuzzlePreviewProps) => {
   const lastCardClick = useRef<LastCardClick | null>(null);
+  if (disabled) lastCardClick.current = null;
   const stockAndWaste = stacks.filter((stack) => stack.role === "stock" || stack.role === "waste");
   const foundations = stacks.filter((stack) => stack.role === "foundation");
   const tableau = stacks.filter((stack) => stack.role === "tableau");
@@ -286,19 +285,15 @@ export const CardPuzzlePreview = ({
 
   return (
     <div class="cards-layout">
-      <div class="solitaire-summary" aria-label="Solitaire progress summary">
-        {toolbar ? <div class="solitaire-toolbar">{toolbar}</div> : null}
-        <div class="solitaire-summary-metrics">
-          <span aria-label={`${foundationCardCount} of 52 cards on foundations`}>♣ {foundationCardCount}/52</span>
-          <span aria-label={`${hiddenTableauCardCount} hidden tableau cards`}>◐ {hiddenTableauCardCount}</span>
-        </div>
+      <div class="solitaire-summary-metrics" aria-label="Solitaire progress summary">
+        <span aria-label={`${foundationCardCount} of 52 cards on foundations`}>♣ {foundationCardCount}/52</span>
+        <span aria-label={`${hiddenTableauCardCount} hidden tableau cards`}>◐ {hiddenTableauCardCount}</span>
       </div>
       <div class="card-board-top-row">
         <div class="card-row stock-row">{stockAndWaste.map(renderStack)}</div>
         <div class="card-row foundation-row">{foundations.map(renderStack)}</div>
       </div>
       <div class="card-row tableau-row">{tableau.map(renderStack)}</div>
-      {footer}
     </div>
   );
 };

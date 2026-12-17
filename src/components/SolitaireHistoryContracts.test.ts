@@ -41,7 +41,7 @@ describe("Solitaire shared history integration", () => {
 
     expect(workspaceSource).not.toContain("Undo Solitaire move");
     expect(workspaceSource).not.toContain("Redo Solitaire move");
-    expect(actionControls).toContain('class="solitaire-action-row"');
+    expect(actionControls).toContain('class="puzzle-actions"');
     expect(actionControls).toContain("onAutoMoveToFoundations");
     expect(actionControls).toContain('title="Move all currently legal cards to foundations"');
     expect(actionControls).toContain(">Auto-move to foundations</button>");
@@ -75,6 +75,14 @@ describe("Solitaire shared history integration", () => {
     expect(historyAction).toContain("updateSolitaireState(() => ({");
     expect(appSource).toContain("canUndoSolitaireNow: solitaire.canUndoSolitaireNow");
     expect(appSource).toContain("canRedoSolitaireNow: solitaire.canRedoSolitaireNow");
+  });
+
+  it("restores focus from the final card or gameplay control without stealing unrelated focus", () => {
+    expect(workspaceSource).toContain("focusAfterCompletion.current = !isSolved && event.currentTarget.contains(document.activeElement)");
+    expect(workspaceSource.match(/onClickCapture=\{recordPlayFocus\}/g)).toHaveLength(2);
+    expect(workspaceSource).toContain("if (!isSolved || !shouldRestore) return;");
+    expect(workspaceSource).toContain("gameplayRef.current?.focus({ preventScroll: true })");
+    expect(workspaceSource).toContain("active === document.body || boardRef.current?.contains(active) || gameplayRef.current?.contains(active)");
   });
 
   it("preserves Solitaire's existing solved-terminal history policy", () => {

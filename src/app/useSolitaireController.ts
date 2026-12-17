@@ -108,7 +108,8 @@ export const useSolitaireController = ({ onStatusMessage, solitaireVariation }: 
         : null;
       const nextState: SolitaireControllerState = {
         ...current,
-        cardStacks: stacks,
+        // Keep board identity stable for selection-only or rejected actions.
+        cardStacks: didChange ? stacks : current.cardStacks,
         selectedCard: clearSelection ? null : current.selectedCard,
         solitaireStats: didChange ? applySolitaireStatsDelta(current.solitaireStats, statsDelta) : current.solitaireStats,
       };

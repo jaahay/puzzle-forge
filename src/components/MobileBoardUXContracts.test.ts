@@ -16,10 +16,12 @@ describe("mobile board composition", () => {
   it("keeps the completion controls below the cards and omits the live move counter", () => {
     const board = read("./CardPuzzlePreview.tsx");
     const workspace = read("./SolitaireWorkspace.tsx");
-    expect(workspace).toContain("toolbar={isSolved ? undefined : actionControls}");
-    expect(workspace).toContain("footer={isSolved ? actionControls : undefined}");
-    expect(board.indexOf('class="card-row tableau-row"')).toBeLessThan(board.indexOf("{footer}"));
+    expect(workspace).toContain("gameplay={solitairePuzzle && cardStacks ? (");
+    expect(workspace).toContain('class="gameplay-control-stack"');
+    expect(workspace).toContain("{actionControls}");
     expect(board).not.toContain("stats.moveCount");
+    expect(board).not.toContain("toolbar");
+    expect(board).not.toContain("footer");
   });
 
   it("uses the configured Word Guess column count and exposes consistency outside analysis", () => {

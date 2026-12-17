@@ -140,50 +140,6 @@
   transform: translateY(-4px);
 }
 
-.solitaire-action-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem;
-  justify-content: flex-start;
-  margin: 0;
-}
-
-.solitaire-action-row button {
-  min-width: 2.45rem;
-  min-height: 2.05rem;
-  border-radius: 999px;
-  padding: 0.35rem 0.62rem;
-  color: #0f172a;
-  background: #a7f3d0;
-  cursor: pointer;
-  font-size: 0.92rem;
-  font-weight: 900;
-}
-
-.solitaire-action-row button:nth-child(2) {
-  color: #e5e7eb;
-  background: #334155;
-}
-
-.solitaire-action-row button:nth-child(3) {
-  color: #f8fafc;
-  background: #0f766e;
-}
-
-.solitaire-action-row button:disabled {
-  cursor: not-allowed;
-  opacity: 0.48;
-}
-
-.solitaire-summary {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem;
-}
-
-.solitaire-toolbar,
 .solitaire-summary-metrics {
   display: flex;
   flex-wrap: wrap;
@@ -191,7 +147,7 @@
   align-items: center;
 }
 
-.solitaire-summary span {
+.solitaire-summary-metrics span {
   border: 1px solid rgba(167, 243, 208, 0.22);
   border-radius: 999px;
   padding: 0.28rem 0.52rem;
@@ -331,28 +287,17 @@
 }
 
 @container solitaire-board (max-width: 58.75rem) {
-  .solitaire-summary {
-    align-items: stretch;
-  }
-
-  .solitaire-action-row,
   .solitaire-summary-metrics {
     display: grid;
-    width: 100%;
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .solitaire-action-row button,
   .solitaire-summary-metrics span {
     min-width: 0;
   }
 
   .tableau .playing-card-list {
     --tableau-step: calc(clamp(0.75rem, 2vw, 1rem) + 0.28rem);
-  }
-
-  .solitaire-action-row button {
-    min-height: 2.75rem;
   }
 }
 
