@@ -24,6 +24,19 @@ describe("mobile board composition", () => {
     expect(board).not.toContain("footer");
   });
 
+  it("uses the same primary and secondary action row for Sudoku and Solitaire", () => {
+    for (const workspace of [read("./SudokuWorkspace.tsx"), read("./SolitaireWorkspace.tsx")]) {
+      expect(workspace).toContain('class="gameplay-primary-secondary-actions"');
+      expect(workspace).toContain('class="gameplay-primary-action"');
+      expect(workspace).toContain('class="gameplay-secondary-action"');
+    }
+    const css = read("../site/workspace-hierarchy.css");
+    expect(css).toMatch(/\.gameplay-primary-secondary-actions\s*\{[^}]*align-items: stretch;/);
+    expect(css).toMatch(/\.gameplay-primary-secondary-actions \.gameplay-primary-action\s*\{[^}]*background: linear-gradient\(180deg, #bae6fd, #7dd3fc\);/);
+    expect(css).toMatch(/\.gameplay-primary-secondary-actions \.gameplay-secondary-action\s*\{[^}]*background: linear-gradient\(180deg, #365f8c, #254569\);/);
+    expect(css.slice(css.indexOf("@media (max-width: 700px)"))).toMatch(/\.gameplay-primary-secondary-actions button,\s*\.nonogram-current-actions button\s*\{[^}]*flex: 1 1 0;[^}]*min-width: 0;/);
+  });
+
   it("uses the configured Word Guess column count and exposes consistency outside analysis", () => {
     const source = read("./WordGuessGame.tsx");
     const css = read("../site/word-guess.css");

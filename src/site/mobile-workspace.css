@@ -128,7 +128,8 @@
     order: 3;
   }
 
-  .puzzle-actions {
+  .puzzle-actions,
+  .solitaire-workspace .gameplay-primary-secondary-actions {
     box-sizing: border-box;
     width: 100%;
     padding-inline: 0.65rem;

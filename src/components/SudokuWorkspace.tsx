@@ -242,9 +242,9 @@ export const SudokuWorkspace = ({
           }}
         >
           {digitPad}
-          <div class="sudoku-current-actions" aria-label="Current Sudoku actions">
-            <button class="sudoku-check-action" type="button" onClick={handleCheck} disabled={isSolved || isGenerating}>Check</button>
-            <button class="sudoku-reset-action" type="button" onClick={() => onReset()} disabled={isGenerating}>Reset</button>
+          <div class="gameplay-primary-secondary-actions" aria-label="Current Sudoku actions">
+            <button class="gameplay-primary-action" type="button" onClick={handleCheck} disabled={isSolved || isGenerating}>Check</button>
+            <button class="gameplay-secondary-action" type="button" onClick={() => onReset()} disabled={isGenerating}>Reset</button>
           </div>
           {validation}
         </div>
