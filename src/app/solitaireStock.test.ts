@@ -3,8 +3,8 @@ import type { CardStack, PlayingCard, SolitaireVariation } from "../catalog/type
 import { canSelectFromStack } from "../interactions/cardRules";
 import { normalizeSolitaireVariation } from "../games/solitaire/variation";
 import { buildFreshSessionForGeneratedPuzzle, buildRuntimeSession } from "./usePuzzleSessions";
-import { drawFromStockStacks } from "./solitaireStock";
-import { moveSelectedCardToStackInStacks } from "./solitaireMoves";
+import { drawFromStockStacks, getSolitaireStockAction } from "./solitaireStock";
+import { autoMoveToFoundationsInStacks, hasLegalSolitaireCardMove, moveSelectedCardToStackInStacks } from "./solitaireMoves";
 
 const makeCard = (code: string): PlayingCard => ({
   suit: "spades",
@@ -96,6 +96,66 @@ describe("drawFromStockStacks", () => {
     expect(result.stacks[1].cards).toHaveLength(1);
     expect(result.message).toBe("Redeal limit reached for this variation.");
     expect(result.statsDelta).toBeUndefined();
+  });
+});
+
+describe("stock availability", () => {
+  it("distinguishes drawing, recycling, and exhausted stock", () => {
+    const context = { recycleCount: 1, variation: variation({ redeals: 1 }) };
+    expect(getSolitaireStockAction(makeStacks([makeCard("A♠")]), context)).toBe("draw");
+    expect(getSolitaireStockAction(makeStacks([], [makeFaceUpCard("A♠")]), context)).toBe("limit");
+    expect(getSolitaireStockAction(makeStacks([], [makeFaceUpCard("A♠")]), { ...context, recycleCount: 0 })).toBe("redeal");
+    expect(getSolitaireStockAction(makeStacks([]), context)).toBe("empty");
+  });
+});
+
+describe("Solitaire assistance", () => {
+  const foundation = (suit: PlayingCard["suit"], cards: PlayingCard[] = []): CardStack => ({
+    id: `foundation-${suit}`, title: suit, role: "foundation", cards,
+  });
+  const column = (id: string, cards: PlayingCard[]): CardStack => ({ id, title: id, role: "tableau", cards });
+  const suitedCard = (suit: PlayingCard["suit"], rank: PlayingCard["rank"]): PlayingCard => ({
+    ...makeFaceUpCard(`${rank}-${suit}`, rank, suit === "hearts" || suit === "diamonds" ? "red" : "black"),
+    suit,
+  });
+
+  it("preserves a legal higher foundation card that may support tableau moves", () => {
+    const three = suitedCard("spades", "3");
+    const piles = [
+      foundation("spades", [suitedCard("spades", "ace"), suitedCard("spades", "2")]),
+      foundation("hearts"), foundation("diamonds"), foundation("clubs"),
+      column("tableau-1", [three]),
+    ];
+    expect(hasLegalSolitaireCardMove(piles)).toBe(true);
+    expect(autoMoveToFoundationsInStacks(piles).stacks).toBe(piles);
+    expect(moveSelectedCardToStackInStacks(piles, { stackId: "tableau-1", cardIndex: 0 }, "foundation-spades").didMove).toBe(true);
+    expect(autoMoveToFoundationsInStacks([
+      piles[0],
+      foundation("hearts", [suitedCard("hearts", "ace"), suitedCard("hearts", "2")]),
+      foundation("diamonds", [suitedCard("diamonds", "ace"), suitedCard("diamonds", "2")]),
+      piles[3], piles[4],
+    ]).moveCountDelta).toBe(1);
+  });
+
+  it("moves aces and twos automatically, including a newly revealed card", () => {
+    const two = { ...suitedCard("spades", "2"), faceUp: false };
+    const ace = suitedCard("spades", "ace");
+    const result = autoMoveToFoundationsInStacks([foundation("spades"), column("tableau-1", [two, ace])]);
+    expect(result.stacks[0].cards.map((card) => card.rank)).toEqual(["ace", "2"]);
+    expect(result.moveCountDelta).toBe(2);
+    expect(result.stacks[1].cards).toEqual([]);
+  });
+
+  it("recognizes immediate dead ends without confusing them with legal reversals or relaxed waste moves", () => {
+    const seven = suitedCard("spades", "7");
+    const eight = suitedCard("hearts", "8");
+    const piles = [column("tableau-1", [seven]), column("tableau-2", [suitedCard("clubs", "7")])];
+    expect(hasLegalSolitaireCardMove(piles)).toBe(false);
+    expect(hasLegalSolitaireCardMove([column("tableau-2", [eight]), foundation("spades", [seven])])).toBe(true);
+    const waste = makeStacks([], [seven, suitedCard("clubs", "9")])[1];
+    const withWaste = [column("tableau-2", [eight]), waste];
+    expect(hasLegalSolitaireCardMove(withWaste, variation({ drawMode: "draw-3" }))).toBe(false);
+    expect(hasLegalSolitaireCardMove(withWaste, variation({ drawMode: "draw-3", wasteMode: "relaxed" }))).toBe(true);
   });
 });
 
