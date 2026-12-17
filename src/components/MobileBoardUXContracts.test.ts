@@ -13,6 +13,16 @@ describe("mobile board composition", () => {
     expect(css).not.toContain("overflow-x: auto;");
   });
 
+  it("uses the available mobile width and compacts hidden cards without clipping tall stacks", () => {
+    const workspace = read("./SolitaireWorkspace.tsx");
+    const css = read("../site/solitaire.css");
+    expect(workspace).toContain("puzzle-panel solitaire-board-panel");
+    expect(css).toMatch(/\.solitaire-workspace \.solitaire-board-panel\s*\{[^}]*padding: 0;[^}]*overflow: visible;/);
+    expect(css).toMatch(/\.tableau \.playing-card\.face-down \+ \.playing-card\s*\{[^}]*var\(--tableau-hidden-step\)/);
+    expect(css).toContain("--tableau-hidden-step: 0.65rem;");
+    expect(css).toMatch(/@media \(orientation: landscape\) and \(max-height: 32rem\)\s*\{\s*\.solitaire-workspace \.cards-layout\s*\{[^}]*width: min\(100%, clamp\(23rem, 125dvh, 39rem\)\);/);
+  });
+
   it("keeps the completion controls below the cards and omits the live move counter", () => {
     const board = read("./CardPuzzlePreview.tsx");
     const workspace = read("./SolitaireWorkspace.tsx");
