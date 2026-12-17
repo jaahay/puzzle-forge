@@ -39,7 +39,7 @@ export const drawFromStockStacks = (
 
   if (stock.cards.length > 0) {
     const drawCount = normalizedVariation.drawMode === "draw-3" ? Math.min(3, stock.cards.length) : 1;
-    const drawnCards = stock.cards.slice(-drawCount).map((card) => ({ ...card, faceUp: true }));
+    const drawnCards = stock.cards.slice(-drawCount).reverse().map((card) => ({ ...card, faceUp: true }));
     const nextStacks = [...stacks];
 
     nextStacks[stockIndex] = {

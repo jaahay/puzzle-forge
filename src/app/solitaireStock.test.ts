@@ -67,8 +67,23 @@ describe("drawFromStockStacks", () => {
     );
 
     expect(result.stacks[0].cards.map((card) => card.code)).toEqual(["A♠"]);
-    expect(result.stacks[1].cards.map((card) => card.code)).toEqual(["2♠", "3♠", "4♠"]);
+    expect(result.stacks[1].cards.map((card) => card.code)).toEqual(["4♠", "3♠", "2♠"]);
     expect(result.stacks[1].cards.every((card) => card.faceUp)).toBe(true);
+  });
+
+  it.each(["draw-1", "draw-3"] as const)("preserves stock order across an untouched %s pass and redeal", (drawMode) => {
+    const original = makeStacks(["A♠", "2♠", "3♠", "4♠", "5♠", "6♠", "7♠"].map(makeCard));
+    const context = { recycleCount: 0, variation: variation({ drawMode }) };
+    let stacks = original;
+
+    while (stacks[0].cards.length > 0) {
+      stacks = drawFromStockStacks(stacks, context).stacks;
+    }
+
+    expect(stacks[1].cards.map((card) => card.code)).toEqual(original[0].cards.map((card) => card.code).reverse());
+    const recycled = drawFromStockStacks(stacks, context);
+    expect(recycled.stacks).toEqual(original);
+    expect(recycled.statsDelta).toEqual({ recycleCount: 1, moveCount: 1 });
   });
 
   it("blocks redeal after the variation limit is reached", () => {

@@ -1,4 +1,5 @@
 import type { ComponentChildren } from "preact";
+import { useRef, type MutableRef } from "preact/hooks";
 import type { CardStack, PlayingCard, SolitaireVariation } from "../catalog/types";
 import { defaultSolitaireVariation } from "../games/solitaire/variation";
 import {
@@ -20,6 +21,7 @@ type SolitaireStats = {
 type LastCardClick = {
   stackId: string;
   cardIndex: number;
+  code: string;
   clickedAt: number;
 };
 
@@ -31,13 +33,13 @@ type CardStackProps = {
   selectedCard: CardSelection | null;
   variation: SolitaireVariation;
   disabled: boolean;
+  lastCardClick: MutableRef<LastCardClick | null>;
   onCardClick: (stack: CardStack, cardIndex: number) => void;
   onCardDoubleClick: (stack: CardStack, cardIndex: number) => void;
   onStackClick: (stack: CardStack) => void;
 };
 
 const repeatedCardClickThresholdMs = 260;
-let lastCardClick: LastCardClick | null = null;
 
 const getNow = () => (typeof performance === "undefined" ? Date.now() : performance.now());
 const suitFromCode = (card: PlayingCard) => card.code.slice(-1);
@@ -125,6 +127,7 @@ const renderPlayingCard = (
   variation: SolitaireVariation,
   targetState: TargetState,
   disabled: boolean,
+  lastCardClick: MutableRef<LastCardClick | null>,
   onCardClick: (stack: CardStack, cardIndex: number) => void,
   onCardDoubleClick: (stack: CardStack, cardIndex: number) => void,
 ) => {
@@ -135,25 +138,36 @@ const renderPlayingCard = (
 
   return (
     <button
-      aria-label={card.faceUp ? card.label : "Face-down card"}
+      aria-label={stack.role === "stock" ? `Draw from stock (${stack.cards.length} remaining)` : card.faceUp ? `${card.label}${targetState === "valid" ? "; valid target" : targetState === "invalid" ? "; invalid target" : ""}` : "Face-down card"}
+      aria-pressed={canInteract ? selected : undefined}
       class={`playing-card ${card.faceUp ? card.color : "back"} ${card.faceUp ? "face-up" : "face-down"} ${selected ? "selected-card" : ""} ${canInteract ? "playable-card" : "locked-card"} ${targetState === "valid" ? "valid-target-card" : ""} ${targetState === "invalid" ? "invalid-target-card" : ""}`}
-      disabled={disabled || (!card.faceUp && stack.role !== "stock")}
+      disabled={disabled || (stack.role !== "stock" && !canInteract)}
       key={`${stack.id}-${index}-${card.code}`}
       onClick={(event) => {
-        const clickedAt = getNow();
-        const isRepeatedCardClick =
-          !selected &&
-          lastCardClick?.stackId === stack.id &&
-          lastCardClick.cardIndex === index &&
-          clickedAt - lastCardClick.clickedAt <= repeatedCardClickThresholdMs;
+        if (stack.role === "stock") {
+          lastCardClick.current = null;
+          onCardClick(stack, index);
+          return;
+        }
 
-        if (event.detail >= 2 || isRepeatedCardClick) {
-          lastCardClick = null;
+        const clickedAt = getNow();
+        const previous = lastCardClick.current;
+        const isRepeatedCardClick =
+          event.detail > 0 &&
+          selectedCard?.stackId === stack.id &&
+          selectedCard.cardIndex === index &&
+          previous?.stackId === stack.id &&
+          previous.cardIndex === index &&
+          previous.code === card.code &&
+          clickedAt - previous.clickedAt <= repeatedCardClickThresholdMs;
+
+        if (isRepeatedCardClick) {
+          lastCardClick.current = null;
           onCardDoubleClick(stack, index);
           return;
         }
 
-        lastCardClick = { stackId: stack.id, cardIndex: index, clickedAt };
+        lastCardClick.current = event.detail > 0 ? { stackId: stack.id, cardIndex: index, code: card.code, clickedAt } : null;
         onCardClick(stack, index);
       }}
       type="button"
@@ -179,7 +193,7 @@ const renderPlayingCard = (
   );
 };
 
-const renderCardStack = ({ stack, stacks, selectedCard, variation, disabled, onCardClick, onCardDoubleClick, onStackClick }: CardStackProps) => {
+const renderCardStack = ({ stack, stacks, selectedCard, variation, disabled, lastCardClick, onCardClick, onCardDoubleClick, onStackClick }: CardStackProps) => {
   const { cards: cardsToRender, firstRenderedIndex } = getRenderedCards(stack, variation);
   const targetState = disabled ? null : getTargetState(stack, stacks, selectedCard);
   const placeholderLabel =
@@ -198,14 +212,14 @@ const renderCardStack = ({ stack, stacks, selectedCard, variation, disabled, onC
             const renderedCardIndex = firstRenderedIndex + index;
             const renderedTargetState = renderedCardIndex === topCardIndex ? targetState : null;
 
-            return renderPlayingCard(card, stack, renderedCardIndex, selectedCard, variation, renderedTargetState, disabled, onCardClick, onCardDoubleClick);
+            return renderPlayingCard(card, stack, renderedCardIndex, selectedCard, variation, renderedTargetState, disabled, lastCardClick, onCardClick, onCardDoubleClick);
           })
         ) : (
           <button
             class={`playing-card placeholder ${targetState === "valid" ? "drop-target valid-target-card" : ""} ${targetState === "invalid" ? "invalid-target-card" : ""}`}
             aria-label={`${stack.title} is empty${targetState === "valid" ? "; valid target" : targetState === "invalid" ? "; invalid target" : ""}`}
             disabled={disabled}
-            onClick={() => onStackClick(stack)}
+            onClick={() => { lastCardClick.current = null; onStackClick(stack); }}
             type="button"
           >
             <span>{placeholderLabel}</span>
@@ -239,6 +253,7 @@ export const CardPuzzlePreview = ({
   onCardDoubleClick,
   onStackClick,
 }: CardPuzzlePreviewProps) => {
+  const lastCardClick = useRef<LastCardClick | null>(null);
   const stockAndWaste = stacks.filter((stack) => stack.role === "stock" || stack.role === "waste");
   const foundations = stacks.filter((stack) => stack.role === "foundation");
   const tableau = stacks.filter((stack) => stack.role === "tableau");
@@ -253,6 +268,7 @@ export const CardPuzzlePreview = ({
     selectedCard,
     variation,
     disabled,
+    lastCardClick,
     onCardClick,
     onCardDoubleClick,
     onStackClick,
