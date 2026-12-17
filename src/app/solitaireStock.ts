@@ -21,6 +21,21 @@ export type DrawFromStockResult = SolitaireStackUpdate & {
   statsDelta?: SolitaireStockStatsDelta;
 };
 
+export type SolitaireStockAction = "draw" | "redeal" | "empty" | "limit" | "missing";
+
+export const getSolitaireStockAction = (
+  stacks: CardStack[],
+  { recycleCount, variation = defaultSolitaireVariation }: SolitaireStockContext,
+): SolitaireStockAction => {
+  const stock = stacks.find((stack) => stack.role === "stock");
+  const waste = stacks.find((stack) => stack.role === "waste");
+  if (!stock || !waste) return "missing";
+  if (stock.cards.length > 0) return "draw";
+  if (waste.cards.length === 0) return "empty";
+  const { redeals } = normalizeSolitaireVariation(variation);
+  return redeals === "unlimited" || recycleCount < redeals ? "redeal" : "limit";
+};
+
 const pluralizeCards = (count: number) => (count === 1 ? "card" : "cards");
 
 export const drawFromStockStacks = (
@@ -37,7 +52,9 @@ export const drawFromStockStacks = (
     return { stacks, message: "Solitaire stock or waste stack is missing." };
   }
 
-  if (stock.cards.length > 0) {
+  const action = getSolitaireStockAction(stacks, { recycleCount, variation: normalizedVariation });
+
+  if (action === "draw") {
     const drawCount = normalizedVariation.drawMode === "draw-3" ? Math.min(3, stock.cards.length) : 1;
     const drawnCards = stock.cards.slice(-drawCount).reverse().map((card) => ({ ...card, faceUp: true }));
     const nextStacks = [...stacks];
@@ -59,13 +76,11 @@ export const drawFromStockStacks = (
     };
   }
 
-  if (waste.cards.length === 0) {
+  if (action === "empty") {
     return { stacks, message: "Stock and waste are both empty." };
   }
 
-  const redeals = normalizedVariation.redeals;
-
-  if (redeals !== "unlimited" && recycleCount >= redeals) {
+  if (action === "limit") {
     return { stacks, message: "Redeal limit reached for this variation." };
   }
 
