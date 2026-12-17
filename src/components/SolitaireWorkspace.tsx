@@ -43,6 +43,7 @@ export const SolitaireWorkspace = ({
   const puzzleArrivalIdentity = solitairePuzzle ? getPuzzleArrivalIdentity(solitairePuzzle) : null;
   const isPuzzleArriving = usePuzzleArrival(puzzleArrivalIdentity);
   const isSolved = isSolitaireSolved(cardStacks);
+  const isPlaying = Boolean(solitairePuzzle && cardStacks && !isSolved);
   const boardRef = useRef<HTMLElement>(null);
   const gameplayRef = useRef<HTMLDivElement>(null);
   const focusAfterCompletion = useRef(false);
@@ -115,7 +116,7 @@ export const SolitaireWorkspace = ({
     />
   ) : (
     <div class="gameplay-primary-secondary-actions" aria-label="Solitaire controls">
-      <button class="gameplay-primary-action" type="button" onClick={onAutoMoveToFoundations} title="Move all currently legal cards to foundations" disabled={isGenerating}>Auto-move to foundations</button>
+      <button class="gameplay-primary-action" type="button" onClick={onAutoMoveToFoundations} title="Move all currently legal cards to foundations" aria-label="Auto-move to foundations" disabled={isGenerating}>Auto-move</button>
       <button class="gameplay-secondary-action" type="button" onClick={() => onReset()} disabled={isGenerating}>Reset</button>
     </div>
   );
@@ -151,15 +152,16 @@ export const SolitaireWorkspace = ({
 
   return (
     <PuzzleWorkspaceLayout
-      className="solitaire-workspace"
+      className={`solitaire-workspace${isPlaying ? " solitaire-playing" : ""}`}
       crown={crown}
-      status={!isGenerating && visibleStatus ? <p class="status-line" aria-live="polite">{visibleStatus}</p> : null}
+      status={!isPlaying && !isGenerating && visibleStatus ? <p class="status-line" aria-live="polite">{visibleStatus}</p> : null}
       pendingReplacement={isGenerating && Boolean(solitairePuzzle && cardStacks)}
       board={board}
       gameplay={solitairePuzzle && cardStacks ? (
         <div class="gameplay-control-stack" role="group" aria-label="Solitaire gameplay controls" tabIndex={-1}
           ref={gameplayRef} onClickCapture={recordPlayFocus}>
           {actionControls}
+          {isPlaying ? <p class="solitaire-feedback" role="status" aria-atomic="true">{!isGenerating ? visibleStatus : ""}</p> : null}
         </div>
       ) : null}
     />

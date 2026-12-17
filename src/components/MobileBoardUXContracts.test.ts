@@ -34,6 +34,20 @@ describe("mobile board composition", () => {
     expect(board).not.toContain("footer");
   });
 
+  it("keeps active Solitaire feedback and actions independent of tableau height", () => {
+    const board = read("./CardPuzzlePreview.tsx");
+    const workspace = read("./SolitaireWorkspace.tsx");
+    const css = read("../site/solitaire.css");
+    expect(board.indexOf('class="solitaire-board-header"')).toBeLessThan(board.indexOf('class="solitaire-tableau-scroll"'));
+    expect(workspace).toContain("status={!isPlaying &&");
+    expect(workspace).toContain('class="solitaire-feedback" role="status" aria-atomic="true"');
+    expect(css).toMatch(/\.solitaire-feedback\s*\{[^}]*block-size: 2\.5rem;/);
+    expect(css).toMatch(/\.solitaire-playing:not\(\.is-immersive\) > \.workspace-layout-gameplay\s*\{[^}]*position: sticky;[^}]*bottom: 0;/);
+    expect(css).toMatch(/\.solitaire-playing\.is-immersive\s*\{[^}]*grid-template-rows: auto minmax\(12rem, 1fr\) auto;/);
+    expect(css).toMatch(/\.solitaire-playing\.is-immersive \.cards-layout\s*\{[^}]*grid-template-rows: auto minmax\(0, 1fr\);/);
+    expect(css).toMatch(/\.solitaire-playing\.is-immersive \.solitaire-tableau-scroll\s*\{[^}]*overflow-y: auto;/);
+  });
+
   it("uses the same primary and secondary action row for Sudoku and Solitaire", () => {
     for (const workspace of [read("./SudokuWorkspace.tsx"), read("./SolitaireWorkspace.tsx")]) {
       expect(workspace).toContain('class="gameplay-primary-secondary-actions"');
