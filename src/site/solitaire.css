@@ -12,6 +12,16 @@
   gap: 0.9rem;
 }
 
+.solitaire-board-header {
+  display: grid;
+  gap: inherit;
+  min-width: 0;
+}
+
+.solitaire-tableau-scroll {
+  min-width: 0;
+}
+
 /* Both board rows share seven equal tracks. The waste spans two tracks
    to accommodate Draw 3 without changing card widths. */
 .card-row,
@@ -386,4 +396,74 @@
   .tableau .playing-card-list {
     --tableau-step: clamp(1rem, 3.6cqw, 1.18rem);
   }
+}
+
+/* A rejected move should never insert a row above the playing surface.
+   Reserve two short lines in the action dock, even when there is no message. */
+.solitaire-feedback {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  block-size: 2.5rem;
+  overflow-y: auto;
+  color: #cbd5e1;
+  font-size: 0.85rem;
+  line-height: 1.25;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+/* In ordinary play the page may grow, but actions remain reachable.
+   The dock's in-flow footprint lets every card scroll clear of it. */
+.solitaire-playing:not(.is-immersive) > .workspace-layout-gameplay {
+  position: sticky;
+  bottom: 0;
+  z-index: 10;
+  background: #0f172a;
+  padding-block-start: 0.25rem;
+  padding-block-end: env(safe-area-inset-bottom, 0px);
+}
+
+/* Expanded play has a bounded board region. Only the tableau scrolls;
+   stock, foundations, and action dock remain independent of stack height.
+   Very short windows may still scroll the outer workspace. */
+.solitaire-playing.is-immersive {
+  grid-template-rows: auto minmax(12rem, 1fr) auto;
+  align-content: stretch;
+}
+
+.solitaire-playing.is-immersive .workspace-layout-play-surface,
+.solitaire-playing.is-immersive .workspace-layout-board,
+.solitaire-playing.is-immersive .solitaire-board-panel {
+  min-height: 0;
+  grid-template-rows: minmax(0, 1fr);
+}
+
+.solitaire-playing.is-immersive .solitaire-board-panel {
+  margin: 0;
+  padding: 0;
+  overflow: visible;
+}
+
+.solitaire-playing.is-immersive .cards-layout {
+  min-height: 0;
+  grid-template-rows: auto minmax(0, 1fr);
+}
+
+.solitaire-playing.is-immersive .solitaire-board-header,
+.solitaire-playing.is-immersive .solitaire-tableau-scroll {
+  /* Matching gutters keep both seven-column rows aligned, including on
+     desktop browsers with non-overlay scrollbars. Padding preserves focus rings. */
+  scrollbar-gutter: stable;
+  padding: 0.25rem;
+}
+
+.solitaire-playing.is-immersive .solitaire-board-header {
+  overflow: hidden;
+}
+
+.solitaire-playing.is-immersive .solitaire-tableau-scroll {
+  min-height: 0;
+  overflow-y: auto;
+  scroll-padding-block: 0.25rem;
 }

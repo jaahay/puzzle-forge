@@ -46,7 +46,7 @@ describe("Solitaire shared history integration", () => {
     expect(actionControls).toContain('class="gameplay-secondary-action" type="button" onClick={() => onReset()}');
     expect(actionControls).toContain("onAutoMoveToFoundations");
     expect(actionControls).toContain('title="Move all currently legal cards to foundations"');
-    expect(actionControls).toContain(">Auto-move to foundations</button>");
+    expect(actionControls).toContain(">Auto-move</button>");
     expect(actionControls).toContain("onClick={() => onReset()}");
     expect(actionControls).not.toContain("onClick={onReset}");
     expect(actionControls).toContain(">Reset</button>");

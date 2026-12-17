@@ -285,15 +285,19 @@ export const CardPuzzlePreview = ({
 
   return (
     <div class="cards-layout">
-      <div class="solitaire-summary-metrics" aria-label="Solitaire progress summary">
-        <span aria-label={`${foundationCardCount} of 52 cards on foundations`}>♣ {foundationCardCount}/52</span>
-        <span aria-label={`${hiddenTableauCardCount} hidden tableau cards`}>◐ {hiddenTableauCardCount}</span>
+      <div class="solitaire-board-header">
+        <div class="solitaire-summary-metrics" aria-label="Solitaire progress summary">
+          <span aria-label={`${foundationCardCount} of 52 cards on foundations`}>♣ {foundationCardCount}/52</span>
+          <span aria-label={`${hiddenTableauCardCount} hidden tableau cards`}>◐ {hiddenTableauCardCount}</span>
+        </div>
+        <div class="card-board-top-row">
+          <div class="card-row stock-row">{stockAndWaste.map(renderStack)}</div>
+          <div class="card-row foundation-row">{foundations.map(renderStack)}</div>
+        </div>
       </div>
-      <div class="card-board-top-row">
-        <div class="card-row stock-row">{stockAndWaste.map(renderStack)}</div>
-        <div class="card-row foundation-row">{foundations.map(renderStack)}</div>
+      <div class="solitaire-tableau-scroll">
+        <div class="card-row tableau-row">{tableau.map(renderStack)}</div>
       </div>
-      <div class="card-row tableau-row">{tableau.map(renderStack)}</div>
     </div>
   );
 };
