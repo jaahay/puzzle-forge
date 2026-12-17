@@ -3,7 +3,7 @@ import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import { failedTerminalState, playingTerminalState, solvedTerminalState, type PuzzleTerminalState } from "../app/puzzleTerminalState";
 import type { GridGeneratedPuzzle, PuzzleCell } from "../catalog/types";
 import type { WorkspaceProgressReport } from "../app/abandonmentPolicy";
-import { getWordGuessAnalysis } from "../games/wordGuess/analysis";
+import { getWordGuessAnalysis, suggestWordGuess } from "../games/wordGuess/analysis";
 import { scoreWordGuess } from "../games/wordGuess/feedback";
 import { readWordGuessProgress, writeWordGuessProgress, type WordGuessProgressStatus } from "../games/wordGuess/progress";
 import { getWordGuessRejection } from "../games/wordGuess/state";
@@ -108,6 +108,7 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
   const dictionaryReady = wordBank !== null;
   const dictionaryError = lexicon.length === puzzle.width && lexicon.error;
   const [analysisOpen, setAnalysisOpen] = useState(false);
+  const [suggestedGuess, setSuggestedGuess] = useState<string | null>(null);
 
   useEffect(() => {
     let active = true;
@@ -127,10 +128,11 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
   const activeRow = status === "playing" ? submittedRows : -1;
   const rowGuesses = useMemo(() => rows.map(getGuess), [rows]);
   const submittedGuesses = useMemo(() => rowGuesses.slice(0, submittedRows).filter((guess) => guess.length === puzzle.width), [rowGuesses, submittedRows, puzzle.width]);
+  const currentRejection = rejection && rejection.row === activeRow && rejection.guess === rowGuesses[activeRow] &&
+    rejection.requireConsistentGuesses === requireConsistentGuesses ? rejection.message : null;
   const message = status === "won" ? `Solved in ${submittedRows}/${puzzle.height}.`
     : status === "lost" ? `No match. The word was ${answer}.`
-    : rejection && rejection.row === activeRow && rejection.guess === rowGuesses[activeRow] && rejection.requireConsistentGuesses === requireConsistentGuesses
-      ? rejection.message : formatRemainingAttempts(puzzle.height - submittedRows);
+    : currentRejection ?? formatRemainingAttempts(puzzle.height - submittedRows);
   const submittedGuessKey = submittedGuesses.join("|");
   const analysis = useMemo(() => analysisOpen && wordBank ? getWordGuessAnalysis(answer, submittedGuesses, wordBank) : null, [answer, submittedGuessKey, wordBank, analysisOpen]);
   const letterMarks = useMemo(() => getLetterMarks(answer, submittedGuesses), [answer, submittedGuessKey]);
@@ -152,6 +154,7 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
     setRejection(null);
     setRequireConsistentGuesses(false);
     setAnalysisOpen(false);
+    setSuggestedGuess(null);
 
     const saved = readWordGuessProgress(puzzle.id, puzzle.checksum);
 
@@ -228,6 +231,7 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
     }
 
     setRejection(null);
+    setSuggestedGuess(null);
     onSubmitGuess();
     onCommitCurrentGuess();
 
@@ -283,6 +287,7 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
       setSubmittedRows(0);
       setStatus("playing");
       setRejection(null);
+      setSuggestedGuess(null);
       writeWordGuessProgress({
         puzzleId: puzzle.id,
         baselineChecksum: puzzle.checksum,
@@ -369,19 +374,25 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
       >
         <div class="word-guess-board" aria-label="Word Guess board">
           {rows.map((rowCells, rowIndex) => {
-            const guess = getGuess(rowCells);
+            const guess = rowGuesses[rowIndex];
+            const isActive = rowIndex === activeRow;
+            const nextColumn = isActive ? rowCells.find(cell => !cell.value)?.column : undefined;
+            const rejected = isActive && currentRejection !== null;
             const isSubmitted = rowIndex < submittedRows && guess.length === puzzle.width;
             const marks = isSubmitted ? scoreWordGuess(answer, guess) : [];
 
             return (
-              <div class={`word-guess-row ${rowIndex === activeRow ? "active" : ""}`} key={rowIndex} aria-label={`Guess ${rowIndex + 1}`}>
+              <div class={`word-guess-row${isActive ? " active" : ""}${rejected ? " rejected" : ""}`} key={rowIndex} role="group"
+                aria-label={`Guess ${rowIndex + 1}${isActive ? ", current" : ""}`} aria-invalid={rejected || undefined}>
                 {rowCells.map((cell) => {
                   const mark = marks[cell.column];
-                  const tileLabel = cell.value ? `${cell.value}${mark ? `, ${mark}` : ""}` : "Empty";
+                  const isNext = cell.column === nextColumn;
+                  const tileLabel = cell.value ? `${cell.value}${mark ? `, ${mark}` : ""}` : isNext ? "Empty, next letter" : "Empty";
 
                   return (
-                    <span class={`word-guess-tile ${mark ?? "pending"}`} key={`${cell.row}-${cell.column}`} aria-label={tileLabel}>
-                      {cell.value}
+                    <span class={`word-guess-tile ${mark ?? "pending"}${isNext ? " next" : ""}`} key={`${cell.row}-${cell.column}`}>
+                      <span aria-hidden="true">{cell.value}</span>
+                      <span class="sr-only">{tileLabel}</span>
                     </span>
                   );
                 })}
@@ -390,6 +401,16 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
           })}
         </div>
       </div>
+
+      {status === "playing" ? <ul class="word-guess-letter-reference" aria-label="Letter feedback">
+        {Array.from("ABCDEFGHIJKLMNOPQRSTUVWXYZ", letter => {
+          const mark = letterMarks[letter];
+          return <li class={mark ?? "untested"} key={letter}>
+            <span aria-hidden="true">{letter}</span>
+            <span class="sr-only">{letter}, {mark ?? "untested"}</span>
+          </li>;
+        })}
+      </ul> : null}
 
       {status === "playing" ? <AlphabeticKeypad label="Word Guess on-screen keyboard" marks={letterMarks}
         disabled={disabled || !dictionaryReady}
@@ -435,7 +456,10 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
         </label>
       </div> : null}
 
-      {wordBank ? <details class="word-guess-analysis-details" open={analysisOpen} onToggle={event => setAnalysisOpen(event.currentTarget.open)}>
+      {wordBank ? <details class="word-guess-analysis-details" open={analysisOpen} onToggle={event => {
+        setAnalysisOpen(event.currentTarget.open);
+        if (!event.currentTarget.open) setSuggestedGuess(null);
+      }}>
         <summary>Analysis</summary>
         {analysis ? <>
         <div class="word-guess-analysis-header">
@@ -448,6 +472,16 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
             <span>suggested first guess</span>
           </div> : null}
         </div>
+
+        {status === "playing" && submittedRows > 0 && analysis.candidateCount > 0 ? (
+          <div class="word-guess-suggestion">
+            <button type="button" disabled={disabled} aria-expanded={suggestedGuess !== null}
+              onClick={() => setSuggestedGuess(suggestedGuess ? null : suggestWordGuess(analysis.currentCandidates))}>
+              {suggestedGuess ? "Hide suggestion" : "Suggest a guess"}
+            </button>
+            <strong role="status">{suggestedGuess ? `Suggested guess: ${suggestedGuess}` : ""}</strong>
+          </div>
+        ) : null}
 
         {analysis.steps.length > 0 ? (
           <ol class="word-guess-candidate-steps">

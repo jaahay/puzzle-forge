@@ -1,5 +1,10 @@
+.word-guess-workspace .workspace-layout-board {
+  width: min(100%, 50rem);
+}
+
 .word-guess-game {
   display: grid;
+  min-width: 0;
   gap: 0.9rem;
 }
 
@@ -26,12 +31,15 @@
   width: min(100%, var(--word-guess-ideal-width));
   max-width: 100%;
   margin: 0 auto;
+  container-type: inline-size;
 }
 
 .word-guess-board {
+  --word-guess-tile-gap: clamp(0.12rem, 0.85cqi, 0.35rem);
+  --word-guess-tile-size: calc((100cqi - (var(--word-guess-columns) - 1) * var(--word-guess-tile-gap)) / var(--word-guess-columns));
   display: grid;
   width: 100%;
-  gap: 0.45rem;
+  gap: clamp(0.2rem, 0.95cqi, 0.45rem);
   justify-items: stretch;
 }
 
@@ -39,14 +47,25 @@
   display: grid;
   width: 100%;
   grid-template-columns: repeat(var(--word-guess-columns), minmax(0, 1fr));
-  gap: clamp(0.14rem, 0.85vw, 0.35rem);
+  gap: var(--word-guess-tile-gap);
 }
 
 .word-guess-row.active .word-guess-tile.pending {
+  border-color: #658c80;
+}
+
+.word-guess-row.active .word-guess-tile.next {
   border-color: #a7f3d0;
+  box-shadow: inset 0 0 0 1px #a7f3d0;
+}
+
+.word-guess-row.rejected .word-guess-tile.pending {
+  border-color: #fca5a5;
+  box-shadow: none;
 }
 
 .word-guess-tile {
+  box-sizing: border-box;
   display: grid;
   width: 100%;
   min-width: 0;
@@ -54,27 +73,57 @@
   aspect-ratio: 1;
   place-items: center;
   border: 1px solid #334155;
-  border-radius: 0.7rem;
+  border-radius: clamp(0.2rem, calc(var(--word-guess-tile-size) * 0.16), 0.6rem);
   color: #f8fafc;
   background: #111827;
-  font-size: clamp(1rem, 3vw, 1.45rem);
-  font-weight: 900;
+  font-size: clamp(0.65rem, calc(var(--word-guess-tile-size) * 0.5), 1.45rem);
+  line-height: 1;
+  font-weight: 800;
   text-transform: uppercase;
 }
 
-.word-guess-tile.correct {
+.word-guess-tile.correct,
+.word-guess-letter-reference .correct {
   color: #0f172a;
   background: #a7f3d0;
 }
 
-.word-guess-tile.present {
+.word-guess-tile.present,
+.word-guess-letter-reference .present {
   color: #0f172a;
   background: #facc15;
 }
 
-.word-guess-tile.absent {
+.word-guess-tile.absent,
+.word-guess-letter-reference .absent {
   color: #e5e7eb;
   background: #334155;
+}
+
+.word-guess-letter-reference {
+  display: none;
+  grid-template-columns: repeat(13, minmax(0, 1.6rem));
+  gap: 0.2rem;
+  justify-content: center;
+  width: min(100%, 24rem);
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.word-guess-letter-reference li {
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  aspect-ratio: 1;
+  border-radius: 0.25rem;
+  color: #cbd5e1;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.word-guess-letter-reference .absent {
+  text-decoration: line-through;
 }
 
 .word-guess-actions {
@@ -214,6 +263,34 @@
   margin: 0.75rem 0 0;
 }
 
+.word-guess-suggestion {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+  margin-top: 0.75rem;
+}
+
+.word-guess-suggestion button {
+  border: 1px solid #334155;
+  border-radius: 0.5rem;
+  background: #1e293b;
+  color: #e5e7eb;
+  padding: 0.45rem 0.65rem;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.word-guess-suggestion button:focus-visible {
+  outline: 2px solid #93c5fd;
+  outline-offset: 2px;
+}
+
+.word-guess-suggestion button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
 @media (max-width: 620px) {
   .word-guess-analysis-header,
   .word-guess-candidate-steps li {
@@ -232,11 +309,13 @@
 /* Use the same visibility conditions as the shared alphabetic keypad:
    its Submit key is the submission path whenever that keypad is available. */
 @media (min-width: 701px) and (pointer: fine) and (hover: hover) {
-  .word-guess-board-shell { --word-guess-input-reserve: 9rem; }
+  .word-guess-board-shell { --word-guess-input-reserve: 12rem; }
   .word-guess-actions .word-guess-submit { display: inline-flex; }
+  .word-guess-letter-reference { display: grid; }
 }
 /* A connected mouse does not remove the touch input path on hybrid devices. */
 @media (any-pointer: coarse) {
   .word-guess-board-shell { --word-guess-input-reserve: 16rem; }
   .word-guess-actions .word-guess-submit { display: none; }
+  .word-guess-letter-reference { display: none; }
 }

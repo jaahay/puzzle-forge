@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from "vitest";
 import { readFileSync } from "node:fs";
-import { getWordGuessAnalysis, getWordGuessCandidateSteps, getWordGuessCandidates, rankWordGuessStarter } from "./analysis";
+import { getWordGuessAnalysis, getWordGuessCandidateSteps, getWordGuessCandidates, rankWordGuessStarter, suggestWordGuess } from "./analysis";
 import { getWordGuessDailyLabel, getWordGuessDailySeed } from "./daily";
 import { scoreWordGuess, wordGuessMarkToEmoji } from "./feedback";
 import { readWordGuessProgress, writeWordGuessProgress } from "./progress";
@@ -103,6 +103,26 @@ describe("Word Guess analysis", () => {
       { guess: "SLATE", before: 4, after: 1, eliminated: 3 },
       { guess: "TRACE", before: 1, after: 1, eliminated: 0 },
     ]);
+  });
+
+  it("suggests an eligible candidate that partitions remaining answers well", () => {
+    expect(suggestWordGuess([])).toBeNull();
+    expect(suggestWordGuess(["LEVEL"])).toBe("LEVEL");
+    expect(suggestWordGuess(["ABBEY", "CRANE", "SLATE", "TRACE"])).toBe("CRANE");
+    const candidates = Array.from({ length: 40 }, (_, i) => "AAA" + String.fromCharCode(65 + Math.floor(i / 26), 65 + i % 26));
+    const suggestion = suggestWordGuess(candidates);
+    expect(candidates).toContain(suggestion);
+    expect(suggestWordGuess(candidates)).toBe(suggestion);
+  });
+
+  it("cannot distinguish hidden answers with the same revealed feedback", () => {
+    const candidates = ["BAKES", "CAKES", "CARES", "CAVES"];
+    const bank = { ...makeTinyBank(), answers: candidates, validGuesses: [...candidates, "SLATE"] };
+    const one = getWordGuessAnalysis("BAKES", ["SLATE"], bank);
+    const two = getWordGuessAnalysis("CAVES", ["SLATE"], bank);
+    expect(one.currentCandidates).toEqual(candidates);
+    expect(two.currentCandidates).toEqual(one.currentCandidates);
+    expect(suggestWordGuess(one.currentCandidates)).toBe(suggestWordGuess(two.currentCandidates));
   });
 
   it("ranks the first guess against the bank", () => {

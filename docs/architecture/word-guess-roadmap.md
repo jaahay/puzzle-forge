@@ -84,7 +84,7 @@ Keep this summary spoiler-safe until the game is complete.
 
 - Reuse `analysis.ts` rather than adding duplicate candidate logic in the component.
 - Keep the main board clean while playing.
-- Analysis is available on deliberate disclosure and describes remaining eligible answers, not all accepted guesses. Keep the opening suggestion before the first attempt; emphasize candidate reduction after play begins. Do not automatically reveal an answer or recommend a guess based on hidden knowledge.
+- Analysis is available on deliberate disclosure and describes remaining eligible answers, not all accepted guesses. Keep the opening suggestion before the first attempt; emphasize candidate reduction after play begins. Do not automatically reveal an answer or recommend a guess based on hidden knowledge. An explicit next-guess request may suggest a remaining eligible answer: rank a bounded sample by expected remaining candidates and worst feedback bucket. It is a suggestion, not a globally optimal guess or a guarantee of success. When only one eligible answer remains, a deliberate request can reveal it. Never enter a suggestion automatically.
 
 ### Acceptance criteria
 
@@ -114,7 +114,8 @@ Coordinate this phase with `docs/architecture/daily-history-share-roadmap.md`.
 
 ### Requirements
 
-- Physical keyboard entry remains supported.
+- Physical keyboard entry remains supported; retain a compact alphabetical, noninteractive letter-feedback reference when the touch keypad is hidden.
+- Size tiles and letter typography from the actual board width and column count; distinguish the next input cell without relying on focus or heavy animation.
 - On-screen/mobile input is clear and forgiving.
 - Invalid-word feedback is immediate enough to avoid confusion.
 - Backspace/delete behavior is predictable.
