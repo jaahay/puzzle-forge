@@ -476,7 +476,14 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
         {status === "playing" && submittedRows > 0 && analysis.candidateCount > 0 ? (
           <div class="word-guess-suggestion">
             <button type="button" disabled={disabled} aria-expanded={suggestedGuess !== null}
-              onClick={() => setSuggestedGuess(suggestedGuess ? null : suggestWordGuess(analysis.currentCandidates))}>
+              onClick={() => {
+                if (suggestedGuess) {
+                  setSuggestedGuess(null);
+                  return;
+                }
+                setSuggestedGuess(suggestWordGuess(analysis.currentCandidates));
+                focusBoard();
+              }}>
               {suggestedGuess ? "Hide suggestion" : "Suggest a guess"}
             </button>
             <strong role="status">{suggestedGuess ? `Suggested guess: ${suggestedGuess}` : ""}</strong>
