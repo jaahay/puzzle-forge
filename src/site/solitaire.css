@@ -286,6 +286,17 @@
   line-height: 0.86;
 }
 
+/* Keep rank and suit visible in the exposed strip of every tableau card. */
+.tableau .card-corner {
+  grid-auto-flow: column;
+  gap: 0.1rem;
+  font-size: clamp(0.65rem, 2cqw, 0.92rem);
+}
+
+.tableau .card-corner-top {
+  top: 0.14rem;
+}
+
 .card-corner-top {
   top: 0.3rem;
   left: 0.3rem;
@@ -404,11 +415,6 @@
 
   .card-corner {
     font-size: clamp(0.65rem, 2cqw, 0.72rem);
-  }
-
-  .tableau .card-corner {
-    grid-auto-flow: column;
-    gap: 0.1rem;
   }
 
   .card-corner-top {

@@ -97,7 +97,7 @@ export const puzzleCatalog: PuzzleDefinition[] = [
     tagline: "Seeded 52-card Klondike deals.",
     description: "Generate deterministic Klondike deals, draw from stock, and move legal cards to tableau or foundations.",
     category: "cards",
-    status: "prototype",
+    status: "playable",
     tags: ["cards", "solitaire", "klondike", "52-card"],
     defaultWidth: 7,
     defaultHeight: 7,
