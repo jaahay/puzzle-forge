@@ -1,3 +1,4 @@
+import { generateSlitherlink } from "./slitherlink/generate";
 import { generateCrossword } from "./crossword/generate";
 import type { PuzzleGenerator, PuzzleId } from "../catalog/types";
 import { generateCalcudoku } from "./calcudoku/generate";
@@ -25,6 +26,7 @@ const generators: Partial<Record<PuzzleId, PuzzleGenerator>> = {
   "klondike-solitaire": generateSolitaire,
   "peg-solitaire": generatePegSolitaire,
   minesweeper: generateMinesweeper,
+  slitherlink: generateSlitherlink,
   futoshiki: generateFutoshiki,
   calcudoku: generateCalcudoku,
 };
@@ -56,3 +58,4 @@ export const generatePuzzle = (request: Parameters<PuzzleGenerator>[0], wordGues
 
   return generator(request);
 };
+

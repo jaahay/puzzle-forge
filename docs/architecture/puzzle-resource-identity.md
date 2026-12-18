@@ -126,7 +126,7 @@ The current qualifier vocabulary is:
 | Futoshiki | `difficulty` |
 | Minesweeper | `difficulty` |
 | Calcudoku | `difficulty` |
-| Slitherlink | `size`, `difficulty`, `unique` once generatable |
+| Slitherlink | `size`, `difficulty` (always unique) |
 | Peg Solitaire | none |
 
 Defaults are omitted from generated Daily URLs. Parameters are emitted in one stable order. Alternate input order or explicit default values may resolve to the same resource, but browser restoration normalizes the visible URL to the canonical sparse spelling.
@@ -243,3 +243,4 @@ local storage
 ```
 
 This keeps routing, generation, human-facing naming, and session persistence related by one resource identity without conflating any of them with player state.
+

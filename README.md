@@ -97,6 +97,7 @@ Current playable generators:
 - `src/games/solitaire/generate.ts`
 - `src/games/pegSolitaire/generate.ts`
 - `src/games/minesweeper/generate.ts`
+- `src/games/slitherlink/generate.ts`
 - `src/games/calcudoku/generate.ts`
 
 Peg Solitaire uses the 33-hole English board, with seeded solvable starts and a traditional center-vacancy opening (seed `classic`). See [Peg Solitaire](docs/architecture/peg-solitaire.md) for generation, hint and progress semantics.
@@ -104,6 +105,8 @@ Peg Solitaire uses the 33-hole English board, with seeded solvable starts and a 
 Calcudoku provides uniquely solvable arithmetic-cage Latin squares, with four difficulty profiles. See [Calcudoku](docs/architecture/calcudoku.md).
 
 Minesweeper provides four seeded difficulty profiles, safe first reveals, flagging, chording, and automatic opening expansion. See [Minesweeper](docs/architecture/minesweeper.md).
+
+Slitherlink generates uniquely solvable single loops with independently configurable dimensions and clue densities. See [Slitherlink](docs/architecture/slitherlink.md).
 
 Grid generators return `GridGeneratedPuzzle` previews with cells and optional puzzle-level answer keys for checking. Card generators return `CardGeneratedPuzzle` previews with stock, waste, foundation, and tableau stacks. Both shapes flow through the shared worker contract so puzzle-specific renderers can evolve without blocking the catalog shell.
 
@@ -183,3 +186,5 @@ Rebuild only deliberately, using
 `python3 scripts/build_word_guess_lexicon.py --regenerate`; review the
 asset/provenance diff before committing. The source copyright and permissions
 appear in `public/lexicon/NOTICE.txt` and are linked from Word Guess.
+
+

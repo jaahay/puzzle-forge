@@ -128,7 +128,7 @@ const allowedQueryKeys = (puzzleId: PuzzleId): ReadonlySet<string> => {
     case "futoshiki":
       return new Set(["difficulty"]);
     case "slitherlink":
-      return new Set(["size", "difficulty", "unique"]);
+      return new Set(["size", "difficulty"]);
     case "crossword":
       return new Set(["size"]);
     case "peg-solitaire":
@@ -222,7 +222,6 @@ const appendCanonicalQuery = (identity: GenerationIdentity) => {
         values.set("size", `${identity.width}x${identity.height}`);
       }
       if (identity.difficulty !== defaultPuzzleDifficulty) values.set("difficulty", identity.difficulty.toLowerCase());
-      if (!identity.requireUniqueSolution) values.set("unique", "false");
       break;
     case "peg-solitaire":
       break;
@@ -398,3 +397,4 @@ export const resolveDailyResource = (
     return { ok: false, reason: "invalid-query" };
   }
 };
+

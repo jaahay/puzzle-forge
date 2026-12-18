@@ -111,7 +111,7 @@ export const resolveGenerationIdentity = ({
   }
   if (puzzleId === "calcudoku") width = height = calcudokuProfiles[difficulty].size;
   if (puzzleId === "minesweeper") ({ width, height } = minesweeperProfiles[difficulty]);
-  const requireUniqueSolution = puzzleId === "calcudoku" ? true : typeof settings.requireUniqueSolution === "boolean"
+  const requireUniqueSolution = puzzleId === "calcudoku" || puzzleId === "slitherlink" ? true : typeof settings.requireUniqueSolution === "boolean"
     ? settings.requireUniqueSolution
     : runtimeSettings.requireUniqueSolution;
   const solitaireVariation = normalizeSolitaireVariation(
@@ -189,3 +189,4 @@ export const resolveGenerationIdentity = ({
     provenance,
   };
 };
+

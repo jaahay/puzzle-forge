@@ -359,6 +359,7 @@ export type GridGeneratedPuzzle = BaseGeneratedPuzzle & {
   cages?: GridPuzzleCage[];
   inequalities?: GridPuzzleInequality[];
   arithmeticCages?: ArithmeticCage[];
+  slitherlinkClues?: (number | null)[];
 };
 
 export type CardGeneratedPuzzle = BaseGeneratedPuzzle & {
