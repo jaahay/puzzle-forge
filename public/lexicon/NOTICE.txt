@@ -109,7 +109,7 @@ WordNet was used to help with the initial POS assignment:
 
 ---
 
-Familiarity bands used for Word Guess eligible-answer selection:
+Familiarity bands used for Word Guess eligible-answer selection and Crossword fill preference:
 Anagrimoire words-v6, copyright (c) 2026 Ray Tetzloff.
 https://github.com/rptetzloff/anagrimoire
 

@@ -73,6 +73,32 @@ class CandidateProjectionTest(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "6.json"):
                     compiler.publish_runtime_banks(corpus, verify=True)
 
+    def test_publish_familiarity_evidence_and_verify_source_digests(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            bands = []
+            for tier, words in [
+                ("everyday", ["cat", "a", "dog", "cat", "two words"]),
+                ("common", ["dog", "owl", "a" * 16, "zebra"]),
+            ]:
+                raw = json.dumps({"words": words}).encode("utf8")
+                path = root / f"{tier}.json"
+                path.write_bytes(raw)
+                bands.append({"tier": tier, "path": path.name, "sha256": hashlib.sha256(raw).hexdigest()})
+            manifest = {"familiarity": {"bands": bands}}
+            with patch.object(compiler, "ROOT", root), patch.object(compiler, "OUTPUT", root / "banks"):
+                compiler.publish_runtime_familiarity(manifest)
+                output = root / "familiarity.json"
+                self.assertEqual(output.read_text(encoding="utf8"), '[["CAT","DOG"],["OWL","ZEBRA"]]\n')
+                compiler.publish_runtime_familiarity(manifest, verify=True)
+                output.write_text("[]", encoding="utf8")
+                with self.assertRaisesRegex(ValueError, "familiarity.json"):
+                    compiler.publish_runtime_familiarity(manifest, verify=True)
+                (root / "common.json").write_text("{}", encoding="utf8")
+                with self.assertRaisesRegex(ValueError, "digest mismatch"):
+                    compiler.publish_runtime_familiarity(manifest)
+
+
     def test_draft_queue_preserves_senses_and_excludes_admitted_forms(self):
         def entry(spelling, synset, pos="n"):
             return {"spelling": spelling, "answer": compiler.candidate_grid_form(spelling),
