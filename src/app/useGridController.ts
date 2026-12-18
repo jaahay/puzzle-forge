@@ -334,11 +334,9 @@ export const useGridController = () => {
   };
 
   const selectNumericGridCell = (cell: PuzzleCell) => {
-    if (selectedGridCell?.row === cell.row && selectedGridCell.column === cell.column) {
-      clearGridInteraction();
-      return;
-    }
-    setSelectedGridCell({ row: cell.row, column: cell.column });
+    setSelectedGridCell(current =>
+      current?.row === cell.row && current.column === cell.column
+        ? current : { row: cell.row, column: cell.column });
   };
 
   const handleGridCellClick = (puzzle: GeneratedPuzzle | null, cell: PuzzleCell, onStatusMessage: (message: string) => void) => {
@@ -393,6 +391,7 @@ export const useGridController = () => {
     redoGridAction,
     handleGridCellInput,
     handleGridCellClick,
+    clearGridInteraction,
     checkGrid,
   };
 };

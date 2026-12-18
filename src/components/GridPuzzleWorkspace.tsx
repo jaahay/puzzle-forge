@@ -61,6 +61,7 @@ export const GridPuzzleWorkspace = ({
   onToday,
   onLoadSeed,
   onCellClick,
+  onClearGridSelection,
   onCellInput,
 }: GridPuzzleWorkspaceProps) => {
   const [nonogramMarkMode, setNonogramMarkMode] = useState<NonogramMarkMode>("fill");
@@ -201,6 +202,27 @@ export const GridPuzzleWorkspace = ({
     </section>
   );
 
+  const gameplay = puzzle?.kind === "grid" && !isWordGuess ? (
+    <div class="gameplay-control-stack">
+      {isSolved ? (
+        <PuzzleTerminalDock
+          state={solvedTerminalState}
+          label="Puzzle solved"
+          ariaLabel={`${selectedDefinition.title} solved`}
+          disabled={isGenerating}
+          onReset={() => onReset()}
+          onNextPuzzle={() => onNewPuzzle()}
+        />
+      ) : (
+        <div class={`puzzle-actions ${isNonogram ? "nonogram-current-actions" : ""}`.trim()}>
+          <button type="button" onClick={onCheck} disabled={isGenerating}>Check</button>
+          {isNonogram || isFutoshiki || isCalcudoku ? <button type="button" onClick={() => onReset()} disabled={isGenerating}>Reset</button> : null}
+        </div>
+      )}
+      {validation}
+    </div>
+  ) : null;
+
   const board = puzzle?.kind === "grid" ? (
     <section
       key={puzzleArrivalIdentity ?? undefined}
@@ -229,11 +251,13 @@ export const GridPuzzleWorkspace = ({
         />
       ) : puzzle.puzzleId === "calcudoku" && gridCells ? (
         <CalcudokuBoard
+          gameplay={gameplay}
           puzzle={puzzle}
           cells={gridCells}
           selectedGridCell={isSolved ? null : selectedGridCell}
           disabled={isSolved || isGenerating}
           onCellClick={handleCellClick}
+          onClearGridSelection={onClearGridSelection}
           onCellInput={handleCellInput}
         />
       ) : puzzle.puzzleId === "futoshiki" && gridCells ? (
@@ -243,6 +267,7 @@ export const GridPuzzleWorkspace = ({
           selectedGridCell={isSolved ? null : selectedGridCell}
           disabled={isSolved || isGenerating}
           onCellClick={handleCellClick}
+          onClearGridSelection={onClearGridSelection}
           onCellInput={handleCellInput}
         />
       ) : gridCells ? (
@@ -258,27 +283,6 @@ export const GridPuzzleWorkspace = ({
     </section>
   ) : isGenerating ? loadingBoard : null;
 
-  const gameplay = puzzle?.kind === "grid" && !isWordGuess ? (
-    <div class="gameplay-control-stack">
-      {isSolved ? (
-        <PuzzleTerminalDock
-          state={solvedTerminalState}
-          label="Puzzle solved"
-          ariaLabel={`${selectedDefinition.title} solved`}
-          disabled={isGenerating}
-          onReset={() => onReset()}
-          onNextPuzzle={() => onNewPuzzle()}
-        />
-      ) : (
-        <div class={`puzzle-actions ${isNonogram ? "nonogram-current-actions" : ""}`.trim()}>
-          <button type="button" onClick={onCheck} disabled={isGenerating}>Check</button>
-          {isNonogram || isFutoshiki || isCalcudoku ? <button type="button" onClick={() => onReset()} disabled={isGenerating}>Reset</button> : null}
-        </div>
-      )}
-      {validation}
-    </div>
-  ) : null;
-
   return (
     <PuzzleWorkspaceLayout
       className={workspaceClass}
@@ -286,7 +290,7 @@ export const GridPuzzleWorkspace = ({
       status={isGenerating ? null : status}
       pendingReplacement={isGenerating && puzzle?.kind === "grid"}
       board={board}
-      gameplay={gameplay}
+      gameplay={puzzle?.puzzleId === "calcudoku" && gridCells ? null : gameplay}
       playColumnMax={playColumnMax}
     />
   );

@@ -35,6 +35,7 @@ export const SudokuWorkspace = ({
   onToday,
   onLoadSeed,
   onCellClick,
+  onClearGridSelection,
   onCellInput,
 }: SudokuWorkspaceProps) => {
   const sudokuPuzzle = puzzle?.kind === "grid" && puzzle.puzzleId === "sudoku" ? puzzle : null;
@@ -106,6 +107,7 @@ export const SudokuWorkspace = ({
     cells: gridCells ?? [],
     selectedGridCell: isSolved ? null : selectedGridCell,
     onCellClick,
+    onClearGridSelection,
     onCellInput: handleCellInput,
   });
 

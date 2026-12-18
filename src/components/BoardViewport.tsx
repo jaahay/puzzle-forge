@@ -8,6 +8,7 @@ type BoardViewportProps = {
   kind: BoardViewportKind;
   columns: number;
   rows: number;
+  minimumCellSize?: number;
   rowClueSlots?: number;
   columnClueSlots?: number;
   children: ComponentChildren;
@@ -19,6 +20,7 @@ export type BoardViewportMetricsInput = {
   availableBlockSize?: number;
   columns: number;
   rows: number;
+  minimumCellSize?: number;
   rowClueSlots?: number;
   columnClueSlots?: number;
 };
@@ -64,6 +66,7 @@ export const makeBoardViewportMetrics = ({
   kind,
   availableInlineSize,
   availableBlockSize = 0,
+  minimumCellSize = squareGridMinCellSize,
   columns,
   rows,
   rowClueSlots = 1,
@@ -80,7 +83,7 @@ export const makeBoardViewportMetrics = ({
     const maximumCellSize = squareGridMaxBoardSize / Math.max(safeColumns, safeRows);
     const cellSize = clamp(
       Math.min(targetBoardWidth / safeColumns, targetBoardHeight / safeRows),
-      squareGridMinCellSize,
+      minimumCellSize,
       maximumCellSize,
     );
     const gridWidth = roundMetric(cellSize * safeColumns);
@@ -123,7 +126,7 @@ export const makeBoardViewportMetrics = ({
   };
 };
 
-export const BoardViewport = ({ kind, columns, rows, rowClueSlots, columnClueSlots, children }: BoardViewportProps) => {
+export const BoardViewport = ({ kind, columns, rows, minimumCellSize, rowClueSlots, columnClueSlots, children }: BoardViewportProps) => {
   const {
     ref: viewportRef,
     inlineSize: availableInlineSize,
@@ -137,12 +140,13 @@ export const BoardViewport = ({ kind, columns, rows, rowClueSlots, columnClueSlo
         kind,
         availableInlineSize,
         availableBlockSize,
+        minimumCellSize,
         columns,
         rows,
         rowClueSlots,
         columnClueSlots,
       }),
-    [availableBlockSize, availableInlineSize, columnClueSlots, columns, kind, rowClueSlots, rows],
+    [availableBlockSize, availableInlineSize, columnClueSlots, columns, kind, minimumCellSize, rowClueSlots, rows],
   );
   const viewportStyle = {
     "--board-columns": String(safeColumns),

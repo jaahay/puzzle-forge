@@ -8,6 +8,7 @@ type FutoshikiBoardProps = {
   cells: PuzzleCell[];
   selectedGridCell: GridCellSelection | null;
   disabled?: boolean;
+  onClearGridSelection: () => void;
   onCellClick: (cell: PuzzleCell) => void;
   onCellInput: (cell: PuzzleCell, value: string) => void;
 };
@@ -75,7 +76,7 @@ export const getFutoshikiInequalityPresentation = (inequality: GridPuzzleInequal
   };
 };
 
-export const FutoshikiBoard = ({ puzzle, cells, selectedGridCell, disabled = false, onCellClick, onCellInput }: FutoshikiBoardProps) => {
+export const FutoshikiBoard = ({ puzzle, cells, selectedGridCell, disabled = false, onCellClick, onCellInput, onClearGridSelection }: FutoshikiBoardProps) => {
   const inequalities = puzzle.inequalities ?? [];
   const input = useNumericGridInput({
     enabled: !disabled,
@@ -85,6 +86,7 @@ export const FutoshikiBoard = ({ puzzle, cells, selectedGridCell, disabled = fal
     selectedGridCell,
     onCellClick,
     onCellInput,
+    onClearGridSelection,
   });
   const cellBySlot = new Map(cells.map((cell) => [cellKey(cell.row * 2, cell.column * 2), cell]));
   const inequalityBySlot = new Map(
@@ -135,6 +137,7 @@ export const FutoshikiBoard = ({ puzzle, cells, selectedGridCell, disabled = fal
                 aria-pressed={selected}
                 class={cellClass}
                 disabled={disabled}
+                tabIndex={!disabled && cell === input.tabStop ? 0 : -1}
                 data-grid-cell-column={cell.column}
                 data-grid-cell-row={cell.row}
                 key={key}

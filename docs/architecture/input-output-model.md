@@ -27,7 +27,8 @@ Input controls should not obscure the board on mobile unless the puzzle is expli
 
 Numeric puzzles should share the Sudoku-style input model:
 
-- the player selects a target cell or slot;
+- the player selects a target cell or slot; focus and selection agree on keyboard-enabled boards, with one board tab stop and arrow-key movement;
+- selecting a cell again retains it; clicking outside the board and its entry controls clears the selection;
 - a custom numeric pad writes to that target;
 - `1` through `9` on a physical keyboard write digits;
 - `0`, `Backspace`, and `Delete` clear when clearing is legal;

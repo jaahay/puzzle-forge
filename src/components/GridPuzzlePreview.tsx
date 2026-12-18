@@ -3,6 +3,7 @@ import { FILLED_NONOGRAM_CELL } from "../games/nonogram/solve";
 import { canCheckNonogramMarksExactly, isGridAnswerCompleteAndCorrect } from "../interactions/gridChecking";
 import { getGridInputMode, isSelectedGridCell, type GridCellSelection } from "../interactions/gridRules";
 import { BoardViewport } from "./BoardViewport";
+import { getNumericGridTabStop } from "./NumericGridInput";
 import type { CompletionPresentationPhase } from "./usePuzzleCompletionPresentation";
 
 const SUDOKU_BOX_SIZE = 3;
@@ -121,6 +122,7 @@ export const GridPuzzlePreview = ({
   const activeNumericValue = interactionDisabled ? "" : numericActiveValue;
   const killerCageDecorations = isZeroKillerSudoku ? makeKillerCageDecorations(puzzle) : new Map<string, KillerCageDecoration>();
   const hasSudokuValidation = Boolean(isSudoku && cells.some((cell) => !cell.locked && (cell.tone === "answer" || cell.tone === "hint")));
+  const tabStop = isSudoku ? getNumericGridTabStop(cells, selectedGridCell) : undefined;
   const gridTemplateColumns = `repeat(${puzzle.width}, minmax(0, 1fr))`;
   const sudokuBoardLabel = isSudoku
     ? `${puzzle.difficulty ?? "Medium"} ${getSudokuVariationAccessibleName(puzzle.sudokuVariation)} Sudoku board${isSudokuSolved ? ", solved" : ""}`
@@ -203,6 +205,7 @@ export const GridPuzzlePreview = ({
             data-grid-cell-column={isNumericGridPuzzle ? cell.column : undefined}
             data-grid-cell-row={isNumericGridPuzzle ? cell.row : undefined}
             disabled={!isSelectable}
+            tabIndex={isSudoku ? (isSelectable && cell === tabStop ? 0 : -1) : undefined}
             key={`${cell.row}-${cell.column}`}
             onClick={() => onCellClick(cell)}
             type="button"

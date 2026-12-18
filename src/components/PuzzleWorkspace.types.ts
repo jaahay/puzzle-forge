@@ -54,6 +54,7 @@ export type GridInteractionProps = {
   onRedoGrid: () => void;
   onCommitGridHistory: () => void;
   onCheck: () => void;
+  onClearGridSelection: () => void;
   onCellClick: (cell: PuzzleCell) => void;
   onCellInput: (cell: PuzzleCell, value: string) => void;
 };
