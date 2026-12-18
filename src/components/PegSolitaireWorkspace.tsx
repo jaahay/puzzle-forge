@@ -46,7 +46,6 @@ export const PegSolitaireWorkspace = ({
 
   return <PuzzleWorkspaceLayout
     className="peg-solitaire-workspace"
-    playColumnMax={520}
     crown={board ? <CurrentPuzzleHeader
       key={arrivalIdentity ?? undefined} puzzle={board} isArriving={isArriving}
       historyControl={<PuzzleHistoryActions
@@ -109,7 +108,7 @@ export const PegSolitaireWorkspace = ({
             <strong aria-live="polite">{count} pegs left</strong>
             <div class="puzzle-actions">
               <button type="button" onClick={requestHint} disabled={disabled || stuck}>Hint</button>
-              <button type="button" onClick={reset} disabled={disabled}>Reset</button>
+              <button class="gameplay-secondary-action" type="button" onClick={reset} disabled={disabled}>Reset</button>
             </div>
           </div>
           <p class="peg-feedback" role="status">{message || "\u00a0"}</p>

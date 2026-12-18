@@ -1,12 +1,8 @@
-.peg-solitaire-workspace .workspace-layout-board {
-  width: min(100%, var(--play-column-max));
-}
-
 .peg-solitaire-panel {
   display: grid;
   justify-items: center;
   padding: clamp(.3rem, 2vw, 1rem);
-  width: min(100%, 29rem);
+  width: 100%;
   justify-self: center;
 }
 
@@ -14,7 +10,7 @@
   display: grid;
   grid-template-columns: repeat(7, minmax(0, 1fr));
   gap: clamp(.15rem, 1vw, .4rem);
-  width: min(100%, 27rem);
+  width: 100%;
 }
 
 .peg-hole {
@@ -83,7 +79,7 @@
 }
 
 .peg-control-row {
-  width: min(100%, 27rem);
+  width: 100%;
   display: flex;
   align-items: center;
   justify-content: space-between;

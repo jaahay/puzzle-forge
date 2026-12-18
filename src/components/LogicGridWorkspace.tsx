@@ -148,7 +148,7 @@ export const LogicGridWorkspace = ({
             if (errors.length) setInteraction({...state,focus:errors[0]});
           }}>Check</button>
           <button type="button" disabled={disabled} onClick={hint}>Hint</button>
-          <button type="button" disabled={disabled} onClick={reset}>Reset</button>
+          <button class="gameplay-secondary-action" type="button" disabled={disabled} onClick={reset}>Reset</button>
         </div><p class="logic-grid-feedback" role="status">{conflict ? "Your marks contradict each other. Inferences paused. " : ""}{checked ? checked.errors.length ? `${checked.errors.length} incorrect ${checked.errors.length === 1 ? "mark" : "marks"}.` : "Looks good so far." : "\u00a0"}</p></>}
     </div> : null}
   />;

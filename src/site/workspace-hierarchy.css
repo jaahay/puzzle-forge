@@ -68,6 +68,7 @@
   justify-items: center;
 }
 
+:is(.slitherlink-workspace, .minesweeper-workspace, .peg-solitaire-workspace, .logic-grid-workspace) .workspace-layout-board,
 .sudoku-workspace .square-grid-board-viewport,
 .nonogram-workspace .nonogram-board-viewport,
 .sudoku-workspace .sudoku-validation-message,
@@ -368,6 +369,7 @@
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.38), 0 10px 24px rgba(2, 6, 23, 0.2);
 }
 
+.puzzle-actions .gameplay-secondary-action,
 .gameplay-primary-secondary-actions .gameplay-secondary-action {
   border: 1px solid rgba(96, 165, 250, 0.34);
   color: #dbeafe;

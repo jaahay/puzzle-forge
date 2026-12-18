@@ -13,7 +13,7 @@
   display: grid;
   grid-template-columns: repeat(var(--mine-columns), minmax(26px, 1fr));
   gap: 2px;
-  width: min(100%, var(--mine-board-max));
+  width: 100%;
   min-width: calc(var(--mine-columns) * 28px - 2px);
   margin: auto;
 }
