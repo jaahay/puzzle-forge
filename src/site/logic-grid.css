@@ -37,7 +37,7 @@
   .logic-grid-square { height:2.65rem; }
 }
 
-@media (orientation: landscape) and (min-width: 35rem) and (max-height: 32rem) {
+@media (min-width: 35rem) and (max-height: 32rem) {
   .logic-grid-panel {
     grid-template-columns: minmax(0, 1fr) minmax(17rem, 1fr);
     gap: .65rem;

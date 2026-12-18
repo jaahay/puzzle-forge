@@ -332,7 +332,7 @@
 }
 
 /* On short touch screens keep the live row visible while using the keypad. */
-@media (orientation: landscape) and (min-width: 36rem) and (max-height: 32rem) {
+@media (min-width: 36rem) and (max-height: 32rem) {
   .word-guess-workspace.is-immersive .word-guess-game:has(.alphabetic-keypad) {
     grid-template-columns: minmax(0, 1fr) minmax(18rem, 54%);
     gap: .5rem;

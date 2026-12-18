@@ -125,7 +125,7 @@
 
 /* Short, wide screens can keep game actions alongside the board. Reserve
    the actual header and safe areas before sizing the remaining play space. */
-@media (orientation: landscape) and (min-width: 35rem) and (max-height: 32rem) {
+@media (min-width: 35rem) and (max-height: 32rem) {
   :is(.peg-solitaire-workspace, .slitherlink-workspace, .minesweeper-workspace).is-immersive:has(> .workspace-layout-gameplay) {
     --board-room: max(12rem, calc(var(--play-height) - 0.6rem
       - max(0.6rem, env(safe-area-inset-top)) - max(0.6rem, env(safe-area-inset-bottom))));
