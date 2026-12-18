@@ -16,6 +16,7 @@ export type PendingAbandonmentAction = {
   proceed: () => void;
 };
 export type AbandonmentRuntime = {
+  checkedClues?: number[];
   gridCells: PuzzleCell[] | null;
   cardStacks: CardStack[] | null;
   solitaireStats: SolitaireStats | null;
@@ -42,7 +43,7 @@ export const needsAbandonmentConfirmation = (puzzle: GeneratedPuzzle | null, run
     const cells = runtime.gridCells;
     if (!cells || cells.length !== puzzle.cells.length) return false;
     if (puzzle.puzzleId === "minesweeper") return mineOutcome(puzzle, cells) === "playing" && cells.some(cell => cell.value !== "");
-    const hasProgress = cells.some((cell, index) => {
+    const hasProgress = (puzzle.puzzleId === "logic-grid" && Boolean(runtime.checkedClues?.length)) || cells.some((cell, index) => {
       const original = puzzle.cells[index];
       return Boolean(original && (cell.candidates || cell.value !== (original.locked || puzzle.puzzleId === "peg-solitaire" ? original.value : "")));
     });

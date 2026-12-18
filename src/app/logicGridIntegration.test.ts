@@ -25,11 +25,15 @@ describe("Logic Grid platform integration", () => {
     const request={puzzleId:"logic-grid" as const,width:4,height:4,seed:"restore"};
     const puzzle=generateLogicGrid(request);
     const cells=puzzle.cells.map((c,i)=>({...c,value:i===0?"yes":i===1?"no":""}));
-    const session:PuzzleSession={kind:"grid",puzzle,progress:{kind:"grid",cells,selectedCell:null}};
+    const session:PuzzleSession={kind:"grid",puzzle,progress:{kind:"grid",cells,checkedClues:[0,2],selectedCell:null}};
     const persisted=buildPersistedPuzzleSession({puzzleId:"logic-grid",generationId:"test"},session)!;
     const restored=restorePuzzleSessionFromPersisted(persisted,puzzle);
     if(restored?.kind!=="grid" || persisted.progress.kind!=="grid") throw Error("Expected grid");
     expect(restored.progress.cells).toEqual(cells);
+    expect(restored.progress.checkedClues).toEqual([0,2]);
+    persisted.progress.checkedClues = [puzzle.logicScenario!.clues.length];
+    expect(restorePuzzleSessionFromPersisted(persisted,puzzle)).toBeNull();
+    persisted.progress.checkedClues = [];
     const replacement=generateLogicGrid({...request,seed:"replacement"});
     expect(restorePuzzleSessionFromPersisted(persisted,{...replacement,seed:puzzle.seed,id:puzzle.id})).toBeNull();
     persisted.progress.cells[0].value="3";
@@ -37,6 +41,7 @@ describe("Logic Grid platform integration", () => {
     expect(supportsGridActionHistory("logic-grid")).toBe(true);
     const runtime=(gridCells:typeof cells)=>({gridCells,cardStacks:null,solitaireStats:null,jigsawAssembly:null,workspaceProgress:null});
     expect(needsAbandonmentConfirmation(puzzle,runtime(cells))).toBe(true);
+    expect(needsAbandonmentConfirmation(puzzle,{...runtime(puzzle.cells),checkedClues:[0]})).toBe(true);
     const solved=puzzle.cells.map((c,i)=>({...c,value:c.row<puzzle.width&&puzzle.answerKey![i]==="yes"?"yes":""}));
     expect(isGridPuzzleSolved(puzzle,solved)).toBe(true);
     expect(needsAbandonmentConfirmation(puzzle,runtime(solved))).toBe(false);

@@ -30,6 +30,7 @@ import {
 export type GridControllerSnapshot = {
   gridCells: PuzzleCell[] | null;
   selectedGridCell: GridCellSelection | null;
+  checkedClues?: number[];
   gridHistory?: GridHistoryState;
 };
 
@@ -80,6 +81,7 @@ export const getGridEntryStatusMessage = (puzzleId: PuzzleId, value: string) => 
 };
 
 export const useGridController = () => {
+  const [checkedClues, setCheckedClues] = useState<number[]>([]);
   const [gridCells, setGridCellsState] = useState<PuzzleCell[] | null>(null);
   const gridCellsRef = useRef<PuzzleCell[] | null>(null);
   const [selectedGridCell, setSelectedGridCell] = useState<GridCellSelection | null>(null);
@@ -152,6 +154,7 @@ export const useGridController = () => {
 
   const resetGrid = () => {
     clearGridTransientFeedbackTimer();
+    setCheckedClues([]);
     setGridCells(null);
     clearGridInteraction();
     clearCheckFeedback();
@@ -161,9 +164,11 @@ export const useGridController = () => {
   const restoreGridSnapshot = ({
     gridCells: nextGridCells,
     selectedGridCell: nextSelectedGridCell,
+    checkedClues: restoredClues,
     gridHistory: nextGridHistory,
   }: GridControllerSnapshot) => {
     clearGridTransientFeedbackTimer();
+    setCheckedClues(restoredClues ?? []);
     setGridCells(nextGridCells?.map(cloneGridCell) ?? null);
     setSelectedGridCell(nextSelectedGridCell ? { ...nextSelectedGridCell } : null);
     clearCheckFeedback();
@@ -172,6 +177,7 @@ export const useGridController = () => {
 
   const prepareGeneratedGrid = (puzzle: GeneratedPuzzle) => {
     clearGridTransientFeedbackTimer();
+    setCheckedClues([]);
     setGridCells(puzzle.kind === "grid" ? prepareGridCells(puzzle) : null);
     clearGridInteraction();
     clearCheckFeedback();
@@ -188,6 +194,7 @@ export const useGridController = () => {
     const nextCells = prepareGridCells(puzzle);
 
     clearGridTransientFeedbackTimer();
+    setCheckedClues([]);
     setGridCells(nextCells);
     clearGridInteraction();
     clearCheckFeedback();
@@ -389,6 +396,7 @@ export const useGridController = () => {
   };
 
   return {
+    checkedClues, setCheckedClues,
     gridCells,
     selectedGridCell,
     gridHistory,
@@ -410,4 +418,3 @@ export const useGridController = () => {
     checkGrid,
   };
 };
-

@@ -26,9 +26,13 @@
 @media (hover:hover) { .logic-grid-square:not([aria-disabled="true"]):hover { background:#334155; } }
 .logic-grid-actions { justify-content:center; }
 .logic-grid-feedback { min-height:1.5em; margin:0; text-align:center; }
+.logic-grid-picker { display:none; }
 @media(max-width:720px) {
+  .logic-grid-picker { display:block; width:100%; min-height:2.5rem; margin-bottom:.4rem; }
+  .logic-grid-matrix[data-active="false"], .logic-grid-matrix caption { display:none; }
+  .logic-grid-mode { margin-bottom:.35rem; }
   .logic-grid-panel { grid-template-columns:1fr; padding:.65rem; }
-  .logic-grid-clues { max-height:14rem; overflow:auto; overscroll-behavior:contain; padding-right:.35rem; }
+  .logic-grid-clues { max-height:clamp(7rem,28dvh,14rem); overflow:auto; overscroll-behavior:contain; padding-right:.35rem; }
   .logic-grid-matrices { grid-template-columns:repeat(auto-fit,minmax(min(100%, 17rem),1fr)); }
   .logic-grid-square { height:2.65rem; }
 }

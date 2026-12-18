@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { generateLogicGrid } from "./generate";
 import { describeClue, enumerateWorlds, matches, matrixPairs, satisfies } from "./model";
-import { derivedLogicMarks, incorrectLogicMarks, isLogicGridSolved, isLogicMark } from "./rules";
+import { analyzeLogicMarks, derivedLogicMarks, incorrectLogicMarks, isLogicGridSolved, isLogicMark } from "./rules";
 import type { PuzzleDifficulty } from "../../catalog/types";
 
 describe("relational logic grids", () => {
@@ -25,6 +25,18 @@ describe("relational logic grids", () => {
         }
       }
     }
+  });
+
+  it("pauses inference for inconsistent matches or impossible exclusions", () => {
+    const puzzle = generateLogicGrid({puzzleId:"logic-grid",width:3,height:3,seed:"conflict"});
+    const cells = puzzle.cells.map(c => ({...c}));
+    const mark = (a:number,b:number,value:string) => { cells.find(c=>c.row===a && c.column===b)!.value=value; };
+    mark(0,3,"yes"); mark(3,6,"yes"); mark(0,6,"no");
+    expect(analyzeLogicMarks(puzzle,cells)).toEqual({conflict:true,marks:cells.map(c=>c.value)});
+    mark(0,6,"");
+    expect(analyzeLogicMarks(puzzle,cells).conflict).toBe(false);
+    mark(0,3,"no"); mark(0,4,"no"); mark(0,5,"no");
+    expect(analyzeLogicMarks(puzzle,cells).conflict).toBe(true);
   });
 
   it("infers matches and exclusions only from player marks; no manual cross-fill needed", () => {

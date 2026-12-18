@@ -91,6 +91,7 @@ export type PersistedCompactGridHistory = {
 export type PersistedGridProgress = {
   kind: "grid";
   cells: PuzzleCell[];
+  checkedClues?: number[];
   selectedCell: GridCellSelection | null;
   history?: PersistedCompactGridHistory;
 };
@@ -327,6 +328,7 @@ const buildPersistedPuzzleProgress = (session: PuzzleSession): PersistedPuzzlePr
   }, baselineCells);
   return {
     kind: "grid",
+    ...(session.progress.checkedClues?.length ? { checkedClues: [...session.progress.checkedClues] } : {}),
     cells: session.progress.cells.map(cloneGridCell),
     selectedCell: session.progress.selectedCell ? { ...session.progress.selectedCell } : null,
     ...(history.undo.length > 0 || history.redo.length > 0 ? { history } : {}),
@@ -378,6 +380,7 @@ const isPersistedTileProgress = (value: Record<string, unknown>): value is Persi
 const isPersistedGridProgress = (value: Record<string, unknown>): value is PersistedGridProgress =>
   Array.isArray(value.cells) &&
   value.cells.every(isPuzzleCell) &&
+  (value.checkedClues === undefined || (Array.isArray(value.checkedClues) && value.checkedClues.every(isNonNegativeInteger))) &&
   isGridCellSelection(value.selectedCell) &&
   (value.history === undefined || isPersistedCompactGridHistory(value.history));
 
@@ -462,6 +465,7 @@ const clonePersistedPuzzleProgress = (progress: PersistedPuzzleProgress): Persis
 
   return {
     kind: "grid",
+    ...(progress.checkedClues?.length ? { checkedClues: [...progress.checkedClues] } : {}),
     cells: progress.cells.map(cloneGridCell),
     selectedCell: progress.selectedCell ? { ...progress.selectedCell } : null,
     ...(progress.history ? { history: clonePersistedCompactGridHistory(progress.history) } : {}),
@@ -568,6 +572,9 @@ const restorePersistedCompactGridHistoryEntry = (
 
 const restorePersistedGridProgress = (progress: PersistedGridProgress, puzzle: GridGeneratedPuzzle) => {
   const baselineCells = prepareGridCells(puzzle);
+  const checked = progress.checkedClues ?? [];
+  if (checked.some(i => !isNonNegativeInteger(i) || i >= (puzzle.logicScenario?.clues.length ?? 0)) ||
+      new Set(checked).size !== checked.length) return null;
   const current = restorePersistedGridSnapshot(puzzle, progress.cells, progress.selectedCell, baselineCells);
   if (!current) return null;
   if (puzzle.puzzleId === "minesweeper" && (progress.history?.undo.length || progress.history?.redo.length)) return null;
@@ -588,6 +595,7 @@ const restorePersistedGridProgress = (progress: PersistedGridProgress, puzzle: G
   if (!undoStack || !redoStack) return null;
 
   return {
+    ...(checked.length ? { checkedClues: [...checked] } : {}),
     cells: current.cells,
     selectedCell: current.selectedGridCell,
     undoStack,
@@ -881,5 +889,3 @@ export const clearPersistedPuzzleSessions = () => {
   }
   window.localStorage.removeItem(persistenceMetadataStorageKey);
 };
-
-

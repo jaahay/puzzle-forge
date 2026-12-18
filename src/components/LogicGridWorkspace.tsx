@@ -1,7 +1,7 @@
 import { useState } from "preact/hooks";
 import type { PuzzleDifficulty } from "../catalog/types";
 import { describeClue, entityLabel } from "../games/logicGrid/model";
-import { derivedLogicMarks, incorrectLogicMarks, isLogicGridSolved } from "../games/logicGrid/rules";
+import { analyzeLogicMarks, incorrectLogicMarks, isLogicGridSolved } from "../games/logicGrid/rules";
 import { solvedTerminalState } from "../app/puzzleTerminalState";
 import { CurrentPuzzleHeader, getPuzzleArrivalIdentity, usePuzzleArrival } from "./CurrentPuzzleIdentity";
 import { NewPuzzleCommand } from "./NewPuzzleCommand";
@@ -16,6 +16,7 @@ const sizes = [3,4];
 type Mark = "yes" | "no";
 
 export const LogicGridWorkspace = ({
+  checkedClues = [], onCheckedCluesChange,
   puzzle, gridCells, selectedPuzzleIsGeneratable, isGenerating, nextPuzzleDraft, seedLoadInput,
   onSeedLoadInputChange, onNextPuzzleDraftChange, onNewPuzzle, onToday, onLoadSeed, onReset, onCellInput,
   canUndoGrid, canRedoGrid, canUndoGridNow, canRedoGridNow, onUndoGrid, onRedoGrid,
@@ -25,18 +26,21 @@ export const LogicGridWorkspace = ({
   const cells = board ? gridCells : null;
   const identity = board ? getPuzzleArrivalIdentity(board) : null;
   const arriving = usePuzzleArrival(identity);
-  const [interaction, setInteraction] = useState<{identity: string | null; mode: Mark; focus: number; read: number[]}>({identity, mode:"yes",focus:0,read:[]});
-  const state: typeof interaction = interaction.identity === identity ? interaction : {identity,mode:"yes" as const,focus:0,read:[]};
+  const [interaction, setInteraction] = useState<{identity: string | null; mode: Mark; focus: number}>({identity, mode:"yes",focus:0});
+  const state: typeof interaction = interaction.identity === identity ? interaction : {identity,mode:"yes" as const,focus:0};
   const [check, setCheck] = useState<{cells: typeof cells; errors: number[]} | null>(null);
   const checked = check?.cells === cells ? check : null;
   const disabled = isGenerating || !selectedPuzzleIsGeneratable;
   const solved = Boolean(board && cells && isLogicGridSolved(board,cells));
-  const marks = board && cells ? derivedLogicMarks(board,cells) : [];
-  const reset = () => onReset(() => {setCheck(null);setInteraction({identity,mode:"yes",focus:0,read:[]});});
+  const { marks, conflict } = board && cells ? analyzeLogicMarks(board,cells) : { marks: [], conflict: false };
+  const pairs = scenario?.categories.flatMap((a,i) => scenario.categories.slice(i+1).map(b => a.label + " × " + b.label)) ?? [];
+  const area = board ? board.width ** 2 : 1;
+  const active = Math.floor(state.focus / area);
+  const reset = () => onReset(() => {setCheck(null);setInteraction({identity,mode:"yes",focus:0});});
   const hint = () => {
     if (!board || !cells || !board.answerKey || disabled || solved) return;
     const i = incorrectLogicMarks(board,cells)[0] ?? marks.findIndex((m,j) => !m && board.answerKey![j] === "yes");
-    if (i >= 0) {setCheck(null);onCellInput(cells[i],board.answerKey[i]);}
+    if (i >= 0) {setInteraction({...state,focus:i});setCheck(null);onCellInput(cells[i],board.answerKey[i]);}
   };
 
   return <PuzzleWorkspaceLayout className="logic-grid-workspace" playColumnMax={1100}
@@ -67,14 +71,18 @@ export const LogicGridWorkspace = ({
         <h2>{scenario.title}</h2>
         <p>{scenario.premise}</p>
         <ol>{scenario.clues.map((clue,i) => <li key={i}>
-          <label class={state.read.includes(i) ? "used" : ""}>
-            <input type="checkbox" checked={state.read.includes(i)} disabled={disabled || solved}
-              onChange={() => setInteraction({...state,read:state.read.includes(i) ? state.read.filter(n=>n!==i) : [...state.read,i]})}/>
+          <label class={checkedClues.includes(i) ? "used" : ""}>
+            <input type="checkbox" checked={checkedClues.includes(i)} disabled={disabled || solved}
+              onChange={() => onCheckedCluesChange?.(checkedClues.includes(i) ? checkedClues.filter(n=>n!==i) : [...checkedClues,i])}/>
             <span>{describeClue(scenario,board.width,clue)}</span>
           </label>
         </li>)}</ol>
       </aside>
       <div class="logic-grid-play">
+        <select class="logic-grid-picker" aria-label="Category pair" value={active}
+          onChange={e => setInteraction({...state, focus:Number(e.currentTarget.value)*area})}>
+          {pairs.map((pair,i) => <option key={pair} value={i}>{pair}</option>)}
+        </select>
         {!solved && <div class="logic-grid-mode" role="group" aria-label="Mark action">
           {(["yes","no"] as const).map(mode => <button key={mode} type="button" aria-pressed={state.mode === mode} disabled={disabled}
             onClick={() => setInteraction({...state,mode})}>{mode === "yes" ? "✓ Match" : "× Exclude"}</button>)}
@@ -82,7 +90,7 @@ export const LogicGridWorkspace = ({
         <div class="logic-grid-matrices">
           {scenario.categories.map((a,ai) => scenario.categories.slice(ai+1).map((b,bi) => {
             const bj = ai+bi+1;
-            return <table key={`${ai}:${bj}`} class="logic-grid-matrix">
+            return <table key={`${ai}:${bj}`} class="logic-grid-matrix" data-active={pairs[active] === a.label + " × " + b.label ? "true" : "false"}>
               <caption>{a.label} × {b.label}</caption>
               <thead><tr><td/>{b.items.map(item => <th key={item} scope="col">{item}</th>)}</tr></thead>
               <tbody>{a.items.map((item,ri) => <tr key={item}>
@@ -121,7 +129,8 @@ export const LogicGridWorkspace = ({
                       } else {
                         target=Math.max(0,Math.min(cells.length-1,index+dir[0]*board.width));
                       }
-                      e.currentTarget.closest(".logic-grid-matrices")?.querySelector<HTMLButtonElement>(`[data-logic-index="${target}"]`)?.focus();
+                      const nextButton = e.currentTarget.closest(".logic-grid-matrices")?.querySelector<HTMLButtonElement>(`[data-logic-index="${target}"]`);
+                      if (nextButton?.getClientRects().length) nextButton.focus();
                     }}><span aria-hidden="true">{mark === "yes" ? "✓" : mark === "no" ? "×" : ""}</span></button></td>;
                 })}
               </tr>)}</tbody>
@@ -133,10 +142,14 @@ export const LogicGridWorkspace = ({
     gameplay={board && cells ? <div class="gameplay-control-stack">
       {solved ? <PuzzleTerminalDock state={solvedTerminalState} label="All events matched!" disabled={disabled} onReset={reset} onNextPuzzle={() => onNewPuzzle()}/> :
         <><div class="puzzle-actions logic-grid-actions">
-          <button type="button" disabled={disabled} onClick={() => setCheck({cells,errors:incorrectLogicMarks(board,cells)})}>Check</button>
+          <button type="button" disabled={disabled} onClick={() => {
+            const errors = incorrectLogicMarks(board,cells);
+            setCheck({cells,errors});
+            if (errors.length) setInteraction({...state,focus:errors[0]});
+          }}>Check</button>
           <button type="button" disabled={disabled} onClick={hint}>Hint</button>
           <button type="button" disabled={disabled} onClick={reset}>Reset</button>
-        </div><p class="logic-grid-feedback" role="status">{checked ? checked.errors.length ? `${checked.errors.length} incorrect ${checked.errors.length === 1 ? "mark" : "marks"}.` : "Looks good so far." : "\u00a0"}</p></>}
+        </div><p class="logic-grid-feedback" role="status">{conflict ? "Your marks contradict each other. Inferences paused. " : ""}{checked ? checked.errors.length ? `${checked.errors.length} incorrect ${checked.errors.length === 1 ? "mark" : "marks"}.` : "Looks good so far." : "\u00a0"}</p></>}
     </div> : null}
   />;
 };

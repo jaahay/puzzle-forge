@@ -1,3 +1,6 @@
+import { generateLogicGrid } from "../games/logicGrid/generate";
+import { resolveDailyResource } from "./dailyResource";
+import { withPuzzleProvenance } from "./puzzleProvenance";
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import type { GeneratedPuzzle, PuzzleCell, CardStack } from "../catalog/types";
@@ -99,9 +102,12 @@ describe("abandonment action lifecycle", () => {
 });
 
 describe("target identity and navigation lifecycle", () => {
-  const samePuzzle = { ...grid, puzzleId: "logic-grid", seed: "same", width: 1, height: 1 } as GeneratedPuzzle;
-  const currentCells = [{ row: 0, column: 0, value: "X", locked: false }] as PuzzleCell[];
-  const sameIdentity = { puzzleId: "logic-grid", seed: "same", width: 1, height: 1 } as Parameters<typeof planAbandonmentAction>[4];
+  const daily = resolveDailyResource("logic-grid", "2026-12-18", "?size=3x3");
+  if (!daily.ok) throw Error("Expected a daily puzzle");
+  const sameIdentity = daily.identity;
+  const samePuzzle = withPuzzleProvenance(generateLogicGrid(sameIdentity), sameIdentity.provenance);
+  const currentCells = generateLogicGrid(sameIdentity).cells;
+  currentCells[0].value = "no";
   it("does not request confirmation when a seeded or daily target is already active", () => {
     let calls = 0;
     const pending = planAbandonmentAction(samePuzzle, runtime({ gridCells: currentCells }), "new", () => { calls++; }, sameIdentity);
