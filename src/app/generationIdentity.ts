@@ -110,7 +110,7 @@ export const generatedPuzzleMatchesIdentity = (
     return false;
   }
 
-  if (puzzle.puzzleId === "slitherlink" && (puzzle.difficulty !== identity.difficulty || !puzzle.uniqueSolution || !identity.requireUniqueSolution)) return false;
+  if ((puzzle.puzzleId === "slitherlink" || puzzle.puzzleId === "logic-grid") && (puzzle.difficulty !== identity.difficulty || !puzzle.uniqueSolution || !identity.requireUniqueSolution)) return false;
 
   if ((puzzle.puzzleId === "futoshiki" || puzzle.puzzleId === "calcudoku" || puzzle.puzzleId === "minesweeper") && puzzle.difficulty !== identity.difficulty) {
     return false;
@@ -153,4 +153,5 @@ export const generatedPuzzleMatchesIdentity = (
 
   return true;
 };
+
 

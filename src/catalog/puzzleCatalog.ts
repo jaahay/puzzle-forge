@@ -79,17 +79,17 @@ export const puzzleCatalog: PuzzleDefinition[] = [
   {
     id: "logic-grid",
     title: "Logic Grid",
-    tagline: "Seeded numeric clue workbenches.",
-    description: "Planned: generate deterministic clue grids, type candidate digits, and check against the generated solution.",
+    tagline: "Deduce which people, places and objects belong together.",
+    description: "Solve procedurally generated scenarios using relational clues and deduction matrices. Each puzzle has a unique solution.",
     category: "logic",
-    status: "planned",
-    tags: ["logic", "procedural", "sandbox"],
-    defaultWidth: 6,
-    defaultHeight: 6,
-    minWidth: 4,
-    maxWidth: 12,
-    minHeight: 4,
-    maxHeight: 12,
+    status: "playable",
+    tags: ["logic", "procedural", "deduction"],
+    defaultWidth: 4,
+    defaultHeight: 4,
+    minWidth: 3,
+    maxWidth: 4,
+    minHeight: 3,
+    maxHeight: 4,
   },
   {
     id: "klondike-solitaire",
@@ -232,4 +232,5 @@ export const getPuzzleDefinition = (id: PuzzleId) =>
   puzzleCatalog.find((puzzle) => puzzle.id === id) ?? puzzleCatalog[0];
 
 export const isGeneratable = (puzzle: PuzzleDefinition) => puzzle.status !== "planned";
+
 

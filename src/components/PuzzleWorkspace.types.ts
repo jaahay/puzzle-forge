@@ -43,6 +43,8 @@ export type ProspectiveGenerationProps = {
 };
 
 export type GridInteractionProps = {
+  checkedClues?: number[];
+  onCheckedCluesChange?: (indices: number[]) => void;
   gridCells: PuzzleCell[] | null;
   selectedGridCell: GridCellSelection | null;
   gridCheckFeedbackTone: GridCheckFeedbackTone | null;

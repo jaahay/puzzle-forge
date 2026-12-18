@@ -96,7 +96,7 @@ export const buildNextPuzzleDraft = ({
     height,
     difficulty,
     ...(puzzleId === "word-search" ? { wordSearchTheme: puzzle?.kind === "word-search" ? puzzle.theme : (useRuntimeFallback ? runtimeSettings.wordSearchTheme : undefined) ?? defaultWordSearchTheme } : {}),
-    requireUniqueSolution: puzzleId === "calcudoku" || puzzleId === "slitherlink" ? true : puzzle?.uniqueSolution ?? (useRuntimeFallback ? runtimeSettings.requireUniqueSolution : true),
+    requireUniqueSolution: puzzleId === "calcudoku" || (puzzleId === "slitherlink" || puzzleId === "logic-grid") ? true : puzzle?.uniqueSolution ?? (useRuntimeFallback ? runtimeSettings.requireUniqueSolution : true),
     sudokuVariation:
       puzzle?.puzzleId === "sudoku"
         ? normalizeSudokuVariation(puzzle.sudokuVariation)
@@ -214,7 +214,7 @@ export const useNextPuzzleDrafts = ({
         next.width = next.height = calcudokuProfiles[next.difficulty].size;
         next.requireUniqueSolution = true;
       }
-      if (selectedPuzzleId === "slitherlink") next.requireUniqueSolution = true;
+      if ((selectedPuzzleId === "slitherlink" || selectedPuzzleId === "logic-grid")) next.requireUniqueSolution = true;
       return { ...current, [selectedPuzzleId]: next };
     });
   };
@@ -240,4 +240,5 @@ export const useNextPuzzleDrafts = ({
     rememberNextPuzzleDraft,
   };
 };
+
 

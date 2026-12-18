@@ -1,3 +1,4 @@
+import type { LogicScenario } from "../games/logicGrid/model";
 import type { ArithmeticCage } from "../games/calcudoku/rules";
 import type { CrosswordBoard } from "../games/crossword/model";
 import type { WordSearchBoard } from "../games/wordSearch/model";
@@ -359,6 +360,7 @@ export type GridGeneratedPuzzle = BaseGeneratedPuzzle & {
   cages?: GridPuzzleCage[];
   inequalities?: GridPuzzleInequality[];
   arithmeticCages?: ArithmeticCage[];
+  logicScenario?: LogicScenario;
   slitherlinkClues?: (number | null)[];
 };
 
@@ -448,3 +450,4 @@ export type SlidingPuzzleGenerator = (params: PuzzleGenerationParams) => Sliding
 export type TilePuzzleGenerator = (params: PuzzleGenerationParams) => JigsawGeneratedPuzzle | ImageTileGeneratedPuzzle;
 
 export type PuzzleGenerator = GridPuzzleGenerator | CardPuzzleGenerator | TilePuzzleGenerator | ((params: PuzzleGenerationParams) => WordSearchGeneratedPuzzle);
+

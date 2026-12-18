@@ -32,6 +32,7 @@ export type RuntimeSessionDraft = {
   solitaireRedoStack: SolitaireHistoryEntry[];
   gridCells: PuzzleCell[] | null;
   selectedGridCell: GridCellSelection | null;
+  checkedClues?: number[];
   gridHistory?: GridHistoryState;
   jigsawRuntime?: JigsawActionRuntime | null;
   imageTileRuntime?: ImageTileActionRuntime | null;
@@ -64,6 +65,7 @@ const cloneGridPuzzle = (puzzle: GridGeneratedPuzzle): GridGeneratedPuzzle => ({
   ...puzzle,
   cells: puzzle.cells.map(cloneGridCell),
   answerKey: puzzle.answerKey ? [...puzzle.answerKey] : undefined,
+  logicScenario: puzzle.logicScenario ? structuredClone(puzzle.logicScenario) : undefined,
   slitherlinkClues: puzzle.slitherlinkClues ? [...puzzle.slitherlinkClues] : undefined,
   clues: puzzle.clues ? {
     rows: puzzle.clues.rows?.map((run) => [...run]),
@@ -136,6 +138,7 @@ export const clonePuzzleSession = (session: PuzzleSession): PuzzleSession => {
       puzzle: cloneGridPuzzle(session.puzzle),
       progress: {
         kind: "grid",
+        ...(session.progress.checkedClues?.length ? { checkedClues: [...session.progress.checkedClues] } : {}),
         cells: session.progress.cells.map(cloneGridCell),
         selectedCell: session.progress.selectedCell ? { ...session.progress.selectedCell } : null,
         undoStack: history.undoStack,
@@ -169,6 +172,7 @@ export const buildRuntimeSession = ({
   gridCells,
   selectedGridCell,
   gridHistory,
+  checkedClues,
   jigsawRuntime,
   imageTileRuntime,
   wordSearchProgress,
@@ -204,6 +208,7 @@ export const buildRuntimeSession = ({
       puzzle,
       progress: {
         kind: "grid",
+        ...(puzzle.puzzleId === "logic-grid" && checkedClues?.length ? { checkedClues: [...checkedClues] } : {}),
         cells: (gridCells ?? prepareGridCells(puzzle)).map((cell) => cloneSessionGridCell(puzzle.puzzleId, cell)),
         selectedCell: selectedGridCell ? { ...selectedGridCell } : null,
         undoStack: history.undoStack,

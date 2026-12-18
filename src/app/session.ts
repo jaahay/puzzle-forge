@@ -55,6 +55,7 @@ export type CardSessionProgress = {
 export type GridSessionProgress = {
   kind: "grid";
   cells: PuzzleCell[];
+  checkedClues?: number[];
   selectedCell: GridCellSelection | null;
   undoStack?: GridHistoryEntry[];
   redoStack?: GridHistoryEntry[];

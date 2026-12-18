@@ -291,6 +291,7 @@ export const App = () => {
     grid.restoreGridSnapshot(
       session.progress.kind === "grid"
         ? {
+            checkedClues: session.progress.checkedClues,
             gridCells: session.progress.cells,
             selectedGridCell: session.progress.selectedCell,
             gridHistory: {
@@ -313,6 +314,7 @@ export const App = () => {
         solitaireRedoStack: solitaire.solitaireRedoStack,
         gridCells: grid.gridCells,
         selectedGridCell: grid.selectedGridCell,
+        checkedClues: grid.checkedClues,
         gridHistory: grid.gridHistory,
         crosswordProgress: crosswordProgressRef.current,
         wordSearchProgress: wordSearchProgressRef.current,
@@ -734,7 +736,7 @@ export const App = () => {
   useEffect(() => {
     if (!hasSelectedPuzzle || generation.isGenerating || isHomeSelected || !puzzle) return;
     saveCurrentSession();
-  }, [hasSelectedPuzzle, isHomeSelected, generation.isGenerating, selectedPuzzleId, puzzle, solitaire.cardStacks, solitaire.selectedCard, solitaire.solitaireStats, solitaire.solitaireUndoStack, solitaire.solitaireRedoStack, grid.gridCells, grid.selectedGridCell, grid.gridHistory, statusMessage]);
+  }, [hasSelectedPuzzle, isHomeSelected, generation.isGenerating, selectedPuzzleId, puzzle, solitaire.cardStacks, solitaire.selectedCard, solitaire.solitaireStats, solitaire.solitaireUndoStack, solitaire.solitaireRedoStack, grid.gridCells, grid.selectedGridCell, grid.gridHistory, grid.checkedClues, statusMessage]);
 
   const resetCurrentPuzzle = () => {
     if (!puzzle || generation.hasActiveRequest()) return;
@@ -770,6 +772,7 @@ export const App = () => {
       ? jigsawRuntimeRef.current.runtime.snapshot.assembly
       : null;
     const pending = planAbandonmentAction(puzzle, {
+      checkedClues: grid.checkedClues,
       gridCells: grid.gridCells,
       cardStacks: solitaire.cardStacks,
       solitaireStats: solitaire.solitaireStats,
@@ -956,6 +959,8 @@ export const App = () => {
     onLoadSeed: loadSeededPuzzle,
   };
   const workspaceGrid = {
+    checkedClues: grid.checkedClues,
+    onCheckedCluesChange: grid.setCheckedClues,
     gridCells: grid.gridCells,
     selectedGridCell: grid.selectedGridCell,
     gridCheckFeedbackTone: grid.checkFeedbackTone,

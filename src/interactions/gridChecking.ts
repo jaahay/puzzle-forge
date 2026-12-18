@@ -1,3 +1,4 @@
+import { isLogicGridSolved } from "../games/logicGrid/rules";
 import { isSlitherlinkSolved } from "../games/slitherlink/rules";
 import { mineOutcome } from "../games/minesweeper/rules";
 import { isPegSolved } from "../games/pegSolitaire/rules";
@@ -238,6 +239,7 @@ export const isGridAnswerCompleteAndCorrect = (currentPuzzle: GridGeneratedPuzzl
   assessGridAnswer(currentPuzzle, cells).solved;
 
 export const isGridPuzzleSolved = (currentPuzzle: GridGeneratedPuzzle, cells: PuzzleCell[]) => {
+  if (currentPuzzle.puzzleId === "logic-grid") return isLogicGridSolved(currentPuzzle, cells);
   if (currentPuzzle.puzzleId === "slitherlink") return isSlitherlinkSolved(currentPuzzle, cells);
   if (currentPuzzle.puzzleId === "peg-solitaire") return isPegSolved(cells);
   if (currentPuzzle.puzzleId === "minesweeper") return mineOutcome(currentPuzzle, cells) === "solved";
@@ -336,4 +338,5 @@ export const checkGridAnswer = (currentPuzzle: GridGeneratedPuzzle, cells: Puzzl
     "error",
   );
 };
+
 

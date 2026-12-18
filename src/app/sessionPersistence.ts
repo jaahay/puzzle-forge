@@ -1,3 +1,4 @@
+import { isLogicMark } from "../games/logicGrid/rules";
 import { isEdgeMark } from "../games/slitherlink/rules";
 import { isValidMineProgress } from "../games/minesweeper/rules";
 import { pegCell, pegCount } from "../games/pegSolitaire/rules";
@@ -90,6 +91,7 @@ export type PersistedCompactGridHistory = {
 export type PersistedGridProgress = {
   kind: "grid";
   cells: PuzzleCell[];
+  checkedClues?: number[];
   selectedCell: GridCellSelection | null;
   history?: PersistedCompactGridHistory;
 };
@@ -326,6 +328,7 @@ const buildPersistedPuzzleProgress = (session: PuzzleSession): PersistedPuzzlePr
   }, baselineCells);
   return {
     kind: "grid",
+    ...(session.progress.checkedClues?.length ? { checkedClues: [...session.progress.checkedClues] } : {}),
     cells: session.progress.cells.map(cloneGridCell),
     selectedCell: session.progress.selectedCell ? { ...session.progress.selectedCell } : null,
     ...(history.undo.length > 0 || history.redo.length > 0 ? { history } : {}),
@@ -377,6 +380,7 @@ const isPersistedTileProgress = (value: Record<string, unknown>): value is Persi
 const isPersistedGridProgress = (value: Record<string, unknown>): value is PersistedGridProgress =>
   Array.isArray(value.cells) &&
   value.cells.every(isPuzzleCell) &&
+  (value.checkedClues === undefined || (Array.isArray(value.checkedClues) && value.checkedClues.every(isNonNegativeInteger))) &&
   isGridCellSelection(value.selectedCell) &&
   (value.history === undefined || isPersistedCompactGridHistory(value.history));
 
@@ -461,6 +465,7 @@ const clonePersistedPuzzleProgress = (progress: PersistedPuzzleProgress): Persis
 
   return {
     kind: "grid",
+    ...(progress.checkedClues?.length ? { checkedClues: [...progress.checkedClues] } : {}),
     cells: progress.cells.map(cloneGridCell),
     selectedCell: progress.selectedCell ? { ...progress.selectedCell } : null,
     ...(progress.history ? { history: clonePersistedCompactGridHistory(progress.history) } : {}),
@@ -474,7 +479,7 @@ export const clonePersistedPuzzleSession = (session: PersistedPuzzleSession): Pe
 
 const restoreGridCell = (puzzle: GridGeneratedPuzzle, baseline: PuzzleCell, persistedValue: string): PuzzleCell => {
   if (baseline.locked) return cloneGridCell(baseline);
-  if (puzzle.puzzleId === "minesweeper" || puzzle.puzzleId === "slitherlink") return { ...baseline, value: persistedValue };
+  if (puzzle.puzzleId === "minesweeper" || puzzle.puzzleId === "slitherlink" || puzzle.puzzleId === "logic-grid") return { ...baseline, value: persistedValue };
   if (puzzle.puzzleId === "peg-solitaire") return pegCell(baseline.row * 7 + baseline.column, persistedValue);
   if (puzzle.puzzleId === "nonogram") {
     return {
@@ -513,6 +518,7 @@ const restorePersistedGridSnapshot = (
     if (!persisted) return null;
     if (baseline.locked && (!persisted.locked || persisted.value !== baseline.value)) return null;
     if (puzzle.puzzleId === "slitherlink" && (!isEdgeMark(persisted.value) || persisted.candidates)) return null;
+    if (puzzle.puzzleId === "logic-grid" && (!isLogicMark(persisted.value) || persisted.candidates)) return null;
     if (puzzle.puzzleId === "peg-solitaire" && !baseline.locked && !["●", "○"].includes(persisted.value)) return null;
     if (puzzle.puzzleId === "calcudoku" && (!validCalcudokuEntry(puzzle.width, persisted.value, persisted.candidates) || (baseline.locked && persisted.candidates))) return null;
     const restored = restoreGridCell(puzzle, baseline, persisted.value);
@@ -546,6 +552,7 @@ const restorePersistedCompactGridHistoryEntry = (
     const value = entry.values[valueIndex];
     if (!baseline || value === undefined) return null;
     if (puzzle.puzzleId === "slitherlink" && !isEdgeMark(value)) return null;
+    if (puzzle.puzzleId === "logic-grid" && !isLogicMark(value)) return null;
     if (puzzle.puzzleId === "peg-solitaire" && !["●", "○"].includes(value)) return null;
     if (puzzle.puzzleId === "calcudoku") {
       const candidates = value.startsWith("?") ? value.slice(1) : "";
@@ -565,6 +572,9 @@ const restorePersistedCompactGridHistoryEntry = (
 
 const restorePersistedGridProgress = (progress: PersistedGridProgress, puzzle: GridGeneratedPuzzle) => {
   const baselineCells = prepareGridCells(puzzle);
+  const checked = progress.checkedClues ?? [];
+  if (checked.some(i => !isNonNegativeInteger(i) || i >= (puzzle.logicScenario?.clues.length ?? 0)) ||
+      new Set(checked).size !== checked.length) return null;
   const current = restorePersistedGridSnapshot(puzzle, progress.cells, progress.selectedCell, baselineCells);
   if (!current) return null;
   if (puzzle.puzzleId === "minesweeper" && (progress.history?.undo.length || progress.history?.redo.length)) return null;
@@ -585,6 +595,7 @@ const restorePersistedGridProgress = (progress: PersistedGridProgress, puzzle: G
   if (!undoStack || !redoStack) return null;
 
   return {
+    ...(checked.length ? { checkedClues: [...checked] } : {}),
     cells: current.cells,
     selectedCell: current.selectedGridCell,
     undoStack,
@@ -878,4 +889,3 @@ export const clearPersistedPuzzleSessions = () => {
   }
   window.localStorage.removeItem(persistenceMetadataStorageKey);
 };
-
