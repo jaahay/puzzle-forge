@@ -27,7 +27,9 @@ select {
   width: var(--board-width);
   max-width: 100%;
   overflow: hidden;
-  border: var(--sudoku-region-line) solid #e5e7eb;
+  border: 0;
+  outline: var(--sudoku-region-line) solid #e5e7eb;
+  outline-offset: calc(-1 * var(--sudoku-region-line));
   border-radius: 1rem;
   background: #475569;
   box-shadow: 0 24px 80px rgba(2, 6, 23, 0.38);
@@ -37,7 +39,9 @@ select {
   position: relative;
   display: grid;
   place-items: center;
-  width: var(--board-cell-size);
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
   aspect-ratio: 1;
   min-height: 0;
   border: var(--sudoku-line) solid rgba(148, 163, 184, 0.42);
@@ -85,7 +89,7 @@ select {
 
 .grid.sudoku.zero-killer-sudoku .killer-cage-sum {
   position: absolute;
-  top: var(--sudoku-cage-inset);
+  top: 0;
   left: var(--sudoku-cage-inset);
   min-width: 1.25em;
   box-sizing: border-box;
@@ -102,6 +106,10 @@ select {
   line-height: 1;
   text-align: center;
   pointer-events: none;
+}
+
+.grid.sudoku.zero-killer-sudoku .killer-cage-sum + .sudoku-cell-value {
+  transform: translateY(clamp(3px, calc(10px - var(--board-cell-size) * 0.1), 7px));
 }
 
 .grid.sudoku .cell.interactive-cell {
@@ -189,12 +197,12 @@ select {
 @keyframes sudoku-board-completion {
   0%,
   100% {
-    border-color: #e5e7eb;
+    outline-color: #e5e7eb;
     box-shadow: 0 24px 80px rgba(2, 6, 23, 0.38);
   }
 
   45% {
-    border-color: #86efac;
+    outline-color: #86efac;
     box-shadow: 0 24px 80px rgba(2, 6, 23, 0.38), 0 0 0 4px rgba(74, 222, 128, 0.22), 0 0 36px rgba(74, 222, 128, 0.2);
   }
 }
