@@ -42,7 +42,7 @@ export const needsAbandonmentConfirmation = (puzzle: GeneratedPuzzle | null, run
     if (!cells || cells.length !== puzzle.cells.length) return false;
     const hasProgress = cells.some((cell, index) => {
       const original = puzzle.cells[index];
-      return Boolean(original && cell.value !== (original.locked ? original.value : ""));
+      return Boolean(original && cell.value !== (original.locked || puzzle.puzzleId === "peg-solitaire" ? original.value : ""));
     });
     return hasProgress && (puzzle.puzzleId === "word-guess" ? !reported?.terminal : !isGridPuzzleSolved(puzzle, cells));
   }

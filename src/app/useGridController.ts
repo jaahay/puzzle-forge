@@ -1,3 +1,4 @@
+import { applyPegJump, isPegSolved } from "../games/pegSolitaire/rules";
 import { useRef, useState } from "preact/hooks";
 import type { GeneratedPuzzle, PuzzleCell, PuzzleId } from "../catalog/types";
 import { checkGridAnswer, isGridPuzzleSolved, type GridCheckFeedbackTone } from "../interactions/gridChecking";
@@ -39,7 +40,7 @@ const GRID_CHECK_CELL_FEEDBACK_MS = 750;
 const GRID_CHECK_MESSAGE_FEEDBACK_MS = 1600;
 const usesNeutralNumericEntryTone = (puzzleId: PuzzleId) => puzzleId === "sudoku" || puzzleId === "futoshiki";
 export const supportsGridActionHistory = (puzzleId: PuzzleId) =>
-  puzzleId === "sudoku" || puzzleId === "nonogram" || puzzleId === "futoshiki" || puzzleId === "word-guess";
+  puzzleId === "sudoku" || puzzleId === "nonogram" || puzzleId === "futoshiki" || puzzleId === "word-guess" || puzzleId === "peg-solitaire";
 
 export const supportsAutomaticGridCompletion = (puzzleId: PuzzleId) =>
   puzzleId === "sudoku" || puzzleId === "nonogram" || puzzleId === "futoshiki";
@@ -129,7 +130,7 @@ export const useGridController = () => {
 
     return makeGridHistoryEntry(
       currentCells.map((cell) => clearGridValidationTone(puzzleId, cell)),
-      selectedGridCell,
+      puzzleId === "peg-solitaire" ? null : selectedGridCell,
     );
   };
 
@@ -246,7 +247,7 @@ export const useGridController = () => {
   };
 
   const handleGridCellInput = (puzzle: GeneratedPuzzle | null, cell: PuzzleCell, rawValue: string, onStatusMessage: (message: string) => void) => {
-    if (!puzzle || puzzle.kind !== "grid" || cell.locked) return;
+    if (!puzzle || puzzle.kind !== "grid" || cell.locked || puzzle.puzzleId === "peg-solitaire") return;
 
     const currentCells = gridCellsRef.current;
     if (supportsAutomaticGridCompletion(puzzle.puzzleId) && currentCells && isGridPuzzleSolved(puzzle, currentCells)) {
@@ -300,66 +301,22 @@ export const useGridController = () => {
   };
 
   const handlePegSolitaireCellClick = (cell: PuzzleCell, onStatusMessage: (message: string) => void) => {
-    if (cell.tone === "disabled") return;
-
-    if (!selectedGridCell) {
-      if (cell.value === "●") {
-        setSelectedGridCell({ row: cell.row, column: cell.column });
-        onStatusMessage(`Selected peg at row ${cell.row + 1}, column ${cell.column + 1}.`);
-      } else {
-        onStatusMessage("Select a peg, then jump it into an empty hole two spaces away.");
-      }
+    const cells = gridCellsRef.current;
+    const current = cells && getGridCell(cells, cell);
+    if (!cells || !current || current.locked || isPegSolved(cells)) return;
+    if (current.value === "●") {
+      setSelectedGridCell(selectedGridCell?.row === current.row && selectedGridCell.column === current.column
+        ? null : { row: current.row, column: current.column });
       return;
     }
-
-    if (selectedGridCell.row === cell.row && selectedGridCell.column === cell.column) {
-      clearGridInteraction();
-      onStatusMessage("Peg selection cleared.");
-      return;
-    }
-
-    if (cell.value === "●") {
-      setSelectedGridCell({ row: cell.row, column: cell.column });
-      onStatusMessage(`Selected peg at row ${cell.row + 1}, column ${cell.column + 1}.`);
-      return;
-    }
-
-    updateGridCells((cells) => {
-      const source = getGridCell(cells, selectedGridCell);
-      const destination = getGridCell(cells, cell);
-      if (!source || !destination || source.value !== "●" || destination.value !== "○") {
-        return { cells, message: "Peg jumps must start on a peg and land in an empty hole." };
-      }
-
-      const rowDelta = destination.row - source.row;
-      const columnDelta = destination.column - source.column;
-      const isOrthogonalJump =
-        (Math.abs(rowDelta) === 2 && columnDelta === 0) || (Math.abs(columnDelta) === 2 && rowDelta === 0);
-      if (!isOrthogonalJump) return { cells, message: "Peg jumps must move exactly two spaces horizontally or vertically." };
-
-      const middleCell = getGridCell(cells, {
-        row: source.row + rowDelta / 2,
-        column: source.column + columnDelta / 2,
-      });
-      if (!middleCell || middleCell.value !== "●") return { cells, message: "A jump must hop over another peg." };
-
-      const nextCells: PuzzleCell[] = cells.map((candidate): PuzzleCell => {
-        const isSource = candidate.row === source.row && candidate.column === source.column;
-        const isDestination = candidate.row === destination.row && candidate.column === destination.column;
-        const isMiddle = candidate.row === middleCell.row && candidate.column === middleCell.column;
-        if (isSource || isMiddle) return { ...candidate, value: "○", locked: false, tone: "empty" };
-        if (isDestination) return { ...candidate, value: "●", locked: true, tone: "given" };
-        return candidate;
-      });
-      const pegCount = nextCells.filter((candidate) => candidate.value === "●").length;
-      return {
-        cells: nextCells,
-        message: pegCount === 1 ? "Solved: one peg remains." : `Jumped peg. ${pegCount} pegs remain.`,
-        feedbackTone: pegCount === 1 ? "success" : undefined,
-      };
-    }, onStatusMessage);
-
+    if (!selectedGridCell) return;
+    const next = applyPegJump(cells, selectedGridCell.row * 7 + selectedGridCell.column, current.row * 7 + current.column);
+    if (!next) return;
+    const entry = makeGridHistoryEntry(cells, null);
+    setGridCells(next);
     clearGridInteraction();
+    recordGridHistoryEntry(entry);
+    onStatusMessage("");
   };
 
   const selectNumericGridCell = (cell: PuzzleCell) => {
@@ -388,12 +345,7 @@ export const useGridController = () => {
 
   const checkGrid = (puzzle: GeneratedPuzzle, onStatusMessage: (message: string) => void) => {
     const currentCells = gridCellsRef.current;
-    if (puzzle.puzzleId === "peg-solitaire") {
-      const pegCount = currentCells?.filter((cell) => cell.value === "●").length ?? 0;
-      setCheckFeedbackTone(pegCount === 1 ? "success" : "error");
-      onStatusMessage(pegCount === 1 ? "Solved. One peg remains." : `Not solved: ${pegCount} pegs remain.`);
-      return;
-    }
+    if (puzzle.puzzleId === "peg-solitaire") return; // Completion is derived from the board.
     if (!currentCells || puzzle.kind !== "grid") return;
 
     const result = updateGridCells((cells) => {

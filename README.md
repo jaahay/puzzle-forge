@@ -97,6 +97,8 @@ Current playable generators:
 - `src/games/solitaire/generate.ts`
 - `src/games/pegSolitaire/generate.ts`
 
+Peg Solitaire uses the 33-hole English board, with seeded solvable starts and a traditional center-vacancy opening (seed `classic`). See [Peg Solitaire](docs/architecture/peg-solitaire.md) for generation, hint and progress semantics.
+
 Grid generators return `GridGeneratedPuzzle` previews with cells and optional puzzle-level answer keys for checking. Card generators return `CardGeneratedPuzzle` previews with stock, waste, foundation, and tableau stacks. Both shapes flow through the shared worker contract so puzzle-specific renderers can evolve without blocking the catalog shell.
 
 ## Worker contract
@@ -147,7 +149,7 @@ Local ingestion remains supported and should invoke the same Python scripts rath
 
 ## Product direction
 
-The branch now targets a catalog destination rather than a single puzzle workbench. Future work should add richer per-puzzle renderers, puzzle-specific settings, curated word dictionaries, Nonogram clue derivation, Sudoku uniqueness checks, Solitaire move validation, Peg Solitaire solver hints, and eventually deployment configuration for the chosen `puzzles.*` host.
+The branch now targets a catalog destination rather than a single puzzle workbench. Future work should add richer per-puzzle renderers, puzzle-specific settings, curated word dictionaries, Nonogram clue derivation, Sudoku uniqueness checks, Solitaire move validation, and eventually deployment configuration for the chosen `puzzles.*` host.
 
 ## Word Guess lexical assets
 

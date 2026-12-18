@@ -1,3 +1,4 @@
+import { pegCell, pegCount } from "../games/pegSolitaire/rules";
 import { isCrosswordHistory, restoreCrosswordProgress, type CrosswordHistory } from "../games/crossword/progress";
 import { restoreWordSearchProgress } from "../games/wordSearch/progress";
 import type { GeneratedPuzzle, GridGeneratedPuzzle, ImageTileGeneratedPuzzle, PuzzleCell, PuzzleId } from "../catalog/types";
@@ -466,6 +467,7 @@ export const clonePersistedPuzzleSession = (session: PersistedPuzzleSession): Pe
 
 const restoreGridCell = (puzzle: GridGeneratedPuzzle, baseline: PuzzleCell, persistedValue: string): PuzzleCell => {
   if (baseline.locked) return cloneGridCell(baseline);
+  if (puzzle.puzzleId === "peg-solitaire") return pegCell(baseline.row * 7 + baseline.column, persistedValue);
   if (puzzle.puzzleId === "nonogram") {
     return {
       ...baseline,
@@ -502,11 +504,13 @@ const restorePersistedGridSnapshot = (
     const persisted = persistedCells.get(gridCellKey(baseline));
     if (!persisted) return null;
     if (baseline.locked && (!persisted.locked || persisted.value !== baseline.value)) return null;
+    if (puzzle.puzzleId === "peg-solitaire" && !baseline.locked && !["●", "○"].includes(persisted.value)) return null;
     cells.push(restoreGridCell(puzzle, baseline, persisted.value));
   }
 
   if (persistedCells.size !== baselineCells.length) return null;
   if (selectedCell && !persistedCells.has(gridCellKey(selectedCell))) return null;
+  if (puzzle.puzzleId === "peg-solitaire" && (pegCount(cells) === 0 || pegCount(cells) > pegCount(baselineCells))) return null;
 
   return {
     cells,
@@ -529,9 +533,11 @@ const restorePersistedCompactGridHistoryEntry = (
     const baseline = baselineCells[cellIndex];
     const value = entry.values[valueIndex];
     if (!baseline || value === undefined) return null;
+    if (puzzle.puzzleId === "peg-solitaire" && !["●", "○"].includes(value)) return null;
     cells[cellIndex] = restoreGridCell(puzzle, baseline, value);
   }
 
+  if (puzzle.puzzleId === "peg-solitaire" && (pegCount(cells) === 0 || pegCount(cells) > pegCount(baselineCells))) return null;
   const selected = entry.selectedCellIndex === null ? null : baselineCells[entry.selectedCellIndex];
   return {
     cells,

@@ -118,7 +118,3 @@ input.cell-input {
   font-size: 1.3rem;
   text-transform: uppercase;
 }
-
-.grid.peg-solitaire .cell {
-  border-radius: 999px;
-}

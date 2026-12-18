@@ -1,3 +1,4 @@
+import { applyPegJump, legalPegJumps, pegCount, pegPosition } from "../games/pegSolitaire/rules";
 import { readCrosswordTestBank } from "../games/crossword/testBank";
 import { describe, expect, it, vi } from "vitest";
 import { getPuzzleAvailability } from "../catalog/puzzleAvailability";
@@ -79,6 +80,8 @@ describe("canonical puzzle sharing", () => {
       } else if (puzzle.kind === "cards") {
         expect(resource!.title).toBe("Solitaire");
         expect(resource!.description).toBe("Klondike · Draw 1\nUnlimited redeals · Top card only");
+      } else if (puzzle.puzzleId === "peg-solitaire") {
+        expect(resource!.description).toBe(`English board · ${pegCount(puzzle.cells)} starting pegs`);
       } else if (puzzle.puzzleId === "word-guess") {
         expect(resource!.description).toBe("5 letters · 6 guesses");
       } else if (puzzle.puzzleId === "sudoku") {
@@ -316,5 +319,16 @@ describe("platform share transport", () => {
     expect(writeText).toHaveBeenCalledWith(data.url);
     expect(await copyPuzzleShare({}, data.url)).toBe(false);
     expect(await copyPuzzleShare({ clipboard: { writeText: async () => { throw new Error("denied"); } } }, data.url)).toBe(false);
+  });
+});
+
+describe("Peg Solitaire sharing", () => {
+  it("reports peg count after a jump, not empty-hole entries or starting progress", () => {
+    const puzzle = generate(identityFor("peg-solitaire", { seed: "classic" }));
+    if (puzzle.kind !== "grid") throw new Error("Expected grid");
+    expect(formatPuzzleShareProgress(puzzle, { ...emptyProgress(), gridCells: puzzle.cells })).toBeNull();
+    const jump = legalPegJumps(pegPosition(puzzle.cells))[0];
+    const cells = applyPegJump(puzzle.cells, jump.from, jump.to)!;
+    expect(formatPuzzleShareProgress(puzzle, { ...emptyProgress(), gridCells: cells })).toBe("In progress · 31 pegs left");
   });
 });
