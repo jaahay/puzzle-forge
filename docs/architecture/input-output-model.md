@@ -10,7 +10,7 @@ Use the narrowest control that matches the puzzle action.
 
 | Puzzle input class | Primary control | Examples |
 | --- | --- | --- |
-| Numeric symbolic input | Custom numeric pad plus physical keyboard support | Sudoku, Logic Grid, Futoshiki, KenKen, Kakuro |
+| Numeric symbolic input | Custom numeric pad plus physical keyboard support | Sudoku, Logic Grid, Futoshiki, Calcudoku, Kakuro |
 | Alphabetic constrained input | Custom letter keyboard plus physical keyboard support | Word Guess, word ladders, fixed-width clue answers |
 | Alphanumeric symbolic input | Custom segmented or mixed keypad plus physical keyboard support | Coordinates, cipher keys, Battleship-style entries, region labels |
 | Free-form text input | Native text input | Search, naming, long-form answers, unrestricted clues |
@@ -34,7 +34,7 @@ Numeric puzzles should share the Sudoku-style input model:
 - locked or clue cells may be selectable for highlighting, but not editable;
 - the input pad is part of gameplay UI, not a hidden native input.
 
-This model currently applies to Sudoku and should be reused by numeric grid puzzles such as Logic Grid, Futoshiki, KenKen, Kakuro, Hitori, Takuzu, and similar future entries.
+This model currently applies to Sudoku and should be reused by numeric grid puzzles such as Logic Grid, Futoshiki, Calcudoku, Kakuro, Hitori, Takuzu, and similar future entries.
 
 ## Alphabetic puzzles
 

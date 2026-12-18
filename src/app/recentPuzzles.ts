@@ -70,7 +70,7 @@ const formatIdentitySummary = (puzzleId: PuzzleId, generationId: string) => {
       break;
     case "peg-solitaire":
       break;
-    case "kenken":
+    case "calcudoku":
     case "minesweeper":
     case "slitherlink":
       parts.push(`${identity.width}×${identity.height}`, identity.difficulty);

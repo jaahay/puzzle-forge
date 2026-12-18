@@ -1,3 +1,4 @@
+import type { ArithmeticCage } from "../games/calcudoku/rules";
 import type { CrosswordBoard } from "../games/crossword/model";
 import type { WordSearchBoard } from "../games/wordSearch/model";
 import type { WordSearchTheme } from "../games/wordSearch/themes";
@@ -12,7 +13,7 @@ export type PuzzleId =
   | "klondike-solitaire"
   | "peg-solitaire"
   | "futoshiki"
-  | "kenken"
+  | "calcudoku"
   | "minesweeper"
   | "jigsaw"
   | "tile-swap"
@@ -54,6 +55,7 @@ export type PuzzleCell = {
   locked: boolean;
   tone: PuzzleCellTone;
   ariaLabel?: string;
+  candidates?: string;
 };
 
 export type GridPuzzleClues = {
@@ -356,6 +358,7 @@ export type GridGeneratedPuzzle = BaseGeneratedPuzzle & {
   clues?: GridPuzzleClues;
   cages?: GridPuzzleCage[];
   inequalities?: GridPuzzleInequality[];
+  arithmeticCages?: ArithmeticCage[];
 };
 
 export type CardGeneratedPuzzle = BaseGeneratedPuzzle & {

@@ -124,9 +124,9 @@ const allowedQueryKeys = (puzzleId: PuzzleId): ReadonlySet<string> => {
     case "klondike-solitaire":
       return new Set(["draw", "redeals", "waste", "solvable"]);
     case "minesweeper":
+    case "calcudoku":
     case "futoshiki":
       return new Set(["difficulty"]);
-    case "kenken":
     case "slitherlink":
       return new Set(["size", "difficulty", "unique"]);
     case "crossword":
@@ -213,10 +213,10 @@ const appendCanonicalQuery = (identity: GenerationIdentity) => {
       break;
     }
     case "minesweeper":
+    case "calcudoku":
     case "futoshiki":
       if (identity.difficulty !== defaultPuzzleDifficulty) values.set("difficulty", identity.difficulty.toLowerCase());
       break;
-    case "kenken":
     case "slitherlink":
       if (identity.width !== definition.defaultWidth || identity.height !== definition.defaultHeight) {
         values.set("size", `${identity.width}x${identity.height}`);

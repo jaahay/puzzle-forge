@@ -49,6 +49,7 @@ type UseNumericGridInputProps = {
   enabled: boolean;
   puzzleIdentity: string;
   digitCount: number;
+  candidateMode?: boolean;
   cells: PuzzleCell[];
   selectedGridCell: GridCellSelection | null;
   onCellClick: (cell: PuzzleCell) => void;
@@ -59,6 +60,7 @@ export const useNumericGridInput = ({
   enabled,
   puzzleIdentity,
   digitCount,
+  candidateMode = false,
   cells,
   selectedGridCell,
   onCellClick,
@@ -70,7 +72,7 @@ export const useNumericGridInput = ({
     ? cells.find((cell) => cell.row === selectedGridCell.row && cell.column === selectedGridCell.column)
     : undefined;
   const activeValue = selectedCell?.value || highlightedDigit;
-  const canClearSelectedCell = Boolean(enabled && selectedCell && !selectedCell.locked && selectedCell.value);
+  const canClearSelectedCell = Boolean(enabled && selectedCell && !selectedCell.locked && (selectedCell.value || selectedCell.candidates));
 
   const setSelectedValue = (value: string) => {
     if (!enabled || !digits.includes(value)) {
@@ -78,7 +80,7 @@ export const useNumericGridInput = ({
     }
 
     if (selectedCell && !selectedCell.locked) {
-      const nextValue = selectedCell.value === value ? "" : value;
+      const nextValue = candidateMode ? `?${value}` : selectedCell.value === value ? "" : value;
       setHighlightedDigit("");
       onCellInput(selectedCell, nextValue);
       return;
@@ -171,7 +173,7 @@ export const useNumericGridInput = ({
     return () => {
       document.removeEventListener("keydown", handleNumericKeyDown);
     };
-  }, [cells, digits, enabled, onCellClick, onCellInput, selectedCell]);
+  }, [cells, digits, enabled, candidateMode, onCellClick, onCellInput, selectedCell]);
 
   return {
     digits,

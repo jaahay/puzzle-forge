@@ -43,7 +43,7 @@ const cloneSessionGridCell = (puzzleId: PuzzleId, cell: PuzzleCell): PuzzleCell 
   const clonedCell = cloneGridCell(cell);
   if (clonedCell.locked || clonedCell.tone === "disabled") return clonedCell;
 
-  if ((puzzleId === "sudoku" || puzzleId === "futoshiki") && (clonedCell.tone === "answer" || clonedCell.tone === "hint")) {
+  if ((puzzleId === "sudoku" || puzzleId === "futoshiki" || puzzleId === "calcudoku") && (clonedCell.tone === "answer" || clonedCell.tone === "hint")) {
     return { ...clonedCell, tone: "empty" };
   }
 

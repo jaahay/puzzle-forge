@@ -41,7 +41,7 @@ export const PuzzleWorkspace = ({ core, prospective, grid, solitaire, jigsaw }: 
     case "word-guess":
     case "logic-grid":
     case "futoshiki":
-    case "kenken":
+    case "calcudoku":
     case "slitherlink":
       return <GridPuzzleWorkspace {...core} {...prospective} {...grid} />;
     default:

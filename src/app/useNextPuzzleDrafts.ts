@@ -1,4 +1,5 @@
 import { defaultWordSearchTheme } from "../games/wordSearch/themes";
+import { calcudokuProfiles } from "../games/calcudoku/profiles";
 import { minesweeperProfiles } from "../games/minesweeper/rules";
 import { wordSearchProfiles } from "../games/wordSearch/model";
 import { useRef, useState } from "preact/hooks";
@@ -57,8 +58,8 @@ export const buildNextPuzzleDraft = ({
   const imageId = puzzle?.kind === "tiles" && puzzle.asset.kind === "image" ? puzzle.asset.id : undefined;
   const useRuntimeFallback = puzzleId === selectedPuzzleId;
   const difficulty = puzzle?.difficulty ?? (useRuntimeFallback ? runtimeSettings.difficulty : defaultPuzzleDifficulty);
-  const width = puzzleId === "minesweeper" ? minesweeperProfiles[difficulty].width : puzzleId === "word-search" ? wordSearchProfiles[difficulty].size : puzzle?.width ?? (useRuntimeFallback ? runtimeSettings.width : definition.defaultWidth);
-  const height = puzzleId === "minesweeper" ? minesweeperProfiles[difficulty].height : puzzleId === "word-search" ? width : puzzle?.height ?? (useRuntimeFallback ? runtimeSettings.height : definition.defaultHeight);
+  const width = puzzleId === "calcudoku" ? calcudokuProfiles[difficulty].size : puzzleId === "minesweeper" ? minesweeperProfiles[difficulty].width : puzzleId === "word-search" ? wordSearchProfiles[difficulty].size : puzzle?.width ?? (useRuntimeFallback ? runtimeSettings.width : definition.defaultWidth);
+  const height = puzzleId === "calcudoku" ? calcudokuProfiles[difficulty].size : puzzleId === "minesweeper" ? minesweeperProfiles[difficulty].height : puzzleId === "word-search" ? width : puzzle?.height ?? (useRuntimeFallback ? runtimeSettings.height : definition.defaultHeight);
   const jigsawSizeSelection = puzzleId === "jigsaw"
     ? getJigsawSizePresetForDimensions(getPuzzleImageAsset(imageId, "jigsaw"), width, height) ?? jigsawCustomSizeSelection
     : undefined;
@@ -95,7 +96,7 @@ export const buildNextPuzzleDraft = ({
     height,
     difficulty,
     ...(puzzleId === "word-search" ? { wordSearchTheme: puzzle?.kind === "word-search" ? puzzle.theme : (useRuntimeFallback ? runtimeSettings.wordSearchTheme : undefined) ?? defaultWordSearchTheme } : {}),
-    requireUniqueSolution: puzzle?.uniqueSolution ?? (useRuntimeFallback ? runtimeSettings.requireUniqueSolution : true),
+    requireUniqueSolution: puzzleId === "calcudoku" ? true : puzzle?.uniqueSolution ?? (useRuntimeFallback ? runtimeSettings.requireUniqueSolution : true),
     sudokuVariation:
       puzzle?.puzzleId === "sudoku"
         ? normalizeSudokuVariation(puzzle.sudokuVariation)
@@ -208,7 +209,12 @@ export const useNextPuzzleDrafts = ({
   const updateNextPuzzleDraft = (settings: GenerationSettings) => {
     updateDrafts((current) => {
       const base = current[selectedPuzzleId] ?? makeDraft(selectedPuzzleId);
-      return { ...current, [selectedPuzzleId]: applyNextPuzzleDraftSettings(base, settings) };
+      const next = applyNextPuzzleDraftSettings(base, settings);
+      if (selectedPuzzleId === "calcudoku") {
+        next.width = next.height = calcudokuProfiles[next.difficulty].size;
+        next.requireUniqueSolution = true;
+      }
+      return { ...current, [selectedPuzzleId]: next };
     });
   };
 

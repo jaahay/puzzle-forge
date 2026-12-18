@@ -110,7 +110,7 @@ export const generatedPuzzleMatchesIdentity = (
     return false;
   }
 
-  if ((puzzle.puzzleId === "futoshiki" || puzzle.puzzleId === "minesweeper") && puzzle.difficulty !== identity.difficulty) {
+  if ((puzzle.puzzleId === "futoshiki" || puzzle.puzzleId === "calcudoku" || puzzle.puzzleId === "minesweeper") && puzzle.difficulty !== identity.difficulty) {
     return false;
   }
 

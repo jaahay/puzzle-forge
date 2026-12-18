@@ -1,7 +1,8 @@
 import type { PuzzleDifficulty } from "../catalog/types";
 import { NewPuzzleCommand } from "./NewPuzzleCommand";
 
-type FutoshikiNewPuzzleControlProps = {
+type NumericDifficultyNewPuzzleControlProps = {
+  puzzleTitle: "Calcudoku" | "Futoshiki";
   currentSeed: string;
   difficulty: PuzzleDifficulty;
   seedLoadInput: string;
@@ -15,7 +16,8 @@ type FutoshikiNewPuzzleControlProps = {
 
 const difficulties: PuzzleDifficulty[] = ["Easy", "Medium", "Hard", "Expert"];
 
-export const FutoshikiNewPuzzleControl = ({
+export const NumericDifficultyNewPuzzleControl = ({
+  puzzleTitle,
   currentSeed,
   difficulty,
   seedLoadInput,
@@ -25,9 +27,9 @@ export const FutoshikiNewPuzzleControl = ({
   onNewPuzzle,
   onToday,
   onLoadSeed,
-}: FutoshikiNewPuzzleControlProps) => (
+}: NumericDifficultyNewPuzzleControlProps) => (
   <NewPuzzleCommand
-    puzzleTitle="Futoshiki"
+    puzzleTitle={puzzleTitle}
     currentSeed={currentSeed}
     configurationSummary={difficulty}
     seedLoadInput={seedLoadInput}
@@ -38,7 +40,7 @@ export const FutoshikiNewPuzzleControl = ({
     onLoadSeed={onLoadSeed}
     info={(
       <>
-        <p>Difficulty configures the next Futoshiki only. Changing it here does not alter the puzzle currently being played.</p>
+        <p>Difficulty configures the next {puzzleTitle} only. Changing it here does not alter the puzzle currently being played.</p>
         <p>Random, Today, and ordinary seed loads all use the selected difficulty. Today is deterministic for the local date and difficulty.</p>
       </>
     )}

@@ -6,7 +6,7 @@ const gameSource = readFileSync(new URL("./WordGuessGame.tsx", import.meta.url),
 
 describe("Word Guess history integration", () => {
   it("exposes shared crown history controls with live availability", () => {
-    expect(workspaceSource).toContain("isNonogram || isFutoshiki || isWordGuess");
+    expect(workspaceSource).toContain("isNonogram || isFutoshiki || isCalcudoku || isWordGuess");
     expect(workspaceSource).toContain("canUndoNow={canUndoGridNow}");
     expect(workspaceSource).toContain("canRedoNow={canRedoGridNow}");
     expect(workspaceSource).toContain("onCommitCurrentGuess={onCommitGridHistory}");

@@ -16,6 +16,7 @@ import "./site/sudoku.css";
 import "./site/workspace-hierarchy.css";
 import "./site/puzzle-share.css";
 import "./site/futoshiki.css";
+import "./site/calcudoku.css";
 import "./site/nonogram.css";
 import "./site/word-guess.css";
 import "./site/jigsaw.css";

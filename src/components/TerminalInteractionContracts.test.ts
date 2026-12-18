@@ -59,7 +59,7 @@ describe("terminal interaction contracts", () => {
 
   it("exposes shared history controls for Futoshiki and Word Guess while disabling solved grid play", () => {
     expect(gridWorkspaceSource).toContain(
-      "const historyActions = puzzle && (isNonogram || isFutoshiki || isWordGuess) ? (",
+      "const historyActions = puzzle && (isNonogram || isFutoshiki || isCalcudoku || isWordGuess) ? (",
     );
     expect(gridWorkspaceSource).toMatch(
       /<PuzzleHistoryActions[\s\S]*?disabled=\{isGenerating \|\| isSolved\}[\s\S]*?\/>/,
