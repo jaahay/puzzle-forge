@@ -13,7 +13,10 @@ describe("Slitherlink platform integration", () => {
     expect(daily.ok).toBe(true);
     if (!daily.ok) throw new Error("Daily should resolve");
     expect(daily.identity).toMatchObject({ width: 5, height: 8, difficulty: "Hard", requireUniqueSolution: true });
-    expect(decodeGenerationId("slitherlink", encodeGenerationId(daily.identity))).toMatchObject({ ok: true, identity: daily.identity });
+    const encoded = encodeGenerationId(daily.identity);
+    const decoded = decodeGenerationId("slitherlink", encoded);
+    expect(decoded).toMatchObject({ ok: true, identity: { width: 5, height: 8, difficulty: "Hard", requireUniqueSolution: true, seed: daily.identity.seed, provenance: daily.identity.provenance } });
+    if (decoded.ok) expect(encodeGenerationId(decoded.identity)).toBe(encoded);
     expect(resolveDailyResource("slitherlink", "2026-12-17", "?unique=false").ok).toBe(false);
     const puzzle = generateSlitherlink(daily.identity);
     expect(generatedPuzzleMatchesIdentity(puzzle, { ...daily.identity, provenance: undefined })).toBe(true);

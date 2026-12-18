@@ -21,6 +21,21 @@ describe("Slitherlink", () => {
     expect(isSingleLoop(disconnected, two)).toBe(false);
   });
 
+  it("matches exhaustive enumeration of every clue set on a tiny board", () => {
+    const topology = makeTopology(2, 2);
+    const loops: number[][] = [];
+    for (let bits = 1; bits < 2 ** topology.edges.length; bits++) {
+      const values = topology.edges.map((_, i) => (bits >> i) & 1);
+      if (isSingleLoop(topology, values)) loops.push(topology.faces.map(face => face.reduce((n, e) => n + values[e], 0)));
+    }
+    const options = [null, 0, 1, 2, 3, 4];
+    for (const a of options) for (const b of options) for (const c of options) for (const d of options) {
+      const clues = [a,b,c,d];
+      const expected = Math.min(2, loops.filter(loop => loop.every((n,i) => clues[i] === null || clues[i] === n)).length);
+      expect(countLoopSolutions(topology, clues)).toMatchObject({ count: expected, exhausted: false });
+    }
+  });
+
   it("generates diverse, deterministic, uniquely solvable rectangular puzzles with decreasing clue density", () => {
     for (const [width, height] of [[5,5],[7,6],[10,10]]) {
       let previous = Infinity;

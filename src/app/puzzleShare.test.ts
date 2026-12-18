@@ -32,7 +32,7 @@ const identityFor = (puzzleId: PuzzleId, overrides: Partial<GenerationIdentity> 
     width: def.defaultWidth,
     height: def.defaultHeight,
     difficulty: "Medium",
-    requireUniqueSolution: false,
+    requireUniqueSolution: puzzleId === "slitherlink",
     sudokuVariation: defaultSudokuVariation,
     solitaireVariation: defaultSolitaireVariation,
     jigsawCutStyle: defaultJigsawCutStyle,
