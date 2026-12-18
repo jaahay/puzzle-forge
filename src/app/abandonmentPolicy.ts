@@ -1,3 +1,4 @@
+import { mineOutcome } from "../games/minesweeper/rules";
 import type { CardStack, GeneratedPuzzle, PuzzleCell } from "../catalog/types";
 import type { JigsawAssemblyProgress } from "../games/jigsaw/assembly";
 import { isJigsawAssemblySolved } from "../games/jigsaw/assembly";
@@ -40,6 +41,7 @@ export const needsAbandonmentConfirmation = (puzzle: GeneratedPuzzle | null, run
   if (puzzle.kind === "grid") {
     const cells = runtime.gridCells;
     if (!cells || cells.length !== puzzle.cells.length) return false;
+    if (puzzle.puzzleId === "minesweeper") return mineOutcome(puzzle, cells) === "playing" && cells.some(cell => cell.value !== "");
     const hasProgress = cells.some((cell, index) => {
       const original = puzzle.cells[index];
       return Boolean(original && cell.value !== (original.locked || puzzle.puzzleId === "peg-solitaire" ? original.value : ""));

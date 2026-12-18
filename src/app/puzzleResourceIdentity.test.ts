@@ -143,8 +143,10 @@ describe("canonical puzzle generation identity", () => {
           break;
         case "peg-solitaire":
           break;
-        case "kenken":
         case "minesweeper":
+          expect(decoded.identity).toMatchObject({ width: 12, height: 16, difficulty: "Expert" });
+          break;
+        case "kenken":
         case "slitherlink":
           expect(decoded.identity).toMatchObject({ width, height, difficulty: "Expert", requireUniqueSolution: false });
           break;

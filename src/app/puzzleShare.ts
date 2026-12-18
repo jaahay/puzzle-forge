@@ -1,3 +1,4 @@
+import { mineOutcome, mineCount, isRevealed } from "../games/minesweeper/rules";
 import { pegCount } from "../games/pegSolitaire/rules";
 import { isCrosswordComplete, restoreCrosswordProgress, type CrosswordProgress } from "../games/crossword/progress";
 import type { CardStack, GeneratedPuzzle, PuzzleCell } from "../catalog/types";
@@ -67,6 +68,7 @@ const getShareIdentity = (puzzle: GeneratedPuzzle): { title: string; lines: stri
       line(solitaireRedealLimitLabels[String(variation.redeals)], solitaireWasteModeLabels[variation.wasteMode]),
     ] };
   }
+  if (puzzle.puzzleId === "minesweeper") return { title, lines: [line(size, puzzle.difficulty, `${mineCount(puzzle)} mines`)] };
   if (puzzle.puzzleId === "peg-solitaire") {
     return { title, lines: [line("English board", `${pegCount(puzzle.cells)} starting pegs`)] };
   }
@@ -144,6 +146,11 @@ export const formatPuzzleShareProgress = (
     if (puzzle.puzzleId === "peg-solitaire") {
       const count = pegCount(cells);
       return count === 1 ? "Solved · one peg remains" : count < pegCount(puzzle.cells) ? `In progress · ${count} pegs left` : null;
+    }
+    if (puzzle.puzzleId === "minesweeper") {
+      const outcome = mineOutcome(puzzle, cells);
+      const revealed = cells.filter(cell => isRevealed(cell.value)).length;
+      return outcome === "solved" ? "Won · Minefield cleared" : outcome === "failed" ? "Mine hit" : cells.some(cell => cell.value) ? `In progress · ${revealed}/${cells.length - mineCount(puzzle)} safe squares revealed` : null;
     }
     const entered = cells.filter((cell, index) => !puzzle.cells[index]?.locked && cell.value !== "").length;
     const solved = isGridPuzzleSolved(puzzle, cells);

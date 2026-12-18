@@ -1,0 +1,99 @@
+.minesweeper-workspace .minesweeper-panel {
+  width: 100%;
+  min-width: 0;
+  padding: clamp(.25rem, 1.3vw, .75rem);
+}
+
+.minesweeper-grid-scroll {
+  overflow-x: auto;
+  width: 100%;
+}
+
+.minesweeper-board {
+  display: grid;
+  grid-template-columns: repeat(var(--mine-columns), minmax(26px, 1fr));
+  gap: 2px;
+  width: min(100%, var(--mine-board-max));
+  min-width: calc(var(--mine-columns) * 28px - 2px);
+  margin: auto;
+}
+
+.mine-cell {
+  aspect-ratio: 1;
+  min-width: 0;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  border: 1px solid #64748b;
+  border-radius: 4px;
+  background: #364961;
+  color: #f8fafc;
+  box-shadow: inset 0 1px 0 #94a3b84a;
+  font-size: clamp(.85rem, 3vw, 1.15rem);
+  font-weight: 800;
+  line-height: 1;
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.mine-cell.is-revealed {
+  background: #172334;
+  border-color: #334155;
+  box-shadow: none;
+}
+
+.mine-cell[data-clue="1"] { color: #93c5fd; }
+.mine-cell[data-clue="2"] { color: #86efac; }
+.mine-cell[data-clue="3"] { color: #fca5a5; }
+.mine-cell[data-clue="4"] { color: #c4b5fd; }
+.mine-cell[data-clue="5"] { color: #fcd34d; }
+.mine-cell[data-clue="6"] { color: #67e8f9; }
+.mine-cell[data-clue="7"] { color: #f9a8d4; }
+.mine-cell[data-clue="8"] { color: #e2e8f0; }
+.mine-cell.is-flagged, .mine-cell.is-mine { color: #fcd34d; }
+.mine-cell.is-hit { background: #9f1239; color: #fff; border-color: #fda4af; }
+.mine-cell.is-wrong-flag { color: #fda4af; background: #4c2337; }
+.mine-cell:focus-visible { outline: 2px solid #fff; outline-offset: -3px; }
+.mine-cell[aria-disabled="true"] { cursor: default; }
+@media (hover: hover) {
+  .mine-cell:not([aria-disabled="true"]):hover { border-color: #e2e8f0; }
+}
+
+.minesweeper-control-row {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  gap: .5rem;
+  flex-wrap: wrap;
+}
+.minesweeper-control-row .puzzle-actions { width: auto; padding: 0; }
+/* Match the app's established segmented mark-mode controls. */
+.minesweeper-mode {
+  display: flex;
+  gap: .2rem;
+  padding: .2rem;
+  border: 1px solid rgba(148, 163, 184, .3);
+  border-radius: .7rem;
+  background: rgba(15, 23, 42, .72);
+}
+.minesweeper-mode button {
+  min-height: 2.5rem;
+  padding: .4rem .75rem;
+  border-radius: .5rem;
+  color: #cbd5e1;
+  background: transparent;
+  font-size: .875rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+.minesweeper-mode button[aria-pressed="true"] { color: #082f49; background: #bae6fd; }
+.minesweeper-mode button:focus-visible { outline: 2px solid #a7f3d0; outline-offset: 2px; }
+.minesweeper-mode button:disabled { cursor: default; opacity: .6; }
+.minesweeper-control-row .puzzle-actions button { min-width: auto; }
+@media (max-width: 370px) {
+  .minesweeper-control-row { justify-content: center; }
+  .minesweeper-control-row > strong { flex-basis: 100%; text-align: center; }
+}

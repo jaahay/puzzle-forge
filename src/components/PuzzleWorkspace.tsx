@@ -1,3 +1,4 @@
+import { MinesweeperWorkspace } from "./MinesweeperWorkspace";
 import { PegSolitaireWorkspace } from "./PegSolitaireWorkspace";
 import { CrosswordWorkspace } from "./CrosswordWorkspace";
 import { WordSearchWorkspace } from "./WordSearchWorkspace";
@@ -34,12 +35,13 @@ export const PuzzleWorkspace = ({ core, prospective, grid, solitaire, jigsaw }: 
       return <WordSearchWorkspace {...core} {...prospective} />;
     case "peg-solitaire":
       return <PegSolitaireWorkspace {...core} {...prospective} {...grid} />;
+    case "minesweeper":
+      return <MinesweeperWorkspace {...core} {...prospective} {...grid} />;
     case "nonogram":
     case "word-guess":
     case "logic-grid":
     case "futoshiki":
     case "kenken":
-    case "minesweeper":
     case "slitherlink":
       return <GridPuzzleWorkspace {...core} {...prospective} {...grid} />;
     default:

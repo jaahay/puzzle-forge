@@ -16,6 +16,7 @@ const generatorSources = [
   "../games/wordGuess/generate.ts",
   "../games/logicGrid/generate.ts",
   "../games/pegSolitaire/generate.ts",
+  "../games/minesweeper/generate.ts",
   "../games/solitaire/generate.ts",
   "../games/jigsaw/generate.ts",
   "../games/tileSwap/generate.ts",

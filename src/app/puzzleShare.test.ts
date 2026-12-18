@@ -80,6 +80,8 @@ describe("canonical puzzle sharing", () => {
       } else if (puzzle.kind === "cards") {
         expect(resource!.title).toBe("Solitaire");
         expect(resource!.description).toBe("Klondike · Draw 1\nUnlimited redeals · Top card only");
+      } else if (puzzle.puzzleId === "minesweeper") {
+        expect(resource!.description).toBe(`${size} · Medium · 18 mines`);
       } else if (puzzle.puzzleId === "peg-solitaire") {
         expect(resource!.description).toBe(`English board · ${pegCount(puzzle.cells)} starting pegs`);
       } else if (puzzle.puzzleId === "word-guess") {

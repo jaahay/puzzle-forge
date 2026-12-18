@@ -4,6 +4,7 @@ import { generateFutoshiki } from "./futoshiki/generate";
 import { generateJigsaw } from "./jigsaw/generate";
 import { generateLogicGrid } from "./logicGrid/generate";
 import { generateNonogram } from "./nonogram/generate";
+import { generateMinesweeper } from "./minesweeper/generate";
 import { generatePegSolitaire } from "./pegSolitaire/generate";
 import { generateSlidingPuzzle } from "./slidingPuzzle/generate";
 import { generateSolitaire } from "./solitaire/generate";
@@ -22,6 +23,7 @@ const generators: Partial<Record<PuzzleId, PuzzleGenerator>> = {
   "sliding-puzzle": generateSlidingPuzzle,
   "klondike-solitaire": generateSolitaire,
   "peg-solitaire": generatePegSolitaire,
+  minesweeper: generateMinesweeper,
   futoshiki: generateFutoshiki,
 };
 

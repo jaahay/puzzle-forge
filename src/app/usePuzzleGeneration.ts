@@ -1,4 +1,5 @@
 import { defaultWordSearchTheme, type WordSearchTheme } from "../games/wordSearch/themes";
+import { minesweeperProfiles } from "../games/minesweeper/rules";
 import { wordSearchProfiles } from "../games/wordSearch/model";
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import { getPuzzleDefinition, isGeneratable } from "../catalog/puzzleCatalog";
@@ -327,8 +328,8 @@ export const usePuzzleGeneration = (
       requestId: makeRequestId(),
       puzzleId,
       seed,
-      width: puzzleId === "word-search" ? wordSearchProfiles[difficulty].size : width,
-      height: puzzleId === "word-search" ? wordSearchProfiles[difficulty].size : height,
+      width: puzzleId === "word-search" ? wordSearchProfiles[difficulty].size : puzzleId === "minesweeper" ? minesweeperProfiles[difficulty].width : width,
+      height: puzzleId === "word-search" ? wordSearchProfiles[difficulty].size : puzzleId === "minesweeper" ? minesweeperProfiles[difficulty].height : height,
       difficulty,
       ...(puzzleId === "word-search" ? { wordSearchTheme: options.wordSearchTheme ?? defaultWordSearchTheme } : {}),
       requireUniqueSolution,
