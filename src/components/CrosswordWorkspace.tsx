@@ -64,7 +64,7 @@ export const CrosswordWorkspace = ({
       <div class="completion-control-layer completion-control-playing" inert={solved} aria-hidden={solved || undefined}>
         <div class="puzzle-actions">
           <button type="button" disabled={disabled || solved || !/[A-Z]/.test(progress.letters)} onClick={() => setCheckedProgress(progress)}>Check</button>
-          <button type="button" disabled={disabled || solved} onClick={reset}>Reset</button>
+          <button class="gameplay-secondary-action" type="button" disabled={disabled || solved} onClick={reset}>Reset</button>
         </div>
       </div>
       <div class="completion-control-layer completion-control-solved" inert={!solved || completion.phase !== "completed"} aria-hidden={!solved || completion.phase !== "completed"}>

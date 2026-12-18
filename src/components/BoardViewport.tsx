@@ -18,6 +18,7 @@ export type BoardViewportMetricsInput = {
   kind: BoardViewportKind;
   availableInlineSize: number;
   availableBlockSize?: number;
+  isExpanded?: boolean;
   columns: number;
   rows: number;
   minimumCellSize?: number;
@@ -66,6 +67,7 @@ export const makeBoardViewportMetrics = ({
   kind,
   availableInlineSize,
   availableBlockSize = 0,
+  isExpanded = false,
   minimumCellSize = squareGridMinCellSize,
   columns,
   rows,
@@ -78,13 +80,11 @@ export const makeBoardViewportMetrics = ({
   const availableHeight = Math.max(0, availableBlockSize);
 
   if (kind === "square-grid") {
-    const targetBoardWidth = Math.min(availableWidth || squareGridMaxBoardSize, squareGridMaxBoardSize);
-    const targetBoardHeight = Math.min(availableHeight || squareGridMaxBoardSize, squareGridMaxBoardSize);
-    const maximumCellSize = squareGridMaxBoardSize / Math.max(safeColumns, safeRows);
-    const cellSize = clamp(
-      Math.min(targetBoardWidth / safeColumns, targetBoardHeight / safeRows),
+    const maxSize = isExpanded && availableWidth ? availableWidth : squareGridMaxBoardSize;
+    const cellSize = Math.max(
       minimumCellSize,
-      maximumCellSize,
+      Math.min((availableWidth || maxSize) / safeColumns, (availableHeight || maxSize) / safeRows,
+        maxSize / Math.max(safeColumns, safeRows)),
     );
     const gridWidth = roundMetric(cellSize * safeColumns);
     const gridHeight = roundMetric(cellSize * safeRows);
@@ -110,7 +110,7 @@ export const makeBoardViewportMetrics = ({
   const cellSize = clamp(
     Math.min(availableCellWidth / safeColumns, availableCellHeight / safeRows),
     nonogramMinCellSize,
-    nonogramMaxCellSize,
+    isExpanded ? Number.POSITIVE_INFINITY : nonogramMaxCellSize,
   );
   const gridWidth = roundMetric(cellSize * safeColumns);
   const gridHeight = roundMetric(cellSize * safeRows);
@@ -129,6 +129,7 @@ export const makeBoardViewportMetrics = ({
 export const BoardViewport = ({ kind, columns, rows, minimumCellSize, rowClueSlots, columnClueSlots, children }: BoardViewportProps) => {
   const {
     ref: viewportRef,
+    isExpanded,
     inlineSize: availableInlineSize,
     blockSize: availableBlockSize,
   } = usePuzzleViewportSize<HTMLDivElement>();
@@ -140,13 +141,14 @@ export const BoardViewport = ({ kind, columns, rows, minimumCellSize, rowClueSlo
         kind,
         availableInlineSize,
         availableBlockSize,
+        isExpanded,
         minimumCellSize,
         columns,
         rows,
         rowClueSlots,
         columnClueSlots,
       }),
-    [availableBlockSize, availableInlineSize, columnClueSlots, columns, kind, minimumCellSize, rowClueSlots, rows],
+    [isExpanded, availableBlockSize, availableInlineSize, columnClueSlots, columns, kind, minimumCellSize, rowClueSlots, rows],
   );
   const viewportStyle = {
     "--board-columns": String(safeColumns),

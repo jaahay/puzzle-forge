@@ -48,7 +48,7 @@ export const WordSearchWorkspace = ({
         <div class="word-search-count" aria-live="polite" aria-atomic="true">
           <strong>{progress.found.length} / {board.targets.length}</strong><span> found</span>
         </div>
-        <div class="puzzle-actions"><button type="button" disabled={disabled || solved} onClick={reset}>Reset</button></div>
+        <div class="puzzle-actions"><button class="gameplay-secondary-action" type="button" disabled={disabled || solved} onClick={reset}>Reset</button></div>
       </div>
       <div class="completion-control-layer completion-control-solved" inert={completion.phase !== "completed" || !solved} aria-hidden={completion.phase !== "completed" || !solved}>
         <PuzzleTerminalDock state={solvedTerminalState} label="All words found" announce={solved && completion.phase === "completed"} disabled={disabled || !solved} onReset={reset} onNextPuzzle={() => onNewPuzzle()} />

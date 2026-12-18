@@ -1,3 +1,13 @@
+.minesweeper-workspace.is-immersive .minesweeper-panel {
+  width: min(100%, calc(var(--play-column-max) * var(--mine-aspect)));
+  justify-self: center;
+  container-type: inline-size;
+}
+
+.minesweeper-workspace.is-immersive .mine-cell {
+  font-size: clamp(.85rem, 44cqi / var(--mine-columns), 2rem);
+}
+
 .minesweeper-workspace .minesweeper-panel {
   width: 100%;
   min-width: 0;

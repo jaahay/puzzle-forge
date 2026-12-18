@@ -52,6 +52,10 @@
 }
 
 .puzzle-workspace-layout.is-immersive {
+  /* Measured grids subtract their actual controls. CSS-only boards also
+     reserve space for the action row, feedback, gaps and outer padding. */
+  --play-height: calc(100dvh - var(--workspace-crown-height, 3rem));
+  --play-column-max: max(20rem, calc(var(--play-height) - 9rem));
   position: fixed;
   inset: 0;
   z-index: 1000;
@@ -94,6 +98,27 @@
   width: 100%;
   height: 100%;
   background: #0f172a;
+}
+
+/* Give measured boards an independent width before their first observation. */
+:is(.nonogram-workspace, .futoshiki-workspace, .calcudoku-workspace, .image-tile-workspace).is-immersive .workspace-layout-board {
+  width: 100%;
+}
+
+:is(.sudoku-workspace, .futoshiki-workspace, .calcudoku-workspace, .nonogram-workspace).is-immersive {
+  --play-column-max: max(20rem, var(--play-height));
+}
+
+.image-tile-workspace.is-immersive {
+  --play-column-max: max(20rem, min(90vw, calc(var(--play-height) * 1.5)));
+}
+
+.logic-grid-workspace.is-immersive {
+  --play-column-max: 94rem;
+}
+
+.solitaire-workspace.is-immersive {
+  --play-column-max: clamp(39rem, 105dvh, 90rem);
 }
 
 /* Jigsaw is a canvas, not a long document. Its real crown and status

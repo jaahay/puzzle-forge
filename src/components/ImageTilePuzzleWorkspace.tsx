@@ -202,7 +202,7 @@ export const ImageTilePuzzleWorkspace = ({
     />
   ) : imagePuzzle ? (
     <div class="puzzle-actions">
-      <button type="button" onClick={resetPuzzle} disabled={isGenerating}>Reset</button>
+      <button class="gameplay-secondary-action" type="button" onClick={resetPuzzle} disabled={isGenerating}>Reset</button>
     </div>
   ) : null;
 

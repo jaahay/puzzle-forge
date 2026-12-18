@@ -369,6 +369,7 @@
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.38), 0 10px 24px rgba(2, 6, 23, 0.2);
 }
 
+.word-guess-actions .gameplay-secondary-action,
 .puzzle-actions .gameplay-secondary-action,
 .gameplay-primary-secondary-actions .gameplay-secondary-action {
   border: 1px solid rgba(96, 165, 250, 0.34);

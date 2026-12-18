@@ -75,6 +75,8 @@ describe("ImageTilePuzzlePreview layout", () => {
   it("uses measured width for wide boards without exceeding the desktop cap", () => {
     expect(getImageTileBoardStyle(8, 2, 500, 600).width).toBe("500px");
     expect(getImageTileBoardStyle(8, 2, 900, 600).width).toBe("672px");
+    expect(getImageTileBoardStyle(8, 2, 900, 600, true).width).toBe("900px");
+    expect(getImageTileBoardStyle(8, 8, 1400, 900, true).width).toBe("900px");
   });
 
   it("falls back to the responsive width cap until the play surface is measured", () => {

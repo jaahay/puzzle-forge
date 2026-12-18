@@ -440,7 +440,7 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
           <button class="word-guess-submit" type="button" onClick={() => { focusBoard(); submitGuess(); }} disabled={disabled || !dictionaryReady}>
             Submit
           </button>
-          <button type="button" onClick={resetGame} disabled={disabled || incompatibleAnswer}>
+          <button class="gameplay-secondary-action" type="button" onClick={resetGame} disabled={disabled || incompatibleAnswer}>
             {actionPresentation.resetLabel}
           </button>
         </div>

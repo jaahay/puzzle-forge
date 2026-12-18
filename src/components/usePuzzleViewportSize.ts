@@ -102,5 +102,5 @@ export const usePuzzleViewportSize = <T extends HTMLElement>(
     };
   }, [bottomInset, isExpanded, isBrowserFullscreen]);
 
-  return { ref, ...size };
+  return { ref, isExpanded, ...size };
 };

@@ -135,10 +135,11 @@ export const getImageTileBoardStyle = (
   height: number,
   availableInlineSize = 0,
   availableBlockSize = 0,
+  isExpanded = false,
 ): JSX.CSSProperties => {
   const safeWidth = Math.max(1, Math.floor(width));
   const safeHeight = Math.max(1, Math.floor(height));
-  const maximumBoardWidth = 42 * 16;
+  const maximumBoardWidth = isExpanded && availableInlineSize > 0 ? availableInlineSize : 42 * 16;
   const measuredInlineSize = Math.max(0, availableInlineSize);
   const measuredBlockSize = Math.max(0, availableBlockSize);
   const widthFromHeight = measuredBlockSize > 0
@@ -460,6 +461,7 @@ export const ImageTilePuzzlePreview = ({
   const tileByCurrentIndex = new Map(progress.tiles.map((tile) => [tile.currentIndex, tile] as const));
   const {
     ref: boardViewportRef,
+    isExpanded,
     inlineSize: availableBoardWidth,
     blockSize: availableBoardHeight,
   } = usePuzzleViewportSize<HTMLDivElement>();
@@ -468,6 +470,7 @@ export const ImageTilePuzzlePreview = ({
     puzzle.height,
     availableBoardWidth,
     availableBoardHeight,
+    isExpanded,
   );
   const frameStyle = {
     aspectRatio: boardStyle.aspectRatio,
