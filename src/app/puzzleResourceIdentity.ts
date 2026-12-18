@@ -1,3 +1,4 @@
+import { minesweeperProfiles } from "../games/minesweeper/rules";
 import { wordSearchProfiles } from "../games/wordSearch/model";
 import { defaultWordSearchTheme, isWordSearchTheme, type WordSearchTheme } from "../games/wordSearch/themes";
 import { getPuzzleDefinition } from "../catalog/puzzleCatalog";
@@ -250,11 +251,11 @@ const pushPuzzlePayload = (bytes: number[], identity: GenerationIdentity) => {
     }
     case "peg-solitaire":
       return;
+    case "minesweeper":
     case "futoshiki":
       pushByte(bytes, difficultyIndex(identity.difficulty));
       return;
     case "kenken":
-    case "minesweeper":
     case "slitherlink":
       pushDimensions(bytes, identity);
       pushByte(bytes, difficultyIndex(identity.difficulty) | (identity.requireUniqueSolution ? 0x04 : 0));
@@ -392,14 +393,15 @@ export const decodeCanonicalGenerationId = (puzzleId: PuzzleId, generationId: st
       }
       case "peg-solitaire":
         break;
+      case "minesweeper":
       case "futoshiki": {
         const decodedDifficulty = difficultyAt(reader.readByte());
         if (!decodedDifficulty) return { ok: false, reason: "invalid-identity" };
         difficulty = decodedDifficulty;
+        if (puzzleId === "minesweeper") ({ width, height } = minesweeperProfiles[difficulty]);
         break;
       }
       case "kenken":
-      case "minesweeper":
       case "slitherlink": {
         width = reader.readByte();
         height = reader.readByte();

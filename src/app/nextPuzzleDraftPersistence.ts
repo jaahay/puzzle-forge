@@ -1,4 +1,5 @@
 import { isWordSearchTheme } from "../games/wordSearch/themes";
+import { minesweeperProfiles } from "../games/minesweeper/rules";
 import { wordSearchProfiles } from "../games/wordSearch/model";
 import { getPuzzleDefinition } from "../catalog/puzzleCatalog";
 import type { PuzzleDifficulty, PuzzleId, SolitaireRedealLimit, SolitaireVariation, SudokuVariation } from "../catalog/types";
@@ -74,6 +75,7 @@ const parseDraft = (puzzleId: PuzzleId, value: unknown): NextPuzzleDraft | null 
     !isDimensionForPuzzle(puzzleId, "height", value.height) ||
     !isPuzzleDifficulty(value.difficulty) ||
     (puzzleId === "word-search" ? !isWordSearchTheme(value.wordSearchTheme) || value.width !== wordSearchProfiles[value.difficulty].size || value.height !== value.width : value.wordSearchTheme !== undefined) ||
+    (puzzleId === "minesweeper" && (value.width !== minesweeperProfiles[value.difficulty].width || value.height !== minesweeperProfiles[value.difficulty].height)) ||
     typeof value.requireUniqueSolution !== "boolean" ||
     !isSudokuVariation(value.sudokuVariation) ||
     !isSolitaireVariation(value.solitaireVariation) ||

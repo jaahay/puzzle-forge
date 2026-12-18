@@ -124,7 +124,8 @@ The current qualifier vocabulary is:
 | Jigsaw, Tile Swap, Sliding Puzzle | `size`, `image` |
 | Klondike Solitaire | `draw`, `redeals`, `waste`, `solvable` |
 | Futoshiki | `difficulty` |
-| KenKen, Minesweeper, Slitherlink | `size`, `difficulty`, `unique` once generatable |
+| Minesweeper | `difficulty` |
+| KenKen, Slitherlink | `size`, `difficulty`, `unique` once generatable |
 | Peg Solitaire | none |
 
 Defaults are omitted from generated Daily URLs. Parameters are emitted in one stable order. Alternate input order or explicit default values may resolve to the same resource, but browser restoration normalizes the visible URL to the canonical sparse spelling.

@@ -1,3 +1,4 @@
+import { mineOutcome } from "../games/minesweeper/rules";
 import { isPegSolved } from "../games/pegSolitaire/rules";
 import type { GridGeneratedPuzzle, PuzzleCell } from "../catalog/types";
 import { pluralize } from "../app/runtime";
@@ -237,6 +238,7 @@ export const isGridAnswerCompleteAndCorrect = (currentPuzzle: GridGeneratedPuzzl
 
 export const isGridPuzzleSolved = (currentPuzzle: GridGeneratedPuzzle, cells: PuzzleCell[]) => {
   if (currentPuzzle.puzzleId === "peg-solitaire") return isPegSolved(cells);
+  if (currentPuzzle.puzzleId === "minesweeper") return mineOutcome(currentPuzzle, cells) === "solved";
   if (currentPuzzle.puzzleId !== "nonogram") {
     return isGridAnswerCompleteAndCorrect(currentPuzzle, cells);
   }

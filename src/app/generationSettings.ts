@@ -1,3 +1,4 @@
+import { minesweeperProfiles } from "../games/minesweeper/rules";
 import { wordSearchProfiles } from "../games/wordSearch/model";
 import { defaultWordSearchTheme, isWordSearchTheme } from "../games/wordSearch/themes";
 import { getPuzzleDefinition } from "../catalog/puzzleCatalog";
@@ -107,6 +108,7 @@ export const resolveGenerationIdentity = ({
     if (!isWordSearchTheme(wordSearchTheme)) throw new Error("Unknown Word Search theme.");
     width = height = wordSearchProfiles[difficulty].size;
   }
+  if (puzzleId === "minesweeper") ({ width, height } = minesweeperProfiles[difficulty]);
   const requireUniqueSolution = typeof settings.requireUniqueSolution === "boolean"
     ? settings.requireUniqueSolution
     : runtimeSettings.requireUniqueSolution;

@@ -1,3 +1,4 @@
+import { isValidMineProgress } from "../games/minesweeper/rules";
 import { pegCell, pegCount } from "../games/pegSolitaire/rules";
 import { isCrosswordHistory, restoreCrosswordProgress, type CrosswordHistory } from "../games/crossword/progress";
 import { restoreWordSearchProgress } from "../games/wordSearch/progress";
@@ -467,6 +468,7 @@ export const clonePersistedPuzzleSession = (session: PersistedPuzzleSession): Pe
 
 const restoreGridCell = (puzzle: GridGeneratedPuzzle, baseline: PuzzleCell, persistedValue: string): PuzzleCell => {
   if (baseline.locked) return cloneGridCell(baseline);
+  if (puzzle.puzzleId === "minesweeper") return { ...baseline, value: persistedValue };
   if (puzzle.puzzleId === "peg-solitaire") return pegCell(baseline.row * 7 + baseline.column, persistedValue);
   if (puzzle.puzzleId === "nonogram") {
     return {
@@ -509,6 +511,7 @@ const restorePersistedGridSnapshot = (
   }
 
   if (persistedCells.size !== baselineCells.length) return null;
+  if (puzzle.puzzleId === "minesweeper" && !isValidMineProgress(puzzle, cells)) return null;
   if (selectedCell && !persistedCells.has(gridCellKey(selectedCell))) return null;
   if (puzzle.puzzleId === "peg-solitaire" && (pegCount(cells) === 0 || pegCount(cells) > pegCount(baselineCells))) return null;
 
@@ -549,6 +552,7 @@ const restorePersistedGridProgress = (progress: PersistedGridProgress, puzzle: G
   const baselineCells = prepareGridCells(puzzle);
   const current = restorePersistedGridSnapshot(puzzle, progress.cells, progress.selectedCell, baselineCells);
   if (!current) return null;
+  if (puzzle.puzzleId === "minesweeper" && (progress.history?.undo.length || progress.history?.redo.length)) return null;
 
   const mutableCellIndexes = getMutableGridCellIndexes(baselineCells);
   const restoreCompactHistoryStack = (entries: PersistedCompactGridHistoryEntry[]) => {

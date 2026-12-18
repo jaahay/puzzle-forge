@@ -1,3 +1,4 @@
+import { playMineAction } from "../games/minesweeper/rules";
 import { applyPegJump, isPegSolved } from "../games/pegSolitaire/rules";
 import { useRef, useState } from "preact/hooks";
 import type { GeneratedPuzzle, PuzzleCell, PuzzleId } from "../catalog/types";
@@ -250,6 +251,12 @@ export const useGridController = () => {
     if (!puzzle || puzzle.kind !== "grid" || cell.locked || puzzle.puzzleId === "peg-solitaire") return;
 
     const currentCells = gridCellsRef.current;
+    if (puzzle.puzzleId === "minesweeper") {
+      if (!currentCells || (rawValue !== "reveal" && rawValue !== "flag")) return;
+      const next = playMineAction(puzzle, currentCells, getCellIndex(currentCells, cell), rawValue);
+      if (next) { setGridCells(next); onStatusMessage(""); }
+      return;
+    }
     if (supportsAutomaticGridCompletion(puzzle.puzzleId) && currentCells && isGridPuzzleSolved(puzzle, currentCells)) {
       clearGridInteraction();
       onStatusMessage("Solved.");
@@ -345,7 +352,7 @@ export const useGridController = () => {
 
   const checkGrid = (puzzle: GeneratedPuzzle, onStatusMessage: (message: string) => void) => {
     const currentCells = gridCellsRef.current;
-    if (puzzle.puzzleId === "peg-solitaire") return; // Completion is derived from the board.
+    if (puzzle.puzzleId === "peg-solitaire" || puzzle.puzzleId === "minesweeper") return; // Completion is derived from the board.
     if (!currentCells || puzzle.kind !== "grid") return;
 
     const result = updateGridCells((cells) => {
