@@ -330,3 +330,20 @@
   .word-guess-actions .word-guess-submit { display: none; }
   .word-guess-letter-reference { display: none; }
 }
+
+/* On short touch screens keep the live row visible while using the keypad. */
+@media (orientation: landscape) and (min-width: 36rem) and (max-height: 32rem) {
+  .word-guess-workspace.is-immersive .word-guess-game:has(.alphabetic-keypad) {
+    grid-template-columns: minmax(0, 1fr) minmax(18rem, 54%);
+    gap: .5rem;
+    align-items: start;
+  }
+  .word-guess-workspace.is-immersive .word-guess-game:has(.alphabetic-keypad) > .word-guess-board-shell {
+    grid-column: 1;
+    grid-row: 1 / 4;
+    --word-guess-input-reserve: calc(var(--workspace-crown-height, 3rem) + 4rem);
+  }
+  .word-guess-workspace.is-immersive .word-guess-game:has(.alphabetic-keypad) > :is(.word-guess-play-options, .word-guess-analysis-details) {
+    grid-column: 1 / -1;
+  }
+}

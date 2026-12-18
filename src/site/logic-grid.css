@@ -27,7 +27,7 @@
 .logic-grid-actions { justify-content:center; }
 .logic-grid-feedback { min-height:1.5em; margin:0; text-align:center; }
 .logic-grid-picker { display:none; }
-@media(max-width:720px) {
+@media (max-width: 720px), (orientation: landscape) and (max-height: 32rem) {
   .logic-grid-picker { display:block; width:100%; min-height:2.5rem; margin-bottom:.4rem; }
   .logic-grid-matrix[data-active="false"], .logic-grid-matrix caption { display:none; }
   .logic-grid-mode { margin-bottom:.35rem; }
@@ -35,4 +35,12 @@
   .logic-grid-clues { max-height:clamp(7rem,28dvh,14rem); overflow:auto; overscroll-behavior:contain; padding-right:.35rem; }
   .logic-grid-matrices { grid-template-columns:repeat(auto-fit,minmax(min(100%, 17rem),1fr)); }
   .logic-grid-square { height:2.65rem; }
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 32rem) {
+  .logic-grid-panel {
+    grid-template-columns: minmax(0, 1fr) minmax(17rem, 1fr);
+    gap: .65rem;
+  }
+  .logic-grid-clues { max-height: max(12rem, calc(100dvh - 6rem)); }
 }

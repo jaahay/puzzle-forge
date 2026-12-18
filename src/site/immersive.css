@@ -84,6 +84,8 @@
 }
 
 .puzzle-workspace-layout.is-immersive .current-puzzle-header {
+  /* Header wrapping is based on the crown container, not the board height. */
+  width: min(100%, max(42rem, var(--play-column-max)));
   opacity: 1;
 }
 
@@ -119,6 +121,61 @@
 
 .solitaire-workspace.is-immersive {
   --play-column-max: clamp(39rem, 105dvh, 90rem);
+}
+
+/* Short, wide screens can keep game actions alongside the board. Reserve
+   the actual header and safe areas before sizing the remaining play space. */
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 32rem) {
+  :is(.peg-solitaire-workspace, .slitherlink-workspace, .minesweeper-workspace).is-immersive:has(> .workspace-layout-gameplay) {
+    --board-room: max(12rem, calc(var(--play-height) - 0.6rem
+      - max(0.6rem, env(safe-area-inset-top)) - max(0.6rem, env(safe-area-inset-bottom))));
+    --play-column-max: max(22rem, var(--board-room));
+    grid-template-columns: minmax(0, var(--play-column-max))
+      clamp(11rem, calc(100% - var(--play-column-max) - .6rem), 15rem);
+    justify-content: center;
+  }
+
+  :is(.peg-solitaire-workspace, .slitherlink-workspace, .minesweeper-workspace).is-immersive > .workspace-layout-crown {
+    grid-column: 1 / -1;
+  }
+
+  :is(.peg-solitaire-workspace, .slitherlink-workspace, .minesweeper-workspace).is-immersive > .workspace-layout-gameplay {
+    align-content: start;
+  }
+
+  .peg-solitaire-workspace.is-immersive .peg-solitaire-panel {
+    width: min(100%, var(--board-room));
+    padding: .25rem;
+    align-self: start;
+    margin: 0;
+  }
+
+  .slitherlink-workspace.is-immersive .slitherlink-scroll {
+    width: min(100%, max(calc(var(--board-room) - .5rem), calc(var(--loop-width) * 44px + 2rem)));
+    justify-self: center;
+  }
+
+  .slitherlink-workspace.is-immersive .slitherlink-scroll,
+  .minesweeper-workspace.is-immersive .minesweeper-grid-scroll {
+    max-height: calc(var(--board-room) - .5rem);
+    overflow: auto;
+  }
+
+  .minesweeper-workspace.is-immersive .minesweeper-panel,
+  .slitherlink-workspace.is-immersive .slitherlink-panel {
+    padding: .25rem;
+    margin: 0;
+    align-content: start;
+  }
+
+  .is-immersive :is(.peg-control-row, .minesweeper-control-row) {
+    justify-content: center;
+  }
+
+  .is-immersive .slitherlink-actions .puzzle-actions button {
+    min-width: 0;
+    padding-inline: .55rem;
+  }
 }
 
 /* Jigsaw is a canvas, not a long document. Its real crown and status

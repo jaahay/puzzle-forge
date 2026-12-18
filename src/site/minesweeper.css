@@ -1,5 +1,7 @@
 .minesweeper-workspace.is-immersive .minesweeper-panel {
-  width: min(100%, calc(var(--play-column-max) * var(--mine-aspect)));
+  /* Respect the grid's touch minimum before constraining tall minefields. */
+  width: min(100%, max(calc(var(--mine-columns) * 28px + 1.5rem),
+    calc(var(--board-room, var(--play-column-max)) * var(--mine-aspect))));
   justify-self: center;
   container-type: inline-size;
 }
