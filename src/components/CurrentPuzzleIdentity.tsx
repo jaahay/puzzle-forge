@@ -85,6 +85,8 @@ export const getCurrentPuzzleIdentity = (
     };
   }
 
+  if (puzzle.puzzleId === "logic-grid") return {puzzleLabel:definition.title,sourceLabel,details:[`${puzzle.width} items · ${puzzle.height} categories`],difficultyLabel};
+
   if (puzzle.puzzleId === "futoshiki") {
     return {
       puzzleLabel: definition.title,
@@ -209,3 +211,4 @@ export const CurrentPuzzleHeader = ({
     </div>
   );
 };
+

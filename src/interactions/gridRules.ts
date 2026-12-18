@@ -13,7 +13,7 @@ const letterCharacters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
 export const cloneGridCell = (cell: PuzzleCell): PuzzleCell => ({ ...cell });
 
 export const getGridInputMode = (puzzleId: PuzzleId): GridInputMode => {
-  if (puzzleId === "sudoku" || puzzleId === "logic-grid" || puzzleId === "futoshiki" || puzzleId === "calcudoku") {
+  if (puzzleId === "sudoku" || puzzleId === "futoshiki" || puzzleId === "calcudoku") {
     return "numeric";
   }
 
@@ -64,7 +64,7 @@ export const prepareGridCells = (puzzle: GridGeneratedPuzzle): PuzzleCell[] =>
       };
     }
 
-    if (!cell.locked && (puzzle.puzzleId === "sudoku" || puzzle.puzzleId === "logic-grid" || puzzle.puzzleId === "futoshiki" || puzzle.puzzleId === "calcudoku")) {
+    if (!cell.locked && (puzzle.puzzleId === "sudoku" || puzzle.puzzleId === "futoshiki" || puzzle.puzzleId === "calcudoku")) {
       return {
         ...cell,
         value: "",
@@ -85,3 +85,4 @@ export const prepareGridCells = (puzzle: GridGeneratedPuzzle): PuzzleCell[] =>
 
     return cloneGridCell(cell);
   });
+

@@ -1,3 +1,4 @@
+import { isLogicMark } from "../games/logicGrid/rules";
 import { isEdgeMark } from "../games/slitherlink/rules";
 import { toggleCandidate, validCalcudokuEntry } from "../games/calcudoku/rules";
 import { playMineAction } from "../games/minesweeper/rules";
@@ -43,12 +44,12 @@ const GRID_CHECK_CELL_FEEDBACK_MS = 750;
 const GRID_CHECK_MESSAGE_FEEDBACK_MS = 1600;
 const usesNeutralNumericEntryTone = (puzzleId: PuzzleId) => puzzleId === "sudoku" || puzzleId === "futoshiki" || puzzleId === "calcudoku";
 export const supportsGridActionHistory = (puzzleId: PuzzleId) =>
-  puzzleId === "sudoku" || puzzleId === "nonogram" || puzzleId === "futoshiki" || puzzleId === "calcudoku" || puzzleId === "word-guess" || puzzleId === "peg-solitaire" || puzzleId === "slitherlink";
+  puzzleId === "sudoku" || puzzleId === "nonogram" || puzzleId === "futoshiki" || puzzleId === "calcudoku" || puzzleId === "word-guess" || puzzleId === "peg-solitaire" || puzzleId === "slitherlink" || puzzleId === "logic-grid";
 
 export const supportsAutomaticGridCompletion = (puzzleId: PuzzleId) =>
-  puzzleId === "sudoku" || puzzleId === "nonogram" || puzzleId === "futoshiki" || puzzleId === "calcudoku" || puzzleId === "slitherlink";
+  puzzleId === "sudoku" || puzzleId === "nonogram" || puzzleId === "futoshiki" || puzzleId === "calcudoku" || puzzleId === "slitherlink" || puzzleId === "logic-grid";
 
-export const usesTransientGridValidation = (puzzleId: PuzzleId) => puzzleId !== "slitherlink" && supportsAutomaticGridCompletion(puzzleId);
+export const usesTransientGridValidation = (puzzleId: PuzzleId) => puzzleId !== "slitherlink" && puzzleId !== "logic-grid" && supportsAutomaticGridCompletion(puzzleId);
 
 export const clearGridValidationTone = (puzzleId: PuzzleId, cell: PuzzleCell): PuzzleCell => {
   if (cell.locked || cell.tone === "disabled") return cell;
@@ -265,8 +266,8 @@ export const useGridController = () => {
       return;
     }
 
-    if (puzzle.puzzleId === "slitherlink") {
-      if (!currentCells || !isEdgeMark(rawValue)) return;
+    if (puzzle.puzzleId === "slitherlink" || puzzle.puzzleId === "logic-grid") {
+      if (!currentCells || !(puzzle.puzzleId === "logic-grid" ? isLogicMark(rawValue) : isEdgeMark(rawValue))) return;
       const index = getCellIndex(currentCells, cell);
       if (index < 0 || currentCells[index].value === rawValue) return;
       const entry = captureGridHistoryEntry(puzzle.puzzleId);
@@ -371,7 +372,7 @@ export const useGridController = () => {
 
   const checkGrid = (puzzle: GeneratedPuzzle, onStatusMessage: (message: string) => void) => {
     const currentCells = gridCellsRef.current;
-    if (puzzle.puzzleId === "peg-solitaire" || puzzle.puzzleId === "minesweeper" || puzzle.puzzleId === "slitherlink") return; // Completion is derived from the board.
+    if (puzzle.puzzleId === "peg-solitaire" || puzzle.puzzleId === "minesweeper" || puzzle.puzzleId === "slitherlink" || puzzle.puzzleId === "logic-grid") return; // Completion is derived from the board.
     if (!currentCells || puzzle.kind !== "grid") return;
 
     const result = updateGridCells((cells) => {
@@ -409,3 +410,4 @@ export const useGridController = () => {
     checkGrid,
   };
 };
+

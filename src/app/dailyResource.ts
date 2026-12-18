@@ -114,7 +114,6 @@ const allowedQueryKeys = (puzzleId: PuzzleId): ReadonlySet<string> => {
     case "word-search":
       return new Set(["difficulty", "theme"]);
     case "word-guess":
-    case "logic-grid":
       return new Set(["size"]);
     case "jigsaw":
       return new Set(["size", "image", "cut", "boundary", "special"]);
@@ -127,6 +126,7 @@ const allowedQueryKeys = (puzzleId: PuzzleId): ReadonlySet<string> => {
     case "calcudoku":
     case "futoshiki":
       return new Set(["difficulty"]);
+    case "logic-grid":
     case "slitherlink":
       return new Set(["size", "difficulty"]);
     case "crossword":
@@ -162,7 +162,6 @@ const appendCanonicalQuery = (identity: GenerationIdentity) => {
       if (identity.wordSearchTheme && identity.wordSearchTheme !== defaultWordSearchTheme) values.set("theme", identity.wordSearchTheme);
       break;
     case "word-guess":
-    case "logic-grid":
       if (identity.width !== definition.defaultWidth || identity.height !== definition.defaultHeight) {
         values.set("size", `${identity.width}x${identity.height}`);
       }
@@ -217,6 +216,7 @@ const appendCanonicalQuery = (identity: GenerationIdentity) => {
     case "futoshiki":
       if (identity.difficulty !== defaultPuzzleDifficulty) values.set("difficulty", identity.difficulty.toLowerCase());
       break;
+    case "logic-grid":
     case "slitherlink":
       if (identity.width !== definition.defaultWidth || identity.height !== definition.defaultHeight) {
         values.set("size", `${identity.width}x${identity.height}`);
@@ -397,4 +397,5 @@ export const resolveDailyResource = (
     return { ok: false, reason: "invalid-query" };
   }
 };
+
 

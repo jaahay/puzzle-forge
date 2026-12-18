@@ -1,3 +1,4 @@
+import { LogicGridWorkspace } from "./LogicGridWorkspace";
 import { SlitherlinkWorkspace } from "./SlitherlinkWorkspace";
 import { MinesweeperWorkspace } from "./MinesweeperWorkspace";
 import { PegSolitaireWorkspace } from "./PegSolitaireWorkspace";
@@ -40,9 +41,10 @@ export const PuzzleWorkspace = ({ core, prospective, grid, solitaire, jigsaw }: 
       return <MinesweeperWorkspace {...core} {...prospective} {...grid} />;
     case "slitherlink":
       return <SlitherlinkWorkspace {...core} {...prospective} {...grid} />;
+    case "logic-grid":
+      return <LogicGridWorkspace {...core} {...prospective} {...grid} />;
     case "nonogram":
     case "word-guess":
-    case "logic-grid":
     case "futoshiki":
     case "calcudoku":
       return <GridPuzzleWorkspace {...core} {...prospective} {...grid} />;
@@ -50,4 +52,5 @@ export const PuzzleWorkspace = ({ core, prospective, grid, solitaire, jigsaw }: 
       return unreachablePuzzleId(puzzleId);
   }
 };
+
 

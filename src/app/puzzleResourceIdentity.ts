@@ -207,7 +207,6 @@ const pushPuzzlePayload = (bytes: number[], identity: GenerationIdentity) => {
       return;
     }
     case "word-guess":
-    case "logic-grid":
       pushDimensions(bytes, identity);
       return;
     case "jigsaw": {
@@ -257,8 +256,9 @@ const pushPuzzlePayload = (bytes: number[], identity: GenerationIdentity) => {
     case "futoshiki":
       pushByte(bytes, difficultyIndex(identity.difficulty));
       return;
+    case "logic-grid":
     case "slitherlink":
-      if (!identity.requireUniqueSolution) throw new Error("Slitherlink requires a unique solution.");
+      if (!identity.requireUniqueSolution) throw new Error("This puzzle requires a unique solution.");
       pushDimensions(bytes, identity);
       pushByte(bytes, difficultyIndex(identity.difficulty) | 0x04);
       return;
@@ -348,7 +348,6 @@ export const decodeCanonicalGenerationId = (puzzleId: PuzzleId, generationId: st
         break;
       }
       case "word-guess":
-      case "logic-grid":
         width = reader.readByte();
         height = reader.readByte();
         break;
@@ -405,6 +404,7 @@ export const decodeCanonicalGenerationId = (puzzleId: PuzzleId, generationId: st
         if (puzzleId === "calcudoku") width = height = calcudokuProfiles[difficulty].size;
         break;
       }
+      case "logic-grid":
       case "slitherlink": {
         width = reader.readByte();
         height = reader.readByte();
@@ -478,4 +478,5 @@ export const resolvePuzzleResourceSegment = (
 };
 
 export const decodeGenerationId = decodeCanonicalGenerationId;
+
 

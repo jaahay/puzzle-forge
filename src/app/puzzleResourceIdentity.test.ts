@@ -82,7 +82,7 @@ describe("canonical puzzle generation identity", () => {
         height,
         difficulty: "Expert",
         ...(definition.id === "word-search" ? { wordSearchTheme: "ocean" as const } : {}),
-        requireUniqueSolution: definition.id === "slitherlink",
+        requireUniqueSolution: definition.id === "slitherlink" || definition.id === "logic-grid",
         sudokuVariation: definition.id === "sudoku" ? "zero-killer" : defaultSudokuVariation,
         solitaireVariation,
         imageId,
@@ -118,7 +118,6 @@ describe("canonical puzzle generation identity", () => {
           expect(decoded.identity).toMatchObject({ width, height, difficulty: "Expert", wordSearchTheme: "ocean" });
           break;
         case "word-guess":
-        case "logic-grid":
           expect(decoded.identity).toMatchObject({ width, height });
           break;
         case "jigsaw":
@@ -149,6 +148,7 @@ describe("canonical puzzle generation identity", () => {
         case "calcudoku":
           expect(decoded.identity).toMatchObject({ width: 6, height: 6, difficulty: "Expert", requireUniqueSolution: true });
           break;
+        case "logic-grid":
         case "slitherlink":
           expect(decoded.identity).toMatchObject({ width, height, difficulty: "Expert", requireUniqueSolution: true });
           break;
@@ -338,18 +338,19 @@ describe("canonical puzzle generation identity", () => {
     expect(encodeGenerationId(identity)).toBe(encodeGenerationId({ ...identity, imageId: defaultImageId }));
   });
 
-  it("allows one compact canonical id in distinct compatible puzzle namespaces", () => {
+  it("encodes Logic Grid difficulty and uniqueness independently from Word Guess", () => {
     const wordGuessDefinition = getPuzzleDefinition("word-guess");
     const logicGridDefinition = getPuzzleDefinition("logic-grid");
     const width = Math.max(wordGuessDefinition.minWidth, logicGridDefinition.minWidth);
     const height = Math.max(wordGuessDefinition.minHeight, logicGridDefinition.minHeight);
     const wordGuessIdentity = makeIdentity({ puzzleId: "word-guess", width, height });
-    const logicGridIdentity = { ...wordGuessIdentity, puzzleId: "logic-grid" as const };
+    const logicGridIdentity = { ...wordGuessIdentity, puzzleId: "logic-grid" as const, requireUniqueSolution: true };
     const generationId = encodeGenerationId(wordGuessIdentity);
 
-    expect(encodeGenerationId(logicGridIdentity)).toBe(generationId);
+    expect(encodeGenerationId(logicGridIdentity)).not.toBe(generationId);
     expect(decodeGenerationId("word-guess", generationId).ok).toBe(true);
-    expect(decodeGenerationId("logic-grid", generationId).ok).toBe(true);
+    expect(decodeGenerationId("logic-grid", generationId).ok).toBe(false);
+    expect(decodeGenerationId("logic-grid", encodeGenerationId(logicGridIdentity)).ok).toBe(true);
   });
 
   it("enforces the textual seed upper bound without shrinking generated seed entropy", () => {
@@ -365,4 +366,5 @@ describe("canonical puzzle generation identity", () => {
     expect(decodeGenerationId("sudoku", `${canonical}A`).ok).toBe(false);
   });
 });
+
 
