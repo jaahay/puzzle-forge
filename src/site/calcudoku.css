@@ -1,0 +1,117 @@
+.calcudoku-workspace .workspace-layout-play-surface {
+  container-type: inline-size;
+}
+.calcudoku-composition {
+  display: grid;
+  justify-items: center;
+  gap: .75rem;
+  width: 100%;
+  min-width: 0;
+}
+.calcudoku-composition .board-viewport-inner {
+  min-width: var(--board-width);
+  max-width: none;
+  justify-self: safe center;
+}
+.calcudoku-board {
+  width: var(--board-width);
+  max-width: 100%;
+  aspect-ratio: 1;
+  display: grid;
+  grid-template-columns: repeat(var(--board-columns), minmax(0, 1fr));
+  grid-template-rows: repeat(var(--board-rows), minmax(0, 1fr));
+  background: #0f172a;
+  border-radius: .35rem;
+  overflow: hidden;
+  box-shadow: 0 12px 40px #02061760;
+}
+.calcudoku-cell {
+  position: relative;
+  display: grid;
+  place-items: center;
+  grid-template-rows: clamp(.625rem, calc(var(--board-cell-size) * .2), .95rem) minmax(0, 1fr);
+  min-width: 0;
+  min-height: 0;
+  padding: 2px;
+  border: .5px solid #475569;
+  border-radius: 0;
+  background: #0f172a;
+  color: #dbeafe;
+  font-size: clamp(1rem, calc(var(--board-cell-size) * .36), 2rem);
+  font-weight: 800;
+}
+.calcudoku-cell.cage-top { border-top: 1.5px solid #cbd5e1; }
+.calcudoku-cell.cage-bottom { border-bottom: 1.5px solid #cbd5e1; }
+.calcudoku-cell.cage-left { border-left: 1.5px solid #cbd5e1; }
+.calcudoku-cell.cage-right { border-right: 1.5px solid #cbd5e1; }
+.calcudoku-cell.peer { background: #172554; }
+.calcudoku-cell.given { background: #1e293b; color: #f8fafc; }
+.calcudoku-cell.same-value { background: #31527a; }
+.calcudoku-cell.incorrect { background: #fecaca; color: #450a0a; }
+.calcudoku-cell.selected, .calcudoku-cell:focus-visible {
+  box-shadow: inset 0 0 0 2px #facc15;
+  outline: none;
+}
+.calcudoku-cell:disabled { opacity: 1; cursor: default; }
+.calcudoku-clue {
+  justify-self: start;
+  font-size: clamp(.625rem, calc(var(--board-cell-size) * .2), .95rem);
+  font-weight: 700;
+  line-height: 1;
+}
+.calcudoku-candidates {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: 1em;
+  color: #93c5fd;
+  font-size: clamp(.625rem, calc(var(--board-cell-size) * .19), .9rem);
+  font-weight: 600;
+  line-height: 1;
+}
+.calcudoku-controls { display: grid; justify-items: center; gap: .4rem; width: min(100%, 26rem); }
+.calcudoku-entry-options { display: flex; gap: .4rem; }
+.calcudoku-controls .numeric-grid-digit-pad { width: 100%; grid-template-columns: repeat(4,minmax(0, 1fr)); margin: 0; }
+@media (any-pointer: coarse) { .calcudoku-controls .numeric-grid-digit-pad { display: grid; } }
+.calcudoku-controls .grid-rule-help { width: 100%; }
+.calcudoku-entry-options button {
+  min-height: 2.5rem;
+  border: 1px solid #475569;
+  border-radius: .65rem;
+  padding: .4rem .75rem;
+  background: #1e293b;
+  color: #dbeafe;
+  font-weight: 700;
+  cursor: pointer;
+}
+.calcudoku-entry-options button[aria-pressed="true"] { background: #bfdbfe; color: #0f172a; }
+.calcudoku-entry-options button:disabled { opacity: .55; cursor: default; }
+.calcudoku-entry-options button:focus-visible { outline: 2px solid #a7f3d0; outline-offset: 2px; }
+
+.calcudoku-controls .gameplay-control-stack,
+.calcudoku-controls .grid-validation-message {
+  width: 100%;
+  min-width: 0;
+}
+.calcudoku-controls .puzzle-actions { width: 100%; }
+.calcudoku-controls .puzzle-actions button {
+  min-width: 0;
+  flex: 1 1 0;
+}
+/* Reserve room for a two-line check report without shrinking the board on check. */
+.calcudoku-controls .grid-validation-message {
+  font-size: .875rem;
+  line-height: 1.35;
+  min-height: calc(2.7em + 1.5rem + 2px);
+}
+@media (max-height: 48rem) and (min-aspect-ratio: 4 / 3) {
+  @container (min-width: 38rem) {
+    .calcudoku-composition {
+      grid-template-columns: minmax(0, 1fr) minmax(11rem, 14rem);
+      align-items: start;
+    }
+    .calcudoku-controls { width: 100%; }
+    .calcudoku-controls .numeric-grid-digit-pad { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .calcudoku-controls .grid-validation-message { min-height: calc(4.05em + 1.5rem + 2px); }
+  }
+}

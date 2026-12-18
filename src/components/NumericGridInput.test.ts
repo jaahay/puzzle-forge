@@ -4,6 +4,8 @@ import {
   getNumericGridArrowDelta,
   getNumericGridArrowTarget,
   getNumericGridDigits,
+  getNumericGridFocusedCell,
+  getNumericGridTabStop,
   isNumericGridClearKey,
 } from "./NumericGridInput";
 
@@ -37,6 +39,28 @@ describe("NumericGridInput keyboard helpers", () => {
     expect(getNumericGridArrowTarget(cells, cells[0], "ArrowUp")).toBeUndefined();
     expect(getNumericGridArrowTarget(cells, cells[2], "ArrowDown")).toBeUndefined();
     expect(getNumericGridArrowTarget(cells, cells[1], "ArrowDown")).toBeUndefined();
+  });
+
+  it("resolves focus from the actual board button, including its descendants", () => {
+    const cells = [cell(0, 0), cell(0, 1), cell(1, 0, "disabled")];
+    const target = (row: number, column: number, insideBoard = true) => ({
+      closest: (selector: string) => insideBoard && selector.includes("data-grid-selection-scope") ? {
+        getAttribute: (name: string) => name === "data-grid-cell-row" ? String(row) : String(column),
+      } : null,
+    }) as unknown as EventTarget;
+
+    expect(getNumericGridFocusedCell(cells, target(0, 1))).toBe(cells[1]);
+    expect(getNumericGridFocusedCell(cells, target(1, 0))).toBeUndefined();
+    expect(getNumericGridFocusedCell(cells, target(0, 1, false))).toBeUndefined();
+    expect(getNumericGridFocusedCell(cells, null)).toBeUndefined();
+  });
+
+  it("uses a single tab stop at the selected enabled cell or first enabled cell", () => {
+    const cells = [cell(0, 0, "disabled"), cell(0, 1), { ...cell(1, 0), locked: true }];
+    expect(getNumericGridTabStop(cells, null)).toBe(cells[1]);
+    expect(getNumericGridTabStop(cells, { row: 1, column: 0 })).toBe(cells[2]);
+    expect(getNumericGridTabStop(cells, { row: 0, column: 0 })).toBe(cells[1]);
+    expect(getNumericGridTabStop([cells[0]], null)).toBeUndefined();
   });
 
   it("preserves numeric entry and clear-key helpers", () => {

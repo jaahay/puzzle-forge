@@ -10,7 +10,7 @@ export const puzzleIds: readonly PuzzleId[] = [
   "klondike-solitaire",
   "peg-solitaire",
   "futoshiki",
-  "kenken",
+  "calcudoku",
   "minesweeper",
   "jigsaw",
   "tile-swap",

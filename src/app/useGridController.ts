@@ -1,3 +1,4 @@
+import { toggleCandidate, validCalcudokuEntry } from "../games/calcudoku/rules";
 import { playMineAction } from "../games/minesweeper/rules";
 import { applyPegJump, isPegSolved } from "../games/pegSolitaire/rules";
 import { useRef, useState } from "preact/hooks";
@@ -39,12 +40,12 @@ type GridUpdateResult = {
 
 const GRID_CHECK_CELL_FEEDBACK_MS = 750;
 const GRID_CHECK_MESSAGE_FEEDBACK_MS = 1600;
-const usesNeutralNumericEntryTone = (puzzleId: PuzzleId) => puzzleId === "sudoku" || puzzleId === "futoshiki";
+const usesNeutralNumericEntryTone = (puzzleId: PuzzleId) => puzzleId === "sudoku" || puzzleId === "futoshiki" || puzzleId === "calcudoku";
 export const supportsGridActionHistory = (puzzleId: PuzzleId) =>
-  puzzleId === "sudoku" || puzzleId === "nonogram" || puzzleId === "futoshiki" || puzzleId === "word-guess" || puzzleId === "peg-solitaire";
+  puzzleId === "sudoku" || puzzleId === "nonogram" || puzzleId === "futoshiki" || puzzleId === "calcudoku" || puzzleId === "word-guess" || puzzleId === "peg-solitaire";
 
 export const supportsAutomaticGridCompletion = (puzzleId: PuzzleId) =>
-  puzzleId === "sudoku" || puzzleId === "nonogram" || puzzleId === "futoshiki";
+  puzzleId === "sudoku" || puzzleId === "nonogram" || puzzleId === "futoshiki" || puzzleId === "calcudoku";
 
 export const usesTransientGridValidation = (puzzleId: PuzzleId) => supportsAutomaticGridCompletion(puzzleId);
 
@@ -72,7 +73,7 @@ export const getGridEntryStatusMessage = (puzzleId: PuzzleId, value: string) => 
   if (puzzleId === "nonogram") return value === "■"
     ? "Marked filled square."
     : value === "×" ? "Marked empty square." : "Cleared square.";
-  const puzzleName = puzzleId === "sudoku" ? "Sudoku" : puzzleId === "futoshiki" ? "Futoshiki" : null;
+  const puzzleName = puzzleId === "sudoku" ? "Sudoku" : puzzleId === "futoshiki" ? "Futoshiki" : puzzleId === "calcudoku" ? "Calcudoku" : null;
   return puzzleName ? `${puzzleName} entry updated.` : value ? `Set cell to ${value}.` : "Cleared cell.";
 };
 
@@ -263,12 +264,17 @@ export const useGridController = () => {
       return;
     }
 
-    if (usesTransientGridValidation(puzzle.puzzleId)) clearGridTransientFeedbackTimer();
-
     const inputMode = getGridInputMode(puzzle.puzzleId);
-    const nextValue = normalizeCellInput(inputMode, rawValue);
     const currentCell = currentCells ? getGridCell(currentCells, cell) : undefined;
-    const historyEntry = currentCell?.value !== nextValue
+    if (!currentCell || currentCell.locked) return;
+    const isCalcudoku = puzzle.puzzleId === "calcudoku";
+    const note = isCalcudoku && rawValue.startsWith("?") ? rawValue.slice(1) : null;
+    if (isCalcudoku && !validCalcudokuEntry(puzzle.width, note ?? rawValue)) return;
+    if (note !== null && (!note || currentCell.value)) return;
+    if (usesTransientGridValidation(puzzle.puzzleId)) clearGridTransientFeedbackTimer();
+    const nextValue = note !== null ? "" : normalizeCellInput(inputMode, rawValue);
+    const candidates = note !== null ? toggleCandidate(currentCell.candidates ?? "", note) : undefined;
+    const historyEntry = currentCell.value !== nextValue || (currentCell.candidates ?? "") !== (candidates ?? "")
       ? captureGridHistoryEntry(puzzle.puzzleId)
       : null;
 
@@ -283,6 +289,7 @@ export const useGridController = () => {
       editableCells[index] = {
         ...current,
         value: nextValue,
+        ...(isCalcudoku ? { candidates: candidates || undefined } : {}),
         tone: getGridEntryTone(puzzle.puzzleId, nextValue),
         ariaLabel: puzzle.puzzleId === "nonogram"
           ? `${nextValue === "■" ? "Filled" : nextValue === "×" ? "Marked empty" : "Unmarked"} nonogram cell at row ${current.row + 1}, column ${current.column + 1}`
@@ -327,11 +334,9 @@ export const useGridController = () => {
   };
 
   const selectNumericGridCell = (cell: PuzzleCell) => {
-    if (selectedGridCell?.row === cell.row && selectedGridCell.column === cell.column) {
-      clearGridInteraction();
-      return;
-    }
-    setSelectedGridCell({ row: cell.row, column: cell.column });
+    setSelectedGridCell(current =>
+      current?.row === cell.row && current.column === cell.column
+        ? current : { row: cell.row, column: cell.column });
   };
 
   const handleGridCellClick = (puzzle: GeneratedPuzzle | null, cell: PuzzleCell, onStatusMessage: (message: string) => void) => {
@@ -386,6 +391,7 @@ export const useGridController = () => {
     redoGridAction,
     handleGridCellInput,
     handleGridCellClick,
+    clearGridInteraction,
     checkGrid,
   };
 };

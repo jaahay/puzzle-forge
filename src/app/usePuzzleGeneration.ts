@@ -1,4 +1,5 @@
 import { defaultWordSearchTheme, type WordSearchTheme } from "../games/wordSearch/themes";
+import { calcudokuProfiles } from "../games/calcudoku/profiles";
 import { minesweeperProfiles } from "../games/minesweeper/rules";
 import { wordSearchProfiles } from "../games/wordSearch/model";
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
@@ -316,7 +317,7 @@ export const usePuzzleGeneration = (
     const width = normalizeDimension(options.width ?? defaults.width, definition.minWidth, definition.maxWidth, definition.defaultWidth);
     const height = normalizeDimension(options.height ?? defaults.height, definition.minHeight, definition.maxHeight, definition.defaultHeight);
     const difficulty = options.difficulty ?? defaults.difficulty;
-    const requireUniqueSolution = options.requireUniqueSolution ?? defaults.requireUniqueSolution;
+    const requireUniqueSolution = puzzleId === "calcudoku" ? true : options.requireUniqueSolution ?? defaults.requireUniqueSolution;
     const sudokuVariation = puzzleId === "sudoku" ? normalizeSudokuVariation(options.sudokuVariation ?? defaults.sudokuVariation ?? defaultSudokuVariation) : undefined;
 
     if (!isGeneratable(definition)) {
@@ -328,8 +329,8 @@ export const usePuzzleGeneration = (
       requestId: makeRequestId(),
       puzzleId,
       seed,
-      width: puzzleId === "word-search" ? wordSearchProfiles[difficulty].size : puzzleId === "minesweeper" ? minesweeperProfiles[difficulty].width : width,
-      height: puzzleId === "word-search" ? wordSearchProfiles[difficulty].size : puzzleId === "minesweeper" ? minesweeperProfiles[difficulty].height : height,
+      width: puzzleId === "calcudoku" ? calcudokuProfiles[difficulty].size : puzzleId === "word-search" ? wordSearchProfiles[difficulty].size : puzzleId === "minesweeper" ? minesweeperProfiles[difficulty].width : width,
+      height: puzzleId === "calcudoku" ? calcudokuProfiles[difficulty].size : puzzleId === "word-search" ? wordSearchProfiles[difficulty].size : puzzleId === "minesweeper" ? minesweeperProfiles[difficulty].height : height,
       difficulty,
       ...(puzzleId === "word-search" ? { wordSearchTheme: options.wordSearchTheme ?? defaultWordSearchTheme } : {}),
       requireUniqueSolution,

@@ -967,6 +967,7 @@ export const App = () => {
     onRedoGrid: () => { if (!generation.hasActiveRequest()) grid.redoGridAction(puzzle, setStatusMessage); },
     onCommitGridHistory: () => { if (!generation.hasActiveRequest()) grid.commitGridHistory(); },
     onCheck: handleCheck,
+    onClearGridSelection: () => { if (!generation.hasActiveRequest()) grid.clearGridInteraction(); },
     onCellClick: (cell: Parameters<typeof grid.handleGridCellClick>[1]) => {
       if (!generation.hasActiveRequest()) grid.handleGridCellClick(puzzle, cell, setStatusMessage);
     },

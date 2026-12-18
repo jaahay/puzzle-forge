@@ -2,6 +2,7 @@ import { isValidMineProgress } from "../games/minesweeper/rules";
 import { pegCell, pegCount } from "../games/pegSolitaire/rules";
 import { isCrosswordHistory, restoreCrosswordProgress, type CrosswordHistory } from "../games/crossword/progress";
 import { restoreWordSearchProgress } from "../games/wordSearch/progress";
+import { validCalcudokuEntry } from "../games/calcudoku/rules";
 import type { GeneratedPuzzle, GridGeneratedPuzzle, ImageTileGeneratedPuzzle, PuzzleCell, PuzzleId } from "../catalog/types";
 import {
   cloneImageTileActionRuntime,
@@ -145,6 +146,7 @@ const isPuzzleCell = (value: unknown): value is PuzzleCell =>
   typeof value.value === "string" &&
   typeof value.locked === "boolean" &&
   isPuzzleCellTone(value.tone) &&
+  (value.candidates === undefined || typeof value.candidates === "string") &&
   (value.ariaLabel === undefined || typeof value.ariaLabel === "string");
 const isPersistedTileOrderEntry = (value: unknown): value is PersistedTileProgress["tileOrder"][number] =>
   isRecord(value) && typeof value.id === "string" && isNonNegativeInteger(value.currentIndex);
@@ -241,7 +243,10 @@ const buildPersistedCompactGridHistoryEntry = (
   baselineCells: PuzzleCell[],
   mutableCellIndexes: number[],
 ): PersistedCompactGridHistoryEntry => ({
-  values: mutableCellIndexes.map((index) => entry.cells[index]?.value ?? ""),
+  values: mutableCellIndexes.map((index) => {
+    const cell = entry.cells[index];
+    return cell?.candidates ? `?${cell.candidates}` : cell?.value ?? "";
+  }),
   selectedCellIndex: getGridCellIndex(baselineCells, entry.selectedGridCell),
 });
 
@@ -507,7 +512,9 @@ const restorePersistedGridSnapshot = (
     if (!persisted) return null;
     if (baseline.locked && (!persisted.locked || persisted.value !== baseline.value)) return null;
     if (puzzle.puzzleId === "peg-solitaire" && !baseline.locked && !["●", "○"].includes(persisted.value)) return null;
-    cells.push(restoreGridCell(puzzle, baseline, persisted.value));
+    if (puzzle.puzzleId === "calcudoku" && (!validCalcudokuEntry(puzzle.width, persisted.value, persisted.candidates) || (baseline.locked && persisted.candidates))) return null;
+    const restored = restoreGridCell(puzzle, baseline, persisted.value);
+    cells.push(puzzle.puzzleId === "calcudoku" && persisted.candidates ? { ...restored, candidates: persisted.candidates } : restored);
   }
 
   if (persistedCells.size !== baselineCells.length) return null;
@@ -537,7 +544,12 @@ const restorePersistedCompactGridHistoryEntry = (
     const value = entry.values[valueIndex];
     if (!baseline || value === undefined) return null;
     if (puzzle.puzzleId === "peg-solitaire" && !["●", "○"].includes(value)) return null;
-    cells[cellIndex] = restoreGridCell(puzzle, baseline, value);
+    if (puzzle.puzzleId === "calcudoku") {
+      const candidates = value.startsWith("?") ? value.slice(1) : "";
+      const entryValue = candidates ? "" : value;
+      if (!validCalcudokuEntry(puzzle.width, entryValue, candidates)) return null;
+      cells[cellIndex] = { ...restoreGridCell(puzzle, baseline, entryValue), ...(candidates ? { candidates } : {}) };
+    } else cells[cellIndex] = restoreGridCell(puzzle, baseline, value);
   }
 
   if (puzzle.puzzleId === "peg-solitaire" && (pegCount(cells) === 0 || pegCount(cells) > pegCount(baselineCells))) return null;

@@ -184,7 +184,7 @@ describe("Daily resource semantics", () => {
     expect(resolveDailyResource("sudoku", "2026-09-15", "size=9x9").ok).toBe(false);
     expect(resolveDailyResource("sudoku", "2026-09-15", "difficulty=hard&difficulty=easy").ok).toBe(false);
     expect(resolveDailyResource("nonogram", "2026-09-15", "size=99x99").ok).toBe(false);
-    expect(resolveDailyResource("kenken", "2026-09-15").ok).toBe(false);
+    expect(resolveDailyResource("calcudoku", "2026-09-15", "unique=false").ok).toBe(false);
   });
 
   it("rejects empty and non-enumerated qualifier values", () => {

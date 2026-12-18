@@ -146,7 +146,9 @@ describe("canonical puzzle generation identity", () => {
         case "minesweeper":
           expect(decoded.identity).toMatchObject({ width: 12, height: 16, difficulty: "Expert" });
           break;
-        case "kenken":
+        case "calcudoku":
+          expect(decoded.identity).toMatchObject({ width: 6, height: 6, difficulty: "Expert", requireUniqueSolution: true });
+          break;
         case "slitherlink":
           expect(decoded.identity).toMatchObject({ width, height, difficulty: "Expert", requireUniqueSolution: false });
           break;

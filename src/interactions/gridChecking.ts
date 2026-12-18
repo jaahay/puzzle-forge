@@ -282,7 +282,7 @@ export const checkGridAnswer = (currentPuzzle: GridGeneratedPuzzle, cells: Puzzl
 
     return {
       ...cell,
-      tone: currentPuzzle.puzzleId === "sudoku" || currentPuzzle.puzzleId === "futoshiki"
+      tone: currentPuzzle.puzzleId === "sudoku" || currentPuzzle.puzzleId === "futoshiki" || currentPuzzle.puzzleId === "calcudoku"
         ? (isEmpty || isCorrect ? "empty" : "hint")
         : isEmpty ? "empty" : isCorrect ? "answer" : "hint",
     };
@@ -312,7 +312,7 @@ export const checkGridAnswer = (currentPuzzle: GridGeneratedPuzzle, cells: Puzzl
     return makeGridCheckResult(nextCells, `Solved. ${currentPuzzle.title} is correct.`, "success");
   }
 
-  if (currentPuzzle.puzzleId === "futoshiki") {
+  if (currentPuzzle.puzzleId === "futoshiki" || currentPuzzle.puzzleId === "calcudoku") {
     if (assessment.incorrectCount === 0) {
       return makeGridCheckResult(
         nextCells,

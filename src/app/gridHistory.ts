@@ -49,6 +49,7 @@ export const sameGridPlayerState = (left: PuzzleCell[], right: PuzzleCell[]) =>
       cell.row === other.row &&
       cell.column === other.column &&
       cell.value === other.value &&
+      (cell.candidates ?? "") === (other.candidates ?? "") &&
       cell.locked === other.locked,
     );
   });

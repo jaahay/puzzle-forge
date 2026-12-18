@@ -2,7 +2,7 @@ import type { PuzzleSession } from "./session";
 import { prepareGridCells } from "../interactions/gridRules";
 
 const hasGeneratedImmutableCells = (puzzleId: PuzzleSession["puzzle"]["puzzleId"]) =>
-  puzzleId === "sudoku" || puzzleId === "futoshiki" || puzzleId === "logic-grid";
+  puzzleId === "sudoku" || puzzleId === "futoshiki" || puzzleId === "calcudoku" || puzzleId === "logic-grid";
 
 const cellKey = (row: number, column: number) => `${row}:${column}`;
 

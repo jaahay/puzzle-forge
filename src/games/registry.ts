@@ -1,5 +1,6 @@
 import { generateCrossword } from "./crossword/generate";
 import type { PuzzleGenerator, PuzzleId } from "../catalog/types";
+import { generateCalcudoku } from "./calcudoku/generate";
 import { generateFutoshiki } from "./futoshiki/generate";
 import { generateJigsaw } from "./jigsaw/generate";
 import { generateLogicGrid } from "./logicGrid/generate";
@@ -25,6 +26,7 @@ const generators: Partial<Record<PuzzleId, PuzzleGenerator>> = {
   "peg-solitaire": generatePegSolitaire,
   minesweeper: generateMinesweeper,
   futoshiki: generateFutoshiki,
+  calcudoku: generateCalcudoku,
 };
 
 export const hasPuzzleGenerator = (puzzleId: PuzzleId) => puzzleId === "word-guess" || puzzleId === "word-search" || puzzleId === "crossword" || Boolean(generators[puzzleId]);

@@ -30,6 +30,29 @@ describe("board viewport sizing", () => {
     expect(metrics.cellSize).toBeCloseTo(46.67, 2);
   });
 
+  it("preserves room for Calcudoku cage clues and notes on short screens", () => {
+    const metrics = makeBoardViewportMetrics({
+      kind: "square-grid",
+      availableInlineSize: 328,
+      availableBlockSize: 150,
+      columns: 6,
+      rows: 6,
+      minimumCellSize: 44,
+    });
+    expect(metrics.cellSize).toBe(44);
+    expect(metrics.boardWidth).toBe(264);
+    expect(metrics.boardHeight).toBe(264);
+  });
+
+  it("retains the Calcudoku cell floor when horizontal scrolling is necessary", () => {
+    const metrics = makeBoardViewportMetrics({
+      kind: "square-grid", availableInlineSize: 240, availableBlockSize: 600,
+      columns: 6, rows: 6, minimumCellSize: 44,
+    });
+    expect(metrics.cellSize).toBe(44);
+    expect(metrics.boardWidth).toBeGreaterThan(240);
+  });
+
   it("caps a tall Nonogram by the measured play height when useful cells still fit", () => {
     const metrics = makeBoardViewportMetrics({
       kind: "nonogram",

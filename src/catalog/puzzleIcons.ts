@@ -10,7 +10,7 @@ export const puzzleIcons: Record<PuzzleId, string> = {
   "klondike-solitaire": "♠",
   "peg-solitaire": "●",
   futoshiki: "<>",
-  kenken: "∑",
+  calcudoku: "∑",
   minesweeper: "✹",
   jigsaw: "▧",
   "tile-swap": "⇄",

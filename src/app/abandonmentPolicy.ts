@@ -44,7 +44,7 @@ export const needsAbandonmentConfirmation = (puzzle: GeneratedPuzzle | null, run
     if (puzzle.puzzleId === "minesweeper") return mineOutcome(puzzle, cells) === "playing" && cells.some(cell => cell.value !== "");
     const hasProgress = cells.some((cell, index) => {
       const original = puzzle.cells[index];
-      return Boolean(original && cell.value !== (original.locked || puzzle.puzzleId === "peg-solitaire" ? original.value : ""));
+      return Boolean(original && (cell.candidates || cell.value !== (original.locked || puzzle.puzzleId === "peg-solitaire" ? original.value : "")));
     });
     return hasProgress && (puzzle.puzzleId === "word-guess" ? !reported?.terminal : !isGridPuzzleSolved(puzzle, cells));
   }

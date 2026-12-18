@@ -1,6 +1,6 @@
-import { useEffect, useMemo, useState } from "preact/hooks";
+import { useEffect, useLayoutEffect, useMemo, useState } from "preact/hooks";
 import type { PuzzleCell } from "../catalog/types";
-import type { GridCellSelection } from "../interactions/gridRules";
+import { isSelectedGridCell, type GridCellSelection } from "../interactions/gridRules";
 import { isPuzzleModalOpen, shouldHandlePuzzleShortcut } from "../interactions/keyboardOwnership";
 
 const gridSelectionScopeSelector = '[data-grid-selection-scope="true"]';
@@ -45,12 +45,34 @@ export const getNumericGridArrowTarget = (
   );
 };
 
+// Resolve the actual focused cell, not a possibly stale selection snapshot.
+export const getNumericGridFocusedCell = (cells: PuzzleCell[], target: EventTarget | null) => {
+  const element = target as Element | null;
+  const button = element?.closest?.(numericBoardCellShortcutSelector);
+  if (!button) return undefined;
+  return cells.find(cell => cell.tone !== "disabled" &&
+    String(cell.row) === button.getAttribute("data-grid-cell-row") &&
+    String(cell.column) === button.getAttribute("data-grid-cell-column"));
+};
+
+export const getNumericGridTabStop = (cells: PuzzleCell[], selection: GridCellSelection | null) =>
+  cells.find(cell => cell.tone !== "disabled" && isSelectedGridCell(selection, cell)) ??
+  cells.find(cell => cell.tone !== "disabled");
+
+const focusNumericGridCell = (cell: PuzzleCell) => {
+  document.querySelector<HTMLElement>(
+    `${gridSelectionScopeSelector} [data-grid-cell-row="${cell.row}"][data-grid-cell-column="${cell.column}"]`,
+  )?.focus();
+};
+
 type UseNumericGridInputProps = {
   enabled: boolean;
   puzzleIdentity: string;
   digitCount: number;
+  candidateMode?: boolean;
   cells: PuzzleCell[];
   selectedGridCell: GridCellSelection | null;
+  onClearGridSelection: () => void;
   onCellClick: (cell: PuzzleCell) => void;
   onCellInput: (cell: PuzzleCell, value: string) => void;
 };
@@ -59,10 +81,12 @@ export const useNumericGridInput = ({
   enabled,
   puzzleIdentity,
   digitCount,
+  candidateMode = false,
   cells,
   selectedGridCell,
   onCellClick,
   onCellInput,
+  onClearGridSelection,
 }: UseNumericGridInputProps) => {
   const digits = useMemo(() => getNumericGridDigits(digitCount), [digitCount]);
   const [highlightedDigit, setHighlightedDigit] = useState("");
@@ -70,28 +94,28 @@ export const useNumericGridInput = ({
     ? cells.find((cell) => cell.row === selectedGridCell.row && cell.column === selectedGridCell.column)
     : undefined;
   const activeValue = selectedCell?.value || highlightedDigit;
-  const canClearSelectedCell = Boolean(enabled && selectedCell && !selectedCell.locked && selectedCell.value);
+  const canClearSelectedCell = Boolean(enabled && selectedCell && !selectedCell.locked && (selectedCell.value || selectedCell.candidates));
 
-  const setSelectedValue = (value: string) => {
+  const setSelectedValue = (value: string, target = selectedCell) => {
     if (!enabled || !digits.includes(value)) {
       return;
     }
 
-    if (selectedCell && !selectedCell.locked) {
-      const nextValue = selectedCell.value === value ? "" : value;
+    if (target && !target.locked) {
+      const nextValue = candidateMode ? `?${value}` : target.value === value ? "" : value;
       setHighlightedDigit("");
-      onCellInput(selectedCell, nextValue);
+      onCellInput(target, nextValue);
       return;
     }
 
     setHighlightedDigit((currentDigit) => (currentDigit === value ? "" : value));
   };
 
-  const clearSelectedValue = () => {
+  const clearSelectedValue = (target = selectedCell) => {
     setHighlightedDigit("");
 
-    if (enabled && selectedCell && !selectedCell.locked) {
-      onCellInput(selectedCell, "");
+    if (enabled && target && !target.locked) {
+      onCellInput(target, "");
     }
   };
 
@@ -99,32 +123,32 @@ export const useNumericGridInput = ({
     setHighlightedDigit("");
   }, [puzzleIdentity]);
 
-  useEffect(() => {
-    if (!enabled || !selectedCell || typeof document === "undefined") {
-      return;
+  // History restoration, reset and other state transitions can change the
+  // selection while board focus is retained. Never steal focus from controls.
+  useLayoutEffect(() => {
+    if (!enabled || typeof document === "undefined") return;
+    const focused = getNumericGridFocusedCell(cells, document.activeElement);
+    if (!focused) return;
+    if (!selectedCell) {
+      (document.activeElement as HTMLElement).blur();
+    } else if (!isSelectedGridCell(selectedCell, focused)) {
+      focusNumericGridCell(selectedCell);
     }
+  }, [enabled, selectedCell, puzzleIdentity]);
+
+  useEffect(() => {
+    if (!enabled || typeof document === "undefined") return;
+
+    const handleFocus = (event: FocusEvent) => {
+      const focused = getNumericGridFocusedCell(cells, event.target);
+      if (focused && !isSelectedGridCell(selectedGridCell, focused)) onCellClick(focused);
+    };
 
     const clearSelectionFromOutsideClick = (event: PointerEvent) => {
       const target = event.target;
-
-      if (target instanceof Element && target.closest(`${gridSelectionScopeSelector}, .puzzle-workspace-display-tools`)) {
-        return;
-      }
-
-      onCellClick(selectedCell);
+      if (target instanceof Element && target.closest(`${gridSelectionScopeSelector}, .puzzle-workspace-display-tools`)) return;
+      if (selectedCell) onClearGridSelection();
     };
-
-    document.addEventListener("pointerdown", clearSelectionFromOutsideClick);
-
-    return () => {
-      document.removeEventListener("pointerdown", clearSelectionFromOutsideClick);
-    };
-  }, [enabled, onCellClick, selectedCell]);
-
-  useEffect(() => {
-    if (!enabled || !selectedCell || typeof document === "undefined") {
-      return;
-    }
 
     const handleNumericKeyDown = (event: KeyboardEvent) => {
       if (!shouldHandlePuzzleShortcut(event, {
@@ -132,50 +156,43 @@ export const useNumericGridInput = ({
         modalOpen: isPuzzleModalOpen(),
       })) return;
 
-      const arrowDelta = getNumericGridArrowDelta(event.key);
+      const target = getNumericGridFocusedCell(cells, event.target) ?? selectedCell;
+      if (!target) return;
 
-      if (arrowDelta) {
+      if (getNumericGridArrowDelta(event.key)) {
         event.preventDefault();
-
-        const nextCell = getNumericGridArrowTarget(cells, selectedCell, event.key);
-
-        if (!nextCell) {
-          return;
+        const nextCell = getNumericGridArrowTarget(cells, target, event.key);
+        if (nextCell) {
+          onCellClick(nextCell);
+          focusNumericGridCell(nextCell);
         }
-
-        onCellClick(nextCell);
-        requestAnimationFrame(() => {
-          document
-            .querySelector<HTMLElement>(
-              `${gridSelectionScopeSelector} [data-grid-cell-row="${nextCell.row}"][data-grid-cell-column="${nextCell.column}"]`,
-            )
-            ?.focus();
-        });
         return;
       }
 
       if (digits.includes(event.key)) {
         event.preventDefault();
-        setSelectedValue(event.key);
-        return;
-      }
-
-      if (isNumericGridClearKey(event.key)) {
+        setSelectedValue(event.key, target);
+      } else if (isNumericGridClearKey(event.key)) {
         event.preventDefault();
-        clearSelectedValue();
+        clearSelectedValue(target);
       }
     };
 
+    document.addEventListener("focusin", handleFocus);
+    document.addEventListener("pointerdown", clearSelectionFromOutsideClick);
     document.addEventListener("keydown", handleNumericKeyDown);
 
     return () => {
+      document.removeEventListener("focusin", handleFocus);
+      document.removeEventListener("pointerdown", clearSelectionFromOutsideClick);
       document.removeEventListener("keydown", handleNumericKeyDown);
     };
-  }, [cells, digits, enabled, onCellClick, onCellInput, selectedCell]);
+  }, [cells, digits, enabled, candidateMode, onCellClick, onCellInput, onClearGridSelection, selectedCell, selectedGridCell]);
 
   return {
     digits,
     selectedCell,
+    tabStop: getNumericGridTabStop(cells, selectedGridCell),
     activeValue,
     canClearSelectedCell,
     setSelectedValue,
