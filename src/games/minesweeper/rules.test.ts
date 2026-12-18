@@ -56,6 +56,8 @@ describe("Minesweeper rules", () => {
     const covered = adj.filter(i => local[i].value === "");
     expect(playMineAction(board, local, target, "reveal")).toBeNull();
     const correct = local.map((cell, i) => covered.includes(i) && field[i] === -1 ? { ...cell, value: "F" } : cell);
+    // A flag action on an already revealed number must never chord.
+    expect(playMineAction(board, correct, target, "flag")).toBeNull();
     const revealed = playMineAction(board, correct, target, "reveal")!;
     expect(covered.every(i => field[i] === -1 ? revealed[i].value === "F" : isRevealed(revealed[i].value))).toBe(true);
     const badIndex = covered.find(i => field[i] >= 0)!;
