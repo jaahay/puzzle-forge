@@ -23,6 +23,21 @@ describe("Slitherlink platform integration", () => {
     expect(generatedPuzzleMatchesIdentity(puzzle, { ...daily.identity, provenance: undefined, difficulty: "Easy" })).toBe(false);
   });
 
+  it("rejects progress against a changed baseline even when dimensions and loop lengths agree", () => {
+    const params = { puzzleId: "slitherlink" as const, width: 5, height: 5, difficulty: "Easy" as const };
+    // These seeds collided when the checksum summed characters instead of preserving order.
+    const puzzle = generateSlitherlink({ ...params, seed: "fingerprint0" });
+    const replacement = generateSlitherlink({ ...params, seed: "fingerprint12" });
+    expect(puzzle.answerKey!.filter(Boolean).length).toBe(replacement.answerKey!.filter(Boolean).length);
+    expect(puzzle.slitherlinkClues).not.toEqual(replacement.slitherlinkClues);
+    expect(puzzle.answerKey).not.toEqual(replacement.answerKey);
+    expect(puzzle.checksum).not.toBe(replacement.checksum);
+    const cells = puzzle.cells.map((cell, i) => ({ ...cell, value: i === 0 ? "line" : "" }));
+    const session: PuzzleSession = { kind: "grid", puzzle, progress: { kind: "grid", cells, selectedCell: null } };
+    const persisted = buildPersistedPuzzleSession({ puzzleId: "slitherlink", generationId: "test" }, session)!;
+    expect(restorePuzzleSessionFromPersisted(persisted, { ...replacement, seed: puzzle.seed, id: puzzle.id })).toBeNull();
+  });
+
   it("restores explicit edge marks, rejects invalid marks and recognizes completion", () => {
     const puzzle = generateSlitherlink({ puzzleId: "slitherlink", seed: "restore", width: 5, height: 6 });
     const cells = puzzle.cells.map((cell, i) => ({ ...cell, value: i === 0 ? "line" : i === 1 ? "cross" : "" }));

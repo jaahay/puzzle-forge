@@ -1,5 +1,5 @@
 import type { GridGeneratedPuzzle, PuzzleGenerationParams } from "../../catalog/types";
-import { createGeneratedPuzzle, createRandom, makeChecksumFromParts, normalizeDimension, normalizeSeed } from "../shared";
+import { createGeneratedPuzzle, createRandom, normalizeDimension, normalizeSeed } from "../shared";
 import { isSingleLoop, makeTopology, type Topology } from "./rules";
 import { countLoopSolutions } from "./solve";
 
@@ -64,7 +64,10 @@ export const generateSlitherlink = ({ seed, width, height, difficulty = "Medium"
       cells: topology.edges.map(({ row, column }) => ({ row, column, value: "", locked: false, tone: "empty" })),
       answerKey,
     });
-    return { ...puzzle, slitherlinkClues: clues, checksum: makeChecksumFromParts([puzzle.checksum, clues.map(c => c ?? "-").join(""), answerKey.map(v => v ? "1" : "0").join("")]) };
+    // Preserve positions, not just the counts of each clue and edge mark.
+    // The fixed-order face and edge sequences are short even on the largest board.
+    const checksum = `${puzzle.checksum}:${width}x${height}:${clues.map(c => c ?? "-").join("")}:${answerKey.map(v => v ? "1" : "0").join("")}`;
+    return { ...puzzle, slitherlinkClues: clues, checksum };
   }
   throw new Error("Could not construct a uniquely solvable Slitherlink for this seed and size.");
 };

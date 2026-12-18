@@ -26,7 +26,8 @@ failure rather than publishing an unproven board. The worker owns construction.
 The shared grid progress container stores one entry per lattice edge at doubled
 coordinates (horizontal: even row, odd column; vertical: odd row, even column).
 The displayed dimensions describe faces, not entries. Clues and the answer
-belong to the immutable generated puzzle and are included in its checksum.
+belong to the immutable generated puzzle. Its fingerprint retains their ordered
+sequences, not merely their totals, so progress cannot match a rearranged board.
 History, reset, Daily, seed, sharing, and restoration use the shared platform;
 only valid edge marks may be restored. All resources require uniqueness.
 

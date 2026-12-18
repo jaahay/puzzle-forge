@@ -42,7 +42,7 @@
 .slitherlink-edge[aria-disabled="true"] { cursor: default; }
 .slitherlink-actions { display: flex; align-items: center; justify-content: center; gap: .5rem; flex-wrap: wrap; }
 .slitherlink-actions .puzzle-actions { width: auto; padding: 0; }
-.slitherlink-actions .puzzle-actions button { min-width: auto; }
+.slitherlink-actions .puzzle-actions button { min-width: 0; width: auto; }
 .slitherlink-mode { display: flex; gap: .2rem; padding: .2rem; border: 1px solid #64748b66; border-radius: .7rem; }
 .slitherlink-mode button { min-height: 2.5rem; padding: .4rem .75rem; border-radius: .5rem; color: #cbd5e1; background: transparent; font-size: .875rem; font-weight: 800; cursor: pointer; }
 .slitherlink-mode button[aria-pressed="true"] { color: #082f49; background: #bae6fd; }
