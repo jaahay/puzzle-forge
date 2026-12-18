@@ -1,0 +1,103 @@
+.peg-solitaire-workspace .workspace-layout-board {
+  width: min(100%, var(--play-column-max));
+}
+
+.peg-solitaire-panel {
+  display: grid;
+  justify-items: center;
+  padding: clamp(.3rem, 2vw, 1rem);
+  width: min(100%, 29rem);
+  justify-self: center;
+}
+
+.peg-board {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: clamp(.15rem, 1vw, .4rem);
+  width: min(100%, 27rem);
+}
+
+.peg-hole {
+  aspect-ratio: 1;
+  min-width: 0;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #263449;
+  border: 1px solid #64748b;
+  box-shadow: inset 0 2px 5px #0f172a;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.peg-piece {
+  width: 75%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #101827;
+  box-shadow: inset 0 2px 6px #060b14;
+  pointer-events: none;
+}
+
+.has-peg .peg-piece {
+  background: radial-gradient(circle at 35% 28%, #c7f9e7, #75c6ac 60%, #337b70);
+  box-shadow: 0 3px 4px #0a1722, inset 0 1px 2px #e0fff1;
+}
+
+.peg-hole.is-selected {
+  outline: 2px solid #facc15;
+  outline-offset: 1px;
+}
+.peg-hole.is-selected .peg-piece {
+  box-shadow: 0 0 0 2px #facc15;
+}
+.peg-hole.is-target .peg-piece {
+  width: 34%;
+  border: 2px solid #facc15;
+  background: #354354;
+  box-shadow: none;
+}
+
+.peg-hole.is-hinted {
+  border: 2px dashed #93c5fd;
+  box-shadow: 0 0 0 2px #93c5fd;
+}
+.peg-hole:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+@media (hover: hover) {
+  .peg-hole:not([aria-disabled="true"]):hover { border-color: #e2e8f0; }
+}
+.peg-hole[aria-disabled="true"] { cursor: default; }
+.peg-hole.is-last-peg .peg-piece {
+  background: radial-gradient(circle at 35% 28%, #fef9c3, #facc15 65%, #a16207);
+  animation: peg-finish .45s ease-out;
+}
+@keyframes peg-finish {
+  50% { transform: scale(1.18); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .peg-hole.is-last-peg .peg-piece { animation: none; }
+}
+
+.peg-control-row {
+  width: min(100%, 27rem);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .6rem;
+  flex-wrap: wrap;
+}
+.peg-control-row .puzzle-actions {
+  width: auto;
+  padding-inline: 0;
+}
+.peg-feedback {
+  margin: 0;
+  min-height: 2.8em;
+  color: #cbd5e1;
+  font-size: .86rem;
+  text-align: center;
+}

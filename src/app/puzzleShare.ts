@@ -1,3 +1,4 @@
+import { pegCount } from "../games/pegSolitaire/rules";
 import { isCrosswordComplete, restoreCrosswordProgress, type CrosswordProgress } from "../games/crossword/progress";
 import type { CardStack, GeneratedPuzzle, PuzzleCell } from "../catalog/types";
 import { getPuzzleDefinition } from "../catalog/puzzleCatalog";
@@ -65,6 +66,9 @@ const getShareIdentity = (puzzle: GeneratedPuzzle): { title: string; lines: stri
       line("Klondike", solitaireDrawModeLabels[variation.drawMode]),
       line(solitaireRedealLimitLabels[String(variation.redeals)], solitaireWasteModeLabels[variation.wasteMode]),
     ] };
+  }
+  if (puzzle.puzzleId === "peg-solitaire") {
+    return { title, lines: [line("English board", `${pegCount(puzzle.cells)} starting pegs`)] };
   }
   if (puzzle.puzzleId === "word-guess") {
     return { title, lines: [line(`${puzzle.width} letters`, `${puzzle.height} guesses`)] };
@@ -137,6 +141,10 @@ export const formatPuzzleShareProgress = (
     if (puzzle.puzzleId === "word-guess") return null;
     const cells = progress.gridCells;
     if (!cells || cells.length !== puzzle.cells.length) return null;
+    if (puzzle.puzzleId === "peg-solitaire") {
+      const count = pegCount(cells);
+      return count === 1 ? "Solved · one peg remains" : count < pegCount(puzzle.cells) ? `In progress · ${count} pegs left` : null;
+    }
     const entered = cells.filter((cell, index) => !puzzle.cells[index]?.locked && cell.value !== "").length;
     const solved = isGridPuzzleSolved(puzzle, cells);
     if (!solved && entered === 0) return null;

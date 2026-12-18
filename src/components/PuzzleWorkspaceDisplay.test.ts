@@ -43,7 +43,7 @@ describe("universal workspace display composition", () => {
   const layout = read("./PuzzleWorkspaceLayout.tsx");
   const header = read("./CurrentPuzzleIdentity.tsx");
   const css = read("../site/immersive.css");
-  const workspaces = ["Sudoku", "GridPuzzle", "Solitaire", "ImageTilePuzzle", "Jigsaw", "WordSearch", "Crossword"];
+  const workspaces = ["Sudoku", "GridPuzzle", "Solitaire", "ImageTilePuzzle", "Jigsaw", "WordSearch", "Crossword", "PegSolitaire"];
 
   it.each(workspaces)("uses the shared crown/display owner in %s without opt-in or bespoke mode controls", name => {
     const source = read(`./${name}Workspace.tsx`);

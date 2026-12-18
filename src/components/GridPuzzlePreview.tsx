@@ -140,8 +140,8 @@ export const GridPuzzlePreview = ({
     >
       {cells.map((cell) => {
         const killerCage = killerCageDecorations.get(gridCellKey(cell.row, cell.column));
-        const isSelectable = !interactionDisabled && cell.tone !== "disabled" && (isNumericGridPuzzle || puzzle.puzzleId === "peg-solitaire" || !cell.locked);
-        const isEditable = !interactionDisabled && cell.tone !== "disabled" && (puzzle.puzzleId === "peg-solitaire" || !cell.locked);
+        const isSelectable = !interactionDisabled && cell.tone !== "disabled" && (isNumericGridPuzzle || !cell.locked);
+        const isEditable = !interactionDisabled && cell.tone !== "disabled" && !cell.locked;
         const isSelected = !interactionDisabled && isSelectedGridCell(selectedGridCell, cell);
         const isDiagonalPeer = Boolean(isDiagonalSudoku && selectedCell && sameSudokuDiagonal(cell, selectedCell, puzzle.width));
         const isPeer = Boolean(

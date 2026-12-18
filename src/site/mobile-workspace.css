@@ -120,7 +120,7 @@
   .puzzle-panel > .word-guess-game,
   .puzzle-panel > .cards-layout,
   .puzzle-panel > .tile-puzzle-preview,
-  .puzzle-panel > .peg-solitaire-board {
+  .puzzle-panel > .peg-board {
     order: 1;
   }
 
