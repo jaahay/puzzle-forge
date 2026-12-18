@@ -215,16 +215,16 @@ export const puzzleCatalog: PuzzleDefinition[] = [
     id: "slitherlink",
     title: "Slitherlink",
     tagline: "Loop constraints around numbered cells.",
-    description: "Planned: generate loop puzzles with uniqueness checks and path constraints.",
+    description: "Draw one closed loop around numbered squares. Every generated board has a unique solution.",
     category: "logic",
-    status: "planned",
+    status: "playable",
     tags: ["loop", "logic", "constraints"],
     defaultWidth: 7,
     defaultHeight: 7,
     minWidth: 5,
-    maxWidth: 12,
+    maxWidth: 10,
     minHeight: 5,
-    maxHeight: 12,
+    maxHeight: 10,
   },
 ];
 
@@ -232,3 +232,4 @@ export const getPuzzleDefinition = (id: PuzzleId) =>
   puzzleCatalog.find((puzzle) => puzzle.id === id) ?? puzzleCatalog[0];
 
 export const isGeneratable = (puzzle: PuzzleDefinition) => puzzle.status !== "planned";
+

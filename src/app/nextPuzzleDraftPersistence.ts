@@ -78,6 +78,7 @@ const parseDraft = (puzzleId: PuzzleId, value: unknown): NextPuzzleDraft | null 
     (puzzleId === "word-search" ? !isWordSearchTheme(value.wordSearchTheme) || value.width !== wordSearchProfiles[value.difficulty].size || value.height !== value.width : value.wordSearchTheme !== undefined) ||
     (puzzleId === "calcudoku" && (value.width !== calcudokuProfiles[value.difficulty].size || value.height !== calcudokuProfiles[value.difficulty].size || value.requireUniqueSolution !== true)) ||
     (puzzleId === "minesweeper" && (value.width !== minesweeperProfiles[value.difficulty].width || value.height !== minesweeperProfiles[value.difficulty].height)) ||
+    (puzzleId === "slitherlink" && value.requireUniqueSolution !== true) ||
     typeof value.requireUniqueSolution !== "boolean" ||
     !isSudokuVariation(value.sudokuVariation) ||
     !isSolitaireVariation(value.solitaireVariation) ||
@@ -145,3 +146,4 @@ export const saveNextPuzzleDraftCache = (drafts: NextPuzzleDraftCache) => {
     // Generation preferences are optional; gameplay remains available without browser storage.
   }
 };
+

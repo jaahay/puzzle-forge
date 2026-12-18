@@ -157,6 +157,7 @@ export const formatPuzzleShareProgress = (
     if (!solved && entered === 0) return null;
     // Entry counts describe activity, not correctness or distance from completion.
     if (solved) return "Solved";
+    if (puzzle.puzzleId === "slitherlink") return `In progress · ${entered} ${entered === 1 ? "edge" : "edges"} marked`;
     const label = puzzle.puzzleId === "nonogram" ? "marked" : "entered";
     return `In progress · ${entered} ${entered === 1 ? "cell" : "cells"} ${label}`;
   }
@@ -261,3 +262,4 @@ export const copyPuzzleShare = async (transport: ShareTransport, text: string) =
     return false;
   }
 };
+

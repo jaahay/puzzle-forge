@@ -1,3 +1,4 @@
+import { SlitherlinkWorkspace } from "./SlitherlinkWorkspace";
 import { MinesweeperWorkspace } from "./MinesweeperWorkspace";
 import { PegSolitaireWorkspace } from "./PegSolitaireWorkspace";
 import { CrosswordWorkspace } from "./CrosswordWorkspace";
@@ -37,14 +38,16 @@ export const PuzzleWorkspace = ({ core, prospective, grid, solitaire, jigsaw }: 
       return <PegSolitaireWorkspace {...core} {...prospective} {...grid} />;
     case "minesweeper":
       return <MinesweeperWorkspace {...core} {...prospective} {...grid} />;
+    case "slitherlink":
+      return <SlitherlinkWorkspace {...core} {...prospective} {...grid} />;
     case "nonogram":
     case "word-guess":
     case "logic-grid":
     case "futoshiki":
     case "calcudoku":
-    case "slitherlink":
       return <GridPuzzleWorkspace {...core} {...prospective} {...grid} />;
     default:
       return unreachablePuzzleId(puzzleId);
   }
 };
+

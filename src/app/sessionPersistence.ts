@@ -1,3 +1,4 @@
+import { isEdgeMark } from "../games/slitherlink/rules";
 import { isValidMineProgress } from "../games/minesweeper/rules";
 import { pegCell, pegCount } from "../games/pegSolitaire/rules";
 import { isCrosswordHistory, restoreCrosswordProgress, type CrosswordHistory } from "../games/crossword/progress";
@@ -473,7 +474,7 @@ export const clonePersistedPuzzleSession = (session: PersistedPuzzleSession): Pe
 
 const restoreGridCell = (puzzle: GridGeneratedPuzzle, baseline: PuzzleCell, persistedValue: string): PuzzleCell => {
   if (baseline.locked) return cloneGridCell(baseline);
-  if (puzzle.puzzleId === "minesweeper") return { ...baseline, value: persistedValue };
+  if (puzzle.puzzleId === "minesweeper" || puzzle.puzzleId === "slitherlink") return { ...baseline, value: persistedValue };
   if (puzzle.puzzleId === "peg-solitaire") return pegCell(baseline.row * 7 + baseline.column, persistedValue);
   if (puzzle.puzzleId === "nonogram") {
     return {
@@ -511,6 +512,7 @@ const restorePersistedGridSnapshot = (
     const persisted = persistedCells.get(gridCellKey(baseline));
     if (!persisted) return null;
     if (baseline.locked && (!persisted.locked || persisted.value !== baseline.value)) return null;
+    if (puzzle.puzzleId === "slitherlink" && (!isEdgeMark(persisted.value) || persisted.candidates)) return null;
     if (puzzle.puzzleId === "peg-solitaire" && !baseline.locked && !["●", "○"].includes(persisted.value)) return null;
     if (puzzle.puzzleId === "calcudoku" && (!validCalcudokuEntry(puzzle.width, persisted.value, persisted.candidates) || (baseline.locked && persisted.candidates))) return null;
     const restored = restoreGridCell(puzzle, baseline, persisted.value);
@@ -543,6 +545,7 @@ const restorePersistedCompactGridHistoryEntry = (
     const baseline = baselineCells[cellIndex];
     const value = entry.values[valueIndex];
     if (!baseline || value === undefined) return null;
+    if (puzzle.puzzleId === "slitherlink" && !isEdgeMark(value)) return null;
     if (puzzle.puzzleId === "peg-solitaire" && !["●", "○"].includes(value)) return null;
     if (puzzle.puzzleId === "calcudoku") {
       const candidates = value.startsWith("?") ? value.slice(1) : "";
@@ -875,3 +878,4 @@ export const clearPersistedPuzzleSessions = () => {
   }
   window.localStorage.removeItem(persistenceMetadataStorageKey);
 };
+

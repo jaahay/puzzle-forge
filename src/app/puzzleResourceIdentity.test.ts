@@ -82,7 +82,7 @@ describe("canonical puzzle generation identity", () => {
         height,
         difficulty: "Expert",
         ...(definition.id === "word-search" ? { wordSearchTheme: "ocean" as const } : {}),
-        requireUniqueSolution: false,
+        requireUniqueSolution: definition.id === "slitherlink",
         sudokuVariation: definition.id === "sudoku" ? "zero-killer" : defaultSudokuVariation,
         solitaireVariation,
         imageId,
@@ -150,7 +150,7 @@ describe("canonical puzzle generation identity", () => {
           expect(decoded.identity).toMatchObject({ width: 6, height: 6, difficulty: "Expert", requireUniqueSolution: true });
           break;
         case "slitherlink":
-          expect(decoded.identity).toMatchObject({ width, height, difficulty: "Expert", requireUniqueSolution: false });
+          expect(decoded.identity).toMatchObject({ width, height, difficulty: "Expert", requireUniqueSolution: true });
           break;
       }
     }
@@ -365,3 +365,4 @@ describe("canonical puzzle generation identity", () => {
     expect(decodeGenerationId("sudoku", `${canonical}A`).ok).toBe(false);
   });
 });
+

@@ -64,6 +64,7 @@ const cloneGridPuzzle = (puzzle: GridGeneratedPuzzle): GridGeneratedPuzzle => ({
   ...puzzle,
   cells: puzzle.cells.map(cloneGridCell),
   answerKey: puzzle.answerKey ? [...puzzle.answerKey] : undefined,
+  slitherlinkClues: puzzle.slitherlinkClues ? [...puzzle.slitherlinkClues] : undefined,
   clues: puzzle.clues ? {
     rows: puzzle.clues.rows?.map((run) => [...run]),
     columns: puzzle.clues.columns?.map((run) => [...run]),

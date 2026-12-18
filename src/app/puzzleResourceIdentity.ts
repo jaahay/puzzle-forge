@@ -258,8 +258,9 @@ const pushPuzzlePayload = (bytes: number[], identity: GenerationIdentity) => {
       pushByte(bytes, difficultyIndex(identity.difficulty));
       return;
     case "slitherlink":
+      if (!identity.requireUniqueSolution) throw new Error("Slitherlink requires a unique solution.");
       pushDimensions(bytes, identity);
-      pushByte(bytes, difficultyIndex(identity.difficulty) | (identity.requireUniqueSolution ? 0x04 : 0));
+      pushByte(bytes, difficultyIndex(identity.difficulty) | 0x04);
       return;
   }
 };
@@ -408,7 +409,7 @@ export const decodeCanonicalGenerationId = (puzzleId: PuzzleId, generationId: st
         width = reader.readByte();
         height = reader.readByte();
         const flags = reader.readByte();
-        if ((flags & 0xf8) !== 0) return { ok: false, reason: "invalid-identity" };
+        if ((flags & 0xfc) !== 0x04) return { ok: false, reason: "invalid-identity" };
         const decodedDifficulty = difficultyAt(flags & 0x03);
         if (!decodedDifficulty) return { ok: false, reason: "invalid-identity" };
         difficulty = decodedDifficulty;
@@ -477,3 +478,4 @@ export const resolvePuzzleResourceSegment = (
 };
 
 export const decodeGenerationId = decodeCanonicalGenerationId;
+

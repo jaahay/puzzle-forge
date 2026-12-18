@@ -317,7 +317,7 @@ export const usePuzzleGeneration = (
     const width = normalizeDimension(options.width ?? defaults.width, definition.minWidth, definition.maxWidth, definition.defaultWidth);
     const height = normalizeDimension(options.height ?? defaults.height, definition.minHeight, definition.maxHeight, definition.defaultHeight);
     const difficulty = options.difficulty ?? defaults.difficulty;
-    const requireUniqueSolution = puzzleId === "calcudoku" ? true : options.requireUniqueSolution ?? defaults.requireUniqueSolution;
+    const requireUniqueSolution = puzzleId === "calcudoku" || puzzleId === "slitherlink" ? true : options.requireUniqueSolution ?? defaults.requireUniqueSolution;
     const sudokuVariation = puzzleId === "sudoku" ? normalizeSudokuVariation(options.sudokuVariation ?? defaults.sudokuVariation ?? defaultSudokuVariation) : undefined;
 
     if (!isGeneratable(definition)) {
@@ -361,3 +361,4 @@ export const usePuzzleGeneration = (
 
   return { isGenerating, beginGeneration, hasActiveRequest, cancelGeneration };
 };
+
