@@ -37,7 +37,7 @@ export const SlitherlinkWorkspace = ({
     if (i >= 0) onCellInput(cells[i], board.answerKey[i] === "line" ? "line" : "cross");
   };
 
-  return <PuzzleWorkspaceLayout className="slitherlink-workspace" playColumnMax={640}
+  return <PuzzleWorkspaceLayout className="slitherlink-workspace"
     crown={board ? <CurrentPuzzleHeader key={identity ?? undefined} puzzle={board} isArriving={isArriving}
       historyControl={<PuzzleHistoryActions canUndo={canUndoGrid} canRedo={canRedoGrid} disabled={disabled || solved}
         canUndoNow={canUndoGridNow} canRedoNow={canRedoGridNow} onUndo={onUndoGrid} onRedo={onRedoGrid} />}
@@ -58,9 +58,8 @@ export const SlitherlinkWorkspace = ({
       />} /> : null}
     pendingReplacement={isGenerating && Boolean(board && cells)}
     board={board && cells && topology ? <section class={`puzzle-panel slitherlink-panel${isArriving ? " puzzle-arrival" : ""}`} aria-label="Slitherlink board" inert={isGenerating}>
-      <div class="slitherlink-scroll">
-        <div class={`slitherlink-board${solved ? " is-solved" : ""}`} role="group" aria-label={`${board.width} by ${board.height} loop puzzle`}
-          style={{ "--loop-width": board.width, "--loop-height": board.height }}>
+      <div class="slitherlink-scroll" style={{ "--loop-width": board.width, "--loop-height": board.height }}>
+        <div class={`slitherlink-board${solved ? " is-solved" : ""}`} role="group" aria-label={`${board.width} by ${board.height} loop puzzle`}>
           {topology.vertices.map((_, i) => <span key={`dot-${i}`} class="slitherlink-dot" aria-hidden="true"
             style={{ left: `${(i % (board.width+1))/board.width*100}%`, top: `${Math.floor(i/(board.width+1))/board.height*100}%` }} />)}
           {board.slitherlinkClues?.map((clue, i) => clue === null ? null : <span key={`clue-${i}`} class="slitherlink-clue"
@@ -118,7 +117,7 @@ export const SlitherlinkWorkspace = ({
             <div class="puzzle-actions">
               <button type="button" disabled={disabled} onClick={() => setCheck({ cells, errors: incorrectEdges(board,cells) })}>Check</button>
               <button type="button" disabled={disabled} onClick={hint}>Hint</button>
-              <button type="button" disabled={disabled} onClick={reset}>Reset</button>
+              <button class="gameplay-secondary-action" type="button" disabled={disabled} onClick={reset}>Reset</button>
             </div>
           </div>
           <p class="slitherlink-feedback" role="status">{checked ? checked.errors.length ? `${checked.errors.length} incorrect ${checked.errors.length === 1 ? "mark" : "marks"}.` : "Looks good so far." : "\u00a0"}</p>

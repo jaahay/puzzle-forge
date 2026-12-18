@@ -1,3 +1,23 @@
+.word-search-workspace.is-immersive {
+  --play-column-max: max(20rem, calc(var(--play-height) - 16rem));
+}
+
+/* Drag selection owns the board, so fit its full path above the fold. */
+@media (orientation: landscape) and (max-height: 32rem) {
+  .word-search-workspace.is-immersive {
+    --play-column-max: max(12rem, calc(var(--play-height) - 2rem
+      - env(safe-area-inset-top) - env(safe-area-inset-bottom)));
+  }
+}
+
+.word-search-workspace.is-immersive :is(.word-search-play, .word-search-board, .word-search-controls) {
+  width: 100%;
+}
+
+.word-search-workspace.is-immersive .word-search-letter {
+  font-size: min(2.25rem, calc(70cqw / var(--word-search-size)));
+}
+
 .word-search-workspace .workspace-layout-board {
   width: min(100%, var(--play-column-max));
 }

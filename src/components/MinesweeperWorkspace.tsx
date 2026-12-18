@@ -41,12 +41,12 @@ export const MinesweeperWorkspace = ({
               aria-pressed={mode === action} disabled={disabled}
               onClick={() => setInteraction({ identity, focus: focused, mode: action })}>{action === "reveal" ? "Reveal" : "Flag"}</button>)}
           </div>
-          <div class="puzzle-actions"><button type="button" disabled={disabled} onClick={reset}>Reset</button></div>
+          <div class="puzzle-actions"><button class="gameplay-secondary-action" type="button" disabled={disabled} onClick={reset}>Reset</button></div>
         </div>}
     </div>
   ) : null;
 
-  return <PuzzleWorkspaceLayout className="minesweeper-workspace" playColumnMax={620}
+  return <PuzzleWorkspaceLayout className="minesweeper-workspace"
     crown={board ? <CurrentPuzzleHeader key={identity ?? undefined} puzzle={board} isArriving={isArriving}
       newPuzzleControl={<NewPuzzleCommand puzzleTitle="Minesweeper" currentSeed={board.seed}
         configurationSummary={`${nextPuzzleDraft.difficulty} · ${draft.width}×${draft.height} · ${draft.mines} mines`}
@@ -70,10 +70,9 @@ export const MinesweeperWorkspace = ({
         </select></label>}
       />} /> : null}
     pendingReplacement={isGenerating && Boolean(board && cells)}
-    board={board && cells ? <section class={`puzzle-panel minesweeper-panel${isArriving ? " puzzle-arrival" : ""}`} aria-label="Minesweeper board" inert={isGenerating}>
+    board={board && cells ? <section style={{ "--mine-aspect": board.width / board.height, "--mine-columns": board.width }} class={`puzzle-panel minesweeper-panel${isArriving ? " puzzle-arrival" : ""}`} aria-label="Minesweeper board" inert={isGenerating}>
       <div class="minesweeper-grid-scroll">
-        <div class="minesweeper-board" role="group" aria-label={`${board.height} rows, ${board.width} columns`}
-          style={{ "--mine-columns": board.width, "--mine-board-max": `${board.width * 44}px` }}>
+        <div class="minesweeper-board" role="group" aria-label={`${board.height} rows, ${board.width} columns`}>
           {cells.map((cell, index) => {
             const value = cell.value;
             const revealed = isRevealed(value);

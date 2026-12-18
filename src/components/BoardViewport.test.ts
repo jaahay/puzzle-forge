@@ -3,6 +3,16 @@ import { getBoardViewportNaturalWidth, makeBoardViewportMetrics } from "./BoardV
 import { getBoardControlReserve, measurePuzzleViewportSize } from "./usePuzzleViewportSize";
 
 describe("board viewport sizing", () => {
+  it("uses measured space beyond the ordinary grid caps only in expanded play", () => {
+    const size = { columns: 9, rows: 9, availableInlineSize: 1500, availableBlockSize: 900 };
+    const square = { ...size, kind: "square-grid" as const };
+    expect(makeBoardViewportMetrics(square).boardWidth).toBe(672);
+    expect(makeBoardViewportMetrics({ ...square, isExpanded: true }).boardWidth).toBe(900);
+    const nonogram = makeBoardViewportMetrics({ ...size, kind: "nonogram", isExpanded: true });
+    expect(nonogram.cellSize).toBeGreaterThan(58);
+    expect(nonogram.boardHeight).toBeCloseTo(900);
+  });
+
   it("sizes Sudoku from available inline width", () => {
     const metrics = makeBoardViewportMetrics({
       kind: "square-grid",

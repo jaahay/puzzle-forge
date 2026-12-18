@@ -169,7 +169,7 @@ export const PuzzleWorkspaceLayout = ({
   const fullscreenAvailable = typeof document !== "undefined" &&
     document.fullscreenEnabled && typeof document.exitFullscreen === "function" &&
     typeof HTMLElement !== "undefined" && typeof HTMLElement.prototype.requestFullscreen === "function";
-  const workspaceStyle = playColumnMax
+  const workspaceStyle = playColumnMax && !isExpanded
     ? ({ "--play-column-max": `${playColumnMax}px` } as JSX.CSSProperties)
     : undefined;
 

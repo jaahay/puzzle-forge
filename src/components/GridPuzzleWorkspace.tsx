@@ -216,7 +216,7 @@ export const GridPuzzleWorkspace = ({
       ) : (
         <div class={`puzzle-actions ${isNonogram ? "nonogram-current-actions" : ""}`.trim()}>
           <button type="button" onClick={onCheck} disabled={isGenerating}>Check</button>
-          {isNonogram || isFutoshiki || isCalcudoku ? <button type="button" onClick={() => onReset()} disabled={isGenerating}>Reset</button> : null}
+          {isNonogram || isFutoshiki || isCalcudoku ? <button class="gameplay-secondary-action" type="button" onClick={() => onReset()} disabled={isGenerating}>Reset</button> : null}
         </div>
       )}
       {validation}
