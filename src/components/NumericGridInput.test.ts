@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import type { PuzzleCell } from "../catalog/types";
 import {
   getNumericGridArrowDelta,
@@ -7,6 +7,7 @@ import {
   getNumericGridFocusedCell,
   getNumericGridTabStop,
   isNumericGridClearKey,
+  NumericGridDigitPad,
 } from "./NumericGridInput";
 
 const cell = (row: number, column: number, tone: PuzzleCell["tone"] = "empty") =>
@@ -69,5 +70,26 @@ describe("NumericGridInput keyboard helpers", () => {
     expect(isNumericGridClearKey("Delete")).toBe(true);
     expect(isNumericGridClearKey("0")).toBe(true);
     expect(isNumericGridClearKey("1")).toBe(false);
+  });
+});
+
+describe("NumericGridDigitPad", () => {
+  it("erases the selected cell without forwarding the activation event as a cell", () => {
+    const selectedCell = { ...cell(0, 0), value: "5" };
+    const onCellInput = vi.fn();
+    const clearSelectedValue = (target = selectedCell) => onCellInput(target, "");
+    const pad = NumericGridDigitPad({
+      title: "Sudoku",
+      digits: getNumericGridDigits(9),
+      activeValue: selectedCell.value,
+      canClearSelectedCell: true,
+      onDigit: vi.fn(),
+      onClear: clearSelectedValue,
+    });
+
+    const eraseButton = pad.props.children[1];
+    expect(eraseButton.props.disabled).toBe(false);
+    eraseButton.props.onClick(new Event("click"));
+    expect(onCellInput).toHaveBeenCalledExactlyOnceWith(selectedCell, "");
   });
 });
