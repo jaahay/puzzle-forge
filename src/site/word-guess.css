@@ -87,7 +87,7 @@
   border-radius: clamp(0.2rem, calc(var(--word-guess-tile-size) * 0.16), 0.6rem);
   color: #f8fafc;
   background: #111827;
-  font-size: clamp(0.65rem, calc(var(--word-guess-tile-size) * 0.48), 3.5rem);
+  font-size: clamp(0.65rem, calc(var(--word-guess-tile-size) * 0.5), 3.5rem);
   line-height: 1;
   font-weight: 600;
   text-transform: uppercase;
