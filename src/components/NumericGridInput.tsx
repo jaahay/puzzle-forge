@@ -240,7 +240,7 @@ export const NumericGridDigitPad = ({
     <button
       class="numeric-grid-erase-button"
       type="button"
-      onClick={onClear}
+      onClick={() => onClear()}
       disabled={disabled || !canClearSelectedCell}
       aria-label={`Erase selected ${title} cell`}
     >
