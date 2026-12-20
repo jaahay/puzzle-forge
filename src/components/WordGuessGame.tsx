@@ -402,16 +402,6 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
         </div>
       </div>
 
-      {status === "playing" ? <ul class="word-guess-letter-reference" aria-label="Letter feedback">
-        {Array.from("ABCDEFGHIJKLMNOPQRSTUVWXYZ", letter => {
-          const mark = letterMarks[letter];
-          return <li class={mark ?? "untested"} key={letter}>
-            <span aria-hidden="true">{letter}</span>
-            <span class="sr-only">{letter}, {mark ?? "untested"}</span>
-          </li>;
-        })}
-      </ul> : null}
-
       {status === "playing" ? <AlphabeticKeypad label="Word Guess on-screen keyboard" marks={letterMarks}
         disabled={disabled || !dictionaryReady}
         leadingAction={{ label: "Submit", key: "Enter" }}
@@ -461,6 +451,15 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
         if (!event.currentTarget.open) setSuggestedGuess(null);
       }}>
         <summary>Analysis</summary>
+        {submittedRows > 0 ? <ul class="word-guess-letter-reference" aria-label="Letter feedback">
+          {Array.from("ABCDEFGHIJKLMNOPQRSTUVWXYZ", letter => {
+            const mark = letterMarks[letter];
+            return <li class={mark ?? "untested"} key={letter}>
+              <span aria-hidden="true">{letter}</span>
+              <span class="sr-only">{letter}, {mark ?? "untested"}</span>
+            </li>;
+          })}
+        </ul> : null}
         {analysis ? <>
         <div class="word-guess-analysis-header">
           <div>
