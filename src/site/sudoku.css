@@ -109,6 +109,10 @@ select {
   pointer-events: none;
 }
 
+.grid.sudoku.zero-killer-sudoku .cell.box-top .killer-cage-sum {
+  top: calc(var(--sudoku-divider) - var(--sudoku-line));
+}
+
 .grid.sudoku .cell.interactive-cell {
   transition: none;
 }
@@ -231,6 +235,11 @@ select {
   .grid.sudoku .cell.incorrect-cell {
     animation: none;
   }
+}
+
+.grid.sudoku .cell.selected-grid-cell::after,
+.grid.sudoku .cell-input.interactive-cell:focus::after {
+  border-color: #facc15;
 }
 
 .grid.sudoku .cell.selected-grid-cell,
