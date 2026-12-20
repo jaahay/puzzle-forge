@@ -45,6 +45,11 @@
   container-type: inline-size;
 }
 
+/* The active tile already indicates the typing position. */
+.word-guess-board-shell[tabindex="-1"]:focus {
+  outline: none;
+}
+
 .word-guess-board {
   --word-guess-tile-gap: clamp(0.12rem, 0.85cqi, 0.35rem);
   --word-guess-tile-size: calc((100cqi - (var(--word-guess-columns) - 1) * var(--word-guess-tile-gap)) / var(--word-guess-columns));
@@ -155,6 +160,8 @@
 
 .word-guess-actions .word-guess-submit {
   display: none;
+  align-items: center;
+  justify-content: center;
   color: #0f172a;
   background: #a7f3d0;
 }
