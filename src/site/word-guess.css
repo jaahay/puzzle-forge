@@ -4,7 +4,7 @@
 
 @media (min-height: 48rem) {
   .word-guess-workspace.is-immersive .word-guess-board-shell {
-    width: min(100%, calc(var(--word-guess-columns) * 7rem),
+    width: min(100%,
       calc((var(--play-height) - 19rem) / var(--word-guess-rows) * var(--word-guess-columns)));
   }
 }
