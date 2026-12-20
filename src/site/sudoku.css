@@ -73,7 +73,7 @@ select {
 /* Reserve the same space above every answer so each row has one baseline. */
 .grid.sudoku.zero-killer-sudoku .sudoku-cell-value {
   font-size: calc(var(--board-cell-size) * 0.42);
-  padding-top: min(0.45em, 0.9rem);
+  padding-top: min(0.9rem, clamp(0.2em, 10px - 0.4em, 0.45em));
 }
 
 .grid.sudoku.zero-killer-sudoku .cell.killer-cage-cell::before {
