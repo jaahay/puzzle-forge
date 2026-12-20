@@ -388,11 +388,13 @@
   }
 }
 
+/* Let wide, short windows qualify for the side-by-side layout too. */
+.crossword-workspace.is-immersive {
+  --play-column-max: max(32rem, calc(var(--play-height) * 1.5));
+}
+
 /* Preserve the short-screen split and the large grid's minimum target size. */
 @media (min-height: 49rem) {
-  .crossword-workspace.is-immersive {
-    --play-column-max: max(32rem, calc(var(--play-height) * 1.5));
-  }
   .crossword-workspace.is-immersive .crossword-board-column {
     width: 100%;
   }
