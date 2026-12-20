@@ -24,16 +24,27 @@ select {
   --sudoku-divider: max(3px, var(--sudoku-region-line));
   --sudoku-selection-line: clamp(2px, calc(var(--board-cell-size) * 0.035), 5px);
   --sudoku-cage-inset: clamp(2px, calc(var(--board-cell-size) * 0.045), 8px);
+  position: relative;
+  isolation: isolate;
   gap: 0;
   width: var(--board-width);
   max-width: 100%;
   overflow: hidden;
   border: 0;
-  outline: var(--sudoku-region-line) solid #e5e7eb;
-  outline-offset: calc(-1 * var(--sudoku-region-line));
-  border-radius: 1rem;
+  border-radius: min(0.5rem, calc(var(--board-cell-size) * 0.12));
   background: #475569;
   box-shadow: 0 24px 80px rgba(2, 6, 23, 0.38);
+}
+
+/* Keep the frame inside the board and above the cell backgrounds. */
+.grid.sudoku::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  border: var(--sudoku-region-line) solid #e5e7eb;
+  border-radius: inherit;
+  pointer-events: none;
 }
 
 .grid.sudoku .cell {
@@ -45,7 +56,7 @@ select {
   min-width: 0;
   aspect-ratio: 1;
   min-height: 0;
-  border: var(--sudoku-line) solid rgba(148, 163, 184, 0.42);
+  border: var(--sudoku-line) solid rgba(148, 163, 184, 0.28);
   padding: 0;
   border-radius: 0;
   color: #dbeafe;
@@ -90,27 +101,21 @@ select {
 
 .grid.sudoku.zero-killer-sudoku .killer-cage-sum {
   position: absolute;
-  top: 0;
-  left: var(--sudoku-cage-inset);
+  inset: var(--sudoku-cage-inset) auto auto var(--sudoku-cage-inset);
   min-width: 1.25em;
   box-sizing: border-box;
   border-radius: 0.26rem;
   padding: 0 0.08em;
   color: #b9d8cf;
   background: rgba(15, 23, 42, 0.8);
-  box-shadow: 0 0 0 1px rgba(167, 243, 208, 0.2);
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
-  font-size: min(1.75rem, calc(var(--board-cell-size) * 0.22));
+  font-size: min(1.75rem, calc(var(--board-cell-size) * 0.21));
   font-variant-numeric: tabular-nums;
   font-weight: 900;
   letter-spacing: -0.035em;
   line-height: 1;
   text-align: center;
   pointer-events: none;
-}
-
-.grid.sudoku.zero-killer-sudoku .cell.box-top .killer-cage-sum {
-  top: calc(var(--sudoku-divider) - var(--sudoku-line));
 }
 
 .grid.sudoku .cell.interactive-cell {
@@ -135,10 +140,12 @@ select {
 }
 
 .grid.sudoku .cell.box-left::after {
+  left: calc(-1 * var(--sudoku-line) - var(--sudoku-divider) / 2);
   border-left-width: var(--sudoku-divider);
 }
 
 .grid.sudoku .cell.box-top::after {
+  top: calc(-1 * var(--sudoku-line) - var(--sudoku-divider) / 2);
   border-top-width: var(--sudoku-divider);
 }
 
@@ -183,13 +190,6 @@ select {
   color: #f8fafc;
   background: #31527a;
   box-shadow: inset 0 0 0 2px rgba(147, 197, 253, 0.5);
-}
-
-.grid.sudoku.zero-killer-sudoku .cell.same-value-cell .killer-cage-sum,
-.grid.sudoku.zero-killer-sudoku .cell.selected-grid-cell .killer-cage-sum {
-  color: #b9d8cf;
-  background: rgba(15, 23, 42, 0.8);
-  box-shadow: 0 0 0 1px rgba(167, 243, 208, 0.2);
 }
 
 .grid.sudoku.solved-grid {
