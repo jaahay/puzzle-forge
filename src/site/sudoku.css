@@ -24,6 +24,7 @@ select {
   --sudoku-divider: max(3px, var(--sudoku-region-line));
   --sudoku-selection-line: clamp(2px, calc(var(--board-cell-size) * 0.035), 5px);
   --sudoku-cage-inset: clamp(2px, calc(var(--board-cell-size) * 0.045), 8px);
+  --sudoku-sum-inset: calc(var(--sudoku-cage-inset) + var(--sudoku-line));
   position: relative;
   isolation: isolate;
   gap: 0;
@@ -69,6 +70,11 @@ select {
   line-height: 1;
 }
 
+/* Leave the same corner clearance in every cell, including cells without a sum. */
+.grid.sudoku.zero-killer-sudoku .sudoku-cell-value {
+  font-size: clamp(0.8em, calc(var(--board-cell-size) * 0.8 - 11px), 1em);
+}
+
 .grid.sudoku.zero-killer-sudoku .cell.killer-cage-cell::before {
   content: "";
   position: absolute;
@@ -101,20 +107,16 @@ select {
 
 .grid.sudoku.zero-killer-sudoku .killer-cage-sum {
   position: absolute;
-  inset: var(--sudoku-cage-inset) auto auto var(--sudoku-cage-inset);
-  min-width: 1.25em;
-  box-sizing: border-box;
-  border-radius: 0.26rem;
-  padding: 0 0.08em;
-  color: #b9d8cf;
-  background: rgba(15, 23, 42, 0.8);
+  inset: var(--sudoku-sum-inset) auto auto var(--sudoku-sum-inset);
+  color: #c0f5e1;
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
-  font-size: min(1.75rem, calc(var(--board-cell-size) * 0.21));
+  font-size: clamp(7px, calc(var(--board-cell-size) * 0.23), 1.75rem);
   font-variant-numeric: tabular-nums;
   font-weight: 900;
-  letter-spacing: -0.035em;
   line-height: 1;
-  text-align: center;
+  /* Keep two tabular figures in the corner without reducing their height. */
+  transform-origin: top left;
+  transform: scaleX(0.75);
   pointer-events: none;
 }
 
