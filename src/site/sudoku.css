@@ -24,7 +24,7 @@ select {
   --sudoku-divider: max(3px, var(--sudoku-region-line));
   --sudoku-selection-line: clamp(2px, calc(var(--board-cell-size) * 0.035), 5px);
   --sudoku-cage-inset: clamp(2px, calc(var(--board-cell-size) * 0.045), 8px);
-  --sudoku-sum-inset: calc(var(--sudoku-cage-inset) + var(--sudoku-line));
+  --sudoku-sum-inset: calc(var(--sudoku-cage-inset) + 2 * var(--sudoku-line));
   position: relative;
   isolation: isolate;
   gap: 0;
@@ -70,9 +70,10 @@ select {
   line-height: 1;
 }
 
-/* Leave the same corner clearance in every cell, including cells without a sum. */
+/* Reserve the same space above every answer so each row has one baseline. */
 .grid.sudoku.zero-killer-sudoku .sudoku-cell-value {
-  font-size: clamp(0.8em, calc(var(--board-cell-size) * 0.8 - 11px), 1em);
+  font-size: calc(var(--board-cell-size) * 0.42);
+  padding-top: min(0.45em, 0.9rem);
 }
 
 .grid.sudoku.zero-killer-sudoku .cell.killer-cage-cell::before {
@@ -109,14 +110,11 @@ select {
   position: absolute;
   inset: var(--sudoku-sum-inset) auto auto var(--sudoku-sum-inset);
   color: #c0f5e1;
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
-  font-size: clamp(7px, calc(var(--board-cell-size) * 0.23), 1.75rem);
+  font-family: system-ui, sans-serif;
+  font-size: clamp(8px, calc(var(--board-cell-size) * 0.24), 1.75rem);
   font-variant-numeric: tabular-nums;
-  font-weight: 900;
+  font-weight: 700;
   line-height: 1;
-  /* Keep two tabular figures in the corner without reducing their height. */
-  transform-origin: top left;
-  transform: scaleX(0.75);
   pointer-events: none;
 }
 
