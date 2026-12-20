@@ -326,7 +326,7 @@
 
 
 /* A short landscape touch surface places the action lane beside the grid.
-   All other layouts keep the clue navigator below the centered board. */
+   Compact portrait layouts keep the clue navigator below the board. */
 @media (max-height: 48rem) and (max-width: 700px),
        (max-height: 48rem) and (any-pointer: coarse),
        (max-height: 48rem) and (hover: none),
@@ -397,7 +397,25 @@
     width: 100%;
   }
   .crossword-workspace.is-immersive .crossword-grid {
-    width: min(100%, calc(7rem * var(--crossword-columns)),
-      calc((100dvh - 15rem) * var(--crossword-aspect)));
+    width: min(100%, calc((100dvh - 15rem) * var(--crossword-aspect)));
+  }
+}
+
+/* Use the spare width for clues when it buys more board height. */
+@media (min-aspect-ratio: 4/3) {
+  @container (min-width: 60rem) {
+    .crossword-workspace.is-immersive .crossword-play {
+      --grid-room: max(12rem, calc(var(--play-height) - 3rem));
+      grid-template-columns: minmax(0, min(calc(100% - 24rem), calc(var(--grid-room) * var(--crossword-aspect)))) 23rem;
+      justify-content: center;
+      align-items: center;
+    }
+    .crossword-workspace.is-immersive .crossword-board-column,
+    .crossword-workspace.is-immersive .crossword-grid {
+      width: 100%;
+    }
+    .crossword-workspace.is-immersive .crossword-board-viewport {
+      max-height: var(--grid-room);
+    }
   }
 }
