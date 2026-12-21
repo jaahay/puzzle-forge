@@ -1,13 +1,5 @@
 .word-search-workspace.is-immersive {
-  --play-column-max: max(20rem, calc(var(--play-height) - 16rem));
-}
-
-/* Drag selection owns the board, so fit its full path above the fold. */
-@media (orientation: landscape) and (max-height: 32rem) {
-  .word-search-workspace.is-immersive {
-    --play-column-max: max(12rem, calc(var(--play-height) - 2rem
-      - env(safe-area-inset-top) - env(safe-area-inset-bottom)));
-  }
+  --play-column-max: max(20rem, var(--play-height));
 }
 
 .word-search-workspace.is-immersive :is(.word-search-play, .word-search-board, .word-search-controls) {
@@ -48,6 +40,7 @@
   display: grid;
   grid-template-columns: repeat(var(--word-search-size), minmax(0, 1fr));
   width: min(100%, 36rem);
+  max-width: max(14rem, var(--search-room));
   aspect-ratio: 1;
   margin-inline: auto;
   background: #111827;

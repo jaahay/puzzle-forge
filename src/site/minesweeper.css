@@ -1,12 +1,8 @@
-.minesweeper-workspace.is-immersive .minesweeper-panel {
-  /* Respect the grid's touch minimum before constraining tall minefields. */
-  width: min(100%, max(calc(var(--mine-columns) * 28px + 1.5rem),
-    calc(var(--board-room, var(--play-column-max)) * var(--mine-aspect))));
-  justify-self: center;
+.minesweeper-workspace .minesweeper-panel {
   container-type: inline-size;
 }
 
-.minesweeper-workspace.is-immersive .mine-cell {
+.minesweeper-workspace .mine-cell {
   font-size: clamp(.85rem, 44cqi / var(--mine-columns), 2rem);
 }
 
@@ -41,7 +37,6 @@
   background: #364961;
   color: #f8fafc;
   box-shadow: inset 0 1px 0 #94a3b84a;
-  font-size: clamp(.85rem, 3vw, 1.15rem);
   font-weight: 800;
   line-height: 1;
   cursor: pointer;

@@ -82,7 +82,7 @@
   color: #0f172a;
   background: #f8fafc;
   cursor: pointer;
-  font-size: clamp(0.85rem, 1.6vw, 1.12rem);
+  font-size: clamp(0.85rem, 1.6cqw, 1.12rem);
   font-weight: 900;
   box-shadow: 0 10px 24px rgba(2, 6, 23, 0.28);
   transition: border-color 140ms ease, box-shadow 140ms ease, transform 140ms ease;
@@ -221,7 +221,7 @@
 /* Overlap cards while allowing the final card to occupy its full height.
    No fixed bottom padding is required, even for an empty tableau. */
 .tableau .playing-card-list {
-  --tableau-step: calc(clamp(0.95rem, 2.35vw, 1.42rem) + 0.28rem);
+  --tableau-step: calc(clamp(0.95rem, 2.35cqw, 1.42rem) + 0.28rem);
   --tableau-hidden-step: var(--tableau-step);
   display: flex;
   flex-direction: column;
@@ -279,7 +279,7 @@
 }
 
 .card-center-suit {
-  font-size: clamp(1.28rem, 3vw, 2.15rem);
+  font-size: clamp(1.28rem, 3cqw, 2.15rem);
   line-height: 1;
   opacity: 0.92;
 }
@@ -297,7 +297,7 @@
 }
 
 .playing-card.placeholder span {
-  font-size: clamp(1rem, 2.5vw, 1.55rem);
+  font-size: clamp(1rem, 2.5cqw, 1.55rem);
   opacity: 0.8;
 }
 
@@ -312,7 +312,7 @@
   }
 
   .tableau .playing-card-list {
-    --tableau-step: calc(clamp(0.75rem, 2vw, 1rem) + 0.28rem);
+    --tableau-step: calc(clamp(0.75rem, 2cqw, 1rem) + 0.28rem);
   }
 }
 

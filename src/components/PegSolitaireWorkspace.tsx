@@ -1,3 +1,4 @@
+import { MeasuredBoard } from "./MeasuredBoard";
 import { useEffect, useState } from "preact/hooks";
 import { generatePegStart } from "../games/pegSolitaire/generate";
 import { findPegHint, legalPegJumps, pegCount, pegPosition, type PegHint } from "../games/pegSolitaire/rules";
@@ -61,7 +62,7 @@ export const PegSolitaireWorkspace = ({
       />}
     /> : null}
     pendingReplacement={isGenerating && Boolean(board && cells)}
-    board={board && cells ? <section class={`puzzle-panel peg-solitaire-panel${isArriving ? " puzzle-arrival" : ""}`} aria-label="Peg Solitaire board" inert={isGenerating}>
+    board={board && cells ? <MeasuredBoard><section class={`puzzle-panel peg-solitaire-panel${isArriving ? " puzzle-arrival" : ""}`} aria-label="Peg Solitaire board" inert={isGenerating}>
       <div class="peg-board" role="group" aria-label="33-hole English board">
         {cells.map(cell => {
           const index = cell.row * 7 + cell.column;
@@ -97,7 +98,7 @@ export const PegSolitaireWorkspace = ({
           </button>;
         })}
       </div>
-    </section> : isGenerating ? <section class="puzzle-panel puzzle-loading-panel" aria-label="Peg Solitaire is generating" aria-live="polite">
+    </section></MeasuredBoard> : isGenerating ? <section class="puzzle-panel puzzle-loading-panel" aria-label="Peg Solitaire is generating" aria-live="polite">
       <div class="puzzle-loading-copy"><strong>Generating Peg Solitaire</strong></div>
       <div class="puzzle-loading-grid" aria-hidden="true">{Array.from({ length: 9 }, (_, index) => <span key={index} />)}</div>
     </section> : null}

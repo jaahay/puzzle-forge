@@ -1,3 +1,4 @@
+import { usePuzzleViewportSize } from "./usePuzzleViewportSize";
 import type { ComponentChildren, JSX } from "preact";
 import { useEffect, useId, useRef, useState } from "preact/hooks";
 import { chooseWordSearchEndpoint, moveWordSearchFocus, wordSearchCellAt, wordSearchDragEnd, type WordSearchEndpoints } from "../games/wordSearch/interaction";
@@ -195,13 +196,14 @@ const WordSearchBoardSurface = ({ board, progress, onSelectEndpoints, disabled =
 export const WordSearchBoard = ({ controls, resetVersion, ...props }: Props) => {
   const { board, progress } = props;
   const found = new Set(progress.found);
+  const { ref, blockSize } = usePuzzleViewportSize<HTMLDivElement>();
   return (
     <section class="word-search-play" aria-label="Word Search">
-      <div class="word-search-board-column">
+      <div class="word-search-board-column" ref={ref} style={{ "--search-room": blockSize ? `${blockSize}px` : "100%" }}>
         <WordSearchBoardSurface key={`${board.checksum}:${resetVersion ?? 0}`} {...props} found={found} />
         {controls}
       </div>
-      <aside class="word-search-word-list" aria-label="Words to find">
+      <aside data-board-controls class="word-search-word-list" aria-label="Words to find">
         <ul>
           {board.targets.map(target => (
             <li key={target.word} class={found.has(target.word) ? "found" : undefined}>

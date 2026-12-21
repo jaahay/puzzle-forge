@@ -49,7 +49,7 @@
   border-radius: 0.22rem;
   color: #dbeafe;
   background: #0f172a;
-  font-size: clamp(1.05rem, 5.25vw, 2rem);
+  font-size: clamp(1.05rem, calc(var(--board-cell-size) * .4), 4rem);
   font-weight: 800;
   transition: none;
 }

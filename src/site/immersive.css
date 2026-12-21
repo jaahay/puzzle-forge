@@ -103,7 +103,7 @@
 }
 
 /* Give measured boards an independent width before their first observation. */
-:is(.nonogram-workspace, .futoshiki-workspace, .calcudoku-workspace).is-immersive .workspace-layout-board {
+:is(.peg-solitaire-workspace, .minesweeper-workspace, .slitherlink-workspace, .nonogram-workspace, .futoshiki-workspace, .calcudoku-workspace).is-immersive .workspace-layout-board {
   width: 100%;
 }
 
@@ -144,15 +144,9 @@
   }
 
   .peg-solitaire-workspace.is-immersive .peg-solitaire-panel {
-    width: min(100%, var(--board-room));
     padding: .25rem;
     align-self: start;
     margin: 0;
-  }
-
-  .slitherlink-workspace.is-immersive .slitherlink-scroll {
-    width: min(100%, max(calc(var(--board-room) - .5rem), calc(var(--loop-width) * 44px + 2rem)));
-    justify-self: center;
   }
 
   .slitherlink-workspace.is-immersive .slitherlink-scroll,

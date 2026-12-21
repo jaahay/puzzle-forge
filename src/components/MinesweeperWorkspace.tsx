@@ -1,3 +1,4 @@
+import { MeasuredBoard } from "./MeasuredBoard";
 import { useState } from "preact/hooks";
 import type { PuzzleDifficulty } from "../catalog/types";
 import { getMinefield, isRevealed, mineCount, mineOutcome, minesweeperProfiles, type MineAction } from "../games/minesweeper/rules";
@@ -70,7 +71,7 @@ export const MinesweeperWorkspace = ({
         </select></label>}
       />} /> : null}
     pendingReplacement={isGenerating && Boolean(board && cells)}
-    board={board && cells ? <section style={{ "--mine-aspect": board.width / board.height, "--mine-columns": board.width }} class={`puzzle-panel minesweeper-panel${isArriving ? " puzzle-arrival" : ""}`} aria-label="Minesweeper board" inert={isGenerating}>
+    board={board && cells ? <MeasuredBoard aspect={board.width / board.height} minimum={board.width * 28 + 24}><section style={{ "--mine-columns": board.width }} class={`puzzle-panel minesweeper-panel${isArriving ? " puzzle-arrival" : ""}`} aria-label="Minesweeper board" inert={isGenerating}>
       <div class="minesweeper-grid-scroll">
         <div class="minesweeper-board" role="group" aria-label={`${board.height} rows, ${board.width} columns`}>
           {cells.map((cell, index) => {
@@ -112,7 +113,7 @@ export const MinesweeperWorkspace = ({
           })}
         </div>
       </div>
-    </section> : isGenerating ? <section class="puzzle-panel puzzle-loading-panel" aria-label="Minesweeper is generating" aria-live="polite">
+    </section></MeasuredBoard> : isGenerating ? <section class="puzzle-panel puzzle-loading-panel" aria-label="Minesweeper is generating" aria-live="polite">
       <div class="puzzle-loading-copy"><strong>Generating Minesweeper</strong></div>
       <div class="puzzle-loading-grid" aria-hidden="true">{Array.from({ length: 9 }, (_, index) => <span key={index} />)}</div>
     </section> : null}

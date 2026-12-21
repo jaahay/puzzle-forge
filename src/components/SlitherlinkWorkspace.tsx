@@ -1,3 +1,4 @@
+import { MeasuredBoard } from "./MeasuredBoard";
 import { useState } from "preact/hooks";
 import type { PuzzleDifficulty } from "../catalog/types";
 import { incorrectEdges, isSlitherlinkSolved, makeTopology, nextEdgeMark } from "../games/slitherlink/rules";
@@ -57,7 +58,7 @@ export const SlitherlinkWorkspace = ({
         </>}
       />} /> : null}
     pendingReplacement={isGenerating && Boolean(board && cells)}
-    board={board && cells && topology ? <section class={`puzzle-panel slitherlink-panel${isArriving ? " puzzle-arrival" : ""}`} aria-label="Slitherlink board" inert={isGenerating}>
+    board={board && cells && topology ? <MeasuredBoard minimum={board.width * 44 + 40}><section class={`puzzle-panel slitherlink-panel${isArriving ? " puzzle-arrival" : ""}`} aria-label="Slitherlink board" inert={isGenerating}>
       <div class="slitherlink-scroll" style={{ "--loop-width": board.width, "--loop-height": board.height }}>
         <div class={`slitherlink-board${solved ? " is-solved" : ""}`} role="group" aria-label={`${board.width} by ${board.height} loop puzzle`}>
           {topology.vertices.map((_, i) => <span key={`dot-${i}`} class="slitherlink-dot" aria-hidden="true"
@@ -102,7 +103,7 @@ export const SlitherlinkWorkspace = ({
           })}
         </div>
       </div>
-    </section> : isGenerating ? <section class="puzzle-panel puzzle-loading-panel" aria-label="Slitherlink is generating" aria-live="polite">
+    </section></MeasuredBoard> : isGenerating ? <section class="puzzle-panel puzzle-loading-panel" aria-label="Slitherlink is generating" aria-live="polite">
       <div class="puzzle-loading-copy"><strong>Generating Slitherlink</strong></div>
       <div class="puzzle-loading-grid" aria-hidden="true">{Array.from({ length: 9 }, (_, i) => <span key={i} />)}</div>
     </section> : null}

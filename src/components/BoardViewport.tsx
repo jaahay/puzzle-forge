@@ -48,8 +48,8 @@ const clamp = (value: number, min: number, max: number) => Math.min(max, Math.ma
 const normalizeCount = (value: number) => Math.max(1, Math.floor(Number.isFinite(value) ? value : 1));
 const roundMetric = (value: number) => Math.round(value * 100) / 100;
 
-const getClueTrackSize = (slots: number, min: number, max: number) =>
-  clamp(normalizeCount(slots) * nonogramClueSlotSize + nonogramCluePadding, min, max);
+const getClueTrackSize = (slots: number) =>
+  Math.max(42, normalizeCount(slots) * nonogramClueSlotSize + nonogramCluePadding);
 
 export const getBoardViewportNaturalWidth = ({
   kind,
@@ -59,7 +59,7 @@ export const getBoardViewportNaturalWidth = ({
   if (kind === "square-grid") return squareGridMaxBoardSize;
 
   const safeColumns = normalizeCount(columns);
-  const rowClueWidth = getClueTrackSize(rowClueSlots, 42, 88);
+  const rowClueWidth = getClueTrackSize(rowClueSlots);
   return roundMetric(rowClueWidth + nonogramMaxCellSize * safeColumns + nonogramFrameWidth);
 };
 
@@ -100,8 +100,8 @@ export const makeBoardViewportMetrics = ({
     };
   }
 
-  const rowClueWidth = getClueTrackSize(rowClueSlots, 42, 88);
-  const columnClueHeight = getClueTrackSize(columnClueSlots, 42, 104);
+  const rowClueWidth = getClueTrackSize(rowClueSlots);
+  const columnClueHeight = getClueTrackSize(columnClueSlots);
   const targetBoardWidth = availableWidth || rowClueWidth + nonogramMaxCellSize * safeColumns + nonogramFrameWidth;
   const availableCellWidth = Math.max(0, targetBoardWidth - rowClueWidth - nonogramFrameWidth);
   const availableCellHeight = availableHeight > 0
