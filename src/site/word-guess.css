@@ -2,6 +2,11 @@
   width: min(100%, 80rem);
 }
 
+/* The immersive shell already provides the bottom safe area. */
+.word-guess-workspace.is-immersive .puzzle-panel {
+  padding-bottom: 0;
+}
+
 .word-guess-workspace .workspace-layout-board {
   width: min(100%, 50rem);
 }
