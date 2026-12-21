@@ -2,13 +2,6 @@
   width: min(100%, 80rem);
 }
 
-@media (min-height: 48rem) {
-  .word-guess-workspace.is-immersive .word-guess-board-shell {
-    width: min(100%,
-      calc((var(--play-height) - 19rem) / var(--word-guess-rows) * var(--word-guess-columns)));
-  }
-}
-
 .word-guess-workspace .workspace-layout-board {
   width: min(100%, 50rem);
 }
@@ -39,18 +32,28 @@
 
 .word-guess-board-shell {
   position: relative;
-  width: min(100%, var(--word-guess-ideal-width));
+  /* Account for the row gaps when converting the measured height to a width. */
+  --tile-gap: 0.25rem;
+  --fit-width: calc((var(--word-guess-room, 100dvh) + var(--tile-gap))
+    / var(--word-guess-rows) * var(--word-guess-columns) - var(--tile-gap));
+  width: min(100%, var(--word-guess-ideal-width),
+    max(calc(var(--word-guess-columns) * 1.65rem), var(--fit-width)));
   max-width: 100%;
   margin: 0 auto;
   container-type: inline-size;
 }
 
+/* The active tile already indicates the typing position. */
+.word-guess-board-shell[tabindex="-1"]:focus {
+  outline: none;
+}
+
 .word-guess-board {
-  --word-guess-tile-gap: clamp(0.12rem, 0.85cqi, 0.35rem);
+  --word-guess-tile-gap: var(--tile-gap);
   --word-guess-tile-size: calc((100cqi - (var(--word-guess-columns) - 1) * var(--word-guess-tile-gap)) / var(--word-guess-columns));
   display: grid;
   width: 100%;
-  gap: clamp(0.2rem, 0.95cqi, 0.45rem);
+  gap: var(--tile-gap);
   justify-items: stretch;
 }
 
@@ -87,9 +90,9 @@
   border-radius: clamp(0.2rem, calc(var(--word-guess-tile-size) * 0.16), 0.6rem);
   color: #f8fafc;
   background: #111827;
-  font-size: clamp(0.65rem, calc(var(--word-guess-tile-size) * 0.5), 1.45rem);
+  font-size: clamp(0.65rem, calc(var(--word-guess-tile-size) * 0.5), 3.5rem);
   line-height: 1;
-  font-weight: 800;
+  font-weight: 600;
   text-transform: uppercase;
 }
 
@@ -155,6 +158,8 @@
 
 .word-guess-actions .word-guess-submit {
   display: none;
+  align-items: center;
+  justify-content: center;
   color: #0f172a;
   background: #a7f3d0;
 }
@@ -309,24 +314,24 @@
   }
 }
 
-@media (max-height: 48rem) {
-  .word-guess-board-shell {
-    --word-guess-input-reserve: 16rem;
-    width: min(100%, var(--word-guess-ideal-width),
-      max(calc(var(--word-guess-columns) * 1.65rem),
-        calc((100dvh - var(--word-guess-input-reserve)) / var(--word-guess-rows) * var(--word-guess-columns))));
-  }
+.word-guess-workspace.is-immersive .word-guess-board-shell {
+  width: min(100%, max(calc(var(--word-guess-columns) * 1.65rem), var(--fit-width)));
 }
+
+.word-guess-controls {
+  display: grid;
+  min-width: 0;
+  gap: inherit;
+}
+
 /* Use the same visibility conditions as the shared alphabetic keypad:
    its Submit key is the submission path whenever that keypad is available. */
 @media (min-width: 701px) and (pointer: fine) and (hover: hover) {
-  .word-guess-board-shell { --word-guess-input-reserve: 12rem; }
   .word-guess-actions .word-guess-submit { display: inline-flex; }
   .word-guess-letter-reference { display: grid; }
 }
 /* A connected mouse does not remove the touch input path on hybrid devices. */
 @media (any-pointer: coarse) {
-  .word-guess-board-shell { --word-guess-input-reserve: 16rem; }
   .word-guess-actions .word-guess-submit { display: none; }
   .word-guess-letter-reference { display: none; }
 }
@@ -340,10 +345,9 @@
   }
   .word-guess-workspace.is-immersive .word-guess-game:has(.alphabetic-keypad) > .word-guess-board-shell {
     grid-column: 1;
-    grid-row: 1 / 4;
-    --word-guess-input-reserve: calc(var(--workspace-crown-height, 3rem) + 4rem);
+    grid-row: 1 / 3;
   }
-  .word-guess-workspace.is-immersive .word-guess-game:has(.alphabetic-keypad) > :is(.word-guess-play-options, .word-guess-analysis-details) {
+  .word-guess-workspace.is-immersive .word-guess-game:has(.alphabetic-keypad) > .word-guess-analysis-details {
     grid-column: 1 / -1;
   }
 }

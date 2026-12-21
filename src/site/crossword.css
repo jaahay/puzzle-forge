@@ -14,6 +14,7 @@
 }
 
 .crossword-board-column {
+  --grid-room: max(12rem, var(--crossword-room, 100dvh));
   width: min(100%, 42rem);
   margin-inline: auto;
   min-width: 0;
@@ -22,13 +23,14 @@
 .crossword-grid {
   /* Scale cell typography from the actual board, not the viewport. */
   container-type: inline-size;
-  width: min(100%, 26rem);
+  width: min(100%, var(--crossword-preferred-board, 26rem),
+    calc(var(--grid-room) * var(--crossword-aspect)));
+  min-width: var(--crossword-min-board, 0px);
   margin-inline: auto;
   box-sizing: border-box;
   display: grid;
   grid-template-columns: repeat(var(--crossword-columns), minmax(0, 1fr));
-  gap: 1px;
-  padding: 1px;
+  padding: 0 1px 1px 0;
   background: #334155;
   border-radius: 0.4rem;
   overflow: hidden;
@@ -41,6 +43,10 @@
 
 .crossword-block,
 .crossword-cell {
+  /* These children resolve cqi against the grid, excluding the clue column. */
+  box-sizing: border-box;
+  border: solid #334155;
+  border-width: clamp(1px, 0.2cqi, 2px) 0 0 clamp(1px, 0.2cqi, 2px);
   aspect-ratio: 1;
   min-width: 0;
 }
@@ -53,14 +59,13 @@
   position: relative;
   display: grid;
   place-items: center;
-  border: 0;
   border-radius: 0;
   padding: 0;
   background: #f1f5f9;
   color: #0f172a;
-  font-size: min(clamp(1.3rem, 6vw, 2.5rem), calc(55cqw / var(--crossword-columns)));
+  font-size: min(6rem, calc(50cqw / var(--crossword-columns)));
   line-height: 1;
-  font-weight: 750;
+  font-weight: 600;
   cursor: pointer;
   touch-action: manipulation;
 }
@@ -100,7 +105,7 @@
   position: absolute;
   top: min(0.24rem, calc(6cqw / var(--crossword-columns)));
   left: min(0.25rem, calc(6cqw / var(--crossword-columns)));
-  font-size: min(clamp(0.64rem, 2.6vw, 0.8rem), calc(20cqw / var(--crossword-columns)));
+  font-size: min(1.5rem, calc(20cqw / var(--crossword-columns)));
   font-weight: 650;
   pointer-events: none;
   z-index: 1;
@@ -324,100 +329,62 @@
 
 .crossword-action-column .alphabetic-keypad { margin-block: 0.35rem; }
 
-
-/* A short landscape touch surface places the action lane beside the grid.
-   Compact portrait layouts keep the clue navigator below the board. */
-@media (max-height: 48rem) and (max-width: 700px),
-       (max-height: 48rem) and (any-pointer: coarse),
-       (max-height: 48rem) and (hover: none),
-       (max-height: 48rem) and (pointer: none) {
-  .crossword-grid { width: min(100%, 26rem, max(12rem, calc((100dvh - 20rem) * var(--crossword-aspect)))); }
-  @container (min-width: 32rem) {
-    .crossword-play {
-      grid-template-columns: minmax(12rem, min(26rem, 42%)) minmax(0, 1fr);
-    }
-    .crossword-grid { width: min(100%, 26rem, max(12rem, calc((100dvh - 8rem) * var(--crossword-aspect)))); }
-  }
-}
-
-@media (max-height: 48rem) and (min-width: 701px) and (pointer: fine) and (hover: hover) and (not (any-pointer: coarse)) {
-  .crossword-grid {
-    width: min(100%, 26rem, max(14rem, calc((100dvh - 15rem) * var(--crossword-aspect))));
-  }
-}
-
-/* The same solving surface scales beyond the compact formats. Keep a usable
-   cell size when the available viewport cannot show the entire board. */
+/* Large puzzles can scroll once cells reach their minimum usable size. */
 .crossword-play.large {
   --crossword-min-board: calc(1.875rem * var(--crossword-columns));
   --crossword-preferred-board: calc(2.75rem * var(--crossword-columns));
 }
-.crossword-play.large .crossword-board-column {
+
+.crossword-play.large .crossword-board-column,
+.crossword-workspace.is-immersive .crossword-board-column {
   width: 100%;
 }
+
 .crossword-play.large .crossword-board-viewport {
   box-sizing: border-box;
   width: 100%;
-  max-height: max(12rem, calc(100dvh - 15rem));
+  max-height: var(--grid-room);
   padding: 3px;
   overflow: auto;
   scrollbar-width: thin;
 }
-.crossword-play.large .crossword-grid {
-  width: min(100%, 42rem, var(--crossword-preferred-board),
-    max(var(--crossword-min-board), calc((100dvh - 15rem) * var(--crossword-aspect))));
-  min-width: var(--crossword-min-board);
-}
+
 .crossword-play.large .crossword-action-column {
   width: min(100%, 30rem);
 }
+
+.crossword-workspace.is-immersive {
+  --play-column-max: 100%;
+}
+
+.crossword-workspace.is-immersive .crossword-play {
+  --crossword-preferred-board: 100%;
+}
+
+/* On short touch screens leave space beside the puzzle for the keyboard. */
 @media (max-height: 48rem) and (max-width: 700px),
        (max-height: 48rem) and (any-pointer: coarse),
        (max-height: 48rem) and (hover: none),
        (max-height: 48rem) and (pointer: none) {
-  .crossword-play.large .crossword-board-viewport {
-    max-height: max(12rem, calc(100dvh - 20rem));
-  }
   @container (min-width: 32rem) {
+    .crossword-play {
+      grid-template-columns: minmax(12rem, min(26rem, 42%)) minmax(0, 1fr);
+    }
     .crossword-play.large {
       grid-template-columns: minmax(0, 52%) minmax(0, 1fr);
     }
-    .crossword-play.large .crossword-board-viewport {
-      max-height: max(12rem, calc(100dvh - 8rem));
-    }
   }
 }
 
-/* Let wide, short windows qualify for the side-by-side layout too. */
-.crossword-workspace.is-immersive {
-  --play-column-max: max(32rem, calc(var(--play-height) * 1.5));
-}
-
-/* Preserve the short-screen split and the large grid's minimum target size. */
-@media (min-height: 49rem) {
-  .crossword-workspace.is-immersive .crossword-board-column {
-    width: 100%;
-  }
-  .crossword-workspace.is-immersive .crossword-grid {
-    width: min(100%, calc((100dvh - 15rem) * var(--crossword-aspect)));
-  }
-}
-
-/* Use the spare width for clues when it buys more board height. */
+/* Keep the measuring column top-aligned, even if the clue wraps. */
 @media (min-aspect-ratio: 4/3) {
   @container (min-width: 60rem) {
     .crossword-workspace.is-immersive .crossword-play {
-      --grid-room: max(12rem, calc(var(--play-height) - 3rem));
-      grid-template-columns: minmax(0, min(calc(100% - 24rem), calc(var(--grid-room) * var(--crossword-aspect)))) 23rem;
+      grid-template-columns: minmax(0, calc(var(--play-height) * var(--crossword-aspect))) 23rem;
       justify-content: center;
-      align-items: center;
     }
-    .crossword-workspace.is-immersive .crossword-board-column,
-    .crossword-workspace.is-immersive .crossword-grid {
-      width: 100%;
-    }
-    .crossword-workspace.is-immersive .crossword-board-viewport {
-      max-height: var(--grid-room);
+    .crossword-workspace.is-immersive .crossword-action-column {
+      align-self: center;
     }
   }
 }

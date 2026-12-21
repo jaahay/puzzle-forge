@@ -103,7 +103,7 @@
 }
 
 /* Give measured boards an independent width before their first observation. */
-:is(.nonogram-workspace, .futoshiki-workspace, .calcudoku-workspace, .image-tile-workspace).is-immersive .workspace-layout-board {
+:is(.nonogram-workspace, .futoshiki-workspace, .calcudoku-workspace).is-immersive .workspace-layout-board {
   width: 100%;
 }
 
