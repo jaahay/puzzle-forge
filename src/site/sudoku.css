@@ -27,7 +27,6 @@ select {
   --sudoku-sum-inset: calc(var(--sudoku-cage-inset) + 2 * var(--sudoku-line));
   position: relative;
   isolation: isolate;
-  container: sudoku-board / inline-size;
   gap: 0;
   width: var(--board-width);
   max-width: 100%;
@@ -64,7 +63,8 @@ select {
   color: #dbeafe;
   background: #0f172a;
   font-size: calc(var(--board-cell-size) * 0.48);
-  font-weight: 800;
+  font-family: system-ui, sans-serif;
+  font-weight: 600;
 }
 
 .grid.sudoku .sudoku-cell-value {
@@ -114,25 +114,9 @@ select {
   font-family: system-ui, sans-serif;
   font-size: clamp(8px, calc(var(--board-cell-size) * 0.24), 1.75rem);
   font-variant-numeric: tabular-nums;
-  font-weight: 700;
+  font-weight: 500;
   line-height: 1;
   pointer-events: none;
-}
-
-/* Large numerals need less emphasis. Keep the compact board's stroke weight. */
-@container sudoku-board (min-width: 32rem) {
-  .grid.sudoku .cell {
-    font-family: system-ui, sans-serif;
-    font-weight: 600;
-  }
-
-  .grid.sudoku .cell.given {
-    font-weight: 700;
-  }
-
-  .grid.sudoku.zero-killer-sudoku .killer-cage-sum {
-    font-weight: 500;
-  }
 }
 
 .grid.sudoku .cell.interactive-cell {
@@ -176,6 +160,7 @@ select {
 }
 
 .grid.sudoku .cell.given {
+  font-weight: 700;
   color: #f8fafc;
   background: #1e293b;
 }
