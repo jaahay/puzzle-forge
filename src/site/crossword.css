@@ -353,8 +353,8 @@
   width: min(100%, 30rem);
 }
 
-.crossword-workspace.is-immersive {
-  --play-column-max: 100%;
+.crossword-workspace.is-immersive .workspace-layout-board {
+  width: 100%;
 }
 
 .crossword-workspace.is-immersive .crossword-play {

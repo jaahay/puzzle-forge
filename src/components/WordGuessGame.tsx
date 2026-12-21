@@ -454,7 +454,7 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
         setAnalysisOpen(event.currentTarget.open);
         if (!event.currentTarget.open) setSuggestedGuess(null);
       }}>
-        <summary>Analysis</summary>
+        <summary data-board-controls>Analysis</summary>
         {submittedRows > 0 ? <ul class="word-guess-letter-reference" aria-label="Letter feedback">
           {Array.from("ABCDEFGHIJKLMNOPQRSTUVWXYZ", letter => {
             const mark = letterMarks[letter];
