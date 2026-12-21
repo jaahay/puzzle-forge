@@ -27,8 +27,7 @@
   box-sizing: border-box;
   display: grid;
   grid-template-columns: repeat(var(--crossword-columns), minmax(0, 1fr));
-  gap: 1px;
-  padding: 1px;
+  padding: 0 1px 1px 0;
   background: #334155;
   border-radius: 0.4rem;
   overflow: hidden;
@@ -41,6 +40,10 @@
 
 .crossword-block,
 .crossword-cell {
+  /* These children resolve cqi against the grid, excluding the clue column. */
+  box-sizing: border-box;
+  border: solid #334155;
+  border-width: clamp(1px, 0.2cqi, 2px) 0 0 clamp(1px, 0.2cqi, 2px);
   aspect-ratio: 1;
   min-width: 0;
 }
@@ -53,14 +56,13 @@
   position: relative;
   display: grid;
   place-items: center;
-  border: 0;
   border-radius: 0;
   padding: 0;
   background: #f1f5f9;
   color: #0f172a;
-  font-size: min(clamp(1.3rem, 6vw, 2.5rem), calc(55cqw / var(--crossword-columns)));
+  font-size: min(6rem, calc(50cqw / var(--crossword-columns)));
   line-height: 1;
-  font-weight: 750;
+  font-weight: 600;
   cursor: pointer;
   touch-action: manipulation;
 }
@@ -100,7 +102,7 @@
   position: absolute;
   top: min(0.24rem, calc(6cqw / var(--crossword-columns)));
   left: min(0.25rem, calc(6cqw / var(--crossword-columns)));
-  font-size: min(clamp(0.64rem, 2.6vw, 0.8rem), calc(20cqw / var(--crossword-columns)));
+  font-size: min(1.5rem, calc(20cqw / var(--crossword-columns)));
   font-weight: 650;
   pointer-events: none;
   z-index: 1;
