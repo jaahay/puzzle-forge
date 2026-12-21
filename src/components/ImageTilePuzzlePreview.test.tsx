@@ -82,6 +82,7 @@ describe("ImageTilePuzzlePreview layout", () => {
   it("falls back to the responsive width cap until the play surface is measured", () => {
     expect(getImageTileBoardStyle(4, 4).width).toBe("min(100%, 42rem)");
     expect(imageTilePreviewSource).toContain('class="image-tile-board-viewport"');
+    expect(imageTileCss).toMatch(/\.image-tile-workspace \.workspace-layout-board\s*\{[^}]*width:\s*100%;/);
     expect(imageTileCss).toMatch(/\.image-tile-board-viewport\s*\{[^}]*width:\s*100%;/);
   });
 

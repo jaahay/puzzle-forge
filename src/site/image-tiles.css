@@ -1,4 +1,9 @@
-.image-tile-workspace .workspace-layout-board,
+/* The measured column must not shrink to the intrinsic width of the tools. */
+.image-tile-workspace .workspace-layout-board {
+  width: 100%;
+  min-width: 0;
+}
+
 .image-tile-puzzle-panel,
 .image-tile-preview {
   min-width: 0;
