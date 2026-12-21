@@ -120,8 +120,17 @@ describe("universal workspace display composition", () => {
     const keypad = read("../site/alphabetic-keypad.css");
     expect(keypad).toContain("@media (any-pointer: coarse)");
     expect(keypad).toContain(".alphabetic-keypad { display: grid; }");
-    expect(wordGuess).toContain("--word-guess-input-reserve: 16rem;");
-    expect(read("./WordGuessGame.tsx")).toContain('"--word-guess-rows": puzzle.height');
+    const game = read("./WordGuessGame.tsx");
+    expect(game).toContain('"--word-guess-rows": puzzle.height');
+    for (const [component, style, room] of [
+      [game, wordGuess, "--word-guess-room"],
+      [crosswordBoard, crossword, "--crossword-room"],
+    ] as const) {
+      expect(component).toContain("usePuzzleViewportSize<HTMLDivElement>()");
+      expect(component).toContain("data-board-controls");
+      expect(component).toContain(`"${room}": blockSize`);
+      expect(style).toContain(`var(${room},`);
+    }
     expect(read("../site/numeric-grid.css")).toContain(".futoshiki-workspace .numeric-grid-digit-pad");
   });
 

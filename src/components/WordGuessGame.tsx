@@ -1,3 +1,4 @@
+import { usePuzzleViewportSize } from "./usePuzzleViewportSize";
 import type { JSX } from "preact";
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import { failedTerminalState, playingTerminalState, solvedTerminalState, type PuzzleTerminalState } from "../app/puzzleTerminalState";
@@ -246,7 +247,7 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
     setStatus(won ? "won" : lost ? "lost" : "playing");
   };
 
-  const boardShell = useRef<HTMLDivElement>(null);
+  const { ref: boardShell, blockSize } = usePuzzleViewportSize<HTMLDivElement>();
   const focusBoard = () => {
     if (status === "playing" && !disabled && dictionaryReady && !isPuzzleModalOpen()) boardShell.current?.focus({ preventScroll: true });
   };
@@ -369,6 +370,7 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
         style={{
           "--word-guess-columns": puzzle.width,
           "--word-guess-rows": puzzle.height,
+          "--word-guess-room": blockSize ? `${blockSize}px` : undefined,
           "--word-guess-ideal-width": `${puzzle.width * 3.85}rem`,
         } as JSX.CSSProperties}
       >
@@ -402,65 +404,66 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
         </div>
       </div>
 
-      {status === "playing" ? <ul class="word-guess-letter-reference" aria-label="Letter feedback">
-        {Array.from("ABCDEFGHIJKLMNOPQRSTUVWXYZ", letter => {
-          const mark = letterMarks[letter];
-          return <li class={mark ?? "untested"} key={letter}>
-            <span aria-hidden="true">{letter}</span>
-            <span class="sr-only">{letter}, {mark ?? "untested"}</span>
-          </li>;
-        })}
-      </ul> : null}
+      <div class="word-guess-controls" data-board-controls>
+        {status === "playing" ? <AlphabeticKeypad label="Word Guess on-screen keyboard" marks={letterMarks}
+          disabled={disabled || !dictionaryReady}
+          leadingAction={{ label: "Submit", key: "Enter" }}
+          onKey={(key, retainFocus) => {
+            if (!retainFocus) focusBoard();
+            if (key === "Enter") submitGuess();
+            else if (key === "Backspace") backspace();
+            else inputLetter(key);
+          }} /> : null}
+        {status === "playing" ? <p class="sr-only" role="status">Current guess: {rowGuesses[activeRow]?.split("").join(" ") || "empty"}</p> : null}
 
-      {status === "playing" ? <AlphabeticKeypad label="Word Guess on-screen keyboard" marks={letterMarks}
-        disabled={disabled || !dictionaryReady}
-        leadingAction={{ label: "Submit", key: "Enter" }}
-        onKey={(key, retainFocus) => {
-          if (!retainFocus) focusBoard();
-          if (key === "Enter") submitGuess();
-          else if (key === "Backspace") backspace();
-          else inputLetter(key);
-        }} /> : null}
-      {status === "playing" ? <p class="sr-only" role="status">Current guess: {rowGuesses[activeRow]?.split("").join(" ") || "empty"}</p> : null}
+        {terminalState.kind !== "playing" ? (
+          <PuzzleTerminalDock
+            state={terminalState}
+            label={actionPresentation.terminalLabel ?? message}
+            ariaLabel={status === "won" ? "Word Guess solved" : "Word Guess finished"}
+            announce={false}
+            disabled={disabled}
+            onReset={resetGame}
+            resetLabel={actionPresentation.resetLabel}
+            onNextPuzzle={onNewPuzzle}
+            shareResult={Boolean(shareReport)}
+          />
+        ) : (
+          <div class="word-guess-actions">
+            <button class="word-guess-submit" type="button" onClick={() => { focusBoard(); submitGuess(); }} disabled={disabled || !dictionaryReady}>
+              Submit
+            </button>
+            <button class="gameplay-secondary-action" type="button" onClick={resetGame} disabled={disabled || incompatibleAnswer}>
+              {actionPresentation.resetLabel}
+            </button>
+          </div>
+        )}
 
-      {terminalState.kind !== "playing" ? (
-        <PuzzleTerminalDock
-          state={terminalState}
-          label={actionPresentation.terminalLabel ?? message}
-          ariaLabel={status === "won" ? "Word Guess solved" : "Word Guess finished"}
-          announce={false}
-          disabled={disabled}
-          onReset={resetGame}
-          resetLabel={actionPresentation.resetLabel}
-          onNextPuzzle={onNewPuzzle}
-          shareResult={Boolean(shareReport)}
-        />
-      ) : (
-        <div class="word-guess-actions">
-          <button class="word-guess-submit" type="button" onClick={() => { focusBoard(); submitGuess(); }} disabled={disabled || !dictionaryReady}>
-            Submit
-          </button>
-          <button class="gameplay-secondary-action" type="button" onClick={resetGame} disabled={disabled || incompatibleAnswer}>
-            {actionPresentation.resetLabel}
-          </button>
-        </div>
-      )}
-
-      {status === "playing" ? <div class="word-guess-play-options">
-        <label class="word-guess-consistency-option">
-          <input type="checkbox" checked={requireConsistentGuesses} onChange={(event) => {
-            setRequireConsistentGuesses(event.currentTarget.checked);
-            setRejection(null);
-          }} disabled={disabled || !dictionaryReady} />
-          <span>Require consistent guesses</span>
-        </label>
-      </div> : null}
+        {status === "playing" ? <div class="word-guess-play-options">
+          <label class="word-guess-consistency-option">
+            <input type="checkbox" checked={requireConsistentGuesses} onChange={(event) => {
+              setRequireConsistentGuesses(event.currentTarget.checked);
+              setRejection(null);
+            }} disabled={disabled || !dictionaryReady} />
+            <span>Require consistent guesses</span>
+          </label>
+        </div> : null}
+      </div>
 
       {wordBank ? <details class="word-guess-analysis-details" open={analysisOpen} onToggle={event => {
         setAnalysisOpen(event.currentTarget.open);
         if (!event.currentTarget.open) setSuggestedGuess(null);
       }}>
-        <summary>Analysis</summary>
+        <summary data-board-controls>Analysis</summary>
+        {submittedRows > 0 ? <ul class="word-guess-letter-reference" aria-label="Letter feedback">
+          {Array.from("ABCDEFGHIJKLMNOPQRSTUVWXYZ", letter => {
+            const mark = letterMarks[letter];
+            return <li class={mark ?? "untested"} key={letter}>
+              <span aria-hidden="true">{letter}</span>
+              <span class="sr-only">{letter}, {mark ?? "untested"}</span>
+            </li>;
+          })}
+        </ul> : null}
         {analysis ? <>
         <div class="word-guess-analysis-header">
           <div>

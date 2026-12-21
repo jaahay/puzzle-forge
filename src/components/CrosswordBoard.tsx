@@ -1,3 +1,4 @@
+import { usePuzzleViewportSize } from "./usePuzzleViewportSize";
 import type { ComponentChildren, JSX } from "preact";
 import { useEffect, useId, useLayoutEffect, useRef, useState } from "preact/hooks";
 import type { CrosswordBoard as Board, CrosswordDirection } from "../games/crossword/model";
@@ -63,6 +64,7 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
     setStored(current => current.identity === identity ? current : { identity, selection: initialCrosswordSelection(board) });
   }, [identity, board]);
   const grid = useRef<HTMLDivElement>(null);
+  const { ref: boardColumn, blockSize } = usePuzzleViewportSize<HTMLDivElement>();
   const gridViewport = useRef<HTMLDivElement>(null);
   const clueNavigator = useRef<HTMLDivElement>(null);
   const clueList = useRef<HTMLElement>(null);
@@ -275,7 +277,8 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
   return (
     <section class="crossword-surface" aria-label="Crossword">
       <div class={`crossword-play${large ? " large" : ""}`} style={{ "--crossword-columns": board.width, "--crossword-aspect": board.width / board.height } as JSX.CSSProperties}>
-      <div class="crossword-board-column">
+      <div class="crossword-board-column" ref={boardColumn}
+        style={{ "--crossword-room": blockSize ? `${blockSize}px` : undefined } as JSX.CSSProperties}>
         <div class="crossword-board-viewport" ref={gridViewport}>
         <div class="crossword-grid" ref={grid} tabIndex={-1} role="group" aria-label="Crossword letter cells"
           aria-describedby={helpId} data-workspace-play-focus onKeyDown={onGridKeyDown}>
@@ -310,7 +313,7 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
         {crossing && <span id={`${clueId}-crossing`} class="sr-only">{crossing.number} {directionLabel(crossing.direction)}: {crossing.clue}</span>}
         <p id={helpId} class="sr-only">Type letters or use the on-screen keyboard to fill the active clue, even before selecting a cell. Filling an empty cell skips existing letters; replacing a letter moves one cell forward. Arrow keys move within the active answer; a perpendicular arrow changes direction without moving. Space changes direction. Enter and Shift+Enter select the next and previous clues. Backspace clears a letter. Choose a clue to change the active entry. Tab moves to the next control.</p>
       </div>
-      <div class="crossword-action-column">
+      <div class="crossword-action-column" data-board-controls>
         {entry ? <div class="crossword-clue-navigator" ref={clueNavigator} role="group" aria-label="Clue navigation" onKeyDown={onNavigatorKeyDown}>
           <div class="crossword-clue-heading">
             <button type="button" class="crossword-clue-step" aria-label="Previous clue" title="Previous clue"
