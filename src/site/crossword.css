@@ -27,10 +27,7 @@
   box-sizing: border-box;
   display: grid;
   grid-template-columns: repeat(var(--crossword-columns), minmax(0, 1fr));
-  /* Increase separator contrast on larger play surfaces. */
-  --crossword-line: clamp(1px, 0.18cqi, 2px);
-  gap: var(--crossword-line);
-  padding: var(--crossword-line);
+  padding: 0 1px 1px 0;
   background: #334155;
   border-radius: 0.4rem;
   overflow: hidden;
@@ -43,6 +40,10 @@
 
 .crossword-block,
 .crossword-cell {
+  /* These children resolve cqi against the grid, excluding the clue column. */
+  box-sizing: border-box;
+  border: solid #334155;
+  border-width: clamp(1px, 0.2cqi, 2px) 0 0 clamp(1px, 0.2cqi, 2px);
   aspect-ratio: 1;
   min-width: 0;
 }
@@ -55,7 +56,6 @@
   position: relative;
   display: grid;
   place-items: center;
-  border: 0;
   border-radius: 0;
   padding: 0;
   background: #f1f5f9;
