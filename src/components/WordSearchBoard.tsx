@@ -201,18 +201,20 @@ export const WordSearchBoard = ({ controls, resetVersion, ...props }: Props) => 
     <section class="word-search-play" aria-label="Word Search">
       <div class="word-search-board-column" ref={ref} style={{ "--search-room": blockSize ? `${blockSize}px` : "100%" }}>
         <WordSearchBoardSurface key={`${board.checksum}:${resetVersion ?? 0}`} {...props} found={found} />
-        {controls}
       </div>
-      <aside data-board-controls class="word-search-word-list" aria-label="Words to find">
-        <ul>
-          {board.targets.map(target => (
-            <li key={target.word} class={found.has(target.word) ? "found" : undefined}>
-              <span>{target.word}</span>
-              {found.has(target.word) ? <span class="sr-only"> (found)</span> : null}
-            </li>
-          ))}
-        </ul>
-      </aside>
+      <div class="word-search-footer" data-board-controls>
+        {controls}
+        <aside class="word-search-word-list" aria-label="Words to find">
+          <ul>
+            {board.targets.map(target => (
+              <li key={target.word} class={found.has(target.word) ? "found" : undefined}>
+                <span>{target.word}</span>
+                {found.has(target.word) ? <span class="sr-only"> (found)</span> : null}
+              </li>
+            ))}
+          </ul>
+        </aside>
+      </div>
     </section>
   );
 };

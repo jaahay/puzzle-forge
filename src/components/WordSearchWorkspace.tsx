@@ -43,7 +43,7 @@ export const WordSearchWorkspace = ({
     onLoadSeed={onLoadSeed}
   />;
   const controls = board && progress ? (
-    <div data-board-controls class="completion-control-stage word-search-controls" data-phase={completion.phase}>
+    <div class="completion-control-stage word-search-controls" data-phase={completion.phase}>
       <div class="completion-control-layer completion-control-playing word-search-playing-controls" inert={solved} aria-hidden={solved || undefined}>
         <div class="word-search-count" aria-live="polite" aria-atomic="true">
           <strong>{progress.found.length} / {board.targets.length}</strong><span> found</span>

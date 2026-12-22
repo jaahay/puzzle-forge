@@ -143,6 +143,11 @@
     align-content: start;
   }
 
+  /* A rectangular field can use the full track remaining beside the rail. */
+  .minesweeper-workspace.is-immersive:has(> .workspace-layout-gameplay) {
+    grid-template-columns: minmax(0, 1fr) clamp(11rem, 28%, 15rem);
+  }
+
   .peg-solitaire-workspace.is-immersive .peg-solitaire-panel {
     padding: .25rem;
     align-self: start;

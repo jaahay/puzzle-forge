@@ -29,6 +29,12 @@
   min-width: 0;
 }
 
+.word-search-footer {
+  display: grid;
+  gap: .65rem;
+  min-width: 0;
+}
+
 .word-search-board-column {
   min-width: 0;
 }
@@ -142,7 +148,7 @@
 
 .word-search-controls {
   width: min(100%, 36rem);
-  margin: 0.25rem auto 0;
+  margin: 0 auto;
 }
 
 .word-search-playing-controls {
@@ -180,4 +186,26 @@
 
 @keyframes word-search-complete {
   50% { stroke: #4c997e; }
+}
+
+/* Let the list use the landscape width without moving the board off center. */
+@media (min-width: 40rem) and (max-height: 32rem) {
+  .word-search-workspace.is-immersive .workspace-layout-board {
+    width: min(100%, 60rem);
+  }
+
+  .word-search-workspace.is-immersive .word-search-footer:not(:has([data-phase="celebrating"], [data-phase="completed"])) {
+    grid-template-columns: 12rem minmax(0, 1fr);
+    align-items: center;
+  }
+
+  .word-search-workspace.is-immersive .word-search-controls:not([data-phase="celebrating"], [data-phase="completed"]) .completion-control-solved {
+    display: none;
+  }
+
+  .word-search-workspace.is-immersive .word-search-word-list ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
 }
