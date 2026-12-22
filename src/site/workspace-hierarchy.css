@@ -636,3 +636,16 @@
     justify-self: end;
   }
 }
+
+/* Use the space around the board before sacrificing room for cage sums. */
+@media (max-height: 30rem) and (orientation: landscape) {
+  .app-shell:has(.sudoku-workspace:not(.is-immersive)) {
+    padding-block-start: max(.25rem, env(safe-area-inset-top));
+  }
+
+  .sudoku-workspace:not(.is-immersive),
+  .sudoku-play-controls .gameplay-active-controls,
+  .sudoku-play-controls .numeric-grid-digit-pad {
+    gap: .25rem;
+  }
+}
