@@ -69,7 +69,7 @@
   font-weight: 600;
   line-height: 1;
 }
-.calcudoku-controls { display: grid; justify-items: center; gap: .4rem; width: min(100%, 26rem); }
+.calcudoku-controls { display: grid; justify-items: center; gap: .4rem; width: min(100%, var(--numeric-board-width, 42rem)); }
 .calcudoku-entry-options { display: flex; gap: .4rem; }
 .calcudoku-controls .numeric-grid-digit-pad { width: 100%; grid-template-columns: repeat(4,minmax(0, 1fr)); margin: 0; }
 @media (any-pointer: coarse) { .calcudoku-controls .numeric-grid-digit-pad { display: grid; } }
@@ -104,13 +104,21 @@
   line-height: 1.35;
   min-height: calc(2.7em + 1.5rem + 2px);
 }
+.calcudoku-controls .numeric-grid-erase-button:nth-child(4n + 1) {
+  grid-column: 1 / -1;
+}
+
 @media (max-height: 48rem) and (min-aspect-ratio: 4 / 3) {
   @container (min-width: 38rem) {
     .calcudoku-composition {
       grid-template-columns: minmax(0, 1fr) minmax(11rem, 14rem);
       align-items: start;
     }
-    .calcudoku-controls { width: 100%; }
+    .calcudoku-controls { width: 100%; align-self: center; }
+    .calcudoku-controls .numeric-grid-erase-button:nth-child(4n + 1) { grid-column: auto; }
+    .calcudoku-controls .numeric-grid-erase-button:nth-child(3n + 1) {
+      grid-column: 1 / -1;
+    }
     .calcudoku-controls .numeric-grid-digit-pad { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .calcudoku-controls .grid-validation-message { min-height: calc(4.05em + 1.5rem + 2px); }
   }

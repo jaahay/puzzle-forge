@@ -259,7 +259,7 @@ export const GridPuzzlePreview = ({
 
   if (isNumericGridPuzzle) {
     return (
-      <BoardViewport kind="square-grid" columns={puzzle.width} rows={puzzle.height}>
+      <BoardViewport kind="square-grid" minimumCellSize={isSudoku ? 24 : undefined} columns={puzzle.width} rows={puzzle.height}>
         {grid}
       </BoardViewport>
     );

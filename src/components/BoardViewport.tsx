@@ -1,5 +1,5 @@
 import type { ComponentChildren, JSX } from "preact";
-import { useMemo } from "preact/hooks";
+import { useLayoutEffect, useMemo } from "preact/hooks";
 import { usePuzzleViewportSize } from "./usePuzzleViewportSize";
 
 export type BoardViewportKind = "square-grid" | "nonogram";
@@ -150,6 +150,16 @@ export const BoardViewport = ({ kind, columns, rows, minimumCellSize, rowClueSlo
       }),
     [isExpanded, availableBlockSize, availableInlineSize, columnClueSlots, columns, kind, minimumCellSize, rowClueSlots, rows],
   );
+  // Sibling controls follow the fitted board. Keep the measurement column
+  // independent so a previous fit never caps the next resize.
+  useLayoutEffect(() => {
+    if (kind !== "square-grid") return;
+    const surface = viewportRef.current?.closest<HTMLElement>(".workspace-layout-play-surface");
+    if (!surface) return;
+    surface.style.setProperty("--numeric-board-width", `${metrics.boardWidth}px`);
+    return () => { surface.style.removeProperty("--numeric-board-width"); };
+  }, [kind, metrics.boardWidth, viewportRef]);
+
   const viewportStyle = {
     "--board-columns": String(safeColumns),
     "--board-rows": String(safeRows),

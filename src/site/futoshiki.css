@@ -151,18 +151,22 @@
   justify-items: center;
 }
 .futoshiki-controls {
-  width: min(100%, 42rem);
+  width: min(100%, var(--numeric-board-width, 42rem));
   min-width: 0;
   display: grid;
   justify-items: center;
   gap: 0.5rem;
 }
 .futoshiki-controls .numeric-grid-digit-pad {
-  width: min(100%, 22rem);
+  width: 100%;
 }
 .futoshiki-workspace .workspace-layout-play-surface {
   container-type: inline-size;
 }
+.futoshiki-controls .numeric-grid-erase-button:nth-child(5n + 1) {
+  grid-column: 1 / -1;
+}
+
 @media (max-height: 48rem) and (any-pointer: coarse) {
   @container (min-width: 40rem) {
     .futoshiki-composition {
@@ -170,7 +174,12 @@
       align-items: start;
     }
     .futoshiki-controls {
+      align-self: center;
       width: 100%;
+    }
+    .futoshiki-controls .numeric-grid-erase-button:nth-child(5n + 1) { grid-column: auto; }
+    .futoshiki-controls .numeric-grid-erase-button:nth-child(3n + 1) {
+      grid-column: 1 / -1;
     }
     .futoshiki-controls .numeric-grid-digit-pad {
       width: 100%;
