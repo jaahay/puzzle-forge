@@ -42,7 +42,13 @@
 .slitherlink-edge.is-incorrect::before { background: #fca5a5; }
 .slitherlink-board.is-solved .slitherlink-edge.is-line::before { background: #86efac; }
 .slitherlink-edge:focus-visible { z-index: 3; outline: 2px solid #f8fafc; outline-offset: 0; }
-@media (hover: hover) { .slitherlink-edge:not([aria-disabled="true"]):hover { background: #334155; } }
+@media (hover: hover) {
+  .slitherlink-edge:not([aria-disabled="true"]):hover::before {
+    background: #bae6fd;
+    opacity: 1;
+    box-shadow: 0 0 0 0.5px #bae6fd;
+  }
+}
 .slitherlink-edge[aria-disabled="true"] { cursor: default; }
 .slitherlink-actions { display: flex; align-items: center; justify-content: center; gap: .5rem; flex-wrap: wrap; }
 .slitherlink-actions .puzzle-actions { width: auto; padding: 0; }

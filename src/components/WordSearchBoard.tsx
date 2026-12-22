@@ -198,8 +198,8 @@ export const WordSearchBoard = ({ controls, resetVersion, ...props }: Props) => 
   const found = new Set(progress.found);
   const { ref, blockSize } = usePuzzleViewportSize<HTMLDivElement>();
   return (
-    <section class="word-search-play" aria-label="Word Search">
-      <div class="word-search-board-column" ref={ref} style={{ "--search-room": blockSize ? `${blockSize}px` : "100%" }}>
+    <section class="word-search-play" aria-label="Word Search" style={{ "--search-room": blockSize ? `${Math.max(224, blockSize)}px` : "100%" }}>
+      <div class="word-search-board-column" ref={ref}>
         <WordSearchBoardSurface key={`${board.checksum}:${resetVersion ?? 0}`} {...props} found={found} />
       </div>
       <div class="word-search-footer" data-board-controls>

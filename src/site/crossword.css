@@ -388,3 +388,40 @@
     }
   }
 }
+
+/* Share the same selectable clue groups with the compact popover. */
+@media (min-aspect-ratio: 4/3) and (min-height: 40rem) and (hover: hover) and (pointer: fine) and (not (any-pointer: coarse)) {
+  @container (min-width: 52rem) {
+    .crossword-play,
+    .crossword-workspace.is-immersive .crossword-play {
+      --inline-clues: 1;
+      grid-template-columns: minmax(0, var(--crossword-preferred-board, 26rem)) minmax(23rem, 30rem);
+      justify-content: center;
+    }
+    .crossword-workspace.is-immersive .crossword-play {
+      grid-template-columns: minmax(0, calc(var(--play-height) * var(--crossword-aspect))) clamp(23rem, 28cqw, 32rem);
+    }
+    .crossword-play .crossword-action-column,
+    .crossword-workspace.is-immersive .crossword-action-column {
+      width: 100%;
+      display: grid;
+      align-self: stretch;
+      grid-template-rows: minmax(0, 1fr) auto auto;
+      contain: size;
+      min-height: 0;
+    }
+    .crossword-action-column .crossword-clue-list:not([popover]) {
+      position: static;
+      display: grid;
+      grid-template-rows: minmax(0, 1fr);
+      min-height: 0;
+      max-height: none;
+      width: 100%;
+      padding: 0;
+      margin: 0;
+      border: none;
+      background: transparent;
+      box-shadow: none;
+    }
+  }
+}

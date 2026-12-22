@@ -649,3 +649,12 @@
     gap: .25rem;
   }
 }
+
+.puzzle-workspace-layout .workspace-layout-crown {
+  justify-self: start;
+  width: 100%;
+}
+
+.puzzle-workspace-layout .workspace-layout-crown .current-puzzle-header {
+  width: 100%;
+}

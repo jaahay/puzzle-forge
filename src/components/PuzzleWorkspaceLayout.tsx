@@ -211,6 +211,47 @@ export const PuzzleWorkspaceLayout = ({
     };
   }, [isExpanded]);
 
+  // Align the crown to the rendered board, including controls only when
+  // they occupy a separate column. Never feed this width back into board fit.
+  useEffect(() => {
+    const workspace = workspaceRef.current;
+    const crownRow = workspace?.querySelector<HTMLElement>(".workspace-layout-crown");
+    const surface = workspace?.querySelector<HTMLElement>(".workspace-layout-play-surface");
+    const game = surface?.querySelector<HTMLElement>([
+      ".board-viewport-inner", ".crossword-grid", ".word-search-board",
+      ".word-guess-board-shell", ".cards-layout", ".image-tile-board-frame",
+      ".minesweeper-grid-scroll", ".slitherlink-scroll", ".peg-board",
+      ".logic-grid-panel", ".jigsaw-workbench",
+    ].join(","));
+    if (!workspace || !crownRow || !surface || !game || typeof ResizeObserver === "undefined") return;
+    const controls = Array.from(workspace.querySelectorAll<HTMLElement>("[data-board-controls]"));
+    const measure = () => {
+      const area = surface.getBoundingClientRect();
+      const rect = game.getBoundingClientRect();
+      const origin = workspace.getBoundingClientRect().left + parseFloat(getComputedStyle(workspace).paddingLeft);
+      let left = Math.max(area.left, rect.left);
+      let right = Math.min(area.right, rect.right);
+      for (const control of controls) {
+        const lane = control.getBoundingClientRect();
+        if (lane.width && lane.height && (lane.left >= right || lane.right <= left)) {
+          left = Math.min(left, lane.left);
+          right = Math.max(right, lane.right);
+        }
+      }
+      if (right <= left) return;
+      crownRow.style.width = `${Math.round(right - left)}px`;
+      crownRow.style.marginInlineStart = `${Math.max(0, Math.round(left - origin))}px`;
+    };
+    const observer = new ResizeObserver(measure);
+    for (const target of [game, surface, crownRow, ...controls]) observer.observe(target);
+    measure();
+    return () => {
+      observer.disconnect();
+      crownRow.style.width = "";
+      crownRow.style.marginInlineStart = "";
+    };
+  }, [board, play, isExpanded, isBrowserFullscreen]);
+
   // Keep scroll-to-focus clear of the actual sticky crown, including wrapped controls.
   useEffect(() => {
     const workspace = workspaceRef.current;

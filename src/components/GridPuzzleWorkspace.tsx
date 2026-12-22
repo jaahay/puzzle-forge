@@ -204,6 +204,12 @@ export const GridPuzzleWorkspace = ({
 
   const gameplay = puzzle?.kind === "grid" && !isWordGuess ? (
     <div class="gameplay-control-stack">
+      {isNonogram && gridCells && !isSolved ? (
+        <div class="nonogram-mark-mode" role="group" aria-label="Nonogram cell marking">
+          <button type="button" aria-pressed={nonogramMarkMode === "fill"} onClick={() => setNonogramMarkMode("fill")} disabled={isGenerating || isSolved}>Fill</button>
+          <button type="button" aria-pressed={nonogramMarkMode === "cross"} onClick={() => setNonogramMarkMode("cross")} disabled={isGenerating || isSolved} aria-label="Empty × (mark cells empty)">Empty ×</button>
+        </div>
+      ) : null}
       {isSolved ? (
         <PuzzleTerminalDock
           state={solvedTerminalState}
@@ -230,12 +236,6 @@ export const GridPuzzleWorkspace = ({
       aria-label="Generated puzzle preview"
       inert={isGenerating}
     >
-      {isNonogram && gridCells ? (
-        <div class="nonogram-mark-mode" role="group" aria-label="Nonogram cell marking">
-          <button type="button" aria-pressed={nonogramMarkMode === "fill"} onClick={() => setNonogramMarkMode("fill")} disabled={isGenerating || isSolved}>Fill</button>
-          <button type="button" aria-pressed={nonogramMarkMode === "cross"} onClick={() => setNonogramMarkMode("cross")} disabled={isGenerating || isSolved} aria-label="Empty × (mark cells empty)">Empty ×</button>
-        </div>
-      ) : null}
       {puzzle.puzzleId === "word-guess" && gridCells ? (
         <WordGuessGame
           puzzle={puzzle}

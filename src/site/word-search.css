@@ -30,6 +30,8 @@
 }
 
 .word-search-footer {
+  width: min(100%, var(--search-room, 36rem));
+  justify-self: center;
   display: grid;
   gap: .65rem;
   min-width: 0;
@@ -136,6 +138,7 @@
 
 .word-search-word-list li {
   min-width: 0;
+  text-align: center;
   font-size: 0.85rem;
   font-weight: 650;
   overflow-wrap: anywhere;
@@ -193,6 +196,8 @@
   .word-search-workspace.is-immersive .workspace-layout-board {
     width: min(100%, 60rem);
   }
+
+  .word-search-workspace.is-immersive .word-search-footer { width: 100%; }
 
   .word-search-workspace.is-immersive .word-search-footer:not(:has([data-phase="celebrating"], [data-phase="completed"])) {
     grid-template-columns: 12rem minmax(0, 1fr);

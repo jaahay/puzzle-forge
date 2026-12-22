@@ -433,8 +433,8 @@
    stock, foundations, and action dock remain independent of stack height.
    Very short windows may still scroll the outer workspace. */
 .solitaire-playing.is-immersive {
-  grid-template-rows: auto minmax(12rem, 1fr) auto;
-  align-content: stretch;
+  grid-template-rows: auto minmax(12rem, max-content) auto;
+  align-content: start;
 }
 
 .solitaire-playing.is-immersive .workspace-layout-play-surface,
@@ -471,4 +471,13 @@
   min-height: 0;
   overflow-y: auto;
   scroll-padding-block: 0.25rem;
+}
+
+/* Reserve the opening deal's depth so shorter stacks don't pull actions up.
+   Taller stacks use their natural height up to the scroll boundary. */
+@media (min-height: 49rem) and (min-width: 701px) {
+  .solitaire-playing.is-immersive .tableau-row {
+    min-height: calc((100cqw - 6 * var(--card-column-gap)) / 7 / .72
+      + 6 * (clamp(.95rem, 2.35cqw, 1.42rem) + .28rem));
+  }
 }
