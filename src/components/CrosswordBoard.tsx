@@ -333,7 +333,7 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
             <strong>Clues</strong>
             <button type="button" class="crossword-clue-close" onClick={closeClues}>Close</button>
           </header>}
-          <div class="crossword-clue-groups">
+          <div class="crossword-clue-groups" onKeyDown={inlineClues ? onNavigatorKeyDown : undefined}>
           {crosswordClueGroups(board).map(({ direction, entries }) => <section key={direction} aria-label={directionLabel(direction)}>
             <h3>{directionLabel(direction)}</h3>
             <ul>
@@ -349,7 +349,7 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
                       if (disabled || isPuzzleModalOpen()) return;
                       const next = selectCrosswordEntry(board, progress, selection, candidate.number, direction);
                       closeClues();
-                      select(next, inlineClues, false);
+                      select(next, false, false);
                       announceClue(next);
                     }}>
                     <strong>{candidate.number}</strong><span>{candidate.clue}{filledEntry && <small class="crossword-clue-filled">Filled</small>}</span>
@@ -387,8 +387,6 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
           : filled && !solved ? "Grid filled — review your answers." : ""}</div>
         {controls}
       </div>
-
-
       </div>
     </section>
   );

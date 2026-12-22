@@ -1,5 +1,5 @@
 import { createContext, type ComponentChildren, type JSX } from "preact";
-import { useContext, useEffect, useRef, useState } from "preact/hooks";
+import { useContext, useEffect, useLayoutEffect, useRef, useState } from "preact/hooks";
 import { isPuzzleModalOpen } from "../interactions/keyboardOwnership";
 
 export type PuzzleWorkspaceDisplayMode = {
@@ -213,7 +213,7 @@ export const PuzzleWorkspaceLayout = ({
 
   // Align the crown to the rendered board, including controls only when
   // they occupy a separate column. Never feed this width back into board fit.
-  useEffect(() => {
+  useLayoutEffect(() => {
     const workspace = workspaceRef.current;
     const crownRow = workspace?.querySelector<HTMLElement>(".workspace-layout-crown");
     const surface = workspace?.querySelector<HTMLElement>(".workspace-layout-play-surface");
