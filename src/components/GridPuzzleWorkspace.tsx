@@ -203,11 +203,11 @@ export const GridPuzzleWorkspace = ({
   );
 
   const gameplay = puzzle?.kind === "grid" && !isWordGuess ? (
-    <div class="gameplay-control-stack">
+    <div class={`gameplay-control-stack${isNonogram && !isSolved ? " nonogram-play-controls" : ""}`}>
       {isNonogram && gridCells && !isSolved ? (
         <div class="nonogram-mark-mode" role="group" aria-label="Nonogram cell marking">
           <button type="button" aria-pressed={nonogramMarkMode === "fill"} onClick={() => setNonogramMarkMode("fill")} disabled={isGenerating || isSolved}>Fill</button>
-          <button type="button" aria-pressed={nonogramMarkMode === "cross"} onClick={() => setNonogramMarkMode("cross")} disabled={isGenerating || isSolved} aria-label="Empty × (mark cells empty)">Empty ×</button>
+          <button type="button" aria-pressed={nonogramMarkMode === "cross"} onClick={() => setNonogramMarkMode("cross")} disabled={isGenerating || isSolved} aria-label="Empty (mark cells empty)">Empty</button>
         </div>
       ) : null}
       {isSolved ? (

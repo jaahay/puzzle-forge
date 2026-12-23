@@ -219,8 +219,8 @@ export const PuzzleWorkspaceLayout = ({
     const surface = workspace?.querySelector<HTMLElement>(".workspace-layout-play-surface");
     const game = surface?.querySelector<HTMLElement>([
       ".board-viewport-inner", ".crossword-grid", ".word-search-board",
-      ".word-guess-board-shell", ".cards-layout", ".image-tile-board-frame",
-      ".minesweeper-grid-scroll", ".slitherlink-scroll", ".peg-board",
+      ".word-guess-game", ".cards-layout", ".image-tile-board-frame",
+      ".minesweeper-grid-scroll", ".slitherlink-board", ".peg-board",
       ".logic-grid-panel", ".jigsaw-workbench",
     ].join(","));
     if (!workspace || !crownRow || !surface || !game || typeof ResizeObserver === "undefined") return;
@@ -228,9 +228,10 @@ export const PuzzleWorkspaceLayout = ({
     const measure = () => {
       const area = surface.getBoundingClientRect();
       const rect = game.getBoundingClientRect();
+      const clip = game.closest(".slitherlink-scroll, .board-viewport, .crossword-board-viewport")?.getBoundingClientRect();
       const origin = workspace.getBoundingClientRect().left + parseFloat(getComputedStyle(workspace).paddingLeft);
-      let left = Math.max(area.left, rect.left);
-      let right = Math.min(area.right, rect.right);
+      let left = Math.max(area.left, clip?.left ?? area.left, rect.left);
+      let right = Math.min(area.right, clip?.right ?? area.right, rect.right);
       for (const control of controls) {
         const lane = control.getBoundingClientRect();
         if (lane.width && lane.height && (lane.left >= right || lane.right <= left)) {

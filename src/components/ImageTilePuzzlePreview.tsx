@@ -478,6 +478,7 @@ export const ImageTilePuzzlePreview = ({
 
   return (
     <section class="image-tile-preview" aria-label={`${puzzle.title} board`}>
+      <div class="image-tile-toolbar" style={{ width: boardStyle.width }}>
       <div class="image-tile-summary">
         <span>{showSolvedPresentation ? "Solved" : `${progress.moveCount} ${progress.moveCount === 1 ? "move" : "moves"}`}</span>
         <span>{puzzle.asset.title}</span>
@@ -501,6 +502,7 @@ export const ImageTilePuzzlePreview = ({
         </button>
       </div>
 
+      </div>
       <div class="image-tile-board-viewport" ref={boardViewportRef}>
         <div class="image-tile-board-frame" style={{ width: boardStyle.width }}>
           <div class="image-tile-reference" id={`image-tile-reference-${puzzle.id}`} style={frameStyle} hidden={!showPreview}>

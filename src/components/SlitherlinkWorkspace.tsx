@@ -68,13 +68,15 @@ export const SlitherlinkWorkspace = ({
             aria-label={`Row ${Math.floor(i/board.width)+1}, column ${i%board.width+1}: ${clue}`}>{clue}</span>)}
           {cells.map((cell, i) => {
             const horizontal = cell.row % 2 === 0;
+            const outer = horizontal ? cell.row === 0 || cell.row === board.height * 2
+              : cell.column === 0 || cell.column === board.width * 2;
             const related = topology.faces.flatMap((face, index) => face.includes(i) && board.slitherlinkClues?.[index] != null ?
               [`clue ${board.slitherlinkClues?.[index]} at row ${Math.floor(index/board.width)+1}, column ${index%board.width+1}`] : []);
             const act = (action: "line" | "cross") => {
               if (!disabled && !solved) { setCheck(null); onCellInput(cell, nextEdgeMark(cell.value, action)); }
             };
             return <button key={i} type="button"
-              class={`slitherlink-edge ${horizontal ? "horizontal" : "vertical"}${cell.value ? " is-"+cell.value : ""}${checked?.errors.includes(i) ? " is-incorrect" : ""}`}
+              class={`slitherlink-edge ${horizontal ? "horizontal" : "vertical"}${outer ? " outer-edge" : ""}${cell.value ? " is-"+cell.value : ""}${checked?.errors.includes(i) ? " is-incorrect" : ""}`}
               style={{ left: `${cell.column/(2*board.width)*100}%`, top: `${cell.row/(2*board.height)*100}%` }}
               aria-label={`${horizontal ? "Horizontal" : "Vertical"} edge at lattice row ${Math.floor(cell.row/2)+1}, column ${Math.floor(cell.column/2)+1}: ${cell.value === "line" ? "line" : cell.value === "cross" ? "excluded" : "unmarked"}${related.length ? ", "+related.join(", ") : ""}${checked?.errors.includes(i) ? ", incorrect" : ""}`}
               aria-disabled={disabled || solved || undefined} data-loop-index={i} tabIndex={focused === i ? 0 : -1}

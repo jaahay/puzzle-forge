@@ -371,7 +371,7 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
           "--word-guess-columns": puzzle.width,
           "--word-guess-rows": puzzle.height,
           "--word-guess-room": blockSize ? `${blockSize}px` : undefined,
-          "--word-guess-ideal-width": `${puzzle.width * 3.85}rem`,
+          "--word-guess-ideal-width": `${puzzle.width * 4.8}rem`,
         } as JSX.CSSProperties}
       >
         <div class="word-guess-board" aria-label="Word Guess board">

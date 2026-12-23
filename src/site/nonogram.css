@@ -269,3 +269,14 @@
   width: 1rem;
   height: 1rem;
 }
+
+@media (min-width: 701px) {
+  .nonogram-play-controls {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+  }
+  .nonogram-play-controls .nonogram-mark-mode { justify-self: start; }
+  .nonogram-play-controls > :not(.nonogram-mark-mode, .nonogram-current-actions) {
+    grid-column: 1 / -1;
+  }
+}

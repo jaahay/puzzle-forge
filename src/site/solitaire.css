@@ -302,14 +302,7 @@
 }
 
 @container solitaire-board (max-width: 58.75rem) {
-  .solitaire-summary-metrics {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
 
-  .solitaire-summary-metrics span {
-    min-width: 0;
-  }
 
   .tableau .playing-card-list {
     --tableau-step: calc(clamp(0.75rem, 2cqw, 1rem) + 0.28rem);

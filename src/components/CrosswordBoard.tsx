@@ -64,10 +64,12 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
     setStored(current => current.identity === identity ? current : { identity, selection: initialCrosswordSelection(board) });
   }, [identity, board]);
   const grid = useRef<HTMLDivElement>(null);
-  const { ref: boardColumn, blockSize } = usePuzzleViewportSize<HTMLDivElement>();
+  const { ref: boardColumn, blockSize, isExpanded } = usePuzzleViewportSize<HTMLDivElement>();
   const gridViewport = useRef<HTMLDivElement>(null);
   const clueNavigator = useRef<HTMLDivElement>(null);
   const clueList = useRef<HTMLElement>(null);
+  const groups = crosswordClueGroups(board);
+  const shortList = groups.reduce((sum, group) => sum + group.entries.length, 0) <= 14;
   const [inlineClues, setInlineClues] = useState(false);
   useLayoutEffect(() => {
     const column = boardColumn.current;
@@ -81,7 +83,7 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
       observer.disconnect();
       window.removeEventListener("resize", sync);
     };
-  }, [boardColumn]);
+  }, [boardColumn, identity, isExpanded]);
   const closeClues = () => {
     const list = clueList.current;
     if (list?.matches(":popover-open")) list.hidePopover();
@@ -290,7 +292,7 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
 
   return (
     <section class="crossword-surface" aria-label="Crossword">
-      <div class={`crossword-play${large ? " large" : ""}`} style={{ "--crossword-columns": board.width, "--crossword-aspect": board.width / board.height } as JSX.CSSProperties}>
+      <div class={`crossword-play${large ? " large" : ""}`} data-short-list={shortList ? "true" : undefined} style={{ "--crossword-columns": board.width, "--crossword-aspect": board.width / board.height } as JSX.CSSProperties}>
       <div class="crossword-board-column" ref={boardColumn}
         style={{ "--crossword-room": blockSize ? `${blockSize}px` : undefined } as JSX.CSSProperties}>
         <div class="crossword-board-viewport" ref={gridViewport}>
@@ -334,7 +336,7 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
             <button type="button" class="crossword-clue-close" onClick={closeClues}>Close</button>
           </header>}
           <div class="crossword-clue-groups" onKeyDown={inlineClues ? onNavigatorKeyDown : undefined}>
-          {crosswordClueGroups(board).map(({ direction, entries }) => <section key={direction} aria-label={directionLabel(direction)}>
+          {groups.map(({ direction, entries }) => <section key={direction} aria-label={directionLabel(direction)}>
             <h3>{directionLabel(direction)}</h3>
             <ul>
               {entries.map(candidate => {

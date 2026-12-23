@@ -1,8 +1,8 @@
 .slitherlink-workspace .slitherlink-panel { width: 100%; min-width: 0; padding: .25rem; }
 .slitherlink-scroll {
   overflow: auto;
-  /* Outer edges extend 27% of a cell beyond the dots. Leave room for focus too. */
-  padding: max(1rem, calc(27% / (var(--loop-width) + .54) + 2px));
+  /* Bound only the outer hit strips. The endpoints still have room for focus. */
+  padding: 1rem;
   container-type: inline-size;
 }
 .slitherlink-board {
@@ -58,3 +58,6 @@
 .slitherlink-mode button[aria-pressed="true"] { color: #082f49; background: #bae6fd; }
 .slitherlink-mode button:focus-visible { outline: 2px solid #a7f3d0; }
 .slitherlink-feedback { margin: 0; min-height: 1.5em; text-align: center; }
+
+.slitherlink-edge.horizontal.outer-edge { max-height: 28px; }
+.slitherlink-edge.vertical.outer-edge { max-width: 28px; }

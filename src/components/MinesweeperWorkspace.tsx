@@ -36,7 +36,7 @@ export const MinesweeperWorkspace = ({
         label={outcome === "solved" ? "Minefield cleared!" : "Mine hit"}
         disabled={disabled} onReset={reset} onNextPuzzle={() => onNewPuzzle()} /> :
         <div class="minesweeper-control-row">
-          <strong aria-live="polite">{cells.filter(cell => cell.value === "F").length}/{mineCount(board)} flagged</strong>
+          
           <div class="minesweeper-mode" role="group" aria-label="Cell action">
             {(["reveal", "flag"] as const).map(action => <button key={action} type="button"
               aria-pressed={mode === action} disabled={disabled}
@@ -71,7 +71,9 @@ export const MinesweeperWorkspace = ({
         </select></label>}
       />} /> : null}
     pendingReplacement={isGenerating && Boolean(board && cells)}
-    board={board && cells ? <MeasuredBoard aspect={board.width / board.height} minimum={board.width * 28 + 24}><section style={{ "--mine-columns": board.width }} class={`puzzle-panel minesweeper-panel${isArriving ? " puzzle-arrival" : ""}`} aria-label="Minesweeper board" inert={isGenerating}>
+    board={board && cells ? <>
+      {!terminal && <strong class="board-counter" aria-live="polite">{cells.filter(cell => cell.value === "F").length}/{mineCount(board)} flagged</strong>}
+      <MeasuredBoard aspect={board.width / board.height} minimum={board.width * 28 + 24}><section style={{ "--mine-columns": board.width }} class={`puzzle-panel minesweeper-panel${isArriving ? " puzzle-arrival" : ""}`} aria-label="Minesweeper board" inert={isGenerating}>
       <div class="minesweeper-grid-scroll">
         <div class="minesweeper-board" role="group" aria-label={`${board.height} rows, ${board.width} columns`}>
           {cells.map((cell, index) => {
@@ -113,7 +115,7 @@ export const MinesweeperWorkspace = ({
           })}
         </div>
       </div>
-    </section></MeasuredBoard> : isGenerating ? <section class="puzzle-panel puzzle-loading-panel" aria-label="Minesweeper is generating" aria-live="polite">
+    </section></MeasuredBoard></> : isGenerating ? <section class="puzzle-panel puzzle-loading-panel" aria-label="Minesweeper is generating" aria-live="polite">
       <div class="puzzle-loading-copy"><strong>Generating Minesweeper</strong></div>
       <div class="puzzle-loading-grid" aria-hidden="true">{Array.from({ length: 9 }, (_, index) => <span key={index} />)}</div>
     </section> : null}

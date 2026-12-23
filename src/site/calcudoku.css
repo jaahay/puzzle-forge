@@ -93,10 +93,10 @@
   width: 100%;
   min-width: 0;
 }
-.calcudoku-controls .puzzle-actions { width: 100%; }
-.calcudoku-controls .puzzle-actions button {
-  min-width: 0;
-  flex: 1 1 0;
+.calcudoku-controls { container-type: inline-size; }
+@container (max-width: 24rem) {
+  .calcudoku-controls .puzzle-actions { width: 100%; }
+  .calcudoku-controls .puzzle-actions button { min-width: 0; flex: 1 1 0; }
 }
 /* Reserve room for a two-line check report without shrinking the board on check. */
 .calcudoku-controls .grid-validation-message {
