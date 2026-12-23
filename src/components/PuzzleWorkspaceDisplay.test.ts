@@ -96,10 +96,11 @@ describe("universal workspace display composition", () => {
     expect(solitaire).toMatch(/\.solitaire-workspace \.cards-layout\s*\{[^}]*width: min\(100%, 64rem\);/);
   });
 
-  it("keeps Word Search centered in one play column across display modes", () => {
+  it("centers ordinary Word Search and reserves a side list for wide expanded play", () => {
     const wordSearch = read("../site/word-search.css");
     const playRules = [...wordSearch.matchAll(/\.word-search-play\s*\{([^}]+)\}/g)];
-    expect(playRules).toHaveLength(1);
+    expect(wordSearch).toMatch(/@media \(min-width: 60rem\) and \(min-height: 36rem\)[^{]+{[^@]+\.word-search-workspace\.is-immersive \.word-search-play\s*\{[^}]*grid-template-columns: minmax\(0, var\(--search-room\)\) clamp/);
+    expect([...wordSearch.matchAll(/^\.word-search-play\s*\{/gm)]).toHaveLength(1);
     expect(playRules[0][1]).toContain("width: min(100%, 36rem);");
     expect(playRules[0][1]).toContain("margin-inline: auto;");
     expect(playRules[0][1]).toContain("grid-template-columns: minmax(0, 1fr);");

@@ -64,43 +64,46 @@ export const PegSolitaireWorkspace = ({
     pendingReplacement={isGenerating && Boolean(board && cells)}
     board={board && cells ? <>
       {!solved && <strong class="board-counter" aria-live="polite">{count} pegs left</strong>}
-      <MeasuredBoard><section class={`puzzle-panel peg-solitaire-panel${isArriving ? " puzzle-arrival" : ""}`} aria-label="Peg Solitaire board" inert={isGenerating}>
-      <div class="peg-board" role="group" aria-label="33-hole English board">
-        {cells.map(cell => {
-          const index = cell.row * 7 + cell.column;
-          if (cell.locked) return <span key={index} class="peg-board-gap" aria-hidden="true" />;
-          const occupied = cell.value === "●";
-          const isSelected = selected === index && occupied;
-          const target = destinations.has(index);
-          const hinted = activeHint?.kind === "move" && (activeHint.jump.from === index || activeHint.jump.to === index);
-          return <button key={index} type="button"
-            class={`peg-hole${occupied ? " has-peg" : ""}${isSelected ? " is-selected" : ""}${target ? " is-target" : ""}${hinted ? " is-hinted" : ""}${solved && occupied ? " is-last-peg" : ""}`}
-            aria-label={`${cell.ariaLabel}${target ? ", legal destination" : ""}${hinted ? ", suggested jump" : ""}`}
-            aria-pressed={occupied ? isSelected : undefined}
-            aria-disabled={solved || stuck || disabled || undefined}
-            tabIndex={focused === index ? 0 : -1}
-            data-peg-index={index}
-            data-workspace-play-focus={focused === index ? "" : undefined}
-            onFocus={() => setFocused(index)}
-            onClick={() => {
-              if (disabled || solved || stuck) return;
-              if (activeHint?.kind === "move" && occupied && activeHint.jump.from !== index) setHint(null);
-              onCellClick(cell);
-            }}
-            onKeyDown={event => {
-              const delta = { ArrowUp: -7, ArrowDown: 7, ArrowLeft: -1, ArrowRight: 1 }[event.key];
-              if (!delta || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
-              const next = index + delta;
-              if (Math.abs(delta) === 1 && Math.floor(index / 7) !== Math.floor(next / 7)) return;
-              const destination = event.currentTarget.parentElement?.querySelector<HTMLButtonElement>(`[data-peg-index="${next}"]`);
-              event.preventDefault();
-              destination?.focus();
-            }}>
-            <span class="peg-piece" aria-hidden="true" />
-          </button>;
-        })}
-      </div>
-    </section></MeasuredBoard></> : isGenerating ? <section class="puzzle-panel puzzle-loading-panel" aria-label="Peg Solitaire is generating" aria-live="polite">
+      <MeasuredBoard>
+        <section class={`puzzle-panel peg-solitaire-panel${isArriving ? " puzzle-arrival" : ""}`} aria-label="Peg Solitaire board" inert={isGenerating}>
+        <div class="peg-board" role="group" aria-label="33-hole English board">
+          {cells.map(cell => {
+            const index = cell.row * 7 + cell.column;
+            if (cell.locked) return <span key={index} class="peg-board-gap" aria-hidden="true" />;
+            const occupied = cell.value === "●";
+            const isSelected = selected === index && occupied;
+            const target = destinations.has(index);
+            const hinted = activeHint?.kind === "move" && (activeHint.jump.from === index || activeHint.jump.to === index);
+            return <button key={index} type="button"
+              class={`peg-hole${occupied ? " has-peg" : ""}${isSelected ? " is-selected" : ""}${target ? " is-target" : ""}${hinted ? " is-hinted" : ""}${solved && occupied ? " is-last-peg" : ""}`}
+              aria-label={`${cell.ariaLabel}${target ? ", legal destination" : ""}${hinted ? ", suggested jump" : ""}`}
+              aria-pressed={occupied ? isSelected : undefined}
+              aria-disabled={solved || stuck || disabled || undefined}
+              tabIndex={focused === index ? 0 : -1}
+              data-peg-index={index}
+              data-workspace-play-focus={focused === index ? "" : undefined}
+              onFocus={() => setFocused(index)}
+              onClick={() => {
+                if (disabled || solved || stuck) return;
+                if (activeHint?.kind === "move" && occupied && activeHint.jump.from !== index) setHint(null);
+                onCellClick(cell);
+              }}
+              onKeyDown={event => {
+                const delta = { ArrowUp: -7, ArrowDown: 7, ArrowLeft: -1, ArrowRight: 1 }[event.key];
+                if (!delta || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+                const next = index + delta;
+                if (Math.abs(delta) === 1 && Math.floor(index / 7) !== Math.floor(next / 7)) return;
+                const destination = event.currentTarget.parentElement?.querySelector<HTMLButtonElement>(`[data-peg-index="${next}"]`);
+                event.preventDefault();
+                destination?.focus();
+              }}>
+              <span class="peg-piece" aria-hidden="true" />
+            </button>;
+          })}
+        </div>
+      </section>
+      </MeasuredBoard>
+    </> : isGenerating ? <section class="puzzle-panel puzzle-loading-panel" aria-label="Peg Solitaire is generating" aria-live="polite">
       <div class="puzzle-loading-copy"><strong>Generating Peg Solitaire</strong></div>
       <div class="puzzle-loading-grid" aria-hidden="true">{Array.from({ length: 9 }, (_, index) => <span key={index} />)}</div>
     </section> : null}
@@ -108,7 +111,6 @@ export const PegSolitaireWorkspace = ({
       {solved ? <PuzzleTerminalDock state={solvedTerminalState} label="One peg remains!" disabled={disabled} onReset={reset} onNextPuzzle={() => onNewPuzzle()} /> :
         <>
           <div class="peg-control-row">
-            
             <div class="puzzle-actions">
               <button type="button" onClick={requestHint} disabled={disabled || stuck}>Hint</button>
               <button class="gameplay-secondary-action" type="button" onClick={reset} disabled={disabled}>Reset</button>

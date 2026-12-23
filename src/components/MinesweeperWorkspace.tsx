@@ -36,7 +36,6 @@ export const MinesweeperWorkspace = ({
         label={outcome === "solved" ? "Minefield cleared!" : "Mine hit"}
         disabled={disabled} onReset={reset} onNextPuzzle={() => onNewPuzzle()} /> :
         <div class="minesweeper-control-row">
-          
           <div class="minesweeper-mode" role="group" aria-label="Cell action">
             {(["reveal", "flag"] as const).map(action => <button key={action} type="button"
               aria-pressed={mode === action} disabled={disabled}
@@ -73,49 +72,52 @@ export const MinesweeperWorkspace = ({
     pendingReplacement={isGenerating && Boolean(board && cells)}
     board={board && cells ? <>
       {!terminal && <strong class="board-counter" aria-live="polite">{cells.filter(cell => cell.value === "F").length}/{mineCount(board)} flagged</strong>}
-      <MeasuredBoard aspect={board.width / board.height} minimum={board.width * 28 + 24}><section style={{ "--mine-columns": board.width }} class={`puzzle-panel minesweeper-panel${isArriving ? " puzzle-arrival" : ""}`} aria-label="Minesweeper board" inert={isGenerating}>
-      <div class="minesweeper-grid-scroll">
-        <div class="minesweeper-board" role="group" aria-label={`${board.height} rows, ${board.width} columns`}>
-          {cells.map((cell, index) => {
-            const value = cell.value;
-            const revealed = isRevealed(value);
-            const flagged = value === "F";
-            const clue = field?.[index];
-            const mine = clue === -1;
-            const hit = value === "X";
-            const showMine = terminal && mine;
-            const wrongFlag = outcome === "failed" && flagged && !mine;
-            const symbol = hit || (showMine && !flagged && outcome === "failed") ? "✹" :
-              wrongFlag ? "×" : flagged || (outcome === "solved" && mine) ? "⚑" : revealed && clue ? String(clue) : "";
-            const label = hit ? "Mine hit" : wrongFlag ? "Incorrect flag" : showMine ? "Mine" :
-              flagged ? "Flagged" : revealed ? clue ? `${clue} adjacent mines` : "Empty" : "Covered";
-            const act = (action: MineAction) => { if (!disabled && !terminal) onCellInput(cell, action); };
-            return <button key={index} type="button" class={`mine-cell${revealed ? " is-revealed" : ""}${flagged ? " is-flagged" : ""}${hit ? " is-hit" : ""}${wrongFlag ? " is-wrong-flag" : ""}${showMine ? " is-mine" : ""}`}
-              data-clue={revealed ? clue : undefined} data-mine-index={index}
-              aria-label={`Row ${cell.row + 1}, column ${cell.column + 1}: ${label}`}
-              aria-disabled={terminal || disabled || undefined} tabIndex={focused === index ? 0 : -1}
-              data-workspace-play-focus={focused === index ? "" : undefined}
-              onFocus={() => setInteraction({ identity, mode, focus: index })}
-              onClick={() => act(mode)}
-              onContextMenu={event => { event.preventDefault(); act("flag"); }}
-              onKeyDown={event => {
-                if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
-                if (event.repeat && (event.key === "Enter" || event.key === " ")) { event.preventDefault(); return; }
-                const key = event.key.toLowerCase();
-                if (key === "f" || key === "r") { event.preventDefault(); if (!event.repeat) act(key === "f" ? "flag" : "reveal"); return; }
-                const delta = { ArrowUp: -board.width, ArrowDown: board.width, ArrowLeft: -1, ArrowRight: 1 }[event.key];
-                if (!delta) return;
-                event.preventDefault();
-                const next = index + delta;
-                if (Math.abs(delta) === 1 && Math.floor(index / board.width) !== Math.floor(next / board.width)) return;
-                event.currentTarget.parentElement?.querySelector<HTMLButtonElement>(`[data-mine-index="${next}"]`)?.focus();
-              }}>
-              <span aria-hidden="true">{symbol}</span>
-            </button>;
-          })}
+      <MeasuredBoard aspect={board.width / board.height} minimum={board.width * 28 + 24}>
+        <section style={{ "--mine-columns": board.width }} class={`puzzle-panel minesweeper-panel${isArriving ? " puzzle-arrival" : ""}`} aria-label="Minesweeper board" inert={isGenerating}>
+        <div class="minesweeper-grid-scroll">
+          <div class="minesweeper-board" role="group" aria-label={`${board.height} rows, ${board.width} columns`}>
+            {cells.map((cell, index) => {
+              const value = cell.value;
+              const revealed = isRevealed(value);
+              const flagged = value === "F";
+              const clue = field?.[index];
+              const mine = clue === -1;
+              const hit = value === "X";
+              const showMine = terminal && mine;
+              const wrongFlag = outcome === "failed" && flagged && !mine;
+              const symbol = hit || (showMine && !flagged && outcome === "failed") ? "✹" :
+                wrongFlag ? "×" : flagged || (outcome === "solved" && mine) ? "⚑" : revealed && clue ? String(clue) : "";
+              const label = hit ? "Mine hit" : wrongFlag ? "Incorrect flag" : showMine ? "Mine" :
+                flagged ? "Flagged" : revealed ? clue ? `${clue} adjacent mines` : "Empty" : "Covered";
+              const act = (action: MineAction) => { if (!disabled && !terminal) onCellInput(cell, action); };
+              return <button key={index} type="button" class={`mine-cell${revealed ? " is-revealed" : ""}${flagged ? " is-flagged" : ""}${hit ? " is-hit" : ""}${wrongFlag ? " is-wrong-flag" : ""}${showMine ? " is-mine" : ""}`}
+                data-clue={revealed ? clue : undefined} data-mine-index={index}
+                aria-label={`Row ${cell.row + 1}, column ${cell.column + 1}: ${label}`}
+                aria-disabled={terminal || disabled || undefined} tabIndex={focused === index ? 0 : -1}
+                data-workspace-play-focus={focused === index ? "" : undefined}
+                onFocus={() => setInteraction({ identity, mode, focus: index })}
+                onClick={() => act(mode)}
+                onContextMenu={event => { event.preventDefault(); act("flag"); }}
+                onKeyDown={event => {
+                  if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+                  if (event.repeat && (event.key === "Enter" || event.key === " ")) { event.preventDefault(); return; }
+                  const key = event.key.toLowerCase();
+                  if (key === "f" || key === "r") { event.preventDefault(); if (!event.repeat) act(key === "f" ? "flag" : "reveal"); return; }
+                  const delta = { ArrowUp: -board.width, ArrowDown: board.width, ArrowLeft: -1, ArrowRight: 1 }[event.key];
+                  if (!delta) return;
+                  event.preventDefault();
+                  const next = index + delta;
+                  if (Math.abs(delta) === 1 && Math.floor(index / board.width) !== Math.floor(next / board.width)) return;
+                  event.currentTarget.parentElement?.querySelector<HTMLButtonElement>(`[data-mine-index="${next}"]`)?.focus();
+                }}>
+                <span aria-hidden="true">{symbol}</span>
+              </button>;
+            })}
+          </div>
         </div>
-      </div>
-    </section></MeasuredBoard></> : isGenerating ? <section class="puzzle-panel puzzle-loading-panel" aria-label="Minesweeper is generating" aria-live="polite">
+      </section>
+      </MeasuredBoard>
+    </> : isGenerating ? <section class="puzzle-panel puzzle-loading-panel" aria-label="Minesweeper is generating" aria-live="polite">
       <div class="puzzle-loading-copy"><strong>Generating Minesweeper</strong></div>
       <div class="puzzle-loading-grid" aria-hidden="true">{Array.from({ length: 9 }, (_, index) => <span key={index} />)}</div>
     </section> : null}
