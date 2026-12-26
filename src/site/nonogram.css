@@ -1,7 +1,7 @@
 .nonogram-board {
   display: grid;
   grid-template-areas:
-    "corner columns"
+    ". columns"
     "rows puzzle";
   grid-template-columns: var(--nonogram-row-clue-width) var(--board-grid-width);
   grid-template-rows: var(--nonogram-column-clue-height) var(--board-grid-height);
@@ -10,30 +10,6 @@
   width: var(--board-width);
   max-width: none;
   min-height: var(--board-height);
-  border: 2px solid #e5e7eb;
-  border-radius: 1rem;
-  padding: 8px;
-  background: linear-gradient(135deg, #64748b, #475569);
-  box-shadow: 0 24px 80px rgba(2, 6, 23, 0.32);
-}
-
-.nonogram-corner {
-  display: grid;
-  min-width: 0;
-  place-items: end center;
-  grid-area: corner;
-  border: 1px solid #94a3b8;
-  border-right-width: 2px;
-  border-bottom-width: 2px;
-  border-radius: 0;
-  padding: 0.45rem;
-  color: #1e293b;
-  background: #e2e8f0;
-  font-family: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
-  font-size: 0.58rem;
-  font-weight: 900;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
 }
 
 .nonogram-column-clues {
@@ -42,7 +18,6 @@
   gap: 0;
   align-items: stretch;
   width: var(--board-grid-width);
-  background: #94a3b8;
 }
 
 .nonogram-row-clues {
@@ -51,7 +26,6 @@
   gap: 0;
   width: var(--nonogram-row-clue-width);
   height: var(--board-grid-height);
-  background: #94a3b8;
 }
 
 .nonogram-clue {
@@ -60,11 +34,9 @@
   justify-content: center;
   gap: 0.16rem;
   min-width: 0;
-  min-height: var(--board-cell-size);
-  border: 1px solid #94a3b8;
-  border-radius: 0;
-  color: #0f172a;
-  background: #f8fafc;
+  min-height: 0;
+  color: #dbeafe;
+  border-radius: .25rem;
   font-family: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
   font-size: clamp(0.62rem, calc(var(--board-cell-size) * 0.32), 0.84rem);
   font-weight: 800;
@@ -72,74 +44,66 @@
 }
 
 .nonogram-clue span {
-  display: inline-grid;
   min-width: 1em;
-  place-items: center;
+  text-align: center;
 }
-
+.nonogram-clue[data-matched] { color: #94a3b8; }
+.nonogram-clue:is([data-focus], [data-hover]) {
+  background: #1e3a5f;
+  color: #f0f9ff;
+}
 .nonogram-column-clue {
   flex-direction: column;
   justify-content: flex-end;
-  width: var(--board-cell-size);
-  min-height: var(--nonogram-column-clue-height);
-  border-bottom-width: 2px;
-  padding: 0.4rem 0.18rem;
+  padding-bottom: .45rem;
 }
-
 .nonogram-row-clue {
   justify-content: flex-end;
-  width: var(--nonogram-row-clue-width);
-  min-height: var(--board-cell-size);
-  border-right-width: 2px;
-  padding: 0.3rem 0.45rem;
+  padding-right: .45rem;
 }
-
 .nonogram-board .grid.nonogram {
   grid-area: puzzle;
   gap: 0;
   width: var(--board-grid-width);
+  height: var(--board-grid-height);
   min-width: 0;
-  overflow: hidden;
-  border: 1px solid #94a3b8;
-  border-radius: 0;
+  grid-auto-rows: minmax(0, 1fr);
   background: #94a3b8;
 }
 
 .nonogram-board .grid.nonogram .cell {
-  width: var(--board-cell-size);
-  min-width: var(--board-cell-size);
-  min-height: var(--board-cell-size);
-  border: 1px solid #94a3b8;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  min-width: 0;
+  padding: 0;
+  border: 0 solid #94a3b8;
+  border-width: 1px 0 0 1px;
   border-radius: 0;
   color: #0f172a;
   background: #f8fafc;
-  font-family: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
-  font-size: clamp(0.85rem, calc(var(--board-cell-size) * 0.42), 1.2rem);
-  font-weight: 900;
+  font-family: ui-monospace, monospace;
+  font-size: clamp(.875rem, calc(var(--board-cell-size) * .48), 2rem);
+  font-weight: 800;
 }
-
-.nonogram-board .grid.nonogram .cell.interactive-cell:hover,
-.nonogram-board .grid.nonogram .cell.interactive-cell:focus-visible {
-  border-color: #0f172a;
-  box-shadow: inset 0 0 0 2px #0f172a;
-  outline: none;
-  transform: none;
-}
-
 .nonogram-board .grid.nonogram .cell.accent {
-  color: #f8fafc;
-  background: #0f172a;
-  box-shadow: inset 0 0 0 1px rgba(248, 250, 252, 0.12);
+  background: #17243a;
+  border-color: #475569;
 }
-
+.nonogram-board .grid.nonogram .cell.group-left { border-left: 2px solid #64748b; }
+.nonogram-board .grid.nonogram .cell.group-top { border-top: 2px solid #64748b; }
 .nonogram-board .grid.nonogram .cell.marked-empty {
-  color: #64748b;
-  background: #e2e8f0;
+  color: #52647c;
+  background: #e8eef5;
 }
-
 .nonogram-board .grid.nonogram .cell.hint {
   color: #450a0a;
   background: #fecaca;
+}
+.nonogram-board .grid.nonogram .cell.interactive-cell:is(:hover, :focus-visible) {
+  outline: 2px solid #0284c7;
+  outline-offset: -2px;
+  transform: none;
 }
 
 /* In open puzzles an impossible clue line does not identify the wrong mark. */
@@ -270,7 +234,13 @@
   height: 1rem;
 }
 
-@media (min-width: 701px) {
+.nonogram-workspace .workspace-layout-gameplay {
+  width: min(100%, var(--fitted-play-width, 100%));
+  justify-self: center;
+  container-type: inline-size;
+}
+
+@container (min-width: 29rem) {
   .nonogram-play-controls {
     grid-template-columns: minmax(0, 1fr) auto;
     align-items: center;

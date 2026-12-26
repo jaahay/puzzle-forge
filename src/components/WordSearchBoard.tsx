@@ -205,6 +205,7 @@ export const WordSearchBoard = ({ controls, resetVersion, ...props }: Props) => 
       <div class="word-search-footer" data-board-controls>
         {controls}
         <aside class="word-search-word-list" aria-label="Words to find">
+          <strong class="word-search-side-count" aria-live="polite" aria-atomic="true">{progress.found.length} / {board.targets.length} found</strong>
           <ul>
             {board.targets.map(target => (
               <li key={target.word} class={found.has(target.word) ? "found" : undefined}>

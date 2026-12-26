@@ -215,29 +215,31 @@
   }
 }
 
-/* Expanded desktops can keep targets visible beside the entire drag surface. */
+.word-search-side-count { display: none; }
+
+/* The list occupies its own track. Reset stays under the board. */
 @media (min-width: 60rem) and (min-height: 36rem) and (min-aspect-ratio: 4/3) {
   .word-search-workspace.is-immersive .workspace-layout-board { width: 100%; }
   .word-search-workspace.is-immersive .word-search-play {
     grid-template-columns: minmax(0, var(--search-room)) clamp(14rem, 19vw, 20rem);
     justify-content: center;
-    gap: 1.5rem;
+    column-gap: 1.5rem;
   }
-  .word-search-workspace.is-immersive .word-search-footer {
-    width: 100%;
-    align-content: start;
-    gap: 1rem;
+  .word-search-workspace.is-immersive .word-search-footer { display: contents; }
+  .word-search-workspace.is-immersive .word-search-footer .word-search-controls { grid-column: 1; grid-row: 2; }
+  .word-search-workspace.is-immersive .word-search-footer .word-search-playing-controls { justify-content: center; }
+  .word-search-workspace.is-immersive .word-search-footer .word-search-count { display: none; }
+  .word-search-workspace.is-immersive .word-search-footer .word-search-side-count { display: block; margin-bottom: .75rem; }
+  .word-search-workspace.is-immersive .word-search-footer .word-search-word-list {
+    grid-column: 2;
+    grid-row: 1;
     max-height: var(--search-room);
     overflow-y: auto;
   }
-  .word-search-footer .word-search-word-list li {
+  .word-search-workspace.is-immersive .word-search-footer .word-search-word-list ul { grid-template-columns: 1fr; }
+  .word-search-workspace.is-immersive .word-search-footer .word-search-word-list li {
     text-align: left;
     font-size: 1rem;
     line-height: 1.8;
   }
-  .word-search-footer:has(.word-search-controls[data-phase="playing"]) :is(.word-search-controls, .word-search-playing-controls) {
-    display: contents;
-  }
-  .word-search-footer .word-search-controls[data-phase="playing"] .completion-control-solved { display: none; }
-  .word-search-footer .word-search-playing-controls .puzzle-actions { order: 1; justify-content: flex-start; }
 }

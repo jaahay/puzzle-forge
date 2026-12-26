@@ -95,11 +95,11 @@ describe("board viewport sizing", () => {
   });
 
   it("reports the natural desktop width for a default Nonogram", () => {
-    expect(getBoardViewportNaturalWidth({ kind: "nonogram", columns: 8, rowClueSlots: 3 })).toBe(550);
+    expect(getBoardViewportNaturalWidth({ kind: "nonogram", columns: 8, rowClueSlots: 3 })).toBe(530);
   });
 
   it("lets wider Nonograms expand their play column instead of capping controls at Sudoku width", () => {
-    expect(getBoardViewportNaturalWidth({ kind: "nonogram", columns: 12, rowClueSlots: 5 })).toBe(814);
+    expect(getBoardViewportNaturalWidth({ kind: "nonogram", columns: 12, rowClueSlots: 5 })).toBe(794);
   });
 
   it("fits a default 8 by 8 Nonogram within a mobile board viewport", () => {
@@ -167,6 +167,8 @@ describe("puzzle viewport measurement", () => {
       kind: "nonogram", columns: 20, rows: 16, availableInlineSize: 800,
       rowClueSlots: 10, columnClueSlots: 8,
     });
+    expect(metrics.boardWidth).toBeCloseTo(metrics.gridWidth + metrics.rowClueWidth);
+    expect(metrics.boardHeight).toBeCloseTo(metrics.gridHeight + metrics.columnClueHeight);
     expect(metrics.rowClueWidth).toBe(178);
     expect(metrics.columnClueHeight).toBe(146);
     expect(metrics.boardWidth).toBeLessThanOrEqual(800);

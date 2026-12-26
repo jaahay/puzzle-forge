@@ -40,7 +40,6 @@ const squareGridMaxBoardSize = 672;
 const squareGridMinCellSize = 28;
 const nonogramMaxCellSize = 58;
 const nonogramMinCellSize = 20;
-const nonogramFrameWidth = 20;
 const nonogramClueSlotSize = 16;
 const nonogramCluePadding = 18;
 
@@ -60,7 +59,7 @@ export const getBoardViewportNaturalWidth = ({
 
   const safeColumns = normalizeCount(columns);
   const rowClueWidth = getClueTrackSize(rowClueSlots);
-  return roundMetric(rowClueWidth + nonogramMaxCellSize * safeColumns + nonogramFrameWidth);
+  return roundMetric(rowClueWidth + nonogramMaxCellSize * safeColumns);
 };
 
 export const makeBoardViewportMetrics = ({
@@ -102,10 +101,10 @@ export const makeBoardViewportMetrics = ({
 
   const rowClueWidth = getClueTrackSize(rowClueSlots);
   const columnClueHeight = getClueTrackSize(columnClueSlots);
-  const targetBoardWidth = availableWidth || rowClueWidth + nonogramMaxCellSize * safeColumns + nonogramFrameWidth;
-  const availableCellWidth = Math.max(0, targetBoardWidth - rowClueWidth - nonogramFrameWidth);
+  const targetBoardWidth = availableWidth || rowClueWidth + nonogramMaxCellSize * safeColumns;
+  const availableCellWidth = Math.max(0, targetBoardWidth - rowClueWidth);
   const availableCellHeight = availableHeight > 0
-    ? Math.max(0, availableHeight - columnClueHeight - nonogramFrameWidth)
+    ? Math.max(0, availableHeight - columnClueHeight)
     : Number.POSITIVE_INFINITY;
   const cellSize = clamp(
     Math.min(availableCellWidth / safeColumns, availableCellHeight / safeRows),
@@ -119,8 +118,8 @@ export const makeBoardViewportMetrics = ({
     cellSize: roundMetric(cellSize),
     gridWidth,
     gridHeight,
-    boardWidth: roundMetric(rowClueWidth + gridWidth + nonogramFrameWidth),
-    boardHeight: roundMetric(columnClueHeight + gridHeight + nonogramFrameWidth),
+    boardWidth: roundMetric(rowClueWidth + gridWidth),
+    boardHeight: roundMetric(columnClueHeight + gridHeight),
     rowClueWidth: roundMetric(rowClueWidth),
     columnClueHeight: roundMetric(columnClueHeight),
   };

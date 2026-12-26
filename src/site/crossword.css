@@ -420,16 +420,16 @@
   }
 }
 
-.crossword-workspace .crossword-action-column:has(.crossword-clue-list:not([popover])) {
-  width: 100%;
-  display: grid;
-  align-self: stretch;
-  grid-template-rows: minmax(0, max-content) auto auto;
-  align-content: start;
-  contain: size;
-  min-height: 0;
+.crossword-play[data-inline] .crossword-action-column {
+  grid-column: 1;
+  grid-row: 2;
+  align-self: start;
 }
-.crossword-action-column .crossword-clue-list:not([popover]) {
+.crossword-play[data-inline] > .crossword-clue-list:not([popover]) {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: stretch;
+  contain: size;
   position: static;
   display: grid;
   grid-template-rows: minmax(0, 1fr);

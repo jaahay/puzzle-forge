@@ -54,7 +54,11 @@ export const usePuzzleViewportSize = <T extends HTMLElement>(
     const measure = () => {
       const rect = element.getBoundingClientRect();
       // The measured element is the board column, not a board-plus-rail composition.
-      const reserve = getBoardControlReserve(rect, trailingControls().map(control => control.getBoundingClientRect()));
+      // A footer can become display: contents when its list moves beside the board.
+      // Reserve each lane once, using its outermost rendered box.
+      const lanes = trailingControls().filter(control =>
+        !control.parentElement?.closest<HTMLElement>("[data-board-controls]")?.offsetHeight);
+      const reserve = getBoardControlReserve(rect, lanes.map(control => control.getBoundingClientRect()));
       const scrollOffset = isExpanded ? workspace?.scrollTop ?? 0 : window.scrollY;
       const measured = measurePuzzleViewportSize(
         { width: rect.width, top: rect.top + scrollOffset },

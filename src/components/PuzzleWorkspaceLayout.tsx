@@ -219,7 +219,7 @@ export const PuzzleWorkspaceLayout = ({
     const surface = workspace?.querySelector<HTMLElement>(".workspace-layout-play-surface");
     const game = surface?.querySelector<HTMLElement>([
       ".board-viewport-inner", ".crossword-grid", ".word-search-board",
-      ".word-guess-game", ".cards-layout", ".image-tile-board-frame",
+      isExpanded ? ".word-guess-board-shell" : ".word-guess-game", ".cards-layout", ".image-tile-board-frame",
       ".minesweeper-grid-scroll", ".slitherlink-board", ".peg-board",
       ".logic-grid-panel", ".jigsaw-workbench",
     ].join(","));
@@ -240,6 +240,7 @@ export const PuzzleWorkspaceLayout = ({
         }
       }
       if (right <= left) return;
+      workspace.style.setProperty("--fitted-play-width", `${right - left}px`);
       crownRow.style.width = `${Math.round(right - left)}px`;
       crownRow.style.marginInlineStart = `${Math.max(0, Math.round(left - origin))}px`;
     };
@@ -248,6 +249,7 @@ export const PuzzleWorkspaceLayout = ({
     measure();
     return () => {
       observer.disconnect();
+      workspace.style.removeProperty("--fitted-play-width");
       crownRow.style.width = "";
       crownRow.style.marginInlineStart = "";
     };
