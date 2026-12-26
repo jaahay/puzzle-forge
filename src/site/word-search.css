@@ -1,13 +1,5 @@
 .word-search-workspace.is-immersive {
-  --play-column-max: max(20rem, calc(var(--play-height) - 16rem));
-}
-
-/* Drag selection owns the board, so fit its full path above the fold. */
-@media (orientation: landscape) and (max-height: 32rem) {
-  .word-search-workspace.is-immersive {
-    --play-column-max: max(12rem, calc(var(--play-height) - 2rem
-      - env(safe-area-inset-top) - env(safe-area-inset-bottom)));
-  }
+  --play-column-max: max(20rem, var(--play-height));
 }
 
 .word-search-workspace.is-immersive :is(.word-search-play, .word-search-board, .word-search-controls) {
@@ -37,6 +29,14 @@
   min-width: 0;
 }
 
+.word-search-footer {
+  width: min(100%, var(--search-room, 36rem));
+  justify-self: center;
+  display: grid;
+  gap: .65rem;
+  min-width: 0;
+}
+
 .word-search-board-column {
   min-width: 0;
 }
@@ -48,6 +48,7 @@
   display: grid;
   grid-template-columns: repeat(var(--word-search-size), minmax(0, 1fr));
   width: min(100%, 36rem);
+  max-width: max(14rem, var(--search-room));
   aspect-ratio: 1;
   margin-inline: auto;
   background: #111827;
@@ -137,6 +138,7 @@
 
 .word-search-word-list li {
   min-width: 0;
+  text-align: center;
   font-size: 0.85rem;
   font-weight: 650;
   overflow-wrap: anywhere;
@@ -149,7 +151,7 @@
 
 .word-search-controls {
   width: min(100%, 36rem);
-  margin: 0.25rem auto 0;
+  margin: 0 auto;
 }
 
 .word-search-playing-controls {
@@ -187,4 +189,57 @@
 
 @keyframes word-search-complete {
   50% { stroke: #4c997e; }
+}
+
+/* Let the list use the landscape width without moving the board off center. */
+@media (min-width: 40rem) and (max-height: 32rem) {
+  .word-search-workspace.is-immersive .workspace-layout-board {
+    width: min(100%, 60rem);
+  }
+
+  .word-search-workspace.is-immersive .word-search-footer { width: 100%; }
+
+  .word-search-workspace.is-immersive .word-search-footer:not(:has([data-phase="celebrating"], [data-phase="completed"])) {
+    grid-template-columns: 12rem minmax(0, 1fr);
+    align-items: center;
+  }
+
+  .word-search-workspace.is-immersive .word-search-controls:not([data-phase="celebrating"], [data-phase="completed"]) .completion-control-solved {
+    display: none;
+  }
+
+  .word-search-workspace.is-immersive .word-search-word-list ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+.word-search-side-count { display: none; }
+
+/* The list occupies its own track. Reset stays under the board. */
+@media (min-width: 60rem) and (min-height: 36rem) and (min-aspect-ratio: 4/3) {
+  .word-search-workspace.is-immersive .workspace-layout-board { width: 100%; }
+  .word-search-workspace.is-immersive .word-search-play {
+    grid-template-columns: minmax(0, var(--search-room)) clamp(14rem, 19vw, 20rem);
+    justify-content: center;
+    column-gap: 1.5rem;
+  }
+  .word-search-workspace.is-immersive .word-search-footer { display: contents; }
+  .word-search-workspace.is-immersive .word-search-footer .word-search-controls { grid-column: 1; grid-row: 2; }
+  .word-search-workspace.is-immersive .word-search-footer .word-search-playing-controls { justify-content: center; }
+  .word-search-workspace.is-immersive .word-search-footer .word-search-count { display: none; }
+  .word-search-workspace.is-immersive .word-search-footer .word-search-side-count { display: block; margin-bottom: .75rem; }
+  .word-search-workspace.is-immersive .word-search-footer .word-search-word-list {
+    grid-column: 2;
+    grid-row: 1;
+    max-height: var(--search-room);
+    overflow-y: auto;
+  }
+  .word-search-workspace.is-immersive .word-search-footer .word-search-word-list ul { grid-template-columns: 1fr; }
+  .word-search-workspace.is-immersive .word-search-footer .word-search-word-list li {
+    text-align: left;
+    font-size: 1rem;
+    line-height: 1.8;
+  }
 }

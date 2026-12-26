@@ -11,6 +11,11 @@
   width: min(100%, 50rem);
 }
 
+.word-guess-workspace:not(.is-immersive) .word-guess-game {
+  width: min(100%, 42rem);
+  margin-inline: auto;
+}
+
 .word-guess-game {
   display: grid;
   min-width: 0;

@@ -1,5 +1,5 @@
 import type { GridGeneratedPuzzle, PuzzleCell } from "../catalog/types";
-import { FILLED_NONOGRAM_CELL } from "../games/nonogram/solve";
+import { buildNonogramCluesFromCells, sameNonogramClue, FILLED_NONOGRAM_CELL } from "../games/nonogram/solve";
 import { canCheckNonogramMarksExactly, isGridAnswerCompleteAndCorrect } from "../interactions/gridChecking";
 import { getGridInputMode, isSelectedGridCell, type GridCellSelection } from "../interactions/gridRules";
 import { BoardViewport } from "./BoardViewport";
@@ -75,8 +75,15 @@ const formatClueLabel = (values: number[]) => (values.length > 0 ? values.join("
 const getClueValues = (values: number[]) => (values.length > 0 ? values : [0]);
 const getMaxClueSlots = (clues: number[][] | undefined) => Math.max(1, ...(clues ?? []).map((values) => getClueValues(values).length));
 
-const renderClue = (values: number[], prefix: string, index: number, className: string) => (
-  <div class={`nonogram-clue ${className}`} aria-label={`${prefix} ${index + 1} clue ${formatClueLabel(values)}`} key={`${prefix}-${index}`}>
+// Keep transient pointer and keyboard guides independent of puzzle progress.
+const guideClues = (button: HTMLElement, cell: PuzzleCell, source: "hover" | "focus", active: boolean) => {
+  const board = button.closest(".nonogram-board");
+  board?.querySelector(".nonogram-row-clues")?.children[cell.row]?.toggleAttribute("data-" + source, active);
+  board?.querySelector(".nonogram-column-clues")?.children[cell.column]?.toggleAttribute("data-" + source, active);
+};
+
+const renderClue = (values: number[], prefix: string, index: number, className: string, runs: number[]) => (
+  <div class={`nonogram-clue ${className}`} data-matched={values.length > 0 && sameNonogramClue(values, runs) ? "true" : undefined} aria-label={`${prefix} ${index + 1} clue ${formatClueLabel(values)}`} key={`${prefix}-${index}`}>
     {getClueValues(values).map((value, valueIndex) => (
       <span key={`${prefix}-${index}-${valueIndex}`}>{value}</span>
     ))}
@@ -160,6 +167,8 @@ export const GridPuzzlePreview = ({
         const cellClass = [
           "cell",
           visualTone,
+          isNonogram && cell.column > 0 && cell.column % 5 === 0 ? "group-left" : "",
+          isNonogram && cell.row > 0 && cell.row % 5 === 0 ? "group-top" : "",
           isNonogram && cell.value === "×" ? "marked-empty" : "",
           isSelectable ? "interactive-cell" : "",
           isSelected ? "selected-grid-cell" : "",
@@ -200,6 +209,14 @@ export const GridPuzzlePreview = ({
         return (
           <button
             aria-label={`${getGridCellAriaLabel(cell, killerCage)}${isNonogram && cell.tone === "hint" ? (checksUniqueNonogramMarks ? ", incorrect mark" : ", mark in conflicting clue line") : ""}`}
+            onPointerEnter={isNonogram ? event => {
+              if (event.pointerType !== "touch") guideClues(event.currentTarget, cell, "hover", true);
+            } : undefined}
+            onPointerLeave={isNonogram ? event => guideClues(event.currentTarget, cell, "hover", false) : undefined}
+            onFocus={isNonogram ? event => {
+              if (event.currentTarget.matches(":focus-visible")) guideClues(event.currentTarget, cell, "focus", true);
+            } : undefined}
+            onBlur={isNonogram ? event => guideClues(event.currentTarget, cell, "focus", false) : undefined}
             aria-pressed={isNonogram ? cell.value === FILLED_NONOGRAM_CELL : isSelected}
             class={cellClass}
             data-grid-cell-column={isNumericGridPuzzle ? cell.column : undefined}
@@ -233,6 +250,7 @@ export const GridPuzzlePreview = ({
   );
 
   if (isNonogram) {
+    const runs = buildNonogramCluesFromCells(cells, puzzle.width, puzzle.height);
     return (
       <BoardViewport
         kind="nonogram"
@@ -242,14 +260,11 @@ export const GridPuzzlePreview = ({
         columnClueSlots={getMaxClueSlots(puzzle.clues?.columns)}
       >
         <section class={`nonogram-board${checksUniqueNonogramMarks ? "" : " open-nonogram"}`} aria-label="Nonogram puzzle with adjacent row and column clues">
-          <div class="nonogram-corner" aria-hidden="true">
-            Clues
-          </div>
           <div class="nonogram-column-clues" style={{ gridTemplateColumns }}>
-            {Array.from({ length: puzzle.width }, (_, column) => renderClue(puzzle.clues?.columns?.[column] ?? [], "Column", column, "nonogram-column-clue"))}
+            {Array.from({ length: puzzle.width }, (_, column) => renderClue(puzzle.clues?.columns?.[column] ?? [], "Column", column, "nonogram-column-clue", runs.columns[column]))}
           </div>
           <div class="nonogram-row-clues" style={{ gridTemplateRows: `repeat(${puzzle.height}, minmax(0, 1fr))` }}>
-            {Array.from({ length: puzzle.height }, (_, row) => renderClue(puzzle.clues?.rows?.[row] ?? [], "Row", row, "nonogram-row-clue"))}
+            {Array.from({ length: puzzle.height }, (_, row) => renderClue(puzzle.clues?.rows?.[row] ?? [], "Row", row, "nonogram-row-clue", runs.rows[row]))}
           </div>
           {grid}
         </section>
@@ -259,7 +274,7 @@ export const GridPuzzlePreview = ({
 
   if (isNumericGridPuzzle) {
     return (
-      <BoardViewport kind="square-grid" columns={puzzle.width} rows={puzzle.height}>
+      <BoardViewport kind="square-grid" minimumCellSize={isSudoku && !isZeroKillerSudoku ? 24 : undefined} columns={puzzle.width} rows={puzzle.height}>
         {grid}
       </BoardViewport>
     );

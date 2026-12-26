@@ -64,10 +64,26 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
     setStored(current => current.identity === identity ? current : { identity, selection: initialCrosswordSelection(board) });
   }, [identity, board]);
   const grid = useRef<HTMLDivElement>(null);
-  const { ref: boardColumn, blockSize } = usePuzzleViewportSize<HTMLDivElement>();
+  const { ref: boardColumn, blockSize, isExpanded } = usePuzzleViewportSize<HTMLDivElement>();
   const gridViewport = useRef<HTMLDivElement>(null);
   const clueNavigator = useRef<HTMLDivElement>(null);
   const clueList = useRef<HTMLElement>(null);
+  const groups = crosswordClueGroups(board);
+  const shortList = groups.reduce((sum, group) => sum + group.entries.length, 0) <= 14;
+  const [inlineClues, setInlineClues] = useState(false);
+  useLayoutEffect(() => {
+    const column = boardColumn.current;
+    if (!column || typeof ResizeObserver === "undefined") return;
+    const sync = () => setInlineClues(getComputedStyle(column).getPropertyValue("--inline-clues").trim() === "1");
+    const observer = new ResizeObserver(sync);
+    observer.observe(column);
+    window.addEventListener("resize", sync);
+    sync();
+    return () => {
+      observer.disconnect();
+      window.removeEventListener("resize", sync);
+    };
+  }, [boardColumn, identity, isExpanded]);
   const closeClues = () => {
     const list = clueList.current;
     if (list?.matches(":popover-open")) list.hidePopover();
@@ -133,7 +149,7 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
     // Native disclosure owns visibility and light dismissal. Reveal the
     // selected clue only inside its scrolling list, never via page focus.
     const reveal = () => {
-      if (!root.matches(":popover-open")) return;
+      if (!inlineClues && !root.matches(":popover-open")) return;
       const target = root.querySelector<HTMLElement>('button[aria-current="true"]');
       const list = target?.closest("ul");
       if (target && list) {
@@ -149,7 +165,7 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
       root.removeEventListener("toggle", reveal);
       observer.disconnect();
     };
-  }, [disabled, identity, activeClueId]);
+  }, [disabled, identity, activeClueId, inlineClues]);
   // Complete explicit selection requests after the selected cell and its
   // accessible clue associations have rendered. Native focus alone never
   // queues a request; a stale request cannot attach to a replacement board.
@@ -276,9 +292,8 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
 
   return (
     <section class="crossword-surface" aria-label="Crossword">
-      <div class={`crossword-play${large ? " large" : ""}`} style={{ "--crossword-columns": board.width, "--crossword-aspect": board.width / board.height } as JSX.CSSProperties}>
-      <div class="crossword-board-column" ref={boardColumn}
-        style={{ "--crossword-room": blockSize ? `${blockSize}px` : undefined } as JSX.CSSProperties}>
+      <div class={`crossword-play${large ? " large" : ""}`} data-inline={inlineClues ? "true" : undefined} data-short-list={shortList ? "true" : undefined} style={{ "--crossword-room": blockSize ? `${blockSize}px` : undefined, "--crossword-columns": board.width, "--crossword-aspect": board.width / board.height } as JSX.CSSProperties}>
+      <div class="crossword-board-column" ref={boardColumn}>
         <div class="crossword-board-viewport" ref={gridViewport}>
         <div class="crossword-grid" ref={grid} tabIndex={-1} role="group" aria-label="Crossword letter cells"
           aria-describedby={helpId} data-workspace-play-focus onKeyDown={onGridKeyDown}>
@@ -313,8 +328,41 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
         {crossing && <span id={`${clueId}-crossing`} class="sr-only">{crossing.number} {directionLabel(crossing.direction)}: {crossing.clue}</span>}
         <p id={helpId} class="sr-only">Type letters or use the on-screen keyboard to fill the active clue, even before selecting a cell. Filling an empty cell skips existing letters; replacing a letter moves one cell forward. Arrow keys move within the active answer; a perpendicular arrow changes direction without moving. Space changes direction. Enter and Shift+Enter select the next and previous clues. Backspace clears a letter. Choose a clue to change the active entry. Tab moves to the next control.</p>
       </div>
+        <aside key={inlineClues ? "inline" : "popup"} class="crossword-clue-list" id={clueListId} aria-label="Clues" ref={clueList} {...(inlineClues ? {} : { popover: "auto" })}>
+          {!inlineClues && <header class="crossword-clue-list-header">
+            <strong>Clues</strong>
+            <button type="button" class="crossword-clue-close" onClick={closeClues}>Close</button>
+          </header>}
+          <div class="crossword-clue-groups" onKeyDown={inlineClues ? onNavigatorKeyDown : undefined}>
+          {groups.map(({ direction, entries }) => <section key={direction} aria-label={directionLabel(direction)}>
+            <h3>{directionLabel(direction)}</h3>
+            <ul>
+              {entries.map(candidate => {
+                const active = candidate === entry;
+                const intersects = candidate === crossing;
+                const filledEntry = candidate.cells.every(cell => progress.letters[cell] !== ".");
+                return <li key={candidate.number}>
+                  <button id={entryId(candidate)} type="button" disabled={disabled} aria-current={active ? "true" : undefined}
+                    class={active ? "active" : undefined}
+                    aria-label={`${candidate.number} ${directionLabel(direction)}: ${candidate.clue}${active ? ", active clue" : intersects ? ", intersecting clue" : ""}${filledEntry ? ", filled" : ""}`}
+                    onClick={() => {
+                      if (disabled || isPuzzleModalOpen()) return;
+                      const next = selectCrosswordEntry(board, progress, selection, candidate.number, direction);
+                      closeClues();
+                      select(next, false, false);
+                      announceClue(next);
+                    }}>
+                    <strong>{candidate.number}</strong><span>{candidate.clue}{filledEntry && <small class="crossword-clue-filled">Filled</small>}</span>
+                  </button>
+                </li>;
+              })}
+            </ul>
+          </section>)}
+          </div>
+        </aside>
       <div class="crossword-action-column" data-board-controls>
-        {entry ? <div class="crossword-clue-navigator" ref={clueNavigator} role="group" aria-label="Clue navigation" onKeyDown={onNavigatorKeyDown}>
+
+        {entry && !inlineClues ? <div class="crossword-clue-navigator" ref={clueNavigator} role="group" aria-label="Clue navigation" onKeyDown={onNavigatorKeyDown}>
           <div class="crossword-clue-heading">
             <button type="button" class="crossword-clue-step" aria-label="Previous clue" title="Previous clue"
               disabled={disabled} onClick={() => traverseClue("Shift+Enter")}>‹</button>
@@ -341,39 +389,6 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
           : filled && !solved ? "Grid filled — review your answers." : ""}</div>
         {controls}
       </div>
-      <aside class="crossword-clue-list" id={clueListId} aria-label="Clues" ref={clueList} {...{ popover: "auto" }}>
-        <header class="crossword-clue-list-header">
-          <strong>Clues</strong>
-          <button type="button" class="crossword-clue-close" onClick={closeClues}>Close</button>
-        </header>
-        <div class="crossword-clue-groups">
-        {crosswordClueGroups(board).map(({ direction, entries }) => <section key={direction} aria-label={directionLabel(direction)}>
-          <h3>{directionLabel(direction)}</h3>
-          <ul>
-            {entries.map(candidate => {
-              const active = candidate === entry;
-              const intersects = candidate === crossing;
-              const filledEntry = candidate.cells.every(cell => progress.letters[cell] !== ".");
-              return <li key={candidate.number}>
-                <button id={entryId(candidate)} type="button" disabled={disabled} aria-current={active ? "true" : undefined}
-                  class={active ? "active" : undefined}
-                  aria-label={`${candidate.number} ${directionLabel(direction)}: ${candidate.clue}${active ? ", active clue" : intersects ? ", intersecting clue" : ""}${filledEntry ? ", filled" : ""}`}
-                  onClick={() => {
-                    if (disabled || isPuzzleModalOpen()) return;
-                    const next = selectCrosswordEntry(board, progress, selection, candidate.number, direction);
-                    closeClues();
-                    select(next, false, false);
-                    announceClue(next);
-                  }}>
-                  <strong>{candidate.number}</strong><span>{candidate.clue}{filledEntry && <small class="crossword-clue-filled">Filled</small>}</span>
-                </button>
-              </li>;
-            })}
-          </ul>
-        </section>)}
-        </div>
-      </aside>
-
       </div>
     </section>
   );

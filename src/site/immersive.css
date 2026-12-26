@@ -103,7 +103,7 @@
 }
 
 /* Give measured boards an independent width before their first observation. */
-:is(.nonogram-workspace, .futoshiki-workspace, .calcudoku-workspace).is-immersive .workspace-layout-board {
+:is(.peg-solitaire-workspace, .minesweeper-workspace, .slitherlink-workspace, .nonogram-workspace, .futoshiki-workspace, .calcudoku-workspace).is-immersive .workspace-layout-board {
   width: 100%;
 }
 
@@ -143,16 +143,15 @@
     align-content: start;
   }
 
+  /* A rectangular field can use the full track remaining beside the rail. */
+  .minesweeper-workspace.is-immersive:has(> .workspace-layout-gameplay) {
+    grid-template-columns: minmax(0, 1fr) clamp(11rem, 28%, 15rem);
+  }
+
   .peg-solitaire-workspace.is-immersive .peg-solitaire-panel {
-    width: min(100%, var(--board-room));
     padding: .25rem;
     align-self: start;
     margin: 0;
-  }
-
-  .slitherlink-workspace.is-immersive .slitherlink-scroll {
-    width: min(100%, max(calc(var(--board-room) - .5rem), calc(var(--loop-width) * 44px + 2rem)));
-    justify-self: center;
   }
 
   .slitherlink-workspace.is-immersive .slitherlink-scroll,

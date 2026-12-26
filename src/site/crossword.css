@@ -23,7 +23,7 @@
 .crossword-grid {
   /* Scale cell typography from the actual board, not the viewport. */
   container-type: inline-size;
-  width: min(100%, var(--crossword-preferred-board, 26rem),
+  width: min(100%, var(--crossword-preferred-board, 29rem),
     calc(var(--grid-room) * var(--crossword-aspect)));
   min-width: var(--crossword-min-board, 0px);
   margin-inline: auto;
@@ -332,12 +332,17 @@
 /* Large puzzles can scroll once cells reach their minimum usable size. */
 .crossword-play.large {
   --crossword-min-board: calc(1.875rem * var(--crossword-columns));
-  --crossword-preferred-board: calc(2.75rem * var(--crossword-columns));
+  --crossword-preferred-board: min(46rem, calc(3.5rem * var(--crossword-columns)));
 }
 
 .crossword-play.large .crossword-board-column,
 .crossword-workspace.is-immersive .crossword-board-column {
   width: 100%;
+}
+
+/* The scrolling frame owns 3px of focus clearance on both sides. */
+.crossword-play.large .crossword-grid {
+  --grid-room: max(0px, calc(var(--crossword-room, 100dvh) - 7px));
 }
 
 .crossword-play.large .crossword-board-viewport {
@@ -358,7 +363,9 @@
 }
 
 .crossword-workspace.is-immersive .crossword-play {
-  --crossword-preferred-board: 100%;
+  --crossword-preferred-board: min(100%, var(--expanded-board-limit));
+  --expanded-board-limit: min(calc(8.5rem * var(--crossword-columns)),
+    calc(36rem + 2.25rem * var(--crossword-columns)));
 }
 
 /* On short touch screens leave space beside the puzzle for the keyboard. */
@@ -387,4 +394,63 @@
       align-self: center;
     }
   }
+}
+
+/* Full lists need space for both the board and readable clues.
+   Preserve the compact navigator on small puzzles in ordinary play. */
+@media (min-height: 40rem) and (hover: hover) and (pointer: fine) and (not (any-pointer: coarse)) {
+  @container (min-width: 64rem) {
+    .crossword-workspace:not(.is-immersive) .crossword-play.large {
+      --inline-clues: 1;
+      grid-template-columns: minmax(0, var(--crossword-preferred-board)) minmax(26rem, 30rem);
+      justify-content: center;
+    }
+  }
+  @container (min-width: 52rem) {
+    .crossword-workspace.is-immersive .crossword-play {
+      --inline-clues: 1;
+      grid-template-columns: minmax(0, min(var(--expanded-board-limit),
+        calc(var(--play-height) * var(--crossword-aspect)))) clamp(23rem, 30cqw, 34rem);
+      justify-content: center;
+    }
+    .crossword-workspace.is-immersive .crossword-play[data-short-list] {
+      grid-template-columns: minmax(0, min(var(--expanded-board-limit),
+        calc(var(--play-height) * var(--crossword-aspect)))) clamp(20rem, 28cqw, 26rem);
+    }
+  }
+}
+
+.crossword-play[data-inline] .crossword-action-column {
+  grid-column: 1;
+  grid-row: 2;
+  align-self: start;
+}
+.crossword-play[data-inline] > .crossword-clue-list:not([popover]) {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: stretch;
+  contain: size;
+  position: static;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr);
+  min-height: 0;
+  max-height: none;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  border: none;
+  background: transparent;
+  box-shadow: none;
+}
+.crossword-play[data-short-list] .crossword-clue-list:not([popover]) .crossword-clue-groups {
+  display: block;
+}
+.crossword-play[data-short-list] .crossword-clue-list:not([popover]) ul {
+  overflow: visible;
+}
+.crossword-play[data-short-list] .crossword-clue-groups section + section {
+  margin-top: 1rem;
+}
+.crossword-workspace.is-immersive .crossword-clue-list:not([popover]) li button {
+  font-size: 1rem;
 }

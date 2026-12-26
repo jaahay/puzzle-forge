@@ -1,5 +1,5 @@
 import type { ComponentChildren, JSX } from "preact";
-import { useMemo } from "preact/hooks";
+import { useLayoutEffect, useMemo } from "preact/hooks";
 import { usePuzzleViewportSize } from "./usePuzzleViewportSize";
 
 export type BoardViewportKind = "square-grid" | "nonogram";
@@ -40,7 +40,6 @@ const squareGridMaxBoardSize = 672;
 const squareGridMinCellSize = 28;
 const nonogramMaxCellSize = 58;
 const nonogramMinCellSize = 20;
-const nonogramFrameWidth = 20;
 const nonogramClueSlotSize = 16;
 const nonogramCluePadding = 18;
 
@@ -48,8 +47,8 @@ const clamp = (value: number, min: number, max: number) => Math.min(max, Math.ma
 const normalizeCount = (value: number) => Math.max(1, Math.floor(Number.isFinite(value) ? value : 1));
 const roundMetric = (value: number) => Math.round(value * 100) / 100;
 
-const getClueTrackSize = (slots: number, min: number, max: number) =>
-  clamp(normalizeCount(slots) * nonogramClueSlotSize + nonogramCluePadding, min, max);
+const getClueTrackSize = (slots: number) =>
+  Math.max(42, normalizeCount(slots) * nonogramClueSlotSize + nonogramCluePadding);
 
 export const getBoardViewportNaturalWidth = ({
   kind,
@@ -59,8 +58,8 @@ export const getBoardViewportNaturalWidth = ({
   if (kind === "square-grid") return squareGridMaxBoardSize;
 
   const safeColumns = normalizeCount(columns);
-  const rowClueWidth = getClueTrackSize(rowClueSlots, 42, 88);
-  return roundMetric(rowClueWidth + nonogramMaxCellSize * safeColumns + nonogramFrameWidth);
+  const rowClueWidth = getClueTrackSize(rowClueSlots);
+  return roundMetric(rowClueWidth + nonogramMaxCellSize * safeColumns);
 };
 
 export const makeBoardViewportMetrics = ({
@@ -100,12 +99,12 @@ export const makeBoardViewportMetrics = ({
     };
   }
 
-  const rowClueWidth = getClueTrackSize(rowClueSlots, 42, 88);
-  const columnClueHeight = getClueTrackSize(columnClueSlots, 42, 104);
-  const targetBoardWidth = availableWidth || rowClueWidth + nonogramMaxCellSize * safeColumns + nonogramFrameWidth;
-  const availableCellWidth = Math.max(0, targetBoardWidth - rowClueWidth - nonogramFrameWidth);
+  const rowClueWidth = getClueTrackSize(rowClueSlots);
+  const columnClueHeight = getClueTrackSize(columnClueSlots);
+  const targetBoardWidth = availableWidth || rowClueWidth + nonogramMaxCellSize * safeColumns;
+  const availableCellWidth = Math.max(0, targetBoardWidth - rowClueWidth);
   const availableCellHeight = availableHeight > 0
-    ? Math.max(0, availableHeight - columnClueHeight - nonogramFrameWidth)
+    ? Math.max(0, availableHeight - columnClueHeight)
     : Number.POSITIVE_INFINITY;
   const cellSize = clamp(
     Math.min(availableCellWidth / safeColumns, availableCellHeight / safeRows),
@@ -119,8 +118,8 @@ export const makeBoardViewportMetrics = ({
     cellSize: roundMetric(cellSize),
     gridWidth,
     gridHeight,
-    boardWidth: roundMetric(rowClueWidth + gridWidth + nonogramFrameWidth),
-    boardHeight: roundMetric(columnClueHeight + gridHeight + nonogramFrameWidth),
+    boardWidth: roundMetric(rowClueWidth + gridWidth),
+    boardHeight: roundMetric(columnClueHeight + gridHeight),
     rowClueWidth: roundMetric(rowClueWidth),
     columnClueHeight: roundMetric(columnClueHeight),
   };
@@ -150,6 +149,16 @@ export const BoardViewport = ({ kind, columns, rows, minimumCellSize, rowClueSlo
       }),
     [isExpanded, availableBlockSize, availableInlineSize, columnClueSlots, columns, kind, minimumCellSize, rowClueSlots, rows],
   );
+  // Sibling controls follow the fitted board. Keep the measurement column
+  // independent so a previous fit never caps the next resize.
+  useLayoutEffect(() => {
+    if (kind !== "square-grid") return;
+    const surface = viewportRef.current?.closest<HTMLElement>(".workspace-layout-play-surface");
+    if (!surface) return;
+    surface.style.setProperty("--numeric-board-width", `${metrics.boardWidth}px`);
+    return () => { surface.style.removeProperty("--numeric-board-width"); };
+  }, [kind, metrics.boardWidth, viewportRef]);
+
   const viewportStyle = {
     "--board-columns": String(safeColumns),
     "--board-rows": String(safeRows),

@@ -569,3 +569,22 @@
   background: linear-gradient(90deg, rgba(30, 41, 59, 0.5), rgba(71, 85, 105, 0.58), rgba(30, 41, 59, 0.5));
   background-size: 240% 100%;
 }
+
+/* Preserve selection for clues, instructions and other reading surfaces. */
+.puzzle-workspace-layout :is(button, .cards-layout, .image-tile-board, .peg-board,
+  .slitherlink-board, .nonogram-board, .word-guess-board, .crossword-grid, .grid) {
+  -webkit-user-select: none;
+  user-select: none;
+}
+.puzzle-workspace-layout .crossword-clue-list button {
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+.board-counter {
+  display: block;
+  text-align: center;
+  font-size: .875rem;
+  font-variant-numeric: tabular-nums;
+  color: #cbd5e1;
+}

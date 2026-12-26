@@ -478,29 +478,30 @@ export const ImageTilePuzzlePreview = ({
 
   return (
     <section class="image-tile-preview" aria-label={`${puzzle.title} board`}>
-      <div class="image-tile-summary">
-        <span>{showSolvedPresentation ? "Solved" : `${progress.moveCount} ${progress.moveCount === 1 ? "move" : "moves"}`}</span>
-        <span>{puzzle.asset.title}</span>
-        <span>{puzzle.width} × {puzzle.height}</span>
-      </div>
+      <div class="image-tile-toolbar" style={{ width: boardStyle.width }}>
+        <div class="image-tile-summary">
+          <span>{showSolvedPresentation ? "Solved" : `${progress.moveCount} ${progress.moveCount === 1 ? "move" : "moves"}`}</span>
+          <span>{puzzle.asset.title}</span>
+          <span>{puzzle.width} × {puzzle.height}</span>
+        </div>
 
-      <div class="image-tile-tools">
-        <details class="image-tile-help">
-          <summary aria-label={`How to play ${puzzle.title}`} title="How to play">
-            <InfoIcon />
-          </summary>
-          <p>{getImageTileHelpCopy(isSliding)}</p>
-        </details>
-        <button
-          type="button"
-          aria-expanded={showPreview}
-          aria-controls={`image-tile-reference-${puzzle.id}`}
-          onClick={() => setShowPreview((current) => !current)}
-        >
-          {showPreview ? "Hide reference" : "Show reference"}
-        </button>
+        <div class="image-tile-tools">
+          <details class="image-tile-help">
+            <summary aria-label={`How to play ${puzzle.title}`} title="How to play">
+              <InfoIcon />
+            </summary>
+            <p>{getImageTileHelpCopy(isSliding)}</p>
+          </details>
+          <button
+            type="button"
+            aria-expanded={showPreview}
+            aria-controls={`image-tile-reference-${puzzle.id}`}
+            onClick={() => setShowPreview((current) => !current)}
+          >
+            {showPreview ? "Hide reference" : "Show reference"}
+          </button>
+        </div>
       </div>
-
       <div class="image-tile-board-viewport" ref={boardViewportRef}>
         <div class="image-tile-board-frame" style={{ width: boardStyle.width }}>
           <div class="image-tile-reference" id={`image-tile-reference-${puzzle.id}`} style={frameStyle} hidden={!showPreview}>

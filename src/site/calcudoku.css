@@ -29,7 +29,7 @@
   position: relative;
   display: grid;
   place-items: center;
-  grid-template-rows: clamp(.625rem, calc(var(--board-cell-size) * .2), .95rem) minmax(0, 1fr);
+  grid-template-rows: clamp(.625rem, calc(var(--board-cell-size) * .2), 1.35rem) minmax(0, 1fr);
   min-width: 0;
   min-height: 0;
   padding: 2px;
@@ -37,7 +37,7 @@
   border-radius: 0;
   background: #0f172a;
   color: #dbeafe;
-  font-size: clamp(1rem, calc(var(--board-cell-size) * .36), 2rem);
+  font-size: clamp(1rem, calc(var(--board-cell-size) * .36), 4rem);
   font-weight: 800;
 }
 .calcudoku-cell.cage-top { border-top: 1.5px solid #cbd5e1; }
@@ -55,7 +55,7 @@
 .calcudoku-cell:disabled { opacity: 1; cursor: default; }
 .calcudoku-clue {
   justify-self: start;
-  font-size: clamp(.625rem, calc(var(--board-cell-size) * .2), .95rem);
+  font-size: clamp(.625rem, calc(var(--board-cell-size) * .2), 1.35rem);
   font-weight: 700;
   line-height: 1;
 }
@@ -65,11 +65,11 @@
   grid-template-columns: repeat(3, 1fr);
   grid-auto-rows: 1em;
   color: #93c5fd;
-  font-size: clamp(.625rem, calc(var(--board-cell-size) * .19), .9rem);
+  font-size: clamp(.625rem, calc(var(--board-cell-size) * .19), 1.25rem);
   font-weight: 600;
   line-height: 1;
 }
-.calcudoku-controls { display: grid; justify-items: center; gap: .4rem; width: min(100%, 26rem); }
+.calcudoku-controls { display: grid; justify-items: center; gap: .4rem; width: min(100%, var(--numeric-board-width, 42rem)); }
 .calcudoku-entry-options { display: flex; gap: .4rem; }
 .calcudoku-controls .numeric-grid-digit-pad { width: 100%; grid-template-columns: repeat(4,minmax(0, 1fr)); margin: 0; }
 @media (any-pointer: coarse) { .calcudoku-controls .numeric-grid-digit-pad { display: grid; } }
@@ -93,10 +93,10 @@
   width: 100%;
   min-width: 0;
 }
-.calcudoku-controls .puzzle-actions { width: 100%; }
-.calcudoku-controls .puzzle-actions button {
-  min-width: 0;
-  flex: 1 1 0;
+.calcudoku-controls { container-type: inline-size; }
+@container (max-width: 24rem) {
+  .calcudoku-controls .puzzle-actions { width: 100%; }
+  .calcudoku-controls .puzzle-actions button { min-width: 0; flex: 1 1 0; }
 }
 /* Reserve room for a two-line check report without shrinking the board on check. */
 .calcudoku-controls .grid-validation-message {
@@ -104,13 +104,21 @@
   line-height: 1.35;
   min-height: calc(2.7em + 1.5rem + 2px);
 }
+.calcudoku-controls .numeric-grid-erase-button:nth-child(4n + 1) {
+  grid-column: 1 / -1;
+}
+
 @media (max-height: 48rem) and (min-aspect-ratio: 4 / 3) {
   @container (min-width: 38rem) {
     .calcudoku-composition {
       grid-template-columns: minmax(0, 1fr) minmax(11rem, 14rem);
       align-items: start;
     }
-    .calcudoku-controls { width: 100%; }
+    .calcudoku-controls { width: 100%; align-self: center; }
+    .calcudoku-controls .numeric-grid-erase-button:nth-child(4n + 1) { grid-column: auto; }
+    .calcudoku-controls .numeric-grid-erase-button:nth-child(3n + 1) {
+      grid-column: 1 / -1;
+    }
     .calcudoku-controls .numeric-grid-digit-pad { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .calcudoku-controls .grid-validation-message { min-height: calc(4.05em + 1.5rem + 2px); }
   }
