@@ -68,7 +68,9 @@ describe("mobile board composition", () => {
     expect(css).toContain("grid-template-columns: repeat(var(--word-guess-columns), minmax(0, 1fr));");
     expect(css).toMatch(/\.word-guess-workspace \.workspace-layout-board\s*\{[^}]*width: min\(100%, 50rem\);/);
     expect(css).toMatch(/\.word-guess-board-shell\s*\{[^}]*container-type: inline-size;/);
-    expect(css).toContain("calc(var(--word-guess-tile-size) * 0.5)");
+    expect(css).toContain("--row-height: min(var(--word-guess-tile-size),");
+    expect(css).toContain("height: var(--row-height);");
+    expect(css).toContain("calc(var(--row-height) * 0.5)");
     expect(source).toContain('isNext ? "Empty, next letter" : "Empty"');
     expect(source.indexOf('class="word-guess-consistency-option"')).toBeLessThan(source.indexOf('class="word-guess-analysis-details"'));
   });
