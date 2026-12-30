@@ -114,7 +114,7 @@ describe("board viewport sizing", () => {
 
     expect(metrics.boardWidth).toBeLessThanOrEqual(328);
     expect(metrics.rowClueWidth).toBe(66);
-    expect(metrics.columnClueHeight).toBe(66);
+    expect(metrics.columnClueHeight).toBe(56);
     expect(metrics.cellSize).toBeGreaterThan(24);
   });
 
@@ -129,6 +129,7 @@ describe("board viewport sizing", () => {
     });
 
     expect(metrics.boardWidth).toBeLessThanOrEqual(360);
+    expect(metrics.columnClueHeight).toBe(88);
     expect(metrics.cellSize).toBeGreaterThanOrEqual(20);
   });
 

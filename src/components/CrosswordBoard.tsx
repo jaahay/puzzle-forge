@@ -154,6 +154,8 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
       const list = target?.closest("ul");
       if (target && list) {
         revealWithin(list, target);
+        const groups = list.closest<HTMLElement>(".crossword-clue-groups");
+        if (groups) revealWithin(groups, target);
         revealWithin(root, target);
       }
     };
