@@ -243,3 +243,10 @@
     line-height: 1.8;
   }
 }
+
+@media (max-width: 700px) {
+  .word-search-play, .word-search-footer { gap: .4rem; }
+  .word-search-controls:not([data-phase="celebrating"], [data-phase="completed"]) .completion-control-solved {
+    display: none;
+  }
+}

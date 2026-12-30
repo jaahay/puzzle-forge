@@ -123,3 +123,7 @@
     .calcudoku-controls .grid-validation-message { min-height: calc(4.05em + 1.5rem + 2px); }
   }
 }
+
+.calcudoku-controls .numeric-grid-digit-pad:has(> :nth-child(6):last-child) {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}

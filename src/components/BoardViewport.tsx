@@ -100,7 +100,10 @@ export const makeBoardViewportMetrics = ({
   }
 
   const rowClueWidth = getClueTrackSize(rowClueSlots);
-  const columnClueHeight = getClueTrackSize(columnClueSlots);
+  // Vertical runs need just the line boxes and the gap next to the grid.
+  const columnClueHeight = availableWidth && availableWidth <= 480
+    ? normalizeCount(columnClueSlots) * nonogramClueSlotSize + 8
+    : getClueTrackSize(columnClueSlots);
   const targetBoardWidth = availableWidth || rowClueWidth + nonogramMaxCellSize * safeColumns;
   const availableCellWidth = Math.max(0, targetBoardWidth - rowClueWidth);
   const availableCellHeight = availableHeight > 0

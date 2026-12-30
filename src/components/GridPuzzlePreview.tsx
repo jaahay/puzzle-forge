@@ -167,8 +167,6 @@ export const GridPuzzlePreview = ({
         const cellClass = [
           "cell",
           visualTone,
-          isNonogram && cell.column > 0 && cell.column % 5 === 0 ? "group-left" : "",
-          isNonogram && cell.row > 0 && cell.row % 5 === 0 ? "group-top" : "",
           isNonogram && cell.value === "×" ? "marked-empty" : "",
           isSelectable ? "interactive-cell" : "",
           isSelected ? "selected-grid-cell" : "",

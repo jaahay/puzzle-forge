@@ -604,35 +604,39 @@
 /* A short crown can retain identity and full-size actions in two intentional
    rows instead of wrapping the display controls onto a third. */
 @container (max-width: 24rem) {
-  .current-puzzle-header:has(.workspace-fullscreen-action) {
+  .current-puzzle-header {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
   }
-  .current-puzzle-header:has(.workspace-fullscreen-action) .current-puzzle-context {
+  .current-puzzle-header .current-puzzle-context {
     grid-column: 1;
     grid-row: 1;
   }
-  .current-puzzle-header:has(.workspace-fullscreen-action) .current-puzzle-crown-actions {
+  .current-puzzle-header .current-puzzle-crown-actions {
     display: contents;
   }
-  .current-puzzle-header:has(.workspace-fullscreen-action) .puzzle-history-actions {
+  .current-puzzle-header .puzzle-history-actions {
     grid-column: 2;
-    grid-row: 1;
+    grid-row: 2;
     justify-self: end;
   }
-  .current-puzzle-header:has(.workspace-fullscreen-action):not(:has(.puzzle-history-actions)) .current-puzzle-context {
-    grid-column: 1 / -1;
+  .puzzle-history-actions button {
+    width: 2.75rem;
+    height: 2.75rem;
+    border-color: rgba(148, 163, 184, .24);
+    border-radius: .72rem;
   }
-  .current-puzzle-header:has(.workspace-fullscreen-action) .current-puzzle-new-action {
+  .puzzle-history-actions { gap: .3rem; }
+  .current-puzzle-header .current-puzzle-new-action {
     grid-column: 1;
     grid-row: 2;
     justify-self: start;
     min-width: 0;
     flex-wrap: wrap;
   }
-  .current-puzzle-header:has(.workspace-fullscreen-action) .puzzle-workspace-display-tools {
+  .current-puzzle-header .puzzle-workspace-display-tools {
     grid-column: 2;
-    grid-row: 2;
+    grid-row: 1;
     justify-self: end;
   }
 }

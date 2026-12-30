@@ -454,3 +454,20 @@
 .crossword-workspace.is-immersive .crossword-clue-list:not([popover]) li button {
   font-size: 1rem;
 }
+
+@container (max-width: 32rem) {
+  .crossword-play { gap: .4rem; }
+  .crossword-play.large { --crossword-min-board: calc(1.5rem * var(--crossword-columns)); }
+  .crossword-play .crossword-action-column { width: 100%; }
+  .crossword-cell-number { font-size: max(.5rem, calc(20cqw / var(--crossword-columns))); }
+  .crossword-controls:not([data-phase="celebrating"], [data-phase="completed"]) .completion-control-solved {
+    display: none;
+  }
+  .crossword-clue-list[popover] .crossword-clue-groups {
+    display: block;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  .crossword-clue-list[popover] ul { overflow: visible; }
+  .crossword-clue-groups section + section { margin-top: .75rem; }
+}

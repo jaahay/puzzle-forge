@@ -90,8 +90,6 @@
   background: #17243a;
   border-color: #475569;
 }
-.nonogram-board .grid.nonogram .cell.group-left { border-left: 2px solid #64748b; }
-.nonogram-board .grid.nonogram .cell.group-top { border-top: 2px solid #64748b; }
 .nonogram-board .grid.nonogram .cell.marked-empty {
   color: #52647c;
   background: #e8eef5;
@@ -240,7 +238,20 @@
   container-type: inline-size;
 }
 
-@container (min-width: 29rem) {
+@container (min-width: 19rem) and (width < 29rem) {
+  .nonogram-workspace .nonogram-play-controls {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .5rem;
+  }
+  .nonogram-play-controls .nonogram-mark-mode { box-sizing: border-box; }
+  .nonogram-play-controls :is(.nonogram-current-actions, .nonogram-mark-mode) button {
+    min-width: 0;
+    padding-inline: .2rem;
+    flex: 1 1 0;
+  }
+}
+
+@container (min-width: 19rem) {
   .nonogram-play-controls {
     grid-template-columns: minmax(0, 1fr) auto;
     align-items: center;
