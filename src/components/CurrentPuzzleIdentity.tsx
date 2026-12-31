@@ -1,6 +1,6 @@
 import { getWordSearchThemeTitle } from "../games/wordSearch/themes";
-import type { ComponentChildren } from "preact";
-import { useEffect, useRef } from "preact/hooks";
+import { Fragment, type ComponentChildren } from "preact";
+import { useEffect, useLayoutEffect, useRef, useState } from "preact/hooks";
 import { getPuzzleProvenance } from "../app/puzzleProvenance";
 import { getPuzzleDefinition } from "../catalog/puzzleCatalog";
 import type { GeneratedPuzzle } from "../catalog/types";
@@ -173,6 +173,36 @@ export const CurrentPuzzleHeader = ({
   isArriving = false,
   shareResult = false,
 }: CurrentPuzzleHeaderProps) => {
+  const header = useRef<HTMLDivElement>(null);
+  const [stacked, setStacked] = useState(false);
+  const restoreFocus = useRef<HTMLElement | null>(null);
+  useLayoutEffect(() => {
+    const node = header.current;
+    if (!node) return;
+    const focused = restoreFocus.current;
+    restoreFocus.current = null;
+    if (focused && node.contains(focused) && document.activeElement === document.body) {
+      focused.focus({ preventScroll: true });
+    }
+    // Follow the container query even when only the fitted puzzle width changes.
+    const sync = () => {
+      const next = getComputedStyle(node).display === "grid";
+      if (next === stacked) return;
+      const active = document.activeElement;
+      restoreFocus.current = active instanceof HTMLElement && node.contains(active) ? active : null;
+      setStacked(next);
+    };
+    sync();
+    if (typeof ResizeObserver === "undefined") return;
+    const observer = new ResizeObserver(sync);
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, [stacked]);
+
+  const history = <Fragment key="history">{historyControl}</Fragment>;
+  const display = <PuzzleWorkspaceDisplayControls key="display" />;
+  const create = <Fragment key="new">{newPuzzleControl}</Fragment>;
+  const share = <PuzzleShareButton key="share" className="puzzle-share-crown-action" intent={shareResult ? "progress" : "puzzle"} />;
   const currentDateStamp = useLiveLocalDateStamp();
   const identity = getCurrentPuzzleIdentity(puzzle, currentDateStamp);
   const fullIdentity = [
@@ -183,7 +213,7 @@ export const CurrentPuzzleHeader = ({
   ].filter((part): part is string => Boolean(part));
 
   return (
-    <div class="current-puzzle-header">
+    <div class="current-puzzle-header" ref={header}>
       <div class="current-puzzle-context">
         <div
           class={`current-puzzle-identity${isArriving ? " is-arriving" : ""}`}
@@ -201,12 +231,12 @@ export const CurrentPuzzleHeader = ({
         </div>
       </div>
       <div class="current-puzzle-crown-actions">
-        {historyControl}
-        <div class="current-puzzle-new-action">
-          <PuzzleShareButton className="puzzle-share-crown-action" intent={shareResult ? "progress" : "puzzle"} />
-          {newPuzzleControl}
+        {stacked ? display : history}
+        <div key="commands" class="current-puzzle-new-action">
+          {stacked ? create : share}
+          {stacked ? share : create}
         </div>
-        <PuzzleWorkspaceDisplayControls />
+        {stacked ? history : display}
       </div>
     </div>
   );
