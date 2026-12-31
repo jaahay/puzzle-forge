@@ -234,7 +234,7 @@
   display: grid;
   width: 100%;
   min-height: 3.15rem;
-  align-items: center;
+  align-items: start;
 }
 
 .completion-control-layer {

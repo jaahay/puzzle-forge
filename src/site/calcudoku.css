@@ -71,7 +71,6 @@
 }
 .calcudoku-controls { display: grid; justify-items: center; gap: .4rem; width: min(100%, var(--numeric-board-width, 42rem)); }
 .calcudoku-entry-options { display: flex; gap: .4rem; }
-.calcudoku-controls .numeric-grid-digit-pad { width: 100%; grid-template-columns: repeat(4,minmax(0, 1fr)); margin: 0; }
 @media (any-pointer: coarse) { .calcudoku-controls .numeric-grid-digit-pad { display: grid; } }
 .calcudoku-controls .grid-rule-help { width: 100%; }
 .calcudoku-entry-options button {
@@ -98,14 +97,27 @@
   .calcudoku-controls .puzzle-actions { width: 100%; }
   .calcudoku-controls .puzzle-actions button { min-width: 0; flex: 1 1 0; }
 }
-/* Reserve room for a two-line check report without shrinking the board on check. */
-.calcudoku-controls .grid-validation-message {
-  font-size: .875rem;
-  line-height: 1.35;
-  min-height: calc(2.7em + 1.5rem + 2px);
+.calcudoku-actions {
+  display: grid;
+  gap: .5rem;
+  width: 100%;
+  justify-items: center;
 }
-.calcudoku-controls .numeric-grid-erase-button:nth-child(4n + 1) {
-  grid-column: 1 / -1;
+@container (min-width: 19rem) {
+  .calcudoku-actions:has(.gameplay-primary-action) {
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    width: min(100%, 28rem);
+  }
+  .calcudoku-actions:has(.gameplay-primary-action) .gameplay-control-stack { display: contents; }
+  .calcudoku-actions .grid-validation-message { grid-column: 1 / -1; }
+  .calcudoku-actions .puzzle-actions { flex-wrap: nowrap; padding: 0; }
+  .calcudoku-actions .puzzle-actions button {
+    flex: 1 1 0;
+    min-width: 0;
+    padding-inline: .25rem;
+  }
+  .calcudoku-actions .calcudoku-entry-options button { padding-inline: .45rem; min-height: 2.75rem; }
 }
 
 @media (max-height: 48rem) and (min-aspect-ratio: 4 / 3) {
@@ -115,15 +127,6 @@
       align-items: start;
     }
     .calcudoku-controls { width: 100%; align-self: center; }
-    .calcudoku-controls .numeric-grid-erase-button:nth-child(4n + 1) { grid-column: auto; }
-    .calcudoku-controls .numeric-grid-erase-button:nth-child(3n + 1) {
-      grid-column: 1 / -1;
-    }
     .calcudoku-controls .numeric-grid-digit-pad { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-    .calcudoku-controls .grid-validation-message { min-height: calc(4.05em + 1.5rem + 2px); }
   }
-}
-
-.calcudoku-controls .numeric-grid-digit-pad:has(> :nth-child(6):last-child) {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
 }

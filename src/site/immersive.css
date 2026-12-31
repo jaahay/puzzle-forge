@@ -346,3 +346,9 @@
     padding: 0.45rem 0.55rem;
   }
 }
+
+@media (max-width: 700px) {
+  .puzzle-workspace-layout.is-immersive {
+    padding-inline: max(.375rem, env(safe-area-inset-left)) max(.375rem, env(safe-area-inset-right));
+  }
+}

@@ -237,7 +237,7 @@
   width: min(100%, var(--play-column-max));
 }
 .crossword-panel { width: 100%; box-sizing: border-box; }
-.crossword-controls { width: min(100%, 26rem); margin: 0.4rem auto 0; }
+.crossword-controls { width: min(100%, 26rem); margin: .5rem auto 0; }
 .crossword-controls .completion-control-solved { visibility: hidden; }
 .crossword-controls[data-phase="celebrating"] .completion-control-solved,
 .crossword-controls[data-phase="completed"] .completion-control-solved { visibility: visible; }
@@ -272,6 +272,13 @@
   gap: 0.35rem;
 }
 
+.crossword-clue-list-header button {
+  padding-inline: 1rem;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.crossword-clue-list-header button,
 .crossword-clue-navigator button {
   min-width: 0;
   min-height: 2.75rem;
@@ -299,7 +306,7 @@
 
 .crossword-clue-text {
   margin: 0;
-  min-block-size: 3em;
+  min-block-size: 1.5em;
   min-width: 0;
   padding-inline: 0.25rem;
   text-align: center;

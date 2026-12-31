@@ -152,14 +152,9 @@
   justify-items: center;
   gap: 0.5rem;
 }
-.futoshiki-controls .numeric-grid-digit-pad {
-  width: 100%;
-}
+.futoshiki-controls .grid-rule-help { width: 100%; }
 .futoshiki-workspace .workspace-layout-play-surface {
   container-type: inline-size;
-}
-.futoshiki-controls .numeric-grid-erase-button:nth-child(5n + 1) {
-  grid-column: 1 / -1;
 }
 
 @media (max-height: 48rem) and (any-pointer: coarse) {
@@ -171,10 +166,6 @@
     .futoshiki-controls {
       align-self: center;
       width: 100%;
-    }
-    .futoshiki-controls .numeric-grid-erase-button:nth-child(5n + 1) { grid-column: auto; }
-    .futoshiki-controls .numeric-grid-erase-button:nth-child(3n + 1) {
-      grid-column: 1 / -1;
     }
     .futoshiki-controls .numeric-grid-digit-pad {
       width: 100%;

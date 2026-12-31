@@ -220,8 +220,8 @@ export const GridPuzzleWorkspace = ({
           onNextPuzzle={() => onNewPuzzle()}
         />
       ) : (
-        <div class={`puzzle-actions ${isNonogram ? "nonogram-current-actions" : ""}`.trim()}>
-          <button type="button" onClick={onCheck} disabled={isGenerating}>Check</button>
+        <div class={`puzzle-actions gameplay-primary-secondary-actions ${isNonogram ? "nonogram-current-actions" : ""}`.trim()}>
+          <button class="gameplay-primary-action" type="button" onClick={onCheck} disabled={isGenerating}>Check</button>
           {isNonogram || isFutoshiki || isCalcudoku ? <button class="gameplay-secondary-action" type="button" onClick={() => onReset()} disabled={isGenerating}>Reset</button> : null}
         </div>
       )}
@@ -262,6 +262,7 @@ export const GridPuzzleWorkspace = ({
         />
       ) : puzzle.puzzleId === "futoshiki" && gridCells ? (
         <FutoshikiBoard
+          gameplay={gameplay}
           puzzle={puzzle}
           cells={gridCells}
           selectedGridCell={isSolved ? null : selectedGridCell}
@@ -290,7 +291,7 @@ export const GridPuzzleWorkspace = ({
       status={isGenerating ? null : status}
       pendingReplacement={isGenerating && puzzle?.kind === "grid"}
       board={board}
-      gameplay={puzzle?.puzzleId === "calcudoku" && gridCells ? null : gameplay}
+      gameplay={(isCalcudoku || isFutoshiki) && gridCells ? null : gameplay}
       playColumnMax={playColumnMax}
     />
   );

@@ -245,7 +245,13 @@
 }
 
 @media (max-width: 700px) {
-  .word-search-play, .word-search-footer { gap: .4rem; }
+  .word-search-play { gap: .5rem; }
+  .word-search-footer { gap: .75rem; }
+  .word-search-footer .word-search-word-list li { text-align: left; line-height: 1.5; }
+  .word-search-footer .word-search-word-list {
+    border-top: 1px solid #334155;
+    padding-top: .65rem;
+  }
   .word-search-controls:not([data-phase="celebrating"], [data-phase="completed"]) .completion-control-solved {
     display: none;
   }

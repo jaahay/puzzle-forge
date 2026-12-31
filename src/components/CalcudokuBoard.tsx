@@ -73,15 +73,17 @@ export const CalcudokuBoard = ({ puzzle, cells, selectedGridCell, disabled, game
         </div>
       </BoardViewport>
       <div class="calcudoku-controls" data-board-controls data-grid-selection-scope="true">
-        <div class="calcudoku-entry-options">
-          <button type="button" aria-pressed={candidateMode} disabled={disabled} onClick={() => { setCandidateMode(!candidateMode); focusSelected(); }}>Notes</button>
-          <button type="button" disabled={!canRevealCalcudokuCell(selected, disabled)}
-            onClick={revealSelected}>Reveal cell</button>
-        </div>
         <NumericGridDigitPad title={puzzle.title} digits={input.digits} activeValue={input.activeValue}
           canClearSelectedCell={input.canClearSelectedCell} disabled={disabled}
           onDigit={input.setSelectedValue} onClear={input.clearSelectedValue} />
-        {gameplay}
+        <div class="calcudoku-actions">
+          <div class="calcudoku-entry-options">
+            <button type="button" aria-pressed={candidateMode} disabled={disabled} onClick={() => { setCandidateMode(!candidateMode); focusSelected(); }}>Notes</button>
+            <button type="button" disabled={!canRevealCalcudokuCell(selected, disabled)}
+              onClick={revealSelected}>Reveal cell</button>
+          </div>
+          {gameplay}
+        </div>
         <details class="grid-rule-help">
           <summary>How to play Calcudoku</summary>
           <p class="grid-rule-note">Use each number from 1 to {size} once per row and column. Thick outlines mark cages. Their numbers must combine to make the target using the displayed operation. Subtraction and division work in either order. Notes mark possible digits in empty cells.</p>

@@ -124,9 +124,6 @@
     order: 1;
   }
 
-  .puzzle-actions {
-    order: 3;
-  }
 
   .puzzle-actions {
     box-sizing: border-box;
@@ -137,6 +134,16 @@
   .gameplay-control-stack {
     width: 100%;
     gap: 0.5rem;
+  }
+
+  .puzzle-workspace-layout .workspace-layout-board .puzzle-panel {
+    margin-top: 0;
+    padding-inline: 0;
+  }
+
+  .gameplay-control-stack > .puzzle-actions {
+    padding-inline: 0;
+    flex-wrap: nowrap;
   }
 
   .hero-panel {

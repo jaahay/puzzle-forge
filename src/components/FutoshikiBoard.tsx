@@ -4,6 +4,7 @@ import { BoardViewport } from "./BoardViewport";
 import { NumericGridDigitPad, useNumericGridInput } from "./NumericGridInput";
 
 type FutoshikiBoardProps = {
+  gameplay?: import("preact").ComponentChildren;
   puzzle: GridGeneratedPuzzle;
   cells: PuzzleCell[];
   selectedGridCell: GridCellSelection | null;
@@ -76,7 +77,7 @@ export const getFutoshikiInequalityPresentation = (inequality: GridPuzzleInequal
   };
 };
 
-export const FutoshikiBoard = ({ puzzle, cells, selectedGridCell, disabled = false, onCellClick, onCellInput, onClearGridSelection }: FutoshikiBoardProps) => {
+export const FutoshikiBoard = ({ gameplay, puzzle, cells, selectedGridCell, disabled = false, onCellClick, onCellInput, onClearGridSelection }: FutoshikiBoardProps) => {
   const inequalities = puzzle.inequalities ?? [];
   const input = useNumericGridInput({
     enabled: !disabled,
@@ -172,6 +173,7 @@ export const FutoshikiBoard = ({ puzzle, cells, selectedGridCell, disabled = fal
         onDigit={input.setSelectedValue}
         onClear={input.clearSelectedValue}
       />
+      {gameplay}
       <details class="grid-rule-help">
         <summary>How to play Futoshiki</summary>
         <p class="grid-rule-note" id="futoshiki-rule">

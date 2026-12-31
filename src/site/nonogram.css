@@ -126,6 +126,8 @@
 }
 
 .nonogram-mark-mode button {
+  border: 1px solid transparent;
+  appearance: none;
   flex: 1 1 0;
   min-width: 0;
   min-height: 2.5rem;
@@ -257,6 +259,7 @@
     align-items: center;
   }
   .nonogram-play-controls .nonogram-mark-mode { justify-self: start; }
+  .nonogram-play-controls .nonogram-current-actions { flex-wrap: nowrap; padding-inline: 0; }
   .nonogram-play-controls > :not(.nonogram-mark-mode, .nonogram-current-actions) {
     grid-column: 1 / -1;
   }

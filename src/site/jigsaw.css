@@ -986,7 +986,7 @@
 
   :where(.jigsaw-workspace:not(.is-immersive)) .jigsaw-freeform-stage {
     width: 100%;
-    height: min(70vh, 40rem);
+    height: min(70svh, calc(100svh - 18rem), 40rem);
     min-height: 28rem;
   }
 
