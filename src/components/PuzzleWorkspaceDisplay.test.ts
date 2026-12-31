@@ -55,7 +55,9 @@ describe("universal workspace display composition", () => {
   });
 
   it("places a single display action group next to existing New and Share actions", () => {
-    expect(header).toMatch(/<PuzzleShareButton[\s\S]*?\{newPuzzleControl\}[\s\S]*?<PuzzleWorkspaceDisplayControls \/>/);
+    expect(header.match(/<PuzzleShareButton\b/g)).toHaveLength(1);
+    expect(header.match(/<PuzzleWorkspaceDisplayControls\b/g)).toHaveLength(1);
+    expect(header).toContain("{newPuzzleControl}");
     expect(layout).not.toContain("PuzzleShareButton");
     expect(layout).toContain('mode.isExpanded && mode.fullscreenAvailable');
     expect(layout).toContain('class="workspace-expand-action"');

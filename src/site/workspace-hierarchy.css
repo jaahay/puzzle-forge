@@ -631,7 +631,6 @@
     grid-column: 1;
     grid-row: 2;
     justify-self: start;
-    flex-direction: row-reverse;
     min-width: 0;
     flex-wrap: wrap;
   }

@@ -1,0 +1,90 @@
+"""Opt-in browser checks. Run with fresh puzzle URLs, one or more per invocation.
+
+python -m pip install playwright
+python scripts/workspace-layout.py https://example.org/nonogram/SEED
+Uses installed Chrome and an isolated session. No puzzle moves or sharing.
+"""
+import sys
+
+from playwright.sync_api import sync_playwright
+
+
+def check_header(page):
+    header = page.locator(".current-puzzle-header")
+    header.wait_for()
+    page.evaluate("document.fonts.ready")
+    page.wait_for_function("""() => {
+      const h = document.querySelector('.current-puzzle-header');
+      const first = h?.querySelector('.current-puzzle-crown-actions')?.firstElementChild;
+      return first && first.matches('.puzzle-workspace-display-tools') ===
+        (getComputedStyle(h).display === 'grid');
+    }""")
+    page.evaluate("new Promise(done => requestAnimationFrame(() => requestAnimationFrame(() => done(true))))")
+    items = header.locator("button:enabled:visible, summary:visible, a[href]:visible")
+    boxes = []
+    for item in items.all():
+        if item.evaluate("el => el.tabIndex < 0 || !!el.closest('[inert]')"):
+            continue
+        box = item.bounding_box()
+        assert box and box["x"] >= -1 and box["x"] + box["width"] <= page.viewport_size["width"] + 1, box
+        boxes.append((box["y"] + box["height"] / 2, box["x"], item))
+    assert len(boxes) >= 3, boxes
+    # Group by visual row regardless of source order or differing button heights.
+    ordered = []
+    while boxes:
+        top = min(y for y, _, _ in boxes)
+        row = [b for b in boxes if b[0] < top + 12]
+        ordered.extend(b[2] for b in sorted(row, key=lambda b: b[1]))
+        boxes = [b for b in boxes if b[0] >= top + 12]
+    ordered[0].focus()
+    for key, targets in (("Tab", ordered[1:]), ("Shift+Tab", ordered[-2::-1])):
+        for target in targets:
+            page.keyboard.press(key)
+            assert target.evaluate("el => el === document.activeElement"), (key, target)
+
+
+def check_actions(page):
+    def rect(selector):
+        box = page.locator(selector).first.bounding_box()
+        assert box, selector
+        return box
+
+    for selector in (".nonogram-play-controls", ".calcudoku-actions"):
+        buttons = page.locator(selector + " button:visible")
+        if page.locator(selector).count():
+            boxes = [el.bounding_box() for el in buttons.all()]
+            assert len(boxes) == 4 and max(b["y"] for b in boxes) - min(b["y"] for b in boxes) < 8, boxes
+            assert all(b["x"] >= -1 and b["x"] + b["width"] <= 391 for b in boxes), boxes
+    for controls in (".futoshiki-controls", ".calcudoku-controls"):
+        keys = page.locator(controls + " .numeric-grid-digit-pad button:visible")
+        if page.locator(controls).count():
+            assert keys.count() > 1, controls
+            widths = [el.bounding_box()["width"] for el in keys.all()]
+            assert max(widths) - min(widths) < 1, widths
+    for pad, actions in (
+        (".crossword-action-column .alphabetic-keypad", ".crossword-controls .completion-control-playing"),
+        (".futoshiki-controls .numeric-grid-digit-pad", ".futoshiki-controls .puzzle-actions"),
+        (".calcudoku-controls .numeric-grid-digit-pad", ".calcudoku-entry-options"),
+    ):
+        if page.locator(pad.split()[0]).count():
+            assert page.locator(pad).is_visible(), pad
+            box = rect(pad)
+            gap = rect(actions)["y"] - box["y"] - box["height"]
+            assert -1 <= gap <= 16, (pad, gap)
+
+
+if len(sys.argv) < 2:
+    raise SystemExit("Supply at least one fresh puzzle URL")
+with sync_playwright() as playwright:
+    browser = playwright.chromium.launch(channel="chrome")
+    for url in sys.argv[1:]:
+        page = browser.new_page()
+        page.goto(url)
+        for width, height in [(390, 844), (1440, 900), (390, 844)]:
+            page.set_viewport_size({"width": width, "height": height})
+            check_header(page)
+            if width == 390:
+                check_actions(page)
+        print("PASS", url)
+        page.close()
+    browser.close()
