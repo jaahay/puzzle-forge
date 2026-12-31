@@ -34,7 +34,7 @@ describe("mobile board composition", () => {
     expect(board).not.toContain("footer");
   });
 
-  it("keeps active Solitaire feedback and actions independent of tableau height", () => {
+  it("keeps Solitaire actions adjacent to the bounded tableau and reserves feedback space", () => {
     const board = read("./CardPuzzlePreview.tsx");
     const workspace = read("./SolitaireWorkspace.tsx");
     const css = read("../site/solitaire.css");
@@ -43,7 +43,7 @@ describe("mobile board composition", () => {
     expect(workspace).toContain('class="solitaire-feedback" role="status" aria-atomic="true"');
     expect(css).toMatch(/\.solitaire-feedback\s*\{[^}]*block-size: 2\.5rem;/);
     expect(css).toMatch(/\.solitaire-playing:not\(\.is-immersive\) > \.workspace-layout-gameplay\s*\{[^}]*position: sticky;[^}]*bottom: 0;/);
-    expect(css).toMatch(/\.solitaire-playing\.is-immersive\s*\{[^}]*grid-template-rows: auto minmax\(12rem, 1fr\) auto;/);
+    expect(css).toMatch(/\.solitaire-playing\.is-immersive\s*\{[^}]*grid-template-rows: auto minmax\(12rem, max-content\) auto;[^}]*align-content: start;/);
     expect(css).toMatch(/\.solitaire-playing\.is-immersive \.cards-layout\s*\{[^}]*grid-template-rows: auto minmax\(0, 1fr\);/);
     expect(css).toMatch(/\.solitaire-playing\.is-immersive \.solitaire-tableau-scroll\s*\{[^}]*overflow-y: auto;/);
   });
@@ -68,7 +68,9 @@ describe("mobile board composition", () => {
     expect(css).toContain("grid-template-columns: repeat(var(--word-guess-columns), minmax(0, 1fr));");
     expect(css).toMatch(/\.word-guess-workspace \.workspace-layout-board\s*\{[^}]*width: min\(100%, 50rem\);/);
     expect(css).toMatch(/\.word-guess-board-shell\s*\{[^}]*container-type: inline-size;/);
-    expect(css).toContain("calc(var(--word-guess-tile-size) * 0.5)");
+    expect(css).toContain("--row-height: min(var(--word-guess-tile-size),");
+    expect(css).toContain("height: var(--row-height);");
+    expect(css).toContain("calc(var(--row-height) * 0.5)");
     expect(source).toContain('isNext ? "Empty, next letter" : "Empty"');
     expect(source.indexOf('class="word-guess-consistency-option"')).toBeLessThan(source.indexOf('class="word-guess-analysis-details"'));
   });

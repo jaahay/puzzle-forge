@@ -64,6 +64,7 @@
 }
 
 .sudoku-play-controls {
+  width: min(100%, var(--numeric-board-width, 42rem));
   display: grid;
   justify-items: center;
 }
@@ -477,8 +478,9 @@
 
 /* Short, genuinely wide play surfaces can spend horizontal room on current-play
    controls without teaching the shared workspace a generic landscape mode. */
-@media (max-height: 48rem) and (min-aspect-ratio: 4 / 3) {
-  @container sudoku-play-surface (min-width: 45rem) {
+@media (max-height: 48rem) and (min-aspect-ratio: 4 / 3) and (any-pointer: coarse),
+       (max-width: 700px) and (min-aspect-ratio: 4 / 3) {
+  @container sudoku-play-surface (min-width: 36rem) {
     .sudoku-play-composition {
       grid-template-columns: minmax(0, 42rem) minmax(12rem, 15rem);
       width: min(100%, 58rem);
@@ -492,18 +494,9 @@
       justify-self: end;
     }
 
-    /* Keep the square board within the short play viewport without changing
-       BoardViewport's normal width-driven contract. The budget reserves the
-       2.75rem crown, the play-surface gap, and modest breathing room. */
-    .sudoku-play-board .square-grid-board-viewport {
-      width: min(
-        100%,
-        clamp(15.75rem, calc(100dvh - 4.5rem), var(--play-column-max))
-      );
-    }
-
     .sudoku-play-controls {
-      align-self: start;
+      width: 100%;
+      align-self: center;
       justify-self: stretch;
     }
 
@@ -515,8 +508,16 @@
     }
 
     .sudoku-play-controls .numeric-grid-digit-pad {
-      display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .sudoku-play-controls .numeric-grid-erase-button {
+      grid-column: 1 / -1;
+    }
+
+    .sudoku-play-controls .gameplay-primary-secondary-actions button {
+      min-width: 0;
+      flex: 1;
     }
 
     .sudoku-play-controls .completion-dock {
@@ -603,35 +604,62 @@
 /* A short crown can retain identity and full-size actions in two intentional
    rows instead of wrapping the display controls onto a third. */
 @container (max-width: 24rem) {
-  .current-puzzle-header:has(.workspace-fullscreen-action) {
+  .current-puzzle-header {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
   }
-  .current-puzzle-header:has(.workspace-fullscreen-action) .current-puzzle-context {
+  .current-puzzle-header .current-puzzle-context {
     grid-column: 1;
     grid-row: 1;
   }
-  .current-puzzle-header:has(.workspace-fullscreen-action) .current-puzzle-crown-actions {
+  .current-puzzle-header .current-puzzle-crown-actions {
     display: contents;
   }
-  .current-puzzle-header:has(.workspace-fullscreen-action) .puzzle-history-actions {
+  .current-puzzle-header .puzzle-history-actions {
     grid-column: 2;
-    grid-row: 1;
+    grid-row: 2;
     justify-self: end;
   }
-  .current-puzzle-header:has(.workspace-fullscreen-action):not(:has(.puzzle-history-actions)) .current-puzzle-context {
-    grid-column: 1 / -1;
+  .puzzle-history-actions button {
+    width: 2.75rem;
+    height: 2.75rem;
+    border-color: rgba(148, 163, 184, .24);
+    border-radius: .72rem;
   }
-  .current-puzzle-header:has(.workspace-fullscreen-action) .current-puzzle-new-action {
+  .puzzle-history-actions { gap: .3rem; }
+  .current-puzzle-header .current-puzzle-new-action {
     grid-column: 1;
     grid-row: 2;
     justify-self: start;
+    flex-direction: row-reverse;
     min-width: 0;
     flex-wrap: wrap;
   }
-  .current-puzzle-header:has(.workspace-fullscreen-action) .puzzle-workspace-display-tools {
+  .current-puzzle-header .puzzle-workspace-display-tools {
     grid-column: 2;
-    grid-row: 2;
+    grid-row: 1;
     justify-self: end;
   }
+}
+
+/* Use the space around the board before sacrificing room for cage sums. */
+@media (max-height: 30rem) and (orientation: landscape) {
+  .app-shell:has(.sudoku-workspace:not(.is-immersive)) {
+    padding-block-start: max(.25rem, env(safe-area-inset-top));
+  }
+
+  .sudoku-workspace:not(.is-immersive),
+  .sudoku-play-controls .gameplay-active-controls,
+  .sudoku-play-controls .numeric-grid-digit-pad {
+    gap: .25rem;
+  }
+}
+
+.puzzle-workspace-layout .workspace-layout-crown {
+  justify-self: start;
+  width: 100%;
+}
+
+.puzzle-workspace-layout .workspace-layout-crown .current-puzzle-header {
+  width: 100%;
 }

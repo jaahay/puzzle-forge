@@ -322,3 +322,13 @@
     animation: none;
   }
 }
+
+.image-tile-toolbar {
+  max-width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  flex-wrap: wrap;
+}
+.image-tile-tools > button { min-width: 9.5rem; }

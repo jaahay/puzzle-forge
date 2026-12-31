@@ -1,3 +1,4 @@
+import { usePuzzleViewportSize } from "./usePuzzleViewportSize";
 import type { ComponentChildren, JSX } from "preact";
 import { useEffect, useId, useRef, useState } from "preact/hooks";
 import { chooseWordSearchEndpoint, moveWordSearchFocus, wordSearchCellAt, wordSearchDragEnd, type WordSearchEndpoints } from "../games/wordSearch/interaction";
@@ -195,22 +196,26 @@ const WordSearchBoardSurface = ({ board, progress, onSelectEndpoints, disabled =
 export const WordSearchBoard = ({ controls, resetVersion, ...props }: Props) => {
   const { board, progress } = props;
   const found = new Set(progress.found);
+  const { ref, blockSize } = usePuzzleViewportSize<HTMLDivElement>();
   return (
-    <section class="word-search-play" aria-label="Word Search">
-      <div class="word-search-board-column">
+    <section class="word-search-play" aria-label="Word Search" style={{ "--search-room": blockSize ? `${Math.max(224, blockSize)}px` : "100%" }}>
+      <div class="word-search-board-column" ref={ref}>
         <WordSearchBoardSurface key={`${board.checksum}:${resetVersion ?? 0}`} {...props} found={found} />
-        {controls}
       </div>
-      <aside class="word-search-word-list" aria-label="Words to find">
-        <ul>
-          {board.targets.map(target => (
-            <li key={target.word} class={found.has(target.word) ? "found" : undefined}>
-              <span>{target.word}</span>
-              {found.has(target.word) ? <span class="sr-only"> (found)</span> : null}
-            </li>
-          ))}
-        </ul>
-      </aside>
+      <div class="word-search-footer" data-board-controls>
+        {controls}
+        <aside class="word-search-word-list" aria-label="Words to find">
+          <strong class="word-search-side-count" aria-live="polite" aria-atomic="true">{progress.found.length} / {board.targets.length} found</strong>
+          <ul>
+            {board.targets.map(target => (
+              <li key={target.word} class={found.has(target.word) ? "found" : undefined}>
+                <span>{target.word}</span>
+                {found.has(target.word) ? <span class="sr-only"> (found)</span> : null}
+              </li>
+            ))}
+          </ul>
+        </aside>
+      </div>
     </section>
   );
 };

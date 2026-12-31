@@ -201,3 +201,22 @@
     display: grid;
   }
 }
+
+:is(.futoshiki-controls, .calcudoku-controls) .numeric-grid-digit-pad {
+  width: 100%;
+  margin: 0;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+:is(.futoshiki-controls, .calcudoku-controls) .numeric-grid-digit-pad:has(> :last-child:is(:nth-child(5), :nth-child(6))) {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+:is(.futoshiki-controls, .calcudoku-controls) .numeric-grid-digit-pad button {
+  min-height: 2.75rem;
+}
+:is(.futoshiki-controls, .calcudoku-controls, .nonogram-play-controls) .grid-validation-message {
+  font-size: .875rem;
+  line-height: 1.35;
+  padding: .25rem;
+  text-align: center;
+  min-height: 1.75rem;
+}

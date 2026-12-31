@@ -1,4 +1,5 @@
 import { readFileSync } from "node:fs";
+import { makeBoardViewportMetrics } from "./BoardViewport";
 import { describe, expect, it } from "vitest";
 
 const sudokuWorkspaceSource = readFileSync(new URL("./SudokuWorkspace.tsx", import.meta.url), "utf8");
@@ -28,17 +29,22 @@ describe("Sudoku wide/short play composition", () => {
       "@media (max-height: 48rem) and (min-aspect-ratio: 4 / 3)",
     );
     expect(workspaceHierarchyCss).not.toContain("@media (max-height: 48rem) {");
-    expect(workspaceHierarchyCss).toContain("@container sudoku-play-surface (min-width: 45rem)");
-    expect(workspaceHierarchyCss).not.toContain("orientation: landscape");
+    expect(workspaceHierarchyCss).toContain("@container sudoku-play-surface (min-width: 36rem)");
     expect(workspaceHierarchyCss).toMatch(
       /\.sudoku-play-composition\s*\{[^}]*grid-template-columns: minmax\(0, 42rem\) minmax\(12rem, 15rem\);/s,
     );
   });
 
-  it("caps the square board against the short dynamic viewport only in wide play", () => {
-    expect(workspaceHierarchyCss).toMatch(
-      /@media \(max-height: 48rem\) and \(min-aspect-ratio: 4 \/ 3\)[\s\S]*@container sudoku-play-surface \(min-width: 45rem\)[\s\S]*\.sudoku-play-board \.square-grid-board-viewport\s*\{[^}]*width:\s*min\(\s*100%,\s*clamp\(15\.75rem,\s*calc\(100dvh - 4\.5rem\),\s*var\(--play-column-max\)\)\s*\);/s,
-    );
+  it("fits the remaining landscape height and grows again after restoration", () => {
+    const fit = (availableBlockSize: number) => makeBoardViewportMetrics({
+      kind: "square-grid", columns: 9, rows: 9, minimumCellSize: 24,
+      availableInlineSize: 672, availableBlockSize,
+    });
+    expect(fit(232).boardHeight).toBe(232);
+    expect(fit(232).boardWidth).toBe(232);
+    expect(fit(760).boardWidth).toBe(672);
+    expect(workspaceHierarchyCss).toContain("var(--numeric-board-width");
+    expect(workspaceHierarchyCss).not.toContain("100dvh - 4.5rem");
   });
 
   it("keeps the touch digit pad available beyond the narrow-width breakpoint", () => {
@@ -47,8 +53,13 @@ describe("Sudoku wide/short play composition", () => {
       /@media \(any-pointer: coarse\)\s*\{\s*\.sudoku-workspace \.numeric-grid-digit-pad,\s*\.futoshiki-workspace \.numeric-grid-digit-pad\s*\{[^}]*display: grid;/s,
     );
     expect(workspaceHierarchyCss).toMatch(
-      /\.sudoku-play-controls \.numeric-grid-digit-pad\s*\{[^}]*display: grid;[^}]*grid-template-columns: repeat\(3, minmax\(0, 1fr\)\);/s,
+      /\.sudoku-play-controls \.numeric-grid-digit-pad\s*\{[^}]*grid-template-columns: repeat\(3, minmax\(0, 1fr\)\);/s,
     );
+  });
+
+  it("centers the side controls and spans the keypad with Erase", () => {
+    expect(workspaceHierarchyCss).toMatch(/\.sudoku-play-controls\s*\{[^}]*align-self: center;/);
+    expect(workspaceHierarchyCss).toMatch(/\.sudoku-play-controls \.numeric-grid-erase-button\s*\{[^}]*grid-column: 1 \/ -1;/);
   });
 
   it("preserves the compact mobile board treatment after moving Sudoku into the play slot", () => {

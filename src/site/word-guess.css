@@ -11,8 +11,14 @@
   width: min(100%, 50rem);
 }
 
+.word-guess-workspace:not(.is-immersive) .word-guess-game {
+  width: min(100%, 32rem);
+  margin-inline: auto;
+}
+
 .word-guess-game {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   min-width: 0;
   gap: 0.75rem;
 }
@@ -41,8 +47,7 @@
   --tile-gap: 0.25rem;
   --fit-width: calc((var(--word-guess-room, 100dvh) + var(--tile-gap))
     / var(--word-guess-rows) * var(--word-guess-columns) - var(--tile-gap));
-  width: min(100%, var(--word-guess-ideal-width),
-    max(calc(var(--word-guess-columns) * 1.65rem), var(--fit-width)));
+  width: 100%;
   max-width: 100%;
   margin: 0 auto;
   container-type: inline-size;
@@ -56,6 +61,9 @@
 .word-guess-board {
   --word-guess-tile-gap: var(--tile-gap);
   --word-guess-tile-size: calc((100cqi - (var(--word-guess-columns) - 1) * var(--word-guess-tile-gap)) / var(--word-guess-columns));
+  /* Preserve square tiles until the available height requires shorter rows. */
+  --row-height: min(var(--word-guess-tile-size), max(1.65rem,
+    calc((var(--word-guess-room, 100dvh) + var(--tile-gap)) / var(--word-guess-rows) - var(--tile-gap))));
   display: grid;
   width: 100%;
   gap: var(--tile-gap);
@@ -89,13 +97,13 @@
   width: 100%;
   min-width: 0;
   min-height: 0;
-  aspect-ratio: 1;
+  height: var(--row-height);
   place-items: center;
   border: 1px solid #334155;
   border-radius: clamp(0.2rem, calc(var(--word-guess-tile-size) * 0.16), 0.6rem);
   color: #f8fafc;
   background: #111827;
-  font-size: clamp(0.65rem, calc(var(--word-guess-tile-size) * 0.5), 3.5rem);
+  font-size: clamp(0.65rem, calc(var(--row-height) * 0.5), 3.5rem);
   line-height: 1;
   font-weight: 600;
   text-transform: uppercase;
@@ -354,5 +362,12 @@
   }
   .word-guess-workspace.is-immersive .word-guess-game:has(.alphabetic-keypad) > .word-guess-analysis-details {
     grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 35.99rem) {
+  .word-guess-workspace .word-guess-game { gap: .4rem; }
+  .word-guess-workspace .word-guess-game .word-guess-board-shell {
+    width: 100%;
   }
 }
