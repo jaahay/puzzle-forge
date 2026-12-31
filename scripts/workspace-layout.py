@@ -51,13 +51,14 @@ def check_actions(page):
 
     for selector in (".nonogram-play-controls", ".calcudoku-actions"):
         buttons = page.locator(selector + " button:visible")
-        if buttons.count():
+        if page.locator(selector).count():
             boxes = [el.bounding_box() for el in buttons.all()]
             assert len(boxes) == 4 and max(b["y"] for b in boxes) - min(b["y"] for b in boxes) < 8, boxes
             assert all(b["x"] >= -1 and b["x"] + b["width"] <= 391 for b in boxes), boxes
     for controls in (".futoshiki-controls", ".calcudoku-controls"):
         keys = page.locator(controls + " .numeric-grid-digit-pad button:visible")
-        if keys.count():
+        if page.locator(controls).count():
+            assert keys.count() > 1, controls
             widths = [el.bounding_box()["width"] for el in keys.all()]
             assert max(widths) - min(widths) < 1, widths
     for pad, actions in (
@@ -65,7 +66,8 @@ def check_actions(page):
         (".futoshiki-controls .numeric-grid-digit-pad", ".futoshiki-controls .puzzle-actions"),
         (".calcudoku-controls .numeric-grid-digit-pad", ".calcudoku-entry-options"),
     ):
-        if page.locator(pad).is_visible():
+        if page.locator(pad.split()[0]).count():
+            assert page.locator(pad).is_visible(), pad
             box = rect(pad)
             gap = rect(actions)["y"] - box["y"] - box["height"]
             assert -1 <= gap <= 16, (pad, gap)

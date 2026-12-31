@@ -46,7 +46,7 @@ describe("Jigsaw expanded workspace contracts", () => {
     expect(layoutSource).toContain('mode.isExpanded ? "Exit expanded workspace" : "Expand workspace"');
     expect(layoutSource).toContain('"Exit fullscreen" : "Enter fullscreen"');
     expect(layoutSource).toContain("mode.isExpanded && mode.fullscreenAvailable");
-    expect(identitySource).toContain("<PuzzleWorkspaceDisplayControls />");
+    expect(identitySource.match(/<PuzzleWorkspaceDisplayControls\b/g)).toHaveLength(1);
     expect(layoutSource).not.toContain("enableImmersive");
     expect(layoutSource).not.toContain("immersiveEntry");
     expect(layoutSource).not.toContain("immersiveFullscreenControl");
