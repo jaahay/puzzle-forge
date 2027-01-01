@@ -353,7 +353,7 @@
     width: min(100%, var(--play-column-max));
   }
 }
-@media (min-width: 701px) and (max-height: 48rem) {
+@media (min-width: 701px) and (height < 49rem) {
   .solitaire-workspace .cards-layout {
     width: min(100%, 105dvh);
   }
@@ -429,7 +429,7 @@
 
 @media (orientation: landscape) and (max-height: 32rem) {
   .solitaire-playing:not(.is-immersive) .solitaire-tableau-scroll {
-    max-block-size: max(10rem, 45dvh);
+    block-size: max(10rem, 45dvh);
   }
 }
 
@@ -483,6 +483,9 @@
    A fixed row keeps both the centered crown and actions independent of
    pile length. Cards beyond it remain in the scroller's overflow area. */
 .solitaire-playing .tableau-row {
+  /* In a constrained track, only real cards should extend the scroll range.
+     Otherwise a scrolled tableau can stay on blank space after a move. */
+  max-block-size: 100%;
   block-size: calc((100cqw - 6 * var(--card-column-gap)) / 7 / 0.72
     + 12 * var(--tableau-step));
 }
