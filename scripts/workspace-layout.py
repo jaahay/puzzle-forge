@@ -73,9 +73,52 @@ def check_actions(page):
             assert -1 <= gap <= 16, (pad, gap)
 
 
+def check_solitaire(page):
+    workspace = page.locator(".solitaire-playing")
+    if not page.locator(".solitaire-workspace").count():
+        return
+    workspace.wait_for()
+    # Exercise rendered depth without changing the deal or saved session.
+    workspace.evaluate("""root => {
+      const scroll = root.querySelector('.solitaire-tableau-scroll');
+      const piles = [...scroll.querySelectorAll('.tableau .playing-card-list')];
+      const pile = piles[0];
+      const actions = root.querySelector('.gameplay-primary-secondary-actions');
+      const top = el => el.getBoundingClientRect().top;
+      const start = top(actions);
+      const boardStart = top(scroll);
+      const original = piles.map(el => [...el.children]);
+      const card = scroll.querySelector('.playing-card.face-up');
+      const offset = scroll.scrollTop;
+      try {
+        for (const count of [13, 19, 1]) {
+          if (count === 1) piles.slice(1).forEach(el => el.replaceChildren(card.cloneNode(true)));
+          pile.replaceChildren(...Array.from({length: count}, (_, index) => {
+            const copy = card.cloneNode(true);
+            if (index < count - 13) copy.classList.replace('face-up', 'face-down');
+            return copy;
+          }));
+          if (Math.abs(top(actions) - start) > 1 || Math.abs(top(scroll) - boardStart) > 1)
+            throw Error('Solitaire board or actions shifted');
+          scroll.scrollTop = scroll.scrollHeight;
+          if (count === 1 && scroll.scrollTop > 1)
+            throw Error('Short piles leave empty scroll space');
+          const last = pile.lastElementChild.getBoundingClientRect();
+          const box = scroll.getBoundingClientRect();
+          if (last.bottom > box.bottom + 1 || last.top < box.top - 1)
+            throw Error('Final card cannot be fully exposed');
+        }
+      } finally {
+        piles.forEach((el, i) => el.replaceChildren(...original[i]));
+        scroll.scrollTop = offset;
+      }
+    }""")
+
+
 def check_expanded(page):
     workspace = page.locator(".puzzle-workspace-layout.is-immersive")
     workspace.wait_for()
+    check_solitaire(page)
     # Use the union of visible tracks, including side controls in landscape.
     gaps = workspace.evaluate("""async root => {
       for (let i = 0; i < 4; ++i) await new Promise(requestAnimationFrame);
@@ -112,6 +155,7 @@ with sync_playwright() as playwright:
         for width, height in [(390, 844), (844, 390), (1440, 900), (390, 844)]:
             page.set_viewport_size({"width": width, "height": height})
             check_header(page)
+            check_solitaire(page)
             if width == 390:
                 check_actions(page)
             page.locator(".workspace-expand-action").click()

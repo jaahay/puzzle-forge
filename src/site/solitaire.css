@@ -220,9 +220,12 @@
 
 /* Overlap cards while allowing the final card to occupy its full height.
    No fixed bottom padding is required, even for an empty tableau. */
-.tableau .playing-card-list {
+.tableau-row {
   --tableau-step: calc(clamp(0.95rem, 2.35cqw, 1.42rem) + 0.28rem);
   --tableau-hidden-step: var(--tableau-step);
+}
+
+.tableau .playing-card-list {
   display: flex;
   flex-direction: column;
   gap: 0;
@@ -302,9 +305,7 @@
 }
 
 @container solitaire-board (max-width: 58.75rem) {
-
-
-  .tableau .playing-card-list {
+  .tableau-row {
     --tableau-step: calc(clamp(0.75rem, 2cqw, 1rem) + 0.28rem);
   }
 }
@@ -352,11 +353,11 @@
     width: min(100%, var(--play-column-max));
   }
 }
-@media (min-width: 701px) and (max-height: 48rem) {
+@media (min-width: 701px) and (height < 49rem) {
   .solitaire-workspace .cards-layout {
-    width: min(100%, max(39rem, calc(100dvh * 1.5)));
+    width: min(100%, 105dvh);
   }
-  .tableau .playing-card-list {
+  .tableau-row {
     --tableau-step: calc(clamp(0.85rem, 2.7dvh, 1.25rem) + 0.28rem);
   }
 }
@@ -379,7 +380,7 @@
     --card-column-gap: clamp(0.25rem, 1.1cqw, 0.5rem);
   }
 
-  .tableau .playing-card-list {
+  .tableau-row {
     --tableau-hidden-step: 0.65rem;
   }
 }
@@ -387,11 +388,15 @@
 /* Avoid enormous cards on a short, wide viewport. Preserve a readable
    minimum and let exceptionally long runs scroll rather than clipping them. */
 @media (orientation: landscape) and (max-height: 32rem) {
-  .solitaire-workspace .cards-layout {
-    width: min(100%, clamp(23rem, 125dvh, 39rem));
+  .solitaire-workspace {
+    --solitaire-landscape-width: clamp(21rem, 100dvh, 32rem);
   }
 
-  .tableau .playing-card-list {
+  .solitaire-workspace .cards-layout {
+    width: min(100%, var(--solitaire-landscape-width));
+  }
+
+  .tableau-row {
     --tableau-step: clamp(1rem, 3.6cqw, 1.18rem);
   }
 }
@@ -411,7 +416,7 @@
   overflow-wrap: anywhere;
 }
 
-/* In ordinary play the page may grow, but actions remain reachable.
+/* In ordinary play the board can extend below the fold.
    The dock's in-flow footprint lets every card scroll clear of it. */
 .solitaire-playing:not(.is-immersive) > .workspace-layout-gameplay {
   position: sticky;
@@ -422,11 +427,20 @@
   padding-block-end: env(safe-area-inset-bottom, 0px);
 }
 
+@media (orientation: landscape) and (max-height: 32rem) {
+  .solitaire-playing:not(.is-immersive) .solitaire-tableau-scroll {
+    block-size: max(10rem, 45dvh);
+  }
+}
+
 /* Expanded play has a bounded board region. Only the tableau scrolls;
    stock, foundations, and action dock remain independent of stack height.
    Very short windows may still scroll the outer workspace. */
 .solitaire-playing.is-immersive {
-  grid-template-rows: auto minmax(12rem, max-content) auto;
+  /* Leave room for the stock, metrics and at least one full tableau card.
+     Two card heights consume less than 40% of the seven-column width. */
+  --board-width-limit: min(100vw, var(--solitaire-landscape-width, var(--play-column-max)));
+  grid-template-rows: auto minmax(calc(5rem + 0.4 * var(--board-width-limit)), max-content) auto;
 }
 
 .solitaire-playing.is-immersive .workspace-layout-play-surface,
@@ -447,29 +461,31 @@
   grid-template-rows: auto minmax(0, 1fr);
 }
 
-.solitaire-playing.is-immersive .solitaire-board-header,
-.solitaire-playing.is-immersive .solitaire-tableau-scroll {
+.solitaire-playing .solitaire-board-header,
+.solitaire-playing .solitaire-tableau-scroll {
   /* Matching gutters keep both seven-column rows aligned, including on
      desktop browsers with non-overlay scrollbars. Padding preserves focus rings. */
   scrollbar-gutter: stable;
   padding: 0.25rem;
 }
 
-.solitaire-playing.is-immersive .solitaire-board-header {
+.solitaire-playing .solitaire-board-header {
   overflow: hidden;
 }
 
-.solitaire-playing.is-immersive .solitaire-tableau-scroll {
+.solitaire-playing .solitaire-tableau-scroll {
   min-height: 0;
   overflow-y: auto;
   scroll-padding-block: 0.25rem;
 }
 
-/* Reserve the opening deal's depth so shorter stacks don't pull actions up.
-   Taller stacks use their natural height up to the scroll boundary. */
-@media (min-height: 49rem) and (min-width: 701px) {
-  .solitaire-playing.is-immersive .tableau-row {
-    min-height: calc((100cqw - 6 * var(--card-column-gap)) / 7 / .72
-      + 6 * (clamp(.95rem, 2.35cqw, 1.42rem) + .28rem));
-  }
+/* One complete king-to-ace run sets the preferred depth in every mode.
+   A fixed row keeps both the centered crown and actions independent of
+   pile length. Cards beyond it remain in the scroller's overflow area. */
+.solitaire-playing .tableau-row {
+  /* In a constrained track, only real cards should extend the scroll range.
+     Otherwise a scrolled tableau can stay on blank space after a move. */
+  max-block-size: 100%;
+  block-size: calc((100cqw - 6 * var(--card-column-gap)) / 7 / 0.72
+    + 12 * var(--tableau-step));
 }
