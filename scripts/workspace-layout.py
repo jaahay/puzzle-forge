@@ -90,6 +90,16 @@ def check_expanded(page):
     }""")
     above, below = gaps
     assert abs(above - max(0, below)) <= 2, gaps
+    if below < -2:
+        # Confirm the last track can actually be reached and return to the top.
+        end_gap = workspace.evaluate("""root => {
+          root.scrollTop = root.scrollHeight;
+          const bottom = Math.max(...Array.from(root.children, el => el.getBoundingClientRect().bottom));
+          const gap = root.getBoundingClientRect().bottom - bottom;
+          root.scrollTop = 0;
+          return gap;
+        }""")
+        assert end_gap >= -2, end_gap
 
 
 if len(sys.argv) < 2:
@@ -99,7 +109,7 @@ with sync_playwright() as playwright:
     for url in sys.argv[1:]:
         page = browser.new_page()
         page.goto(url)
-        for width, height in [(390, 844), (1440, 900), (390, 844)]:
+        for width, height in [(390, 844), (844, 390), (1440, 900), (390, 844)]:
             page.set_viewport_size({"width": width, "height": height})
             check_header(page)
             if width == 390:

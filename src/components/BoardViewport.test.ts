@@ -3,6 +3,13 @@ import { getBoardViewportNaturalWidth, makeBoardViewportMetrics } from "./BoardV
 import { expandedBoardTop, getBoardControlReserve, measurePuzzleViewportSize } from "./usePuzzleViewportSize";
 
 describe("board viewport sizing", () => {
+  it("uses the larger of the reserved inset and expanded bottom padding without double counting", () => {
+    const rect = { width: 390, top: 96 };
+    const room = (padding: number) => measurePuzzleViewportSize(rect, 844, 24 + 120, padding + 120).blockSize;
+    expect(room(10)).toBe(604);
+    expect(room(34)).toBe(594);
+  });
+
   it("keeps board room constant across centering, safe insets and sticky header scrolling", () => {
     const room = (top: number) => measurePuzzleViewportSize({ width: 390, top }, 844, 144).blockSize;
     expect(room(expandedBoardTop(96, 0, 24, 24))).toBe(604);

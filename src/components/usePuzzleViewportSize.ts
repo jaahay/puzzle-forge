@@ -13,12 +13,13 @@ export const measurePuzzleViewportSize = (
   rect: Pick<DOMRect, "width" | "top">,
   viewportHeight: number,
   bottomInset = defaultBottomInset,
+  minimumBottomInset = 0,
 ): PuzzleViewportSize => ({
   inlineSize: roundMetric(Math.max(0, rect.width)),
   blockSize: roundMetric(
     Math.max(
       0,
-      Math.max(0, viewportHeight) - Math.max(0, rect.top) - Math.max(0, bottomInset),
+      Math.max(0, viewportHeight) - Math.max(0, rect.top) - Math.max(0, bottomInset, minimumBottomInset),
     ),
   ),
 });
@@ -65,15 +66,19 @@ export const usePuzzleViewportSize = <T extends HTMLElement>(
         !control.parentElement?.closest<HTMLElement>("[data-board-controls]")?.offsetHeight);
       const reserve = getBoardControlReserve(rect, lanes.map(control => control.getBoundingClientRect()));
       let top = rect.top + window.scrollY;
+      let bottomPadding = 0;
       if (isExpanded && workspace) {
         const first = Array.from(workspace.children).find(child => child.getClientRects().length);
-        const origin = workspace.getBoundingClientRect().top + parseFloat(getComputedStyle(workspace).paddingTop);
+        const style = getComputedStyle(workspace);
+        const origin = workspace.getBoundingClientRect().top + parseFloat(style.paddingTop);
+        bottomPadding = parseFloat(style.paddingBottom) || 0;
         top = expandedBoardTop(rect.top, workspace.scrollTop, first?.getBoundingClientRect().top ?? origin, origin);
       }
       const measured = measurePuzzleViewportSize(
         { width: rect.width, top },
         getViewportHeight(),
         bottomInset + reserve,
+        bottomPadding + reserve,
       );
       // Zero is the unmeasured sentinel for consumers; a measured exhausted
       // height instead uses their existing minimum-size / scrolling fallback.
