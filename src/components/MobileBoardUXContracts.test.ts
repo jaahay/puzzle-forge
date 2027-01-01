@@ -43,7 +43,9 @@ describe("mobile board composition", () => {
     expect(workspace).toContain('class="solitaire-feedback" role="status" aria-atomic="true"');
     expect(css).toMatch(/\.solitaire-feedback\s*\{[^}]*block-size: 2\.5rem;/);
     expect(css).toMatch(/\.solitaire-playing:not\(\.is-immersive\) > \.workspace-layout-gameplay\s*\{[^}]*position: sticky;[^}]*bottom: 0;/);
-    expect(css).toMatch(/\.solitaire-playing\.is-immersive\s*\{[^}]*grid-template-rows: auto minmax\(12rem, max-content\) auto;[^}]*align-content: start;/);
+    expect(css).toMatch(/\.solitaire-playing\.is-immersive\s*\{[^}]*grid-template-rows: auto minmax\(12rem, max-content\) auto;/);
+    expect(css).not.toMatch(/\.solitaire-playing\.is-immersive\s*\{[^}]*align-content:/);
+    expect(read("../site/immersive.css")).toMatch(/\.puzzle-workspace-layout\.is-immersive\s*\{[^}]*align-content: safe center;/);
     expect(css).toMatch(/\.solitaire-playing\.is-immersive \.cards-layout\s*\{[^}]*grid-template-rows: auto minmax\(0, 1fr\);/);
     expect(css).toMatch(/\.solitaire-playing\.is-immersive \.solitaire-tableau-scroll\s*\{[^}]*overflow-y: auto;/);
   });
