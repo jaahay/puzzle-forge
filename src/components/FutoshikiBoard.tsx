@@ -1,4 +1,4 @@
-import { guideEntries } from "./puzzleGuide";
+import { quickRules } from "./puzzleGuide";
 import type { GridGeneratedPuzzle, GridPuzzleInequality, PuzzleCell } from "../catalog/types";
 import { isSelectedGridCell, type GridCellSelection } from "../interactions/gridRules";
 import { BoardViewport } from "./BoardViewport";
@@ -175,7 +175,7 @@ export const FutoshikiBoard = ({ gameplay, puzzle, cells, selectedGridCell, disa
         onClear={input.clearSelectedValue}
       />
       {gameplay}
-      <span class="sr-only" id="futoshiki-rule">{guideEntries.futoshiki.rules}</span>
+      <span class="sr-only" id="futoshiki-rule">{quickRules("futoshiki", puzzle)}</span>
       </div>
     </div>
   );

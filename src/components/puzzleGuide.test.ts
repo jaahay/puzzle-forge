@@ -10,6 +10,17 @@ describe("Guide", () => {
     expect(parseAppRoute("/guide/sudoku/today").kind).toBe("not-found");
   });
 
+  it("uses the current board size and Sudoku ruleset", () => {
+    const board = {
+      kind: "grid", id: "test", title: "Test", seed: "1",
+      checksum: "test", createdAt: "today", width: 4, height: 4,
+    } as const;
+    expect(quickRules("calcudoku", { ...board, cells: [], puzzleId: "calcudoku" })).toContain("1 to 4");
+    expect(quickRules("sudoku", {
+      ...board, cells: [], width: 9, height: 9, puzzleId: "sudoku", sudokuVariation: "diagonal",
+    })).toContain("both main diagonals");
+  });
+
   it.each(puzzleIds)("provides a direct reference for %s", id => {
     const route = { kind: "guide", puzzleId: id } as const;
     expect(parseAppRoute(appRoutePath(route))).toEqual(route);

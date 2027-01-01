@@ -4,6 +4,13 @@ import { solitaireDrawModeLabels, solitaireRedealLimitLabels, solitaireWasteMode
 
 type Entry = { rules: string; example: string; controls: string };
 
+const latinRules = {
+  futoshiki: "The narrow end of each inequality points to the smaller number.",
+  calcudoku: "Combine the digits inside each thick outline using its operation to reach the target. Subtract or divide in either order. Turn on Notes to mark possibilities.",
+};
+const latinRule = (id: keyof typeof latinRules, width: number | string = "the grid width") =>
+  "Use the digits from 1 to " + width + " once per row and column. " + latinRules[id];
+
 export const guideEntries: Record<PuzzleId, Entry> = {
   sudoku: {
     rules: sudokuVariationDescriptions.classic,
@@ -11,12 +18,12 @@ export const guideEntries: Record<PuzzleId, Entry> = {
     controls: "Select a square and enter a digit with the keypad or keyboard. Use the arrows to move and Erase to clear your entry.",
   },
   futoshiki: {
-    rules: "Use each digit once per row and column. The narrow end of each inequality points to the smaller number.",
+    rules: latinRule("futoshiki"),
     example: "In a four-square row, a chain of three increasing squares can only begin with 1 or 2. Starting at 3 would leave just one larger digit.",
     controls: "Select a square and enter a digit. Use the arrows to move. Check highlights mistakes while you work.",
   },
   calcudoku: {
-    rules: "Use each digit once per row and column. Combine the digits inside each thick outline using its operation to reach the target. Subtract or divide in either order. Turn on Notes to mark possibilities.",
+    rules: latinRule("calcudoku"),
     example: "On a 4 × 4 board a two-cell cage marked 2÷ can hold 1 and 2 or 2 and 4. If neither cell can take 1, the pair must be 2 and 4.",
     controls: "Select a cell and enter digits using the keyboard or keypad. In Notes, enter a candidate again to remove it. Reveal cell writes the answer into the selected square.",
   },
@@ -89,7 +96,7 @@ export function quickRules(id: PuzzleId, puzzle?: GeneratedPuzzle) {
     const v = normalizeSudokuVariation(puzzle.sudokuVariation);
     return sudokuVariationLabels[v] + " · " + sudokuVariationDescriptions[v];
   }
-  if (id === "calcudoku" || id === "futoshiki") return "Digits 1–" + puzzle.width + ". " + base;
+  if (id === "calcudoku" || id === "futoshiki") return latinRule(id, puzzle.width);
   if (id === "word-guess") return puzzle.width + " letters · " + puzzle.height + " guesses. " + base;
   if (puzzle.kind === "cards") {
     const v = puzzle.solitaireVariation;
