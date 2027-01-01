@@ -1,4 +1,4 @@
-export type AppView = "catalog" | "changelog" | "about";
+export type AppView = "catalog" | "changelog" | "about" | "guide";
 
 export const viewFromHash = (hash: string): AppView => {
   if (hash === "#changelog") {

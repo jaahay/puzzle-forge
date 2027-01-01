@@ -26,5 +26,6 @@ export const AboutView = () => (
         {" "}for attribution, licenses, and source information.
       </p>
     </article>
+    <p><a href="/guide">Puzzle guide</a> · <a href="https://github.com/jaahay/puzzle-forge">Source code</a></p>
   </section>
 );

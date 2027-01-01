@@ -51,11 +51,6 @@ export const LogicGridWorkspace = ({
         configurationSummary={`${nextPuzzleDraft.difficulty} · ${nextPuzzleDraft.width} items · ${nextPuzzleDraft.height} categories`}
         seedLoadInput={seedLoadInput} disabled={disabled}
         onSeedLoadInputChange={onSeedLoadInputChange} onNewPuzzle={onNewPuzzle} onToday={onToday} onLoadSeed={onLoadSeed}
-        info={<>
-          <p>Each event has exactly one item from every category. Mark a match with ✓ or an exclusion with ×. Fainter symbols are consequences of your confirmed matches, not additional clues.</p>
-          <p>Choose Match or Exclude, then select a square; select the same explicit mark again to clear it. Right-click excludes. Use arrows to move and Space or Enter to mark, M to match, X to exclude, or Delete to clear.</p>
-          <p>Tick clues as you use them. Check identifies incorrect explicit marks; Hint reveals or corrects one association. Solve by connecting every event; you need not manually fill inferred exclusions.</p>
-        </>}
         settings={<>
           <label><span>Items per category</span><select value={nextPuzzleDraft.width} disabled={disabled}
             onChange={e => onNextPuzzleDraftChange({width:Number(e.currentTarget.value)})}>{sizes.map(n => <option key={n} value={n}>{n}</option>)}</select></label>

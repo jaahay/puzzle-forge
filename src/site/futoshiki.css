@@ -152,7 +152,6 @@
   justify-items: center;
   gap: 0.5rem;
 }
-.futoshiki-controls .grid-rule-help { width: 100%; }
 .futoshiki-workspace .workspace-layout-play-surface {
   container-type: inline-size;
 }
@@ -170,9 +169,6 @@
     .futoshiki-controls .numeric-grid-digit-pad {
       width: 100%;
       grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-    .futoshiki-controls .grid-rule-help {
-      width: 100%;
     }
   }
 }

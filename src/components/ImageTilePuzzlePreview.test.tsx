@@ -14,7 +14,6 @@ import { generateSlidingPuzzle } from "../games/slidingPuzzle/generate";
 import { generateTileSwap } from "../games/tileSwap/generate";
 import {
   getImageTileBoardStyle,
-  getImageTileHelpCopy,
   restoreImageTileProgress,
   restoreImageTileRuntime,
   shouldRevealSlidingCompletionGap,
@@ -87,22 +86,11 @@ describe("ImageTilePuzzlePreview layout", () => {
   });
 
   it("keeps image-tile rules behind deliberate help disclosure", () => {
-    expect(getImageTileHelpCopy(true)).toBe(
-      "Choose any tile in the empty space's row or column. The tiles between it and the gap slide together.",
-    );
-    expect(getImageTileHelpCopy(false)).toBe(
-      "Choose one tile, then another, to exchange their positions.",
-    );
-    expect(imageTilePreviewSource).toContain('class="image-tile-help"');
-    expect(imageTilePreviewSource).toContain('aria-label={`How to play ${puzzle.title}`}');
-    expect(imageTilePreviewSource).toContain("<InfoIcon />");
+    expect(imageTilePreviewSource).not.toContain('class="image-tile-help"');
     expect(imageTilePreviewSource).not.toContain('class="image-tile-instruction"');
     expect(imageTilePreviewSource).not.toContain("image-tile-instruction-sizer");
     expect(imageTilePreviewSource).not.toContain("Puzzle complete.");
     expect(imageTileCss).toMatch(/\.image-tile-tools\s*\{[^}]*position: relative;/);
-    expect(imageTileCss).toMatch(/\.image-tile-help\s*\{[^}]*position: static;/);
-    expect(imageTileCss).toMatch(/\.image-tile-help > summary\s*\{[^}]*list-style: none;/);
-    expect(imageTileCss).toMatch(/\.image-tile-help > p\s*\{[^}]*position: absolute;/);
   });
 
   it("keeps the Sliding Puzzle gap empty until completion presentation begins", () => {

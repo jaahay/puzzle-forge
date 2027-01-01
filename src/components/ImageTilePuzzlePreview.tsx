@@ -20,7 +20,6 @@ import {
   hasUniqueTilePositions,
   isImageTileSolved,
 } from "../games/imageTiles/state";
-import { InfoIcon } from "./InfoIcon";
 import type { CompletionPresentationPhase } from "./usePuzzleCompletionPresentation";
 import { usePuzzleViewportSize } from "./usePuzzleViewportSize";
 
@@ -167,11 +166,6 @@ export const shouldRevealSlidingCompletionGap = (
 ) =>
   solved &&
   (completionPhase === undefined || completionPhase === "celebrating" || completionPhase === "completed");
-
-export const getImageTileHelpCopy = (sliding: boolean) =>
-  sliding
-    ? "Choose any tile in the empty space's row or column. The tiles between it and the gap slide together."
-    : "Choose one tile, then another, to exchange their positions.";
 
 export const restoreImageTileProgress = (
   puzzle: ImageTileGeneratedPuzzle,
@@ -486,12 +480,6 @@ export const ImageTilePuzzlePreview = ({
         </div>
 
         <div class="image-tile-tools">
-          <details class="image-tile-help">
-            <summary aria-label={`How to play ${puzzle.title}`} title="How to play">
-              <InfoIcon />
-            </summary>
-            <p>{getImageTileHelpCopy(isSliding)}</p>
-          </details>
           <button
             type="button"
             aria-expanded={showPreview}

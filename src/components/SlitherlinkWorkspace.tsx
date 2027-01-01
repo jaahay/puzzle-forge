@@ -46,11 +46,6 @@ export const SlitherlinkWorkspace = ({
         configurationSummary={`${nextPuzzleDraft.difficulty} · ${nextPuzzleDraft.width}×${nextPuzzleDraft.height}`}
         seedLoadInput={seedLoadInput} disabled={disabled}
         onSeedLoadInputChange={onSeedLoadInputChange} onNewPuzzle={onNewPuzzle} onToday={onToday} onLoadSeed={onLoadSeed}
-        info={<>
-          <p>Draw one closed loop along the edges between dots, without crossing or branching. Each number counts the loop edges surrounding that square. Blank squares have no clue.</p>
-          <p>Choose Line or Exclude, then tap an edge; tap it again to clear it. Right-click excludes or clears an edge. With a keyboard, use arrow keys to move and Space or Enter to mark; L draws a line and X excludes it.</p>
-          <p>Check identifies incorrect marks. Hint reveals or corrects one edge and can be undone. Exclusion marks are optional for completion.</p>
-        </>}
         settings={<>
           <label><span>Width</span><select value={nextPuzzleDraft.width} disabled={disabled} onChange={e => onNextPuzzleDraftChange({ width: Number(e.currentTarget.value) })}>{sizes.map(size => <option key={size} value={size}>{size}</option>)}</select></label>
           <label><span>Height</span><select value={nextPuzzleDraft.height} disabled={disabled} onChange={e => onNextPuzzleDraftChange({ height: Number(e.currentTarget.value) })}>{sizes.map(size => <option key={size} value={size}>{size}</option>)}</select></label>

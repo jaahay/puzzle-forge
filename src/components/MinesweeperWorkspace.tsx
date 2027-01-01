@@ -52,11 +52,6 @@ export const MinesweeperWorkspace = ({
         configurationSummary={`${nextPuzzleDraft.difficulty} · ${draft.width}×${draft.height} · ${draft.mines} mines`}
         seedLoadInput={seedLoadInput} disabled={disabled}
         onSeedLoadInputChange={onSeedLoadInputChange} onNewPuzzle={onNewPuzzle} onToday={onToday} onLoadSeed={onLoadSeed}
-        info={<>
-          <p>Reveal every safe square. Numbers count mines in the eight surrounding squares. Your first reveal and its neighbors are always safe.</p>
-          <p>Use Reveal or Flag, or right-click a square to toggle its flag. In Reveal mode, select an open number to reveal its remaining neighbors when its flag count matches. Incorrect flags can cause a mine hit.</p>
-          <p>With the keyboard, use arrow keys to move, Enter or Space to use the selected action, F to flag, and R to reveal. The seed and first reveal determine the minefield; some positions may require a guess.</p>
-        </>}
         settings={<label><span>Difficulty</span><select value={nextPuzzleDraft.difficulty} disabled={disabled}
           onChange={event => {
             const difficulty = event.currentTarget.value as PuzzleDifficulty;

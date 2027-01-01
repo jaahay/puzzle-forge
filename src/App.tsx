@@ -6,6 +6,7 @@ import { getPuzzleAvailability } from "./catalog/puzzleAvailability";
 import { planAbandonmentAction, type IdentifiedWorkspaceProgress, type PendingAbandonmentAction, type WorkspaceProgressReport } from "./app/abandonmentPolicy";
 import { getPuzzleDefinition, isGeneratable } from "./catalog/puzzleCatalog";
 import type { GeneratedPuzzle, PuzzleId } from "./catalog/types";
+import { GuideView } from "./components/GuideView";
 import { AboutView } from "./components/AboutView";
 import { AppShell } from "./components/AppShell";
 import { AbandonmentDialog } from "./components/AbandonmentDialog";
@@ -75,6 +76,7 @@ const makeInitialGenerationDefaults = (): GenerationRuntimeSettings => ({
 
 const viewForRoute = (route: AppRoute): AppView | null => {
   if (route.kind === "updates") return "changelog";
+  if (route.kind === "guide") return "guide";
   if (route.kind === "about") return "about";
   if (route.kind === "not-found") return null;
   return "catalog";
@@ -632,12 +634,12 @@ export const App = () => {
     );
   };
 
-  const selectSiteView = (view: Exclude<AppView, "catalog">, behavior: NavigationBehavior = {}) => {
+  const selectSiteView = (view: Exclude<AppView, "catalog">, behavior: NavigationBehavior = {}, puzzleId?: PuzzleId) => {
     if (hasSelectedPuzzle && !isHomeSelected) saveCurrentSession();
     cancelPendingGeneration();
     setPuzzleLinkError(null);
     setIsHomeSelected(true);
-    setAppRoute(view === "changelog" ? { kind: "updates" } : { kind: "about" }, behavior);
+    setAppRoute(view === "guide" ? { kind: "guide", puzzleId } : view === "changelog" ? { kind: "updates" } : { kind: "about" }, behavior);
   };
 
   const selectUnavailableResource = (
@@ -667,6 +669,8 @@ export const App = () => {
       selectHome({ pushHistory: false });
     } else if (nextRoute.kind === "not-found") {
       selectNotFound(nextRoute, { pushHistory: false });
+    } else if (nextRoute.kind === "guide") {
+      selectSiteView("guide", { pushHistory: false }, nextRoute.puzzleId);
     } else {
       selectSiteView(nextRoute.kind === "updates" ? "changelog" : "about", { pushHistory: false });
     }
@@ -1038,6 +1042,8 @@ export const App = () => {
     content = <NotFoundView pathname={route.pathname} onHomeSelect={() => selectHome()} />;
   } else if (activeView === "changelog") {
     content = <ChangelogView />;
+  } else if (route.kind === "guide") {
+    content = <GuideView puzzleId={route.puzzleId} />;
   } else if (activeView === "about") {
     content = <AboutView />;
   } else {
