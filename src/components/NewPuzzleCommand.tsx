@@ -223,7 +223,7 @@ export const NewPuzzleCommand = ({
               </button>
               {infoOpen ? (
                 <div class="new-puzzle-info-panel">
-                  {info}
+                  {info ?? <p>Settings apply to the next puzzle. Today uses your local date.</p>}
                   <div class="new-puzzle-info-seed">
                     <strong>Current seed</strong>
                     <div class="new-puzzle-current-seed">

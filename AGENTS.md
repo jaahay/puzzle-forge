@@ -2,6 +2,14 @@
 
 Puzzle Forge is a catalog of procedural puzzles built with TypeScript, Preact, Vite and Web Workers. Preserve a generous, quiet and dependable playing experience while keeping the application straightforward to maintain.
 
+## Keep play quiet
+
+- Let players start immediately, including on their first visit. Skip introductory copy, dismissible teaching banners and automatic tutorials.
+- Keep clues, constraints, input modes and useful feedback close to the board. Preserve accessible descriptions. Feedback should leave the board and controls in place.
+- Offer quick rules on request beside the puzzle name. Describe the active variation and how to begin. Keep examples, strategy and detailed shortcuts in the Guide. Reserve New for choices affecting the next puzzle.
+- Give shared actions consistent names and behavior across puzzles, input methods and display modes. Make help usable by touch and keyboard. Preserve progress, selection and focus when players return.
+- Write for players. Home helps them choose or resume a puzzle. About explains the collection and credits its sources. Keep engineering detail in contributor documentation.
+
 ## Work from the project context
 
 - Read [README.md](README.md) for development commands and repository orientation.

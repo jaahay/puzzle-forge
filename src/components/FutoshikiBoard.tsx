@@ -1,3 +1,4 @@
+import { quickRules } from "./puzzleGuide";
 import type { GridGeneratedPuzzle, GridPuzzleInequality, PuzzleCell } from "../catalog/types";
 import { isSelectedGridCell, type GridCellSelection } from "../interactions/gridRules";
 import { BoardViewport } from "./BoardViewport";
@@ -174,12 +175,7 @@ export const FutoshikiBoard = ({ gameplay, puzzle, cells, selectedGridCell, disa
         onClear={input.clearSelectedValue}
       />
       {gameplay}
-      <details class="grid-rule-help">
-        <summary>How to play Futoshiki</summary>
-        <p class="grid-rule-note" id="futoshiki-rule">
-          Use each digit once per row and column. The narrow side of each inequality points to the smaller number.
-        </p>
-      </details>
+      <span class="sr-only" id="futoshiki-rule">{quickRules("futoshiki", puzzle)}</span>
       </div>
     </div>
   );

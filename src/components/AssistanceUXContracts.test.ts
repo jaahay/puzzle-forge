@@ -5,7 +5,7 @@ const read = (path: string) => readFileSync(new URL(path, import.meta.url), "utf
 
 describe("contextual assistance controls", () => {
   it("discloses Futoshiki rules without permanently displacing the board", () => {
-    expect(read("./FutoshikiBoard.tsx")).toContain('<details class="grid-rule-help">');
+    expect(read("./FutoshikiBoard.tsx")).not.toContain('<details class="grid-rule-help">');
     expect(read("./FutoshikiBoard.tsx")).toContain('id="futoshiki-rule"');
   });
 

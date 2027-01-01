@@ -72,7 +72,6 @@
 .calcudoku-controls { display: grid; justify-items: center; gap: .4rem; width: min(100%, var(--numeric-board-width, 42rem)); }
 .calcudoku-entry-options { display: flex; gap: .4rem; }
 @media (any-pointer: coarse) { .calcudoku-controls .numeric-grid-digit-pad { display: grid; } }
-.calcudoku-controls .grid-rule-help { width: 100%; }
 .calcudoku-entry-options button {
   min-height: 2.5rem;
   border: 1px solid #475569;

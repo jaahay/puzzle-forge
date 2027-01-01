@@ -84,20 +84,10 @@ export const StartView = ({ readyPuzzles, previewPuzzles, onSelectPuzzle }: Star
     <section class="start-layout" aria-labelledby="puzzle-start-title">
       <div class="puzzle-start-panel">
         <h1 id="puzzle-start-title">Choose a puzzle</h1>
-        <p class="hero-copy">Seeded generators and playable puzzle workspaces.</p>
-
-        <section class="start-section" aria-label="Ready puzzles">
-          <p class="start-section-label">Ready</p>
-          <div class="start-card-grid">
-            {readyPuzzles.map((definition) => (
-              <StartPuzzleButton definition={definition} key={definition.id} onSelectPuzzle={onSelectPuzzle} />
-            ))}
-          </div>
-        </section>
 
         {recentPuzzles.length > 0 ? (
           <section class="start-section" aria-label="Recent puzzles">
-            <p class="start-section-label">Recent</p>
+            <h2 class="start-section-label">Recent puzzles</h2>
             <div class="recent-puzzle-list">
               {recentPuzzles.slice(0, homeRecentPuzzleLimit).map((entry) => <RecentPuzzleButton entry={entry} key={entry.resourceKey} />)}
             </div>
@@ -112,9 +102,18 @@ export const StartView = ({ readyPuzzles, previewPuzzles, onSelectPuzzle }: Star
           </section>
         ) : null}
 
+        <section class="start-section" aria-label="Puzzle collection">
+          {recentPuzzles.length > 0 || previewPuzzles.length > 0 ? <h2 class="start-section-label">Puzzle collection</h2> : null}
+          <div class="start-card-grid">
+            {readyPuzzles.map((definition) => (
+              <StartPuzzleButton definition={definition} key={definition.id} onSelectPuzzle={onSelectPuzzle} />
+            ))}
+          </div>
+        </section>
+
         {previewPuzzles.length > 0 ? (
           <section class="start-section" aria-label="Preview puzzles">
-            <p class="start-section-label">Preview</p>
+            <h2 class="start-section-label">Preview</h2>
             <div class="start-card-grid compact">
               {previewPuzzles.map((definition) => (
                 <StartPuzzleButton definition={definition} key={definition.id} label="Preview" onSelectPuzzle={onSelectPuzzle} />

@@ -43,17 +43,16 @@ export const AppShell = ({ activeView, children, headerControls, onHomeSelect, o
         <div class="app-header-controls">{resolvedHeaderControls}</div>
 
         <nav class="app-nav" aria-label="Site links">
-          <a href="https://github.com/jaahay/puzzle-forge">Source</a>
-          <a
-            href="/about"
-            aria-current={activeView === "about" ? "page" : undefined}
-            onClick={(event) => {
-              event.preventDefault();
-              onViewSelect("about");
-            }}
-          >
-            About
-          </a>
+          {(["guide", "about"] as const).map(view => (
+            <a key={view} href={"/" + view} aria-current={activeView === view ? "page" : undefined}
+              onClick={event => {
+                if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+                event.preventDefault();
+                onViewSelect(view);
+              }}>
+              {view === "guide" ? "Guide" : "About"}
+            </a>
+          ))}
         </nav>
       </header>
 

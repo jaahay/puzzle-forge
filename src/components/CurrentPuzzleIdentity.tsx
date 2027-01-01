@@ -13,6 +13,7 @@ import {
 import { defaultSudokuVariation, normalizeSudokuVariation, sudokuVariationLabels } from "../games/sudoku/variation";
 import { formatDailyDateStamp } from "../games/shared/daily";
 import { useLiveLocalDateStamp } from "./NewPuzzleActionVisuals";
+import { QuickRules } from "./QuickRules";
 import { PuzzleShareButton } from "./PuzzleShare";
 import { PuzzleWorkspaceDisplayControls } from "./PuzzleWorkspaceLayout";
 
@@ -215,6 +216,7 @@ export const CurrentPuzzleHeader = ({
   return (
     <div class="current-puzzle-header" ref={header}>
       <div class="current-puzzle-context">
+        <QuickRules puzzle={puzzle} title={identity.puzzleLabel} />
         <div
           class={`current-puzzle-identity${isArriving ? " is-arriving" : ""}`}
           aria-label={`Current puzzle: ${fullIdentity.join(", ")}`}

@@ -1510,10 +1510,6 @@ export const TilePuzzlePreview = ({
         >
           Snap and lock to frame
         </button>
-        <details class="jigsaw-keyboard-help">
-          <summary>Keyboard controls</summary>
-          <p>Focus the workspace, P selects the nearest piece, [ and ] cycle islands, arrows move, Shift + arrows move farther, and Escape releases selection. Arrows pan when nothing is selected.</p>
-        </details>
       </div>
 
       {shouldRenderJigsawReferencePreview(showPreview, isSolved) ? (

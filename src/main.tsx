@@ -1,6 +1,7 @@
 import { render } from "preact";
 import { App } from "./App";
 import "./styles.css";
+import "./site/guide.css";
 import "./site/base.css";
 import "./site/tabs.css";
 import "./site/views.css";

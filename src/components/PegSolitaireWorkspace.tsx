@@ -58,7 +58,6 @@ export const PegSolitaireWorkspace = ({
         puzzleTitle="Peg Solitaire" currentSeed={board.seed} configurationSummary="English board · 33 holes"
         seedLoadInput={seedLoadInput} disabled={disabled}
         onSeedLoadInputChange={onSeedLoadInputChange} onNewPuzzle={onNewPuzzle} onToday={onToday} onLoadSeed={onLoadSeed}
-        info={<p>Select a peg, then an empty hole two spaces away horizontally or vertically. The peg you jump over is removed. Leave just one peg to win. Enter the seed “classic” for the traditional full board with its center empty.</p>}
       />}
     /> : null}
     pendingReplacement={isGenerating && Boolean(board && cells)}

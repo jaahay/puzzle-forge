@@ -16,6 +16,7 @@ export type AppRoute =
   | { kind: "resource"; puzzleId: PuzzleId; generationId: string }
   | { kind: "unavailable-resource"; puzzleId: PuzzleId; pathname: string }
   | { kind: "updates" }
+  | { kind: "guide"; puzzleId?: PuzzleId }
   | { kind: "about" }
   | { kind: "not-found"; pathname: string };
 
@@ -39,6 +40,10 @@ export const parseAppRoute = (
 
   if (normalizedPath === "/") return { kind: "home" };
   if (normalizedPath === "/updates") return { kind: "updates" };
+  if (normalizedPath === "/guide") return { kind: "guide" };
+  if (segments.length === 2 && segments[0] === "guide" && puzzleIdSet.has(segments[1])) {
+    return { kind: "guide", puzzleId: segments[1] as PuzzleId };
+  }
   if (normalizedPath === "/about") return { kind: "about" };
 
   if (segments.length === 1 && puzzleIdSet.has(segments[0])) {
@@ -90,6 +95,8 @@ export const appRoutePath = (route: AppRoute): string => {
       return route.pathname;
     case "updates":
       return "/updates";
+    case "guide":
+      return route.puzzleId ? "/guide/" + route.puzzleId : "/guide";
     case "about":
       return "/about";
     case "not-found":
