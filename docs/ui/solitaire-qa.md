@@ -13,14 +13,14 @@ Read the route between the backticks inside the snippet, left to right. Each lin
 
 ## Optional console replay
 
-With the fresh deal visible and dialogs closed, run the whole snippet in the browser developer console. Keep the tab active and avoid interacting until it returns the seven counts. If it stops, check the reported step before starting over. The script depends on the current card markup.
+With the fresh deal visible and dialogs closed, run the whole snippet in the browser developer console. Keep the tab active and avoid interacting until it returns the seven counts. If it stops, the preceding moves can remain saved. To retry, reset this deal in the QA profile and wait for the opening cards to appear. The script depends on the current card markup.
 
 ```js
 (async () => {
   const board = document.querySelector('.solitaire-playing .cards-layout');
   const columns = [...(board?.querySelectorAll('.tableau') ?? [])];
   const tops = () => columns.map(c => [...c.querySelectorAll('.card-corner-top')].at(-1)?.textContent).join(' ');
-  if (!location.pathname.includes('/klondike-solitaire/AQdxYS0xNzI4AAA') ||
+  if (location.pathname.replace(/\/$/, '') !== '/klondike-solitaire/AQdxYS0xNzI4AAA' ||
       tops() !== '7♥ 6♥ K♠ 7♦ 5♥ 3♠ A♠' ||
       !board.querySelector('.stock [aria-label="Draw from stock (24 remaining)"]') ||
       board.querySelector('.selected-card') || document.querySelector('dialog[open]'))
@@ -40,22 +40,33 @@ K♦6 Q♠6 5♦F J♥6 6♦F 7♦F 8♠F 8♣1 8♦F 10♥F
 4♥7 4♠6 3♥6 3♠7 2♥7 2♠6 A♥6 A♠7 K♠2
   `.trim().split(/\s+/);
   for (const [i, move] of route.entries()) {
+    const stop = reason => {
+      throw Error('Action ' + (i + 1) + ' (' + move + '): ' + reason);
+    };
     const click = async button => {
-      if (!button?.isConnected || button.disabled || !board.contains(button))
-        throw Error('Stopped at action ' + (i + 1) + ' ' + move);
+      if (!button?.isConnected || button.disabled || !board.contains(button) ||
+          button.closest('[inert]') || document.querySelector('dialog[open]'))
+        stop('control unavailable');
       button.click();
       await new Promise(requestAnimationFrame);
     };
     if (move === 'D') {
+      const waste = () => board.querySelector('.waste .card-corner-top')?.textContent;
+      const previous = waste();
       await click(board.querySelector('.stock .playing-card:not(.placeholder)'));
+      if (!waste() || waste() === previous) stop('waste did not advance');
       continue;
     }
     const source = [...board.querySelectorAll('.card-corner-top')]
       .find(el => el.textContent === move.slice(0, -1));
     await click(source?.closest('button'));
+    if (board.querySelector('.selected-card .card-corner-top')?.textContent !== move.slice(0, -1))
+      stop('card not selected');
     const dest = move.at(-1);
     const target = dest === 'F' ? board.querySelector('.foundation.valid-target') : columns[Number(dest) - 1];
     await click(target?.querySelector('.valid-target-card'));
+    if (![...target.querySelectorAll('.card-corner-top')].some(el => el.textContent === move.slice(0, -1)))
+      stop('card did not reach destination');
   }
   const sizes = columns.map(c => c.querySelectorAll('.face-up').length);
   if (sizes.join() !== '13,13,0,0,0,13,13') throw Error('Unexpected tableau ' + sizes);
