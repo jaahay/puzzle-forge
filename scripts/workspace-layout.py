@@ -73,9 +73,47 @@ def check_actions(page):
             assert -1 <= gap <= 16, (pad, gap)
 
 
+def check_solitaire(page):
+    workspace = page.locator(".solitaire-playing")
+    if not workspace.count():
+        return
+    # Exercise rendered depth without changing the deal or saved session.
+    workspace.evaluate("""root => {
+      const scroll = root.querySelector('.solitaire-tableau-scroll');
+      const pile = scroll.querySelector('.tableau .playing-card-list');
+      const actions = root.querySelector('.gameplay-primary-secondary-actions');
+      const top = el => el.getBoundingClientRect().top;
+      const start = top(actions);
+      const boardStart = top(scroll);
+      const original = [...pile.children];
+      const card = original.at(-1);
+      const offset = scroll.scrollTop;
+      try {
+        for (const count of [13, 19, 1]) {
+          pile.replaceChildren(...Array.from({length: count}, (_, index) => {
+            const copy = card.cloneNode(true);
+            if (index < count - 13) copy.classList.replace('face-up', 'face-down');
+            return copy;
+          }));
+          if (Math.abs(top(actions) - start) > 1 || Math.abs(top(scroll) - boardStart) > 1)
+            throw Error('Solitaire board or actions shifted');
+          scroll.scrollTop = scroll.scrollHeight;
+          const last = pile.lastElementChild.getBoundingClientRect();
+          const box = scroll.getBoundingClientRect();
+          if (last.bottom > box.bottom + 1 || last.top < box.top - 1)
+            throw Error('Final card cannot be fully exposed');
+        }
+      } finally {
+        pile.replaceChildren(...original);
+        scroll.scrollTop = offset;
+      }
+    }""")
+
+
 def check_expanded(page):
     workspace = page.locator(".puzzle-workspace-layout.is-immersive")
     workspace.wait_for()
+    check_solitaire(page)
     # Use the union of visible tracks, including side controls in landscape.
     gaps = workspace.evaluate("""async root => {
       for (let i = 0; i < 4; ++i) await new Promise(requestAnimationFrame);
@@ -112,6 +150,7 @@ with sync_playwright() as playwright:
         for width, height in [(390, 844), (844, 390), (1440, 900), (390, 844)]:
             page.set_viewport_size({"width": width, "height": height})
             check_header(page)
+            check_solitaire(page)
             if width == 390:
                 check_actions(page)
             page.locator(".workspace-expand-action").click()
