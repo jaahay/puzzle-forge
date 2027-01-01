@@ -66,7 +66,9 @@
   border-radius: 0;
   grid-template-columns: minmax(0, 1fr);
   grid-auto-rows: max-content;
+  /* Center all tracks together. Overflow keeps the first row reachable. */
   align-content: start;
+  align-content: safe center;
   gap: 0.6rem;
   padding: max(0.6rem, env(safe-area-inset-top)) max(0.6rem, env(safe-area-inset-right))
     max(0.6rem, env(safe-area-inset-bottom)) max(0.6rem, env(safe-area-inset-left));
@@ -181,6 +183,7 @@
    stay in flow; Reset belongs to Tools and the canvas consumes the remaining height. Camera Tools remain
    over the canvas and are still included in its fit-safe-area calculation. */
 .jigsaw-workspace.is-immersive {
+  align-content: start;
   display: flex;
   flex-direction: column;
   gap: 0.4rem;

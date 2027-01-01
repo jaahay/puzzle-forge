@@ -73,6 +73,25 @@ def check_actions(page):
             assert -1 <= gap <= 16, (pad, gap)
 
 
+def check_expanded(page):
+    workspace = page.locator(".puzzle-workspace-layout.is-immersive")
+    workspace.wait_for()
+    # Use the union of visible tracks, including side controls in landscape.
+    gaps = workspace.evaluate("""async root => {
+      for (let i = 0; i < 4; ++i) await new Promise(requestAnimationFrame);
+      const style = getComputedStyle(root);
+      const outer = root.getBoundingClientRect();
+      const rows = Array.from(root.children, el => el.getBoundingClientRect())
+        .filter(box => box.height > 0);
+      return [
+        Math.min(...rows.map(r => r.top)) - outer.top - parseFloat(style.paddingTop),
+        outer.top + root.clientHeight - parseFloat(style.paddingBottom) - Math.max(...rows.map(r => r.bottom))
+      ];
+    }""")
+    above, below = gaps
+    assert abs(above - max(0, below)) <= 2, gaps
+
+
 if len(sys.argv) < 2:
     raise SystemExit("Supply at least one fresh puzzle URL")
 with sync_playwright() as playwright:
@@ -85,6 +104,17 @@ with sync_playwright() as playwright:
             check_header(page)
             if width == 390:
                 check_actions(page)
+            page.locator(".workspace-expand-action").click()
+            check_expanded(page)
+            fullscreen = page.locator(".workspace-fullscreen-action")
+            if fullscreen.is_visible():
+                fullscreen.click()
+                page.wait_for_function("!!document.fullscreenElement")
+                check_expanded(page)
+                fullscreen.click()
+                page.wait_for_function("!document.fullscreenElement")
+            page.locator(".workspace-expand-action").click()
+            page.locator(".puzzle-workspace-layout:not(.is-immersive)").wait_for()
         print("PASS", url)
         page.close()
     browser.close()

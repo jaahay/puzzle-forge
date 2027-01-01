@@ -1,8 +1,15 @@
 import { describe, expect, it } from "vitest";
 import { getBoardViewportNaturalWidth, makeBoardViewportMetrics } from "./BoardViewport";
-import { getBoardControlReserve, measurePuzzleViewportSize } from "./usePuzzleViewportSize";
+import { expandedBoardTop, getBoardControlReserve, measurePuzzleViewportSize } from "./usePuzzleViewportSize";
 
 describe("board viewport sizing", () => {
+  it("keeps board room constant across centering, safe insets and sticky header scrolling", () => {
+    const room = (top: number) => measurePuzzleViewportSize({ width: 390, top }, 844, 144).blockSize;
+    expect(room(expandedBoardTop(96, 0, 24, 24))).toBe(604);
+    expect(room(expandedBoardTop(196, 0, 124, 24))).toBe(604);
+    expect(room(expandedBoardTop(36, 60, 24, 24))).toBe(604);
+  });
+
   it("uses measured space beyond the ordinary grid caps only in expanded play", () => {
     const size = { columns: 9, rows: 9, availableInlineSize: 1500, availableBlockSize: 900 };
     const square = { ...size, kind: "square-grid" as const };

@@ -32,6 +32,11 @@ export const getBoardControlReserve = (board: ControlLane, lanes: readonly Contr
       ? lane.height + 12 : 0);
   }, 0);
 
+// Centering moves every track by the same amount. Measure from the
+// unshifted content origin so spare room never feeds back into board fit.
+export const expandedBoardTop = (top: number, scroll: number, firstTop: number, contentTop: number) =>
+  top + scroll - (scroll > 0 ? 0 : Math.max(0, firstTop - contentTop));
+
 const getViewportHeight = () =>
   window.visualViewport?.height ||
   document.documentElement.clientHeight ||
@@ -59,9 +64,14 @@ export const usePuzzleViewportSize = <T extends HTMLElement>(
       const lanes = trailingControls().filter(control =>
         !control.parentElement?.closest<HTMLElement>("[data-board-controls]")?.offsetHeight);
       const reserve = getBoardControlReserve(rect, lanes.map(control => control.getBoundingClientRect()));
-      const scrollOffset = isExpanded ? workspace?.scrollTop ?? 0 : window.scrollY;
+      let top = rect.top + window.scrollY;
+      if (isExpanded && workspace) {
+        const first = Array.from(workspace.children).find(child => child.getClientRects().length);
+        const origin = workspace.getBoundingClientRect().top + parseFloat(getComputedStyle(workspace).paddingTop);
+        top = expandedBoardTop(rect.top, workspace.scrollTop, first?.getBoundingClientRect().top ?? origin, origin);
+      }
       const measured = measurePuzzleViewportSize(
-        { width: rect.width, top: rect.top + scrollOffset },
+        { width: rect.width, top },
         getViewportHeight(),
         bottomInset + reserve,
       );
