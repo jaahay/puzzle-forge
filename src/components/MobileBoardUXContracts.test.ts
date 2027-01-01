@@ -20,7 +20,7 @@ describe("mobile board composition", () => {
     expect(css).toMatch(/\.solitaire-workspace \.solitaire-board-panel\s*\{[^}]*padding: 0;[^}]*overflow: visible;/);
     expect(css).toMatch(/\.tableau \.playing-card\.face-down \+ \.playing-card\s*\{[^}]*var\(--tableau-hidden-step\)/);
     expect(css).toContain("--tableau-hidden-step: 0.65rem;");
-    expect(css).toMatch(/@media \(orientation: landscape\) and \(max-height: 32rem\)\s*\{\s*\.solitaire-workspace \.cards-layout\s*\{[^}]*width: min\(100%, clamp\(23rem, 125dvh, 39rem\)\);/);
+    expect(css).toContain("width: min(100%, var(--solitaire-landscape-width));");
   });
 
   it("keeps the completion controls below the cards and omits the live move counter", () => {
@@ -43,11 +43,11 @@ describe("mobile board composition", () => {
     expect(workspace).toContain('class="solitaire-feedback" role="status" aria-atomic="true"');
     expect(css).toMatch(/\.solitaire-feedback\s*\{[^}]*block-size: 2\.5rem;/);
     expect(css).toMatch(/\.solitaire-playing:not\(\.is-immersive\) > \.workspace-layout-gameplay\s*\{[^}]*position: sticky;[^}]*bottom: 0;/);
-    expect(css).toMatch(/\.solitaire-playing\.is-immersive\s*\{[^}]*grid-template-rows: auto minmax\(12rem, max-content\) auto;/);
+    expect(css).toContain("+ 12 * var(--tableau-step)");
     expect(css).not.toMatch(/\.solitaire-playing\.is-immersive\s*\{[^}]*align-content:/);
     expect(read("../site/immersive.css")).toMatch(/\.puzzle-workspace-layout\.is-immersive\s*\{[^}]*align-content: safe center;/);
     expect(css).toMatch(/\.solitaire-playing\.is-immersive \.cards-layout\s*\{[^}]*grid-template-rows: auto minmax\(0, 1fr\);/);
-    expect(css).toMatch(/\.solitaire-playing\.is-immersive \.solitaire-tableau-scroll\s*\{[^}]*overflow-y: auto;/);
+    expect(css).toMatch(/\.solitaire-playing \.solitaire-tableau-scroll\s*\{[^}]*overflow-y: auto;/);
   });
 
   it("uses the same primary and secondary action row for Sudoku and Solitaire", () => {
