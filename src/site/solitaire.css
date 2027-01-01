@@ -427,7 +427,6 @@
    Very short windows may still scroll the outer workspace. */
 .solitaire-playing.is-immersive {
   grid-template-rows: auto minmax(12rem, max-content) auto;
-  align-content: start;
 }
 
 .solitaire-playing.is-immersive .workspace-layout-play-surface,

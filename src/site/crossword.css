@@ -478,3 +478,17 @@
   .crossword-clue-list[popover] ul { overflow: visible; }
   .crossword-clue-groups section + section { margin-top: .75rem; }
 }
+
+/* Keep short check results below the buttons so they don't shift the
+   centered grid or open a gap between the keyboard and Check. */
+.crossword-workspace.is-immersive .crossword-action-column {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+.crossword-workspace.is-immersive .crossword-feedback {
+  order: 1;
+  min-block-size: 1.5em;
+  line-height: 1.5;
+  margin-block: .25rem 0;
+  text-align: center;
+}
