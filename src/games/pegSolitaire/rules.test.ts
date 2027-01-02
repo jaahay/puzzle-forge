@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { generatePegSolitaire, generatePegStart } from "./generate";
-import { applyPegJump, findPegHint, isPegSolved, legalPegJumps, pegCells, pegCount, pegPosition, togglePegJump } from "./rules";
+import { createPegSearch, applyPegJump, findPegHint, isPegSolved, legalPegJumps, pegCells, pegCount, pegPosition, togglePegJump } from "./rules";
 
 describe("Peg Solitaire", () => {
   it("uses the 33-hole English cross and the standard classic opening", () => {
@@ -67,4 +67,18 @@ describe("Peg Solitaire", () => {
     expect(findPegHint(start.position, [], start.position, 0).kind).toBe("unknown");
     expect(isPegSolved(pegCells(1n << 24n))).toBe(true);
   });
+});
+
+it("replays off-witness hints through cached continuations and the endgame table", () => {
+  const search = createPegSearch();
+  const start = generatePegStart("classic");
+  let state = start.position;
+  for (const jump of start.solution.slice(0, -5)) state = togglePegJump(state, jump);
+  for (let left = 5; left > 0; left--) {
+    const hint = search(state, [], state, left === 5 ? 12000 : 0);
+    if (hint.kind !== "move") throw new Error("Expected a proven continuation");
+    expect(legalPegJumps(state).some(j => j.from === hint.jump.from && j.to === hint.jump.to)).toBe(true);
+    state = togglePegJump(state, hint.jump);
+  }
+  expect(isPegSolved(pegCells(state))).toBe(true);
 });

@@ -49,32 +49,83 @@ export const applyPegJump = (cells: PuzzleCell[], from: number, to: number): Puz
 
 export type PegHint = { kind: "move"; jump: PegJump } | { kind: "dead-end" } | { kind: "unknown" };
 
-// The search budget counts distinct expanded nodes. Exhaustion is never a
-// proof of impossibility. No search is performed during ordinary play.
-export const findPegHint = (position: bigint, witness: readonly PegJump[] = [], start = position, budget = 12000): PegHint => {
-  let knownPosition = start;
-  for (const jump of witness) {
-    if (knownPosition === position) return { kind: "move", jump };
-    knownPosition = togglePegJump(knownPosition, jump);
-  }
+// Every horizontal or vertical triple has XOR zero in this repeating
+// 2-by-2 basis. A finish must have the same signature as the start.
+function signature(i: number) {
+  const r = [1, 2, 3][Math.floor(i / 7) % 3], c = [1, 2, 3][i % 3];
+  return ((r & 1) ? c : 0) ^ ((r & 2) ? c << 2 : 0);
+}
+const finishClasses = new Set(pegHoles.map(signature));
+const images = Array.from({ length: 8 }, (_, k) => (i: number) => {
+  let r = Math.floor(i / 7), c = i % 7;
+  if (k & 1) [r, c] = [c, r];
+  return (k & 2 ? 6 - r : r) * 7 + (k & 4 ? 6 - c : c);
+});
+const distance = (i: number) => Math.abs(i % 7 - 3) + Math.abs(Math.floor(i / 7) - 3);
+const ordered = jumps.map(j => ({
+  ...j, flips: images.map(map => bit(map(j.from)) | bit(map(j.over)) | bit(map(j.to))),
+})).sort((a, b) => distance(a.to) - distance(b.to) || distance(b.from) - distance(a.from));
+
+export function createPegSearch() {
   const dead = new Set<bigint>();
-  let expanded = 0;
-  const search = (state: bigint): boolean | undefined => {
-    if (state !== 0n && (state & (state - 1n)) === 0n) return true;
-    if (dead.has(state)) return false;
-    if (expanded++ >= budget) return undefined;
-    for (const jump of jumps) {
-      if ((state & jump.mask) !== jump.input) continue;
-      const result = search(state ^ jump.mask);
-      if (result !== false) return result;
+  const winning = new Map<bigint, PegJump>();
+  let endings: Map<bigint, PegJump> | undefined;
+  function endgames() {
+    if (endings) return endings;
+    endings = new Map();
+    let layer = pegHoles.map(bit);
+    for (let count = 2; count <= 4; count++) {
+      const next: bigint[] = [];
+      for (const state of layer) for (const jump of reversePegJumps(state)) {
+        const parent = togglePegJump(state, jump);
+        if (endings.has(parent)) continue;
+        endings.set(parent, jump);
+        next.push(parent);
+      }
+      layer = next;
     }
-    dead.add(state);
-    return false;
-  };
-  for (const jump of legalPegJumps(position)) {
-    const result = search(togglePegJump(position, jump));
-    if (result === true) return { kind: "move", jump };
-    if (result === undefined) return { kind: "unknown" };
+    return endings;
   }
-  return { kind: "dead-end" };
-};
+
+  function find(position: bigint, witness: readonly PegJump[] = [], start = position, budget = 12000, preferred?: number): PegHint {
+    let known = start;
+    for (const jump of witness) {
+      if (known === position) return { kind: "move", jump };
+      known = togglePegJump(known, jump);
+    }
+    const holes = pegHoles.filter(i => position & bit(i));
+    if (holes.length <= 1 || !finishClasses.has(holes.reduce((v, i) => v ^ signature(i), 0))) return { kind: "dead-end" };
+    if (dead.size > 48000) dead.clear();
+    if (winning.size > 4096) winning.clear();
+    let expanded = 0;
+    const search = (variants: bigint[], count: number): PegJump | false | undefined => {
+      const state = variants[0];
+      if (count <= 4) return endgames().get(state) ?? false;
+      const saved = winning.get(state);
+      if (saved) return saved;
+      const key = variants.reduce((a, b) => a < b ? a : b);
+      if (dead.has(key)) return false;
+      if (expanded++ >= budget) return undefined;
+      const options = count === holes.length && preferred != null ?
+        [...ordered].sort((a, b) => Number(b.from === preferred) - Number(a.from === preferred)) : ordered;
+      for (const jump of options) {
+        if ((state & jump.mask) !== jump.input) continue;
+        const child = search(variants.map((v, i) => v ^ jump.flips[i]), count - 1);
+        if (child === undefined) return undefined;
+        if (child) {
+          const { from, over, to } = jump;
+          const move = { from, over, to };
+          winning.set(state, move);
+          return move;
+        }
+      }
+      dead.add(key);
+      return false;
+    };
+    const result = search(images.map(map => holes.reduce((v, i) => v | bit(map(i)), 0n)), holes.length);
+    return result === undefined ? { kind: "unknown" } : result ? { kind: "move", jump: result } : { kind: "dead-end" };
+  }
+  return find;
+}
+
+export const findPegHint = createPegSearch();

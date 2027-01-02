@@ -1,3 +1,4 @@
+import { generateCalcudoku } from "./generate";
 import { describe, expect, it } from "vitest";
 import { cageHint } from "./hint";
 
@@ -11,8 +12,29 @@ describe("Calcudoku deductions", () => {
     expect(entries[1]).toBe("");
   });
   it("does not invent a forced digit or repair conflicts", () => {
-    expect(cageHint(3, [pair], Array(9).fill("")).explanation).toBeUndefined();
+    const partial = Array(9).fill("");
+    expect(cageHint(3, [pair], partial, 0).conclusion?.values).toEqual(["1", "2"]);
+    expect(cageHint(3, [pair], partial, 2).conclusion).toEqual({ index: 2, values: ["3"] });
+    expect(cageHint(3, [], partial).explanation).toBeUndefined();
     expect(cageHint(3, [pair], ["3", ""]).prompt).toContain("No combination");
     expect(cageHint(3, [pair], ["1", "1"]).prompt).toContain("repeats");
   });
+});
+
+it("keeps the solution possible after propagation from partial boards", () => {
+  const puzzle = generateCalcudoku({ puzzleId: "calcudoku", width: 4, height: 4, difficulty: "Easy", seed: "hint" });
+  const values = puzzle.cells.map((c, i) => i % 3 ? c.value : puzzle.answerKey![i]);
+  const before = values.slice();
+  let deductions = 0;
+  values.forEach((v, i) => {
+    if (v) return;
+    const step = cageHint(puzzle.width, puzzle.arithmeticCages!, values, i);
+    if (step.conclusion) {
+      const { index, values: allowed } = step.conclusion;
+      expect(allowed).toContain(puzzle.answerKey![index]);
+      deductions++;
+    }
+  });
+  expect(deductions).toBeGreaterThan(0);
+  expect(values).toEqual(before);
 });

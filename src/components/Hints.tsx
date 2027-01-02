@@ -56,16 +56,32 @@ export function HintPreference({ id }: { id: PuzzleId }) {
   </label> : null;
 }
 
-export function useHintPanel(id: PuzzleId, position: unknown, disabled: boolean, find: () => Hint,
+// Compare committed values only. Check feedback and pencil marks aren't moves.
+export function useRecentMove(identity: string | null, cells: readonly { value: string }[] | null) {
+  const last = useRef({ identity, cells, index: undefined as number | undefined });
+  useLayoutEffect(() => {
+    const previous = last.current;
+    const index = identity === previous.identity && previous.cells && cells ?
+      cells.findIndex((c, i) => c.value !== previous.cells?.[i]?.value) : -1;
+    last.current = { identity, cells, index: index >= 0 ? index :
+      identity === previous.identity && cells?.some(c => c.value) ? previous.index : undefined };
+  }, [identity, cells]);
+  return last;
+}
+
+export function useHintPanel(id: PuzzleId, position: unknown, disabled: boolean, find: () => Hint | Promise<Hint>,
   reveal?: { label: string; run: () => void }) {
   const [enabled] = useHints(id);
   const [result, setResult] = useState<Hint | null>(null);
-  const [expanded, expand] = useState(false);
+  const [stage, setStage] = useState(0);
+  const request = useRef(0);
+  const sequence = [...(result?.steps ?? []), ...(result?.explanation ? [result.explanation] : [])];
+  const expanded = stage > 0 && stage === sequence.length;
   const trigger = useRef<HTMLButtonElement>(null);
   const panel = useRef<HTMLDivElement>(null);
   const panelId = useId();
-  const dismiss = () => setResult(null);
-  useLayoutEffect(() => { setResult(null); }, [position, enabled, disabled, id, reveal?.label]);
+  const dismiss = () => { request.current++; setResult(null); setStage(0); };
+  useLayoutEffect(() => { dismiss(); return () => { request.current++; }; }, [position, enabled, disabled, id, reveal?.label]);
   useLayoutEffect(() => {
     const node = panel.current;
     if (!result || !node) return;
@@ -74,7 +90,7 @@ export function useHintPanel(id: PuzzleId, position: unknown, disabled: boolean,
     node.style.top = top > window.innerHeight / 2 ? ".5rem" : "auto";
     node.style.bottom = top > window.innerHeight / 2 ? "auto" : ".5rem";
     node.setAttribute("popover", "manual");
-    node.showPopover?.();
+    if (typeof node.showPopover === "function" && !node.matches(":popover-open")) node.showPopover();
     node.focus({ preventScroll: true });
     const escape = (event: KeyboardEvent) => {
       if (event.key !== "Escape" || document.querySelector("dialog[open]")) return;
@@ -90,14 +106,26 @@ export function useHintPanel(id: PuzzleId, position: unknown, disabled: boolean,
   const control = enabled && !disabled ? <>
     <button type="button" ref={trigger} aria-expanded={!!result}
       aria-controls={result ? panelId : undefined} onClick={() => {
-        expand(false);
-        setResult(result ? null : find());
+        if (result) { dismiss(); return; }
+        const ticket = ++request.current;
+        const answer = find();
+        if (answer instanceof Promise) {
+          setResult({ prompt: "Looking for a move…" });
+          void answer.then(value => {
+            if (request.current === ticket) setResult(value);
+          }, () => {
+            if (request.current === ticket) setResult({ prompt: "Couldn’t check this position. Try again." });
+          });
+        } else setResult(answer);
       }}>Hint</button>
     {result && <div id={panelId} ref={panel} class="hint-panel"
       role="region" aria-label="Hint" aria-describedby={panelId + "-text"} tabIndex={-1} data-grid-selection-scope="true">
-      <p id={panelId + "-text"} role="status">{expanded ? result.explanation : result.prompt}</p>
+      <p id={panelId + "-text"} role="status">{stage ? sequence[stage - 1] : result.prompt}</p>
       <div>
-        {result.explanation && <button type="button" onClick={() => expand(!expanded)}>{expanded ? "Back" : "Explain"}</button>}
+        {sequence.length > 0 && <button type="button" onClick={() => setStage(expanded ? 0 : stage + 1)}>
+          {expanded ? "Back to hint" : stage ? "Next (" + (stage + 1) + "/" + sequence.length + ")" : "Explain"}
+        </button>}
+        {stage > 1 && <button type="button" onClick={() => setStage(stage - 1)}>Previous</button>}
         {reveal && <button type="button" onClick={() => { dismiss(); reveal.run(); }}>{reveal.label}</button>}
         <button type="button" onClick={() => { dismiss(); trigger.current?.focus({ preventScroll: true }); }}>Dismiss</button>
       </div>

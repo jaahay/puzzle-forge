@@ -1,8 +1,8 @@
 import { useHintPanel } from "./Hints";
 import { MeasuredBoard } from "./MeasuredBoard";
-import { useState } from "preact/hooks";
-import { generatePegStart } from "../games/pegSolitaire/generate";
-import { findPegHint, legalPegJumps, pegCount, pegPosition } from "../games/pegSolitaire/rules";
+import { useEffect, useRef, useState } from "preact/hooks";
+import type { Hint } from "../games/hint";
+import { legalPegJumps, pegCount, pegPosition } from "../games/pegSolitaire/rules";
 import { solvedTerminalState } from "../app/puzzleTerminalState";
 import { CurrentPuzzleHeader, getPuzzleArrivalIdentity, usePuzzleArrival } from "./CurrentPuzzleIdentity";
 import { NewPuzzleCommand } from "./NewPuzzleCommand";
@@ -30,20 +30,26 @@ export const PegSolitaireWorkspace = ({
   const arrivalIdentity = board ? getPuzzleArrivalIdentity(board) : null;
   const isArriving = usePuzzleArrival(arrivalIdentity);
   const disabled = isGenerating || !selectedPuzzleIsGeneratable;
-  const hint = useHintPanel("peg-solitaire", board?.id + ":" + position, disabled || stuck || solved, () => {
-    if (!board) return { prompt: "No board available." };
-    const start = generatePegStart(board.seed);
-    const result = findPegHint(position, start.solution, start.position);
-    if (result.kind === "dead-end") return { prompt: "No route to one peg remains. Try undoing a jump." };
-    if (result.kind === "unknown") return { prompt: "Search limit reached. A solution may still exist." };
-    const { from, to } = result.jump;
-    const place = (i: number) => "row " + (1 + Math.floor(i / 7)) + ", column " + (1 + i % 7);
-    return {
-      prompt: "Consider the peg at " + place(from) + ".",
-      explanation: "Jump from " + place(from) + " to " + place(to) + ". This leaves a verified route to one peg.",
-      targets: [from], moreTargets: [from, to],
-    };
-  });
+  const worker = useRef<Worker | null>(null);
+  const serial = useRef(0);
+  useEffect(() => () => {
+    worker.current?.terminate();
+    worker.current = null;
+  }, [board?.id]);
+  const hint = useHintPanel("peg-solitaire", board?.id + ":" + position, disabled || stuck || solved, () =>
+    new Promise<Hint>((resolve, reject) => {
+      const id = ++serial.current;
+      const engine = worker.current ??= new Worker(new URL("../games/pegSolitaire/hint.worker.ts", import.meta.url), { type: "module" });
+      engine.onmessage = event => {
+        if (event.data.id === id) resolve(event.data.hint);
+      };
+      engine.onerror = () => {
+        engine.terminate();
+        worker.current = null;
+        reject();
+      };
+      engine.postMessage({ id, request: { position, seed: board?.seed, selected: selected ?? focused } });
+    }));
   const reset = () => onReset(hint.dismiss);
   const message = stuck ? "No jumps remain. Undo or reset." :
     selected !== null && destinations.size === 0 ? "No jumps from this peg." : "";

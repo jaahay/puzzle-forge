@@ -25,7 +25,7 @@ export const guideEntries: Record<PuzzleId, Entry> = {
   calcudoku: {
     rules: latinRule("calcudoku"),
     example: "On a 4 × 4 board a two-cell cage marked 2÷ can hold 1 and 2 or 2 and 4. If neither cell can take 1, the pair must be 2 and 4.",
-    controls: "Select a cell and enter digits using the keyboard or keypad. In Notes, enter a candidate again to remove it. With hints enabled, Hint points to a cage. Select a square before opening Hint to reveal that square by its row and column.",
+    controls: "Select a cell and enter digits using the keyboard or keypad. In Notes, enter a candidate again to remove it. With hints enabled, Hint can narrow candidates across cages, rows and columns. Select a square before opening Hint to reveal that square by its row and column.",
   },
   nonogram: {
     rules: "Fill the grid to match the runs along each row and column, in order. Leave at least one empty square between runs. Use Empty to cross out a square. Select the same mark again to clear it.",
@@ -40,7 +40,7 @@ export const guideEntries: Record<PuzzleId, Entry> = {
   slitherlink: {
     rules: "Join dots to draw one closed loop without branches or crossings. A number counts the loop edges around its square. Blank squares are unrestricted. Choose Line or Exclude and tap an edge. Repeat to clear.",
     example: "Exclude all four edges around a 0. If a 3 shares one of those edges, all three of its other edges must belong to the loop.",
-    controls: "Right-click to exclude. Move with arrows, then use L for a line or X for an exclusion. Enter or Space applies your selected mode. Optional hints explain how to count edges around clues and dots. Only the loop is required to finish.",
+    controls: "Right-click to exclude. Move with arrows, then use L for a line or X for an exclusion. Enter or Space applies your selected mode. Hints can connect clues, trace paths and explain why an edge would cause a contradiction. Only the loop is required to finish.",
   },
   minesweeper: {
     rules: "Reveal every safe square. Numbers count mines among the eight neighbours. Your first reveal and its neighbours are safe. Use Flag to mark a suspected mine. Revealing a mine ends the game.",

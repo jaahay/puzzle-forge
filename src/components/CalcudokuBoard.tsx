@@ -1,4 +1,4 @@
-import { useHintPanel } from "./Hints";
+import { useHintPanel, useRecentMove } from "./Hints";
 import { cageHint } from "../games/calcudoku/hint";
 import type { ComponentChildren } from "preact";
 import { useState } from "preact/hooks";
@@ -44,8 +44,9 @@ export const CalcudokuBoard = ({ puzzle, cells, selectedGridCell, disabled, game
   };
 
   const index = selected ? selected.row * size + selected.column : undefined;
+  const recent = useRecentMove(puzzle.id, cells);
   const hint = useHintPanel("calcudoku", cells, disabled,
-    () => cageHint(size, cages, cells.map(c => c.value), index),
+    () => cageHint(size, cages, cells.map(c => c.value), index, recent.current.index),
     selected && canRevealCalcudokuCell(selected, disabled)
       ? { label: "Reveal selected cell (row " + (selected.row + 1) + ", column " + (selected.column + 1) + ")", run: revealSelected }
       : undefined);

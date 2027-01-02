@@ -1,4 +1,4 @@
-import { useHintPanel } from "./Hints";
+import { useHintPanel, useRecentMove } from "./Hints";
 import { loopHint } from "../games/slitherlink/hint";
 import { MeasuredBoard } from "./MeasuredBoard";
 import { useState } from "preact/hooks";
@@ -34,10 +34,11 @@ export const SlitherlinkWorkspace = ({
   const topology = board ? makeTopology(board.width, board.height) : null;
   const checked = check && check.cells === cells ? check : null;
   const reset = () => onReset(() => { setCheck(null); setInteraction({ identity, mode: "line", focus: 0 }); });
+  const recent = useRecentMove(identity, cells);
   const hint = useHintPanel("slitherlink", cells, disabled || solved, () => {
     setCheck(null);
     return board && topology && cells
-      ? loopHint(topology, board.width, board.slitherlinkClues ?? [], cells.map(c => c.value))
+      ? loopHint(topology, board.width, board.slitherlinkClues ?? [], cells.map(c => c.value), focused, recent.current.index)
       : { prompt: "No board available." };
   });
 

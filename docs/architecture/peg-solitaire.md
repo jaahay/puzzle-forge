@@ -6,7 +6,7 @@ The English board has 33 playable holes in a seven-by-seven cross. An orthogonal
 
 The seed `classic` produces the traditional 32-peg center-vacancy opening, also included occasionally among random starts. Other seeds generate 12–22-peg positions by reversing legal jumps from a single peg. A stalled reverse walk is retried a bounded number of times; a verified classic subposition is the fallback. Each generated position therefore has a replayable solution by construction. Generation and hints use the same jump geometry; no difficulty rating or uniqueness claim is made.
 
-A hint first looks for the current position along the generated solution witness. Otherwise it performs a bounded, memoized depth-first search. A hint only recommends a move with a demonstrated route to one peg; an exhausted search proves a dead end, but reaching the work budget reports uncertainty. No search runs during ordinary jumps. A board with no legal jumps is recognized immediately.
+A hint first looks for the current position along the generated solution witness. Otherwise a dedicated worker checks a repeating parity signature and searches up to 12,000 expanded positions. All eight symmetries share dead-end proofs. Winning moves retain their orientation. A reverse table covers all finishes with up to four pegs. Selection and central landings influence search order only. Cache limits bound retained search knowledge across requests. Dismissal and position changes invalidate replies. A hint only recommends a move with a demonstrated route to one peg; an exhausted search proves a dead end, but reaching the work budget reports uncertainty. No search runs during ordinary jumps. A board with no legal jumps is recognized immediately.
 
 ## Platform integration
 
