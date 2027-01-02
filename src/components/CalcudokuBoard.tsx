@@ -1,3 +1,5 @@
+import { useHintPanel } from "./Hints";
+import { cageHint } from "../games/calcudoku/hint";
 import type { ComponentChildren } from "preact";
 import { useState } from "preact/hooks";
 import type { GridGeneratedPuzzle, PuzzleCell } from "../catalog/types";
@@ -41,6 +43,13 @@ export const CalcudokuBoard = ({ puzzle, cells, selectedGridCell, disabled, game
     }
   };
 
+  const index = selected ? selected.row * size + selected.column : undefined;
+  const hint = useHintPanel("calcudoku", cells, disabled,
+    () => cageHint(size, cages, cells.map(c => c.value), index),
+    selected && canRevealCalcudokuCell(selected, disabled)
+      ? { label: "Reveal R" + (selected.row + 1) + " C" + (selected.column + 1), run: revealSelected }
+      : undefined);
+
   return (
     <div class="calcudoku-composition">
       <BoardViewport kind="square-grid" columns={size} rows={size} minimumCellSize={44}>
@@ -60,7 +69,7 @@ export const CalcudokuBoard = ({ puzzle, cells, selectedGridCell, disabled, game
             return (
               <button key={index} type="button" disabled={disabled} aria-label={`${label}${cell.tone === "hint" ? " Incorrect entry." : ""}`} aria-pressed={isSelected}
                 tabIndex={!disabled && cell === input.tabStop ? 0 : -1}
-                data-grid-cell-row={cell.row} data-grid-cell-column={cell.column}
+                data-hint-target={hint.highlights(index)} data-grid-cell-row={cell.row} data-grid-cell-column={cell.column}
                 class={["calcudoku-cell", cell.locked && "given", peer && "peer", input.activeValue && cell.value === input.activeValue && "same-value", cell.tone === "hint" && "incorrect", isSelected && "selected", ...boundary].filter(Boolean).join(" ")}
                 onClick={() => onCellClick(cell)}>
                 <span class="calcudoku-clue" aria-hidden="true">{cage?.cells[0] === index && cage.operator !== "=" ? clue : ""}</span>
@@ -79,8 +88,7 @@ export const CalcudokuBoard = ({ puzzle, cells, selectedGridCell, disabled, game
         <div class="calcudoku-actions">
           <div class="calcudoku-entry-options">
             <button type="button" aria-pressed={candidateMode} disabled={disabled} onClick={() => { setCandidateMode(!candidateMode); focusSelected(); }}>Notes</button>
-            <button type="button" disabled={!canRevealCalcudokuCell(selected, disabled)}
-              onClick={revealSelected}>Reveal cell</button>
+            {hint.control}
           </div>
           {gameplay}
         </div>

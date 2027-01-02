@@ -34,5 +34,6 @@ only valid edge marks may be restored. All resources require uniqueness.
 Line and Exclude are explicit touch modes, with right-click and keyboard
 shortcuts. The largest boards scroll rather than compressing edge touch targets
 indefinitely. Check highlights incorrect explicit marks against the unique
-solution; Hint reveals or corrects a single edge as an undoable move.
+solution. Optional hints count drawn and undecided edges around faces and dots.
+Explain identifies forced edges without changing marks.
 Completion is independently verified from loop topology and clue counts.

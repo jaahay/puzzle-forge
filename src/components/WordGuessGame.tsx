@@ -1,3 +1,4 @@
+import { useHints } from "./Hints";
 import { usePuzzleViewportSize } from "./usePuzzleViewportSize";
 import type { JSX } from "preact";
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
@@ -108,6 +109,7 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
   const wordBank = incompatibleAnswer ? null : loadedBank;
   const dictionaryReady = wordBank !== null;
   const dictionaryError = lexicon.length === puzzle.width && lexicon.error;
+  const [allowAnalysis] = useHints("word-guess");
   const [analysisOpen, setAnalysisOpen] = useState(false);
   const [suggestedGuess, setSuggestedGuess] = useState<string | null>(null);
 
@@ -135,7 +137,10 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
     : status === "lost" ? `No match. The word was ${answer}.`
     : currentRejection ?? formatRemainingAttempts(puzzle.height - submittedRows);
   const submittedGuessKey = submittedGuesses.join("|");
-  const analysis = useMemo(() => analysisOpen && wordBank ? getWordGuessAnalysis(answer, submittedGuesses, wordBank) : null, [answer, submittedGuessKey, wordBank, analysisOpen]);
+  useEffect(() => {
+    if (!allowAnalysis) { setAnalysisOpen(false); setSuggestedGuess(null); }
+  }, [allowAnalysis]);
+  const analysis = useMemo(() => allowAnalysis && analysisOpen && wordBank ? getWordGuessAnalysis(answer, submittedGuesses, wordBank) : null, [answer, submittedGuessKey, wordBank, analysisOpen, allowAnalysis]);
   const letterMarks = useMemo(() => getLetterMarks(answer, submittedGuesses), [answer, submittedGuessKey]);
   const terminalState = getWordGuessTerminalState(
     status,
@@ -449,7 +454,7 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
         </div> : null}
       </div>
 
-      {wordBank ? <details class="word-guess-analysis-details" open={analysisOpen} onToggle={event => {
+      {allowAnalysis && wordBank ? <details class="word-guess-analysis-details" open={analysisOpen} onToggle={event => {
         setAnalysisOpen(event.currentTarget.open);
         if (!event.currentTarget.open) setSuggestedGuess(null);
       }}>

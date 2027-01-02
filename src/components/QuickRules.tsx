@@ -1,3 +1,4 @@
+import { HintPreference } from "./Hints";
 import { useId, useLayoutEffect, useRef, useState } from "preact/hooks";
 import type { GeneratedPuzzle } from "../catalog/types";
 import { GuideDetails } from "./GuideView";
@@ -43,6 +44,7 @@ export const QuickRules = ({ puzzle, title }: Props) => {
             <button type="button" onClick={() => dialog.current?.close()}>Close</button>
           </header>
           <p>{quickRules(puzzle.puzzleId, puzzle)}</p>
+          <HintPreference id={puzzle.puzzleId} />
           <details>
             <summary>Controls and example</summary>
             <GuideDetails id={puzzle.puzzleId} />

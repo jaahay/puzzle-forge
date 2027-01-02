@@ -1,7 +1,8 @@
+import { useHintPanel } from "./Hints";
 import { MeasuredBoard } from "./MeasuredBoard";
-import { useEffect, useState } from "preact/hooks";
+import { useState } from "preact/hooks";
 import { generatePegStart } from "../games/pegSolitaire/generate";
-import { findPegHint, legalPegJumps, pegCount, pegPosition, type PegHint } from "../games/pegSolitaire/rules";
+import { findPegHint, legalPegJumps, pegCount, pegPosition } from "../games/pegSolitaire/rules";
 import { solvedTerminalState } from "../app/puzzleTerminalState";
 import { CurrentPuzzleHeader, getPuzzleArrivalIdentity, usePuzzleArrival } from "./CurrentPuzzleIdentity";
 import { NewPuzzleCommand } from "./NewPuzzleCommand";
@@ -23,26 +24,28 @@ export const PegSolitaireWorkspace = ({
   const solved = count === 1;
   const moves = legalPegJumps(position);
   const stuck = count > 1 && moves.length === 0;
-  const [hint, setHint] = useState<{ id: string; position: bigint; result: PegHint } | null>(null);
-  const activeHint = hint?.id === board?.id && hint?.position === position ? hint.result : null;
-  useEffect(() => setHint(null), [board?.id, position]);
   const [focused, setFocused] = useState(24);
   const selected = selectedGridCell ? selectedGridCell.row * 7 + selectedGridCell.column : null;
   const destinations = new Set(moves.filter(j => j.from === selected).map(j => j.to));
   const arrivalIdentity = board ? getPuzzleArrivalIdentity(board) : null;
   const isArriving = usePuzzleArrival(arrivalIdentity);
   const disabled = isGenerating || !selectedPuzzleIsGeneratable;
-  const reset = () => onReset(() => setHint(null));
-  const requestHint = () => {
-    if (!board || disabled || solved || stuck) return;
-    if (selected !== null && cells?.[selected]?.value === "●") onCellClick(cells[selected]);
+  const hint = useHintPanel("peg-solitaire", board?.id + ":" + position, disabled || stuck || solved, () => {
+    if (!board) return { prompt: "No board available." };
     const start = generatePegStart(board.seed);
-    setHint({ id: board.id, position, result: findPegHint(position, start.solution, start.position) });
-  };
+    const result = findPegHint(position, start.solution, start.position);
+    if (result.kind === "dead-end") return { prompt: "No route to one peg remains. Try undoing a jump." };
+    if (result.kind === "unknown") return { prompt: "Search limit reached. A solution may still exist." };
+    const { from, to } = result.jump;
+    const place = (i: number) => "row " + (1 + Math.floor(i / 7)) + ", column " + (1 + i % 7);
+    return {
+      prompt: "Consider the peg at " + place(from) + ".",
+      explanation: "Jump from " + place(from) + " to " + place(to) + ". This leaves a verified route to one peg.",
+      targets: [from], moreTargets: [from, to],
+    };
+  });
+  const reset = () => onReset(hint.dismiss);
   const message = stuck ? "No jumps remain. Undo or reset." :
-    activeHint?.kind === "dead-end" ? "No solution from here. Try undoing." :
-    activeHint?.kind === "unknown" ? "Search limit reached; solvability is unknown." :
-    activeHint?.kind === "move" ? "Try the highlighted jump." :
     selected !== null && destinations.size === 0 ? "No jumps from this peg." : "";
 
   return <PuzzleWorkspaceLayout
@@ -72,9 +75,9 @@ export const PegSolitaireWorkspace = ({
             const occupied = cell.value === "●";
             const isSelected = selected === index && occupied;
             const target = destinations.has(index);
-            const hinted = activeHint?.kind === "move" && (activeHint.jump.from === index || activeHint.jump.to === index);
+            const hinted = hint.highlights(index);
             return <button key={index} type="button"
-              class={`peg-hole${occupied ? " has-peg" : ""}${isSelected ? " is-selected" : ""}${target ? " is-target" : ""}${hinted ? " is-hinted" : ""}${solved && occupied ? " is-last-peg" : ""}`}
+              data-hint-target={hinted} class={`peg-hole${occupied ? " has-peg" : ""}${isSelected ? " is-selected" : ""}${target ? " is-target" : ""}${hinted ? " is-hinted" : ""}${solved && occupied ? " is-last-peg" : ""}`}
               aria-label={`${cell.ariaLabel}${target ? ", legal destination" : ""}${hinted ? ", suggested jump" : ""}`}
               aria-pressed={occupied ? isSelected : undefined}
               aria-disabled={solved || stuck || disabled || undefined}
@@ -84,7 +87,6 @@ export const PegSolitaireWorkspace = ({
               onFocus={() => setFocused(index)}
               onClick={() => {
                 if (disabled || solved || stuck) return;
-                if (activeHint?.kind === "move" && occupied && activeHint.jump.from !== index) setHint(null);
                 onCellClick(cell);
               }}
               onKeyDown={event => {
@@ -111,7 +113,7 @@ export const PegSolitaireWorkspace = ({
         <>
           <div class="peg-control-row">
             <div class="puzzle-actions">
-              <button type="button" onClick={requestHint} disabled={disabled || stuck}>Hint</button>
+              {!stuck && hint.control}
               <button class="gameplay-secondary-action" type="button" onClick={reset} disabled={disabled}>Reset</button>
             </div>
           </div>
