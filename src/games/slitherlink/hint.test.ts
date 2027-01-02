@@ -56,3 +56,12 @@ it("uses a dual path spanning multiple dots and respects the selected edge", () 
   expect(step.technique).toBe("parity");
   expect(step.conclusion).toEqual({ index: selected, values: ["cross"] });
 });
+
+it("reports contradictory deductions before recommending either mark", () => {
+  const board = makeTopology(3, 3);
+  const marks = board.edges.map(() => "");
+  marks[board.faces[0][0]] = "cross";
+  const hint = loopHint(board, 3, [3], marks);
+  expect(hint.prompt).toContain("conflict");
+  expect(hint.conclusion).toBeUndefined();
+});

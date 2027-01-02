@@ -158,6 +158,17 @@ export function loopHint(board: Topology, width: number, clues: readonly (number
       3, ["Each line switches between inside and outside. Excluded edges keep you on the same side."]);
   }
 
+  // Individually feasible groups can force opposite marks on the same
+  // edge. Report their conflict before ranking either suggestion.
+  const forced = new Map<number, Deduction>();
+  for (const step of steps) {
+    const i = step.moreTargets[0];
+    const other = forced.get(i);
+    if (other && other.conclusion?.values[0] !== step.conclusion?.values[0])
+      return conflict([...new Set([...other.targets, ...step.targets])], "the " + edgeName(i));
+    forced.set(i, step);
+  }
+
   // Follow one hypothetical edge through neighbouring constraints. Revisit
   // a group only after a newly forced edge. This includes diagonal chains.
   function trial(index: number, line: boolean) {
