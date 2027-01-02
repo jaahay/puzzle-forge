@@ -10,7 +10,7 @@ function combinations(size: number, cage: ArithmeticCage) {
   return tuples;
 }
 
-export function cageHint(size: number, cages: ArithmeticCage[], entries: string[], selected?: number, recent?: number): Hint {
+export function cageHint(size: number, cages: ArithmeticCage[], entries: string[], selected?: number, recent?: number, notes: readonly (string | undefined)[] = []): Hint {
   const digits = Array.from({ length: size }, (_, i) => i + 1);
   const row = (i: number) => Math.floor(i / size);
   const col = (i: number) => i % size;
@@ -36,14 +36,7 @@ export function cageHint(size: number, cages: ArithmeticCage[], entries: string[
       conflict ??= { prompt: "Check " + at(i) + ". No digit fits the current entries.", targets };
       return;
     }
-    if (values.length === domains[i].size) {
-      if (values.length !== 1 || entries[i] || proofs[i].size) return;
-      technique = "single";
-      targets = [i];
-      prompt = "Compare the row and column at " + at(i) + ".";
-      reason = "The entered digits in its row and column exclude every other digit.";
-      cost = 1;
-    }
+    if (values.length === domains[i].size && technique !== "entry limits") return;
     const premises = new Set(targets.flatMap(j => [...proofs[j]]));
     const explanation = reason + (values.length === 1 ? " This leaves " + values[0] + " at " + at(i) + "." :
       " At " + at(i) + ", keep only " + values.join(", ") + ".");
@@ -58,7 +51,9 @@ export function cageHint(size: number, cages: ArithmeticCage[], entries: string[
   }
 
   for (const [i, domain] of domains.entries()) {
-    if (domain.size === 1 && !entries[i]) narrow(i, [...domain], [i], "single", "", "", 1);
+    if (domain.size === 1 && !entries[i]) narrow(i, [...domain], [i], "entry limits",
+      "Compare the row and column at " + at(i) + ".",
+      "Every other digit already occurs in its row or column.", 1);
   }
   const groups = cages.map(cage => ({ cage, options: combinations(size, cage) }));
   while (changed && !conflict) {
@@ -119,6 +114,12 @@ export function cageHint(size: number, cages: ArithmeticCage[], entries: string[
     }
   }
   if (conflict) return conflict;
-  const result = chooseStep(steps, selected, recent);
+  // Notes can suppress a redundant suggestion, never eliminate a possibility.
+  const useful = steps.filter(({ conclusion }) => {
+    if (!conclusion || conclusion.values.length === 1) return true;
+    const note = notes[conclusion.index];
+    return !note || note.length !== conclusion.values.length || !conclusion.values.every(d => note.includes(d));
+  });
+  const result = chooseStep(useful, selected, recent);
   return result ?? { prompt: "No further cage or row and column deduction found." };
 }

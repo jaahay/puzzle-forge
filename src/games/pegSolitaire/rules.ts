@@ -52,7 +52,7 @@ export type PegHint = { kind: "move"; jump: PegJump } | { kind: "dead-end" } | {
 // Every horizontal or vertical triple has XOR zero in this repeating
 // 2-by-2 basis. A finish must have the same signature as the start.
 function signature(i: number) {
-  const r = [1, 2, 3][Math.floor(i / 7) % 3], c = [1, 2, 3][i % 3];
+  const r = [1, 2, 3][Math.floor(i / 7) % 3], c = [1, 2, 3][(i % 7) % 3];
   return ((r & 1) ? c : 0) ^ ((r & 2) ? c << 2 : 0);
 }
 const finishClasses = new Set(pegHoles.map(signature));

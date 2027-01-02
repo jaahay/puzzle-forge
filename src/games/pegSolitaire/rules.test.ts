@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { generatePegSolitaire, generatePegStart } from "./generate";
-import { createPegSearch, applyPegJump, findPegHint, isPegSolved, legalPegJumps, pegCells, pegCount, pegPosition, togglePegJump } from "./rules";
+import { createPegSearch, pegHoles, reversePegJumps, applyPegJump, findPegHint, isPegSolved, legalPegJumps, pegCells, pegCount, pegPosition, togglePegJump } from "./rules";
 
 describe("Peg Solitaire", () => {
   it("uses the 33-hole English cross and the standard classic opening", () => {
@@ -81,4 +81,15 @@ it("replays off-witness hints through cached continuations and the endgame table
     state = togglePegJump(state, hint.jump);
   }
   expect(isPegSolved(pegCells(state))).toBe(true);
+});
+
+it("never rejects a reachable position class in any arm of the cross", () => {
+  const search = createPegSearch();
+  for (const i of pegHoles) {
+    const finish = 1n << BigInt(i);
+    for (const jump of reversePegJumps(finish)) {
+      const before = togglePegJump(finish, jump);
+      expect(search(before).kind).toBe("move");
+    }
+  }
 });

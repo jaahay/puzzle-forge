@@ -45,3 +45,14 @@ it("preserves every solution edge when a partial board is extended", () => {
     marks[index] = solution[index];
   }
 });
+
+it("uses a dual path spanning multiple dots and respects the selected edge", () => {
+  const board = makeTopology(4, 4);
+  const marks = board.edges.map(() => "");
+  const f = board.faces;
+  for (const i of [f[0][2], f[4][2], f[8][1], f[9][0], f[5][0]]) marks[i] = "cross";
+  const selected = f[0][1];
+  const step = loopHint(board, 4, [], marks, selected);
+  expect(step.technique).toBe("parity");
+  expect(step.conclusion).toEqual({ index: selected, values: ["cross"] });
+});

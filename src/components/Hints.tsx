@@ -91,7 +91,7 @@ export function useHintPanel(id: PuzzleId, position: unknown, disabled: boolean,
     node.style.bottom = top > window.innerHeight / 2 ? "auto" : ".5rem";
     node.setAttribute("popover", "manual");
     if (typeof node.showPopover === "function" && !node.matches(":popover-open")) node.showPopover();
-    node.focus({ preventScroll: true });
+    if (document.activeElement === trigger.current || document.activeElement === document.body) node.focus({ preventScroll: true });
     const escape = (event: KeyboardEvent) => {
       if (event.key !== "Escape" || document.querySelector("dialog[open]")) return;
       event.preventDefault();

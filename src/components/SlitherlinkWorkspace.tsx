@@ -25,7 +25,7 @@ export const SlitherlinkWorkspace = ({
   const cells = board ? gridCells : null;
   const identity = board ? getPuzzleArrivalIdentity(board) : null;
   const isArriving = usePuzzleArrival(identity);
-  const [interaction, setInteraction] = useState<{ identity: string | null; mode: "line" | "cross"; focus: number }>({ identity, mode: "line", focus: 0 });
+  const [interaction, setInteraction] = useState<{ identity: string | null; mode: "line" | "cross"; focus: number; chosen?: boolean }>({ identity, mode: "line", focus: 0 });
   const [check, setCheck] = useState<{ cells: typeof cells; errors: number[] } | null>(null);
   const mode = interaction.identity === identity ? interaction.mode : "line";
   const focused = interaction.identity === identity ? interaction.focus : 0;
@@ -38,7 +38,7 @@ export const SlitherlinkWorkspace = ({
   const hint = useHintPanel("slitherlink", cells, disabled || solved, () => {
     setCheck(null);
     return board && topology && cells
-      ? loopHint(topology, board.width, board.slitherlinkClues ?? [], cells.map(c => c.value), focused, recent.current.index)
+      ? loopHint(topology, board.width, board.slitherlinkClues ?? [], cells.map(c => c.value), interaction.identity === identity && interaction.chosen ? focused : undefined, recent.current.index)
       : { prompt: "No board available." };
   });
 
@@ -80,7 +80,7 @@ export const SlitherlinkWorkspace = ({
               aria-label={`${horizontal ? "Horizontal" : "Vertical"} edge at lattice row ${Math.floor(cell.row/2)+1}, column ${Math.floor(cell.column/2)+1}: ${cell.value === "line" ? "line" : cell.value === "cross" ? "excluded" : "unmarked"}${related.length ? ", "+related.join(", ") : ""}${checked?.errors.includes(i) ? ", incorrect" : ""}`}
               aria-disabled={disabled || solved || undefined} data-hint-target={hint.highlights(i)} data-loop-index={i} tabIndex={focused === i ? 0 : -1}
               data-workspace-play-focus={focused === i ? "" : undefined}
-              onFocus={() => setInteraction({ identity, mode, focus: i })}
+              onFocus={() => setInteraction({ identity, mode, focus: i, chosen: true })}
               onClick={() => act(mode)}
               onContextMenu={e => { e.preventDefault(); act("cross"); }}
               onKeyDown={e => {
@@ -114,7 +114,7 @@ export const SlitherlinkWorkspace = ({
           <div class="slitherlink-actions">
             <div class="slitherlink-mode" role="group" aria-label="Edge action">
               {(["line","cross"] as const).map(action => <button key={action} type="button" aria-pressed={mode === action} disabled={disabled}
-                onClick={() => setInteraction({ identity, focus: focused, mode: action })}>{action === "line" ? "Line" : "Exclude"}</button>)}
+                onClick={() => setInteraction({ identity, focus: focused, mode: action, chosen: interaction.identity === identity && interaction.chosen })}>{action === "line" ? "Line" : "Exclude"}</button>)}
             </div>
             <div class="puzzle-actions">
               <button type="button" disabled={disabled} onClick={() => { hint.dismiss(); setCheck({ cells, errors: incorrectEdges(board,cells) }); }}>Check</button>

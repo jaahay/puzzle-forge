@@ -22,7 +22,7 @@ export function pegHint({ seed, position, selected }: PegRequest): Hint {
   return {
     technique: "verified continuation",
     prompt: "Consider the peg at " + place(from) + ".",
-    targets: [from], moreTargets: [from, over, to],
+    targets: [from], moreTargets: [from, to],
     explanation: "Jump from " + place(from) + " to " + place(to) + ". " +
       (!legalPegJumps(next).length ? "That leaves one peg." : tactic + " This jump preserves a solution."),
   };

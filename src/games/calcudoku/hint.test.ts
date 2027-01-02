@@ -38,3 +38,11 @@ it("keeps the solution possible after propagation from partial boards", () => {
   expect(deductions).toBeGreaterThan(0);
   expect(values).toEqual(before);
 });
+
+it("uses notes only to avoid repeating an elimination", () => {
+  const cages = [{ cells: [0, 1], operator: "+" as const, target: 3 }];
+  const entries = Array(9).fill("");
+  const step = cageHint(3, cages, entries, 0, undefined, ["21", "12"]);
+  expect(step.conclusion).toEqual({ index: 2, values: ["3"] });
+  expect(cageHint(3, cages, entries, 0, undefined, ["3"]).conclusion?.values).toEqual(["1", "2"]);
+});
