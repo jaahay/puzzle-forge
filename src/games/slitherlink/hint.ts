@@ -1,6 +1,7 @@
+import type { Hint } from "../hint";
 import type { Topology } from "./rules";
 
-export function loopHint(topology: Topology, width: number, clues: readonly (number | null)[], marks: string[]) {
+export function loopHint(topology: Topology, width: number, clues: readonly (number | null)[], marks: string[]): Hint {
   const inspect = (edges: number[], place: string, clue?: number) => {
     const lines = edges.filter(i => marks[i] === "line").length;
     const free = edges.filter(i => !marks[i]);
@@ -12,9 +13,9 @@ export function loopHint(topology: Topology, width: number, clues: readonly (num
     if (needed !== 0 && needed !== free.length) return;
     const rule = clue === undefined ? "A dot touches zero or two lines." : "This clue needs exactly " + clue + " lines.";
     return {
-      prompt: "Count the lines and open edges around " + place + ".",
+      prompt: "Count the drawn and undecided edges around " + place + ".",
       explanation: rule + " You have " + lines + " drawn and " + free.length + " undecided. " +
-        (needed ? "Every open edge must be a line." : "Exclude every open edge."),
+        (needed ? "Draw the remaining undecided edges." : "Exclude the remaining undecided edges."),
       targets: edges, moreTargets: free,
     };
   };

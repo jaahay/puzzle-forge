@@ -35,7 +35,7 @@ export const guideEntries: Record<PuzzleId, Entry> = {
   "logic-grid": {
     rules: "Each event has one item from each category. Choose Match or Exclude, then select an intersection. Faint marks follow from your matches. Tick clues as you use them.",
     example: "If Jo brought the kite and the kite arrived on Monday, match Jo with Monday. The other days are ruled out for Jo, even if no clue names them.",
-    controls: "Repeat a mark to clear it. Right-click excludes. Move with arrows, use M or X to mark and Delete to clear. Check tests your marks. Turn on Show inferred marks to see what follows from your matches and exclusions.",
+    controls: "Repeat a mark to clear it. Right-click excludes. Move with arrows, use M or X to mark and Delete to clear. Check tests your marks. Show inferred marks displays what follows from your entries. The puzzle finishes when your marks imply every match.",
   },
   slitherlink: {
     rules: "Join dots to draw one closed loop without branches or crossings. A number counts the loop edges around its square. Blank squares are unrestricted. Choose Line or Exclude and tap an edge. Repeat to clear.",

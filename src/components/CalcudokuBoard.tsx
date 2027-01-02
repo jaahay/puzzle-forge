@@ -47,7 +47,7 @@ export const CalcudokuBoard = ({ puzzle, cells, selectedGridCell, disabled, game
   const hint = useHintPanel("calcudoku", cells, disabled,
     () => cageHint(size, cages, cells.map(c => c.value), index),
     selected && canRevealCalcudokuCell(selected, disabled)
-      ? { label: "Reveal R" + (selected.row + 1) + " C" + (selected.column + 1), run: revealSelected }
+      ? { label: "Reveal selected cell (row " + (selected.row + 1) + ", column " + (selected.column + 1) + ")", run: revealSelected }
       : undefined);
 
   return (

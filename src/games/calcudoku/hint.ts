@@ -1,6 +1,7 @@
+import type { Hint } from "../hint";
 import { cageTuples, type ArithmeticCage } from "./rules";
 
-export function cageHint(size: number, cages: ArithmeticCage[], entries: string[], selected?: number) {
+export function cageHint(size: number, cages: ArithmeticCage[], entries: string[], selected?: number): Hint {
   const rows = Array.from({ length: size }, () => new Set<number>());
   const columns = rows.map(() => new Set<number>());
   const row = (i: number) => Math.floor(i / size);
@@ -14,7 +15,7 @@ export function cageHint(size: number, cages: ArithmeticCage[], entries: string[
     columns[column(i)].add(+entry);
   }
 
-  let best;
+  let best: Hint | undefined;
   for (const cage of cages) {
     const targets = cage.cells;
     const tuples = cageTuples(size, cage);
@@ -36,5 +37,5 @@ export function cageHint(size: number, cages: ArithmeticCage[], entries: string[
     };
     if (!best || i === selected) best = step;
   }
-  return best ?? { prompt: "No single digit is forced by the cages and current entries alone." };
+  return best ?? { prompt: "I couldn’t narrow a square to one digit by checking individual cages." };
 }

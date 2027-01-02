@@ -1,4 +1,5 @@
 import { useEffect, useId, useLayoutEffect, useRef, useState } from "preact/hooks";
+import type { Hint } from "../games/hint";
 import type { PuzzleId } from "../catalog/types";
 import "../site/hints.css";
 
@@ -10,21 +11,23 @@ const labels: Partial<Record<PuzzleId, string>> = {
   "word-guess": "Analysis and suggestions",
 };
 
-const preferences = new Map<string, boolean>();
+const fallback = new Map<string, boolean>();
 const changed = "puzzle-forge-hints";
 
 export function useHints(id: PuzzleId) {
   const key = "puzzle-forge.hints." + id;
   const read = () => {
+    if (fallback.has(key)) return fallback.get(key)!;
     try { return localStorage.getItem(key) === "on"; }
     catch { return false; }
   };
-  const [, refresh] = useState(0);
+  const [choice, setChoice] = useState(() => ({ key, enabled: read() }));
   useEffect(() => {
-    const update = () => refresh(n => n + 1);
+    const update = () => setChoice({ key, enabled: read() });
+    update();
     const sync = (event: StorageEvent) => {
       if (event.key === key || event.key === null) {
-        preferences.delete(key);
+        fallback.delete(key);
         update();
       }
     };
@@ -36,13 +39,13 @@ export function useHints(id: PuzzleId) {
     };
   }, [key]);
   const set = (enabled: boolean) => {
-    preferences.set(key, enabled);
-    try { localStorage.setItem(key, enabled ? "on" : "off"); }
-    catch { /* The current tab can still remember the choice. */ }
+    try {
+      localStorage.setItem(key, enabled ? "on" : "off");
+      fallback.delete(key);
+    } catch { fallback.set(key, enabled); }
     window.dispatchEvent(new Event(changed));
   };
-  if (!preferences.has(key)) preferences.set(key, read());
-  return [preferences.get(key)!, set] as const;
+  return [choice.key === key ? choice.enabled : read(), set] as const;
 }
 
 export function HintPreference({ id }: { id: PuzzleId }) {
@@ -53,8 +56,6 @@ export function HintPreference({ id }: { id: PuzzleId }) {
   </label> : null;
 }
 
-export type Hint = { prompt: string; explanation?: string; targets?: number[]; moreTargets?: number[] };
-
 export function useHintPanel(id: PuzzleId, position: unknown, disabled: boolean, find: () => Hint,
   reveal?: { label: string; run: () => void }) {
   const [enabled] = useHints(id);
@@ -64,11 +65,11 @@ export function useHintPanel(id: PuzzleId, position: unknown, disabled: boolean,
   const panel = useRef<HTMLDivElement>(null);
   const panelId = useId();
   const dismiss = () => setResult(null);
-  useLayoutEffect(() => { setResult(null); }, [position, enabled, disabled, id]);
+  useLayoutEffect(() => { setResult(null); }, [position, enabled, disabled, id, reveal?.label]);
   useLayoutEffect(() => {
     const node = panel.current;
     if (!result || !node) return;
-    const target = document.querySelector('[data-hint-target="true"]');
+    const target = trigger.current?.closest(".puzzle-workspace-layout")?.querySelector('[data-hint-target="true"]');
     const top = target?.getBoundingClientRect().top ?? 0;
     node.style.top = top > window.innerHeight / 2 ? ".5rem" : "auto";
     node.style.bottom = top > window.innerHeight / 2 ? "auto" : ".5rem";
@@ -86,8 +87,8 @@ export function useHintPanel(id: PuzzleId, position: unknown, disabled: boolean,
     return () => window.removeEventListener("keydown", escape, true);
   }, [result]);
   const targets = expanded ? result?.moreTargets ?? result?.targets : result?.targets;
-  const control = enabled ? <>
-    <button type="button" ref={trigger} disabled={disabled} aria-expanded={!!result}
+  const control = enabled && !disabled ? <>
+    <button type="button" ref={trigger} aria-expanded={!!result}
       aria-controls={result ? panelId : undefined} onClick={() => {
         expand(false);
         setResult(result ? null : find());

@@ -89,7 +89,7 @@ export const LogicGridWorkspace = ({
                 <th scope="row">{item}</th>{b.items.map((other,ci) => {
                   const index = cells.findIndex(c => c.row === ai*board.width+ri && c.column === bj*board.width+ci);
                   const cell = cells[index];
-                  const mark = inference?.marks[index] ?? cell.value;
+                  const mark = solved && board.answerKey?.[index] === "yes" ? "yes" : inference?.marks[index] ?? cell.value;
                   const inferred = !cell.value && Boolean(mark);
                   const act = (action: Mark | "") => {
                     if (disabled || solved) return;
