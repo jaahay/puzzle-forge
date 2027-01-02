@@ -7,6 +7,7 @@ import { isWordSearchComplete, wordSearchFoundCells, type WordSearchProgress } f
 import "../site/word-search.css";
 
 type Props = {
+  highlights?: (index: number) => boolean | undefined;
   board: Board;
   progress: WordSearchProgress;
   onSelectEndpoints: (start: number, end: number) => void;
@@ -34,7 +35,7 @@ const PathMark = ({ size, start, end, preview = false }: WordSearchEndpoints & {
 // resource's progress, completion, persistence and reset.
 type SurfaceProps = Omit<Props, "controls" | "resetVersion"> & { found: ReadonlySet<string> };
 
-const WordSearchBoardSurface = ({ board, progress, onSelectEndpoints, disabled = false, found }: SurfaceProps) => {
+const WordSearchBoardSurface = ({ board, highlights, progress, onSelectEndpoints, disabled = false, found }: SurfaceProps) => {
   const { size } = board;
   const instructionsId = useId();
   const gridRef = useRef<HTMLDivElement>(null);
@@ -173,7 +174,7 @@ const WordSearchBoardSurface = ({ board, progress, onSelectEndpoints, disabled =
           </svg>
           {board.letters.map((letter, cell) => (
             <button key={cell} type="button"
-              data-word-search-cell={cell}
+              data-hint-target={highlights?.(cell)} data-word-search-cell={cell}
               class={`word-search-letter${foundCells.has(cell) ? " found" : ""}${previewCells.has(cell) ? " preview" : ""}`}
               aria-label={`${letter}, row ${Math.floor(cell / size) + 1}, column ${cell % size + 1}${foundCells.has(cell) ? ", found word" : ""}`}
               aria-pressed={previewCells.has(cell)}

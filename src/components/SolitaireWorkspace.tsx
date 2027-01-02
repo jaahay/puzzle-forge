@@ -1,3 +1,5 @@
+import { useHintPanel } from "./Hints";
+import { cardHint } from "../games/solitaire/hint";
 import type { JSX } from "preact";
 import { useLayoutEffect, useRef } from "preact/hooks";
 import { solvedTerminalState } from "../app/puzzleTerminalState";
@@ -69,6 +71,8 @@ export const SolitaireWorkspace = ({
   }) : "missing";
   const noLegalMoves = Boolean(cardStacks && !isSolved && (stockAction === "empty" || stockAction === "limit") &&
     !hasLegalSolitaireCardMove(cardStacks, variation));
+  const hint = useHintPanel("klondike-solitaire", cardStacks, !isPlaying || isGenerating || noLegalMoves, () =>
+    cardHint(cardStacks ?? [], variation, stockAction, selectedCard?.stackId));
   const visibleStatus = noLegalMoves
     ? "No legal moves remain. Undo, reset, or start a new deal."
     : statusMessage;
@@ -117,6 +121,7 @@ export const SolitaireWorkspace = ({
   ) : (
     <div class="gameplay-primary-secondary-actions" aria-label="Solitaire controls">
       <button class="gameplay-primary-action" type="button" onClick={onAutoMoveToFoundations} title="Move all currently legal cards to foundations" aria-label="Auto-move to foundations" disabled={isGenerating}>Auto-move</button>
+      {hint.control}
       <button class="gameplay-secondary-action" type="button" onClick={() => onReset()} disabled={isGenerating}>Reset</button>
     </div>
   );
@@ -138,6 +143,7 @@ export const SolitaireWorkspace = ({
       onClickCapture={recordPlayFocus}
     >
       <CardPuzzlePreview
+        highlights={hint.highlights}
         stacks={cardStacks}
         selectedCard={selectedCard}
         stockAction={stockAction}

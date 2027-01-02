@@ -1,3 +1,4 @@
+import { reservedDigits } from "../latin";
 import { chooseStep, type Deduction, type Hint } from "../hint";
 import { cageTuples, type ArithmeticCage } from "./rules";
 
@@ -77,11 +78,7 @@ export function cageHint(size: number, cages: ArithmeticCage[], entries: string[
         if (places.length === 1) narrow(places[0], [d], cells, "hidden single", "Where can " + d + " go in " + name + "?",
           "Every other square in " + name + " rules out " + d + ".", 2);
       }
-      // Hall subsets of size one through three reserve their entire digit set.
-      for (let mask = 1; mask < 1 << size; mask++) {
-        const subset = cells.filter((_, j) => mask & (1 << j));
-        if (subset.length > 3 || subset.length >= size) continue;
-        const reserved = new Set(subset.flatMap(i => [...domains[i]]));
+      for (const { subset, reserved } of reservedDigits(cells, domains)) {
         if (reserved.size < subset.length) return { prompt: "Too few digits remain in " + name + ". Check your entries.", targets: subset };
         if (reserved.size !== subset.length) continue;
         for (const i of cells) if (!subset.includes(i)) {

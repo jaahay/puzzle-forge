@@ -17,7 +17,7 @@ export const prepareCrosswordBank = (value: unknown): CrosswordVocabulary => {
 // share the same records and their lazy positional indexes across requests.
 const pendingByLength = new Map<number, Promise<readonly CrosswordAnswer[]>>();
 
-const loadLength = (length: number): Promise<readonly CrosswordAnswer[]> => {
+export const loadLength = (length: number): Promise<readonly CrosswordAnswer[]> => {
   const existing = pendingByLength.get(length);
   if (existing) return existing;
   const pending = fetch(`${import.meta.env.BASE_URL}lexicon/crossword/banks/${length}.json`).then(async response => {

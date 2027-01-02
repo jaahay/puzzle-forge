@@ -4,11 +4,14 @@ import type { PuzzleId } from "../catalog/types";
 import "../site/hints.css";
 
 const labels: Partial<Record<PuzzleId, string>> = {
+  sudoku: "Hints", futoshiki: "Hints", nonogram: "Hints", minesweeper: "Hints",
+  crossword: "Hints and letter reveals", "word-search": "Hints",
+  "klondike-solitaire": "Hints", "tile-swap": "Hints", "sliding-puzzle": "Hints", jigsaw: "Hints",
   calcudoku: "Hints and cell reveals",
   slitherlink: "Hints",
   "peg-solitaire": "Hints",
   "logic-grid": "Show inferred marks",
-  "word-guess": "Analysis and suggestions",
+  "word-guess": "Hints and analysis",
 };
 
 const fallback = new Map<string, boolean>();
@@ -104,13 +107,13 @@ export function useHintPanel(id: PuzzleId, position: unknown, disabled: boolean,
   }, [result]);
   const targets = expanded ? result?.moreTargets ?? result?.targets : result?.targets;
   const control = enabled && !disabled ? <>
-    <button type="button" ref={trigger} aria-expanded={!!result}
+    <button type="button" ref={trigger} data-grid-selection-scope="true" class="hint-trigger" aria-expanded={!!result}
       aria-controls={result ? panelId : undefined} onClick={() => {
         if (result) { dismiss(); return; }
         const ticket = ++request.current;
         const answer = find();
         if (answer instanceof Promise) {
-          setResult({ prompt: "Looking for a move…" });
+          setResult({ prompt: "Looking for a hint…" });
           void answer.then(value => {
             if (request.current === ticket) setResult(value);
           }, () => {

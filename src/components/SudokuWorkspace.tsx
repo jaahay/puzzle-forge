@@ -1,3 +1,5 @@
+import { useHintPanel, useRecentMove } from "./Hints";
+import { numberHint } from "../games/numberHint";
 import { useEffect, useRef, useState } from "preact/hooks";
 import type { PuzzleCell } from "../catalog/types";
 import { isGridAnswerCompleteAndCorrect } from "../interactions/gridChecking";
@@ -226,6 +228,11 @@ export const SudokuWorkspace = ({
     </section>
   ) : null;
 
+  const recent = useRecentMove(puzzleArrivalIdentity, gridCells);
+  const hint = useHintPanel("sudoku", gridCells, isSolved || isGenerating, () =>
+    sudokuPuzzle && gridCells ? numberHint(sudokuPuzzle, gridCells,
+      selectedGridCell ? selectedGridCell.row * sudokuPuzzle.width + selectedGridCell.column : undefined, recent.current.index)
+      : { prompt: "No board available." });
   const gameplay = sudokuPuzzle ? (
     <div class="gameplay-control-stack">
       <div class="completion-control-stage" data-phase={completion.phase} ref={completionStageRef} tabIndex={-1}>
@@ -245,7 +252,8 @@ export const SudokuWorkspace = ({
         >
           {digitPad}
           <div class="gameplay-primary-secondary-actions" aria-label="Current Sudoku actions">
-            <button class="gameplay-primary-action" type="button" onClick={handleCheck} disabled={isSolved || isGenerating}>Check</button>
+            <button class="gameplay-primary-action" type="button" onClick={() => { hint.dismiss(); handleCheck(); }} disabled={isSolved || isGenerating}>Check</button>
+            {hint.control}
             <button class="gameplay-secondary-action" type="button" onClick={() => onReset()} disabled={isGenerating}>Reset</button>
           </div>
           {validation}
@@ -268,7 +276,7 @@ export const SudokuWorkspace = ({
       class={`puzzle-panel${isPuzzleArriving ? " puzzle-arrival" : ""}`}
       aria-label="Generated puzzle preview"
     >
-      <GridPuzzlePreview
+      <GridPuzzlePreview highlights={hint.highlights}
         puzzle={sudokuPuzzle}
         cells={gridCells}
         selectedGridCell={selectedGridCell}

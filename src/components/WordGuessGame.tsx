@@ -1,11 +1,12 @@
-import { useHints } from "./Hints";
+import { guessHint } from "../games/wordGuess/hint";
+import { useHints, useHintPanel } from "./Hints";
 import { usePuzzleViewportSize } from "./usePuzzleViewportSize";
 import type { JSX } from "preact";
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import { failedTerminalState, playingTerminalState, solvedTerminalState, type PuzzleTerminalState } from "../app/puzzleTerminalState";
 import type { GridGeneratedPuzzle, PuzzleCell } from "../catalog/types";
 import type { WorkspaceProgressReport } from "../app/abandonmentPolicy";
-import { getWordGuessAnalysis, suggestWordGuess } from "../games/wordGuess/analysis";
+import { getWordGuessAnalysis } from "../games/wordGuess/analysis";
 import { scoreWordGuess } from "../games/wordGuess/feedback";
 import { readWordGuessProgress, writeWordGuessProgress, type WordGuessProgressStatus } from "../games/wordGuess/progress";
 import { getWordGuessRejection } from "../games/wordGuess/state";
@@ -111,7 +112,6 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
   const dictionaryError = lexicon.length === puzzle.width && lexicon.error;
   const [allowAnalysis] = useHints("word-guess");
   const [analysisOpen, setAnalysisOpen] = useState(false);
-  const [suggestedGuess, setSuggestedGuess] = useState<string | null>(null);
 
   useEffect(() => {
     let active = true;
@@ -138,9 +138,13 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
     : currentRejection ?? formatRemainingAttempts(puzzle.height - submittedRows);
   const submittedGuessKey = submittedGuesses.join("|");
   useEffect(() => {
-    if (!allowAnalysis) { setAnalysisOpen(false); setSuggestedGuess(null); }
+    if (!allowAnalysis) { setAnalysisOpen(false); }
   }, [allowAnalysis]);
   const analysis = useMemo(() => allowAnalysis && analysisOpen && wordBank ? getWordGuessAnalysis(answer, submittedGuesses, wordBank) : null, [answer, submittedGuessKey, wordBank, analysisOpen, allowAnalysis]);
+  const hint = useHintPanel("word-guess", puzzle.id + ":" + submittedGuessKey + ":" + (rowGuesses[activeRow] ?? ""),
+    disabled || !wordBank || status !== "playing", () => wordBank ?
+      guessHint(analysis ?? getWordGuessAnalysis(answer, submittedGuesses, wordBank), submittedGuesses) :
+      { prompt: "Word list unavailable." });
   const letterMarks = useMemo(() => getLetterMarks(answer, submittedGuesses), [answer, submittedGuessKey]);
   const terminalState = getWordGuessTerminalState(
     status,
@@ -160,7 +164,7 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
     setRejection(null);
     setRequireConsistentGuesses(false);
     setAnalysisOpen(false);
-    setSuggestedGuess(null);
+
 
     const saved = readWordGuessProgress(puzzle.id, puzzle.checksum);
 
@@ -237,7 +241,7 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
     }
 
     setRejection(null);
-    setSuggestedGuess(null);
+
     onSubmitGuess();
     onCommitCurrentGuess();
 
@@ -293,7 +297,7 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
       setSubmittedRows(0);
       setStatus("playing");
       setRejection(null);
-      setSuggestedGuess(null);
+
       writeWordGuessProgress({
         puzzleId: puzzle.id,
         baselineChecksum: puzzle.checksum,
@@ -437,6 +441,7 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
             <button class="word-guess-submit" type="button" onClick={() => { focusBoard(); submitGuess(); }} disabled={disabled || !dictionaryReady}>
               Submit
             </button>
+            {hint.control}
             <button class="gameplay-secondary-action" type="button" onClick={resetGame} disabled={disabled || incompatibleAnswer}>
               {actionPresentation.resetLabel}
             </button>
@@ -456,7 +461,6 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
 
       {allowAnalysis && wordBank ? <details class="word-guess-analysis-details" open={analysisOpen} onToggle={event => {
         setAnalysisOpen(event.currentTarget.open);
-        if (!event.currentTarget.open) setSuggestedGuess(null);
       }}>
         <summary data-board-controls>Analysis</summary>
         {submittedRows > 0 ? <ul class="word-guess-letter-reference" aria-label="Letter feedback">
@@ -474,29 +478,7 @@ export const WordGuessGame = ({ puzzle, cells, statusMessage, onCellInput, onSub
             <strong>{analysis.candidateCount}</strong>
             <span>possible answer{analysis.candidateCount === 1 ? "" : "s"}</span>
           </div>
-          {submittedRows === 0 ? <div>
-            <strong>{analysis.bestStarter.guess || "—"}</strong>
-            <span>suggested first guess</span>
-          </div> : null}
-        </div>
-
-        {status === "playing" && submittedRows > 0 && analysis.candidateCount > 0 ? (
-          <div class="word-guess-suggestion">
-            <button type="button" disabled={disabled} aria-expanded={suggestedGuess !== null}
-              onClick={() => {
-                if (suggestedGuess) {
-                  setSuggestedGuess(null);
-                  return;
-                }
-                setSuggestedGuess(suggestWordGuess(analysis.currentCandidates));
-                focusBoard();
-              }}>
-              {suggestedGuess ? "Hide suggestion" : "Suggest a guess"}
-            </button>
-            <strong role="status">{suggestedGuess ? `Suggested guess: ${suggestedGuess}` : ""}</strong>
           </div>
-        ) : null}
-
         {analysis.steps.length > 0 ? (
           <ol class="word-guess-candidate-steps">
             {analysis.steps.map((step, index) => (

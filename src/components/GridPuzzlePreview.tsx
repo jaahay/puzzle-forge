@@ -92,6 +92,7 @@ const renderClue = (values: number[], prefix: string, index: number, className: 
 
 type GridPuzzlePreviewProps = {
   puzzle: GridGeneratedPuzzle;
+  highlights?: (index: number) => boolean | undefined;
   cells: PuzzleCell[];
   selectedGridCell: GridCellSelection | null;
   numericSelectedCell?: PuzzleCell;
@@ -106,7 +107,7 @@ type GridPuzzlePreviewProps = {
 export const GridPuzzlePreview = ({
   puzzle,
   cells,
-  selectedGridCell,
+  selectedGridCell, highlights,
   numericSelectedCell,
   numericActiveValue = "",
   disabled = false,
@@ -218,7 +219,7 @@ export const GridPuzzlePreview = ({
             aria-pressed={isNonogram ? cell.value === FILLED_NONOGRAM_CELL : isSelected}
             class={cellClass}
             data-grid-cell-column={isNumericGridPuzzle ? cell.column : undefined}
-            data-grid-cell-row={isNumericGridPuzzle ? cell.row : undefined}
+            data-hint-target={highlights?.(cell.row * puzzle.width + cell.column)} data-grid-cell-row={isNumericGridPuzzle ? cell.row : undefined}
             disabled={!isSelectable}
             tabIndex={isSudoku ? (isSelectable && cell === tabStop ? 0 : -1) : undefined}
             key={`${cell.row}-${cell.column}`}
