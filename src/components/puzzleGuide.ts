@@ -25,7 +25,7 @@ export const guideEntries: Record<PuzzleId, Entry> = {
   calcudoku: {
     rules: latinRule("calcudoku"),
     example: "On a 4 × 4 board a two-cell cage marked 2÷ can hold 1 and 2 or 2 and 4. If neither cell can take 1, the pair must be 2 and 4.",
-    controls: "Select a cell and enter digits using the keyboard or keypad. In Notes, enter a candidate again to remove it. Reveal cell writes the answer into the selected square.",
+    controls: "Select a cell and enter digits using the keyboard or keypad. In Notes, enter a candidate again to remove it. With hints enabled, Hint can narrow candidates across cages, rows and columns. Select a square before opening Hint to reveal that square by its row and column.",
   },
   nonogram: {
     rules: "Fill the grid to match the runs along each row and column, in order. Leave at least one empty square between runs. Use Empty to cross out a square. Select the same mark again to clear it.",
@@ -35,12 +35,12 @@ export const guideEntries: Record<PuzzleId, Entry> = {
   "logic-grid": {
     rules: "Each event has one item from each category. Choose Match or Exclude, then select an intersection. Faint marks follow from your matches. Tick clues as you use them.",
     example: "If Jo brought the kite and the kite arrived on Monday, match Jo with Monday. The other days are ruled out for Jo, even if no clue names them.",
-    controls: "Repeat a mark to clear it. Right-click excludes. Move with arrows, use M or X to mark and Delete to clear. Check tests your marks. Hint writes or corrects one association. Inferred exclusions can stay faint.",
+    controls: "Repeat a mark to clear it. Right-click excludes. Move with arrows, use M or X to mark and Delete to clear. Check tests your marks. Show inferred marks displays what follows from your entries. The puzzle finishes when your marks imply every match.",
   },
   slitherlink: {
     rules: "Join dots to draw one closed loop without branches or crossings. A number counts the loop edges around its square. Blank squares are unrestricted. Choose Line or Exclude and tap an edge. Repeat to clear.",
     example: "Exclude all four edges around a 0. If a 3 shares one of those edges, all three of its other edges must belong to the loop.",
-    controls: "Right-click to exclude. Move with arrows, then use L for a line or X for an exclusion. Enter or Space applies your selected mode. Hint writes or corrects one edge. Only the loop is required to finish.",
+    controls: "Right-click to exclude. Move with arrows, then use L for a line or X for an exclusion. Enter or Space applies your selected mode. Hints can connect clues, trace paths and explain why an edge would cause a contradiction. Only the loop is required to finish.",
   },
   minesweeper: {
     rules: "Reveal every safe square. Numbers count mines among the eight neighbours. Your first reveal and its neighbours are safe. Use Flag to mark a suspected mine. Revealing a mine ends the game.",
@@ -50,7 +50,7 @@ export const guideEntries: Record<PuzzleId, Entry> = {
   "peg-solitaire": {
     rules: "Select a peg and jump over an adjacent peg into an empty hole two spaces away, horizontally or vertically. The jumped peg disappears. Leave one peg anywhere on the board.",
     example: "A lone peg in an arm of the board needs another peg nearby to escape. Before clearing the middle, look for a way to bring the outer pegs in.",
-    controls: "Use the arrows to move focus and Enter or Space to select. Hint can suggest a jump without moving a peg. For the traditional opening, load the seed “classic”.",
+    controls: "Use the arrows to move focus and Enter or Space to select. With hints enabled, Hint highlights a peg. Explain shows a jump that keeps a solution possible. For the traditional opening, load the seed “classic”.",
   },
   "klondike-solitaire": {
     rules: "Build four foundations by suit from ace to king. On the table, stack cards in descending order, alternating red and black. Move a card or a run by selecting it and its destination. Only kings or runs headed by kings can fill empty columns.",
@@ -70,7 +70,7 @@ export const guideEntries: Record<PuzzleId, Entry> = {
   "word-guess": {
     rules: "Enter a word and press Submit. Green means the right letter in the right place. Yellow means it belongs elsewhere. A grey tile means no unmatched copy of that letter remains.",
     example: "With PLANT as the answer, ALARM gets a green A in third place. The first A is grey because the only A is already matched. The L is green too.",
-    controls: "Enter submits and Backspace removes a letter. Require consistent guesses limits guesses to words that fit all previous feedback. Analysis counts possible answers and can suggest a guess.",
+    controls: "Enter submits and Backspace removes a letter. Require consistent guesses limits guesses to words that fit all previous feedback. Optional analysis counts possible answers and can suggest a guess.",
   },
   jigsaw: {
     rules: "Drag pieces together to rebuild the picture. Matching edges join and move as a group. Pinch or use the wheel to zoom. Drag empty space to pan.",

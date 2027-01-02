@@ -1,3 +1,5 @@
+import { useHintPanel, useRecentMove } from "./Hints";
+import { loopHint } from "../games/slitherlink/hint";
 import { MeasuredBoard } from "./MeasuredBoard";
 import { useState } from "preact/hooks";
 import type { PuzzleDifficulty } from "../catalog/types";
@@ -23,7 +25,7 @@ export const SlitherlinkWorkspace = ({
   const cells = board ? gridCells : null;
   const identity = board ? getPuzzleArrivalIdentity(board) : null;
   const isArriving = usePuzzleArrival(identity);
-  const [interaction, setInteraction] = useState<{ identity: string | null; mode: "line" | "cross"; focus: number }>({ identity, mode: "line", focus: 0 });
+  const [interaction, setInteraction] = useState<{ identity: string | null; mode: "line" | "cross"; focus: number; chosen?: boolean }>({ identity, mode: "line", focus: 0 });
   const [check, setCheck] = useState<{ cells: typeof cells; errors: number[] } | null>(null);
   const mode = interaction.identity === identity ? interaction.mode : "line";
   const focused = interaction.identity === identity ? interaction.focus : 0;
@@ -32,11 +34,13 @@ export const SlitherlinkWorkspace = ({
   const topology = board ? makeTopology(board.width, board.height) : null;
   const checked = check && check.cells === cells ? check : null;
   const reset = () => onReset(() => { setCheck(null); setInteraction({ identity, mode: "line", focus: 0 }); });
-  const hint = () => {
-    if (!board || !cells || disabled || solved || !board.answerKey) return;
-    const i = incorrectEdges(board, cells)[0] ?? cells.findIndex((c, index) => !c.value && board.answerKey?.[index] === "line");
-    if (i >= 0) onCellInput(cells[i], board.answerKey[i] === "line" ? "line" : "cross");
-  };
+  const recent = useRecentMove(identity, cells);
+  const hint = useHintPanel("slitherlink", cells, disabled || solved, () => {
+    setCheck(null);
+    return board && topology && cells
+      ? loopHint(topology, board.width, board.slitherlinkClues ?? [], cells.map(c => c.value), interaction.identity === identity && interaction.chosen ? focused : undefined, recent.current.index)
+      : { prompt: "No board available." };
+  });
 
   return <PuzzleWorkspaceLayout className="slitherlink-workspace"
     crown={board ? <CurrentPuzzleHeader key={identity ?? undefined} puzzle={board} isArriving={isArriving}
@@ -74,9 +78,9 @@ export const SlitherlinkWorkspace = ({
               class={`slitherlink-edge ${horizontal ? "horizontal" : "vertical"}${outer ? " outer-edge" : ""}${cell.value ? " is-"+cell.value : ""}${checked?.errors.includes(i) ? " is-incorrect" : ""}`}
               style={{ left: `${cell.column/(2*board.width)*100}%`, top: `${cell.row/(2*board.height)*100}%` }}
               aria-label={`${horizontal ? "Horizontal" : "Vertical"} edge at lattice row ${Math.floor(cell.row/2)+1}, column ${Math.floor(cell.column/2)+1}: ${cell.value === "line" ? "line" : cell.value === "cross" ? "excluded" : "unmarked"}${related.length ? ", "+related.join(", ") : ""}${checked?.errors.includes(i) ? ", incorrect" : ""}`}
-              aria-disabled={disabled || solved || undefined} data-loop-index={i} tabIndex={focused === i ? 0 : -1}
+              aria-disabled={disabled || solved || undefined} data-hint-target={hint.highlights(i)} data-loop-index={i} tabIndex={focused === i ? 0 : -1}
               data-workspace-play-focus={focused === i ? "" : undefined}
-              onFocus={() => setInteraction({ identity, mode, focus: i })}
+              onFocus={() => setInteraction({ identity, mode, focus: i, chosen: true })}
               onClick={() => act(mode)}
               onContextMenu={e => { e.preventDefault(); act("cross"); }}
               onKeyDown={e => {
@@ -110,11 +114,11 @@ export const SlitherlinkWorkspace = ({
           <div class="slitherlink-actions">
             <div class="slitherlink-mode" role="group" aria-label="Edge action">
               {(["line","cross"] as const).map(action => <button key={action} type="button" aria-pressed={mode === action} disabled={disabled}
-                onClick={() => setInteraction({ identity, focus: focused, mode: action })}>{action === "line" ? "Line" : "Exclude"}</button>)}
+                onClick={() => setInteraction({ identity, focus: focused, mode: action, chosen: interaction.identity === identity && interaction.chosen })}>{action === "line" ? "Line" : "Exclude"}</button>)}
             </div>
             <div class="puzzle-actions">
-              <button type="button" disabled={disabled} onClick={() => setCheck({ cells, errors: incorrectEdges(board,cells) })}>Check</button>
-              <button type="button" disabled={disabled} onClick={hint}>Hint</button>
+              <button type="button" disabled={disabled} onClick={() => { hint.dismiss(); setCheck({ cells, errors: incorrectEdges(board,cells) }); }}>Check</button>
+              {hint.control}
               <button class="gameplay-secondary-action" type="button" disabled={disabled} onClick={reset}>Reset</button>
             </div>
           </div>
