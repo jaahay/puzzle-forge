@@ -22,6 +22,7 @@ type LastCardClick = {
 type TargetState = "valid" | "invalid" | null;
 
 type CardStackProps = {
+  hinted?: boolean;
   stack: CardStack;
   stacks: CardStack[];
   selectedCard: CardSelection | null;
@@ -197,7 +198,7 @@ const renderPlayingCard = (
   );
 };
 
-const renderCardStack = ({ stack, stacks, selectedCard, variation, disabled, lastCardClick, stockAction, onCardClick, onCardDoubleClick, onStackClick }: CardStackProps) => {
+const renderCardStack = ({ hinted, stack, stacks, selectedCard, variation, disabled, lastCardClick, stockAction, onCardClick, onCardDoubleClick, onStackClick }: CardStackProps) => {
   const { cards: cardsToRender, firstRenderedIndex } = getRenderedCards(stack, variation);
   const targetState = disabled ? null : getTargetState(stack, stacks, selectedCard);
   const stockCanRedeal = stockAction === "redeal";
@@ -211,7 +212,7 @@ const renderCardStack = ({ stack, stacks, selectedCard, variation, disabled, las
   return (
     <div
       aria-label={`${stack.title}: ${getStackCountLabel(stack)}`}
-      class={`card-stack ${stack.role} ${targetState === "valid" ? "valid-target" : ""} ${targetState === "invalid" ? "invalid-target" : ""}`}
+      data-hint-target={hinted} class={`card-stack ${stack.role} ${targetState === "valid" ? "valid-target" : ""} ${targetState === "invalid" ? "invalid-target" : ""}`}
       key={stack.id}
     >
       <div class="playing-card-list">
@@ -240,6 +241,7 @@ const renderCardStack = ({ stack, stacks, selectedCard, variation, disabled, las
 };
 
 type CardPuzzlePreviewProps = {
+  highlights?: (index: number) => boolean | undefined;
   stacks: CardStack[];
   selectedCard: CardSelection | null;
   stockAction: SolitaireStockAction;
@@ -251,6 +253,7 @@ type CardPuzzlePreviewProps = {
 };
 
 export const CardPuzzlePreview = ({
+  highlights,
   stacks,
   selectedCard,
   stockAction,
@@ -271,6 +274,7 @@ export const CardPuzzlePreview = ({
     0,
   );
   const renderStack = (stack: CardStack) => renderCardStack({
+    hinted: highlights?.(stacks.indexOf(stack)),
     stack,
     stacks,
     selectedCard,

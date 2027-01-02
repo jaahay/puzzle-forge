@@ -15,12 +15,12 @@ export const guideEntries: Record<PuzzleId, Entry> = {
   sudoku: {
     rules: sudokuVariationDescriptions.classic,
     example: "If a row still needs 3 and 7, look down the columns of its two empty squares. A square with a 7 already in its column must take the 3.",
-    controls: "Select a square and enter a digit with the keypad or keyboard. Use the arrows to move and Erase to clear your entry.",
+    controls: "Select a square and enter a digit with the keypad or keyboard. Use the arrows to move and Erase to clear your entry. Hint compares candidates in rows, columns, boxes and any active diagonal or cage constraints.",
   },
   futoshiki: {
     rules: latinRule("futoshiki"),
     example: "In a four-square row, a chain of three increasing squares can only begin with 1 or 2. Starting at 3 would leave just one larger digit.",
-    controls: "Select a square and enter a digit. Use the arrows to move. Check highlights mistakes while you work.",
+    controls: "Select a square and enter a digit. Use the arrows to move. Check highlights mistakes while you work. Hint follows inequality chains and checks which digits can still fit.",
   },
   calcudoku: {
     rules: latinRule("calcudoku"),
@@ -30,7 +30,7 @@ export const guideEntries: Record<PuzzleId, Entry> = {
   nonogram: {
     rules: "Fill the grid to match the runs along each row and column, in order. Leave at least one empty square between runs. Use Empty to cross out a square. Select the same mark again to clear it.",
     example: "A clue of 2 1 in five squares permits two filled squares, a gap, one filled square and one spare space. The second square must be filled wherever the spare space goes.",
-    controls: "Use the crossings to narrow down where each run can go. A cross marks a known gap. Leave undecided squares blank.",
+    controls: "Use the crossings to narrow down where each run can go. A cross marks a known gap. Leave undecided squares blank. Hint finds overlaps and gaps that every placement of a line’s runs must share.",
   },
   "logic-grid": {
     rules: "Each event has one item from each category. Choose Match or Exclude, then select an intersection. Faint marks follow from your matches. Tick clues as you use them.",
@@ -45,7 +45,7 @@ export const guideEntries: Record<PuzzleId, Entry> = {
   minesweeper: {
     rules: "Reveal every safe square. Numbers count mines among the eight neighbours. Your first reveal and its neighbours are safe. Use Flag to mark a suspected mine. Revealing a mine ends the game.",
     example: "If a 2 touches exactly two covered squares and no flags, both squares are mines. Once you flag them, check the neighbouring numbers for safe openings.",
-    controls: "Right-click toggles a flag. In Reveal mode, press an open number with enough flags to uncover its remaining neighbours. A wrong flag can cost the game. Arrows move, F flags and R reveals. The first reveal and seed together determine the field.",
+    controls: "Right-click toggles a flag. In Reveal mode, press an open number with enough flags to uncover its remaining neighbours. A wrong flag can cost the game. Arrows move, F flags and R reveals. The first reveal and seed together determine the field. Hint reasons from opened clues. It treats flags as unverified.",
   },
   "peg-solitaire": {
     rules: "Select a peg and jump over an adjacent peg into an empty hole two spaces away, horizontally or vertically. The jumped peg disappears. Leave one peg anywhere on the board.",
@@ -55,37 +55,37 @@ export const guideEntries: Record<PuzzleId, Entry> = {
   "klondike-solitaire": {
     rules: "Build four foundations by suit from ace to king. On the table, stack cards in descending order, alternating red and black. Move a card or a run by selecting it and its destination. Only kings or runs headed by kings can fill empty columns.",
     example: "A red 6 can go on a black 7. If the 6 has a black 5 beneath it, move both together to expose the card above the 6.",
-    controls: "Draw from the stock when you need more cards. Redealing turns the waste back into stock. Double-tap a card to send it to its foundation when legal. Auto-move sends every legal card, including newly exposed ones. Undo can reverse the batch before completion.",
+    controls: "Draw from the stock when you need more cards. Redealing turns the waste back into stock. Double-tap a card to send it to its foundation when legal. Auto-move sends every legal card, including newly exposed ones. Undo can reverse the batch before completion. Hint suggests a legal move using face-up cards. It cannot guarantee a win.",
   },
   crossword: {
     rules: "Fill each answer from its numbered square, one letter per square. Crossing answers share a letter. Select a clue to begin. Select the active square again or press Space to change direction.",
     example: "Try a short answer you know. Each letter you place gives you a starting point for a crossing clue. A question mark may signal wordplay.",
-    controls: "Enter advances a clue and Shift+Enter goes back. Arrows along the answer move within it. A perpendicular arrow switches direction. Typing in a blank skips filled squares, while replacing a letter advances one square.",
+    controls: "Enter advances a clue and Shift+Enter goes back. Arrows along the answer move within it. A perpendicular arrow switches direction. Typing in a blank skips filled squares, while replacing a letter advances one square. Hint points to a crossing or another wording of the clue when available. Reveal letter writes to the selected square.",
   },
   "word-search": {
     rules: "Find every listed word in a straight line. Drag from one end to the other or select the two endpoints. Words may share letters.",
     example: "For a word like QUARTZ, start by looking for Z. Check its neighbours for T, then keep following the same line.",
-    controls: "Move with arrows and use Enter or Space for the endpoints. Escape cancels a selection. Easy uses right and down. Medium adds left, up and both downward diagonals. Hard and Expert allow all eight directions.",
+    controls: "Move with arrows and use Enter or Space for the endpoints. Escape cancels a selection. Easy uses right and down. Medium adds left, up and both downward diagonals. Hard and Expert allow all eight directions. Hint narrows the search to a region, then a direction and a starting square.",
   },
   "word-guess": {
     rules: "Enter a word and press Submit. Green means the right letter in the right place. Yellow means it belongs elsewhere. A grey tile means no unmatched copy of that letter remains.",
     example: "With PLANT as the answer, ALARM gets a green A in third place. The first A is grey because the only A is already matched. The L is green too.",
-    controls: "Enter submits and Backspace removes a letter. Require consistent guesses limits guesses to words that fit all previous feedback. Optional analysis counts possible answers and can suggest a guess.",
+    controls: "Enter submits and Backspace removes a letter. Require consistent guesses limits guesses to words that fit all previous feedback. Hint suggests a letter to test or a guess. Analysis shows how each guess narrowed the word list.",
   },
   jigsaw: {
     rules: "Drag pieces together to rebuild the picture. Matching edges join and move as a group. Pinch or use the wheel to zoom. Drag empty space to pan.",
     example: "Look for a line that continues across several pieces, such as a horizon. Build that section away from the frame, then move it into place as a group.",
-    controls: "Focus the board and press P to select the nearest loose piece. Use [ and ] to cycle groups. Arrows move the selection, Shift moves farther and Escape releases it. With nothing selected, arrows pan.",
+    controls: "Focus the board and press P to select the nearest loose piece. Use [ and ] to cycle groups. Arrows move the selection, Shift moves farther and Escape releases it. With nothing selected, arrows pan. Use Hint in Tools to find matching pieces. Select a group with the keyboard to start there.",
   },
   "tile-swap": {
     rules: "Restore the picture. Choose one tile, then another, to exchange their positions.",
     example: "Find a distinctive corner in the reference picture. Swap that tile into its corner, then follow the picture along one edge.",
-    controls: "Use the reference to compare details. Tiles can trade places across the entire board. Undo reverses a swap.",
+    controls: "Use the reference to compare details. Tiles can trade places across the entire board. Undo reverses a swap. Hint suggests an exchange that puts at least one tile in place.",
   },
   "sliding-puzzle": {
     rules: "Restore the picture by sliding tiles into the gap. Choose any tile in the empty space's row or column. The tiles between it and the gap slide together.",
     example: "To move a tile up, first bring the gap above it. Slide the tile up, then move the gap around the tile to prepare the next step.",
-    controls: "Compare with the reference picture. Work across one row at a time, leaving room to manoeuvre the last two tiles together.",
+    controls: "Compare with the reference picture. Work across one row at a time, leaving room to manoeuvre the last two tiles together. Hint identifies a group to position and the first slide towards it.",
   },
 };
 

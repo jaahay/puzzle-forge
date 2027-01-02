@@ -1,3 +1,5 @@
+import { useHintPanel } from "./Hints";
+import { slideHint, swapHint } from "../games/imageHint";
 import type { JSX } from "preact";
 import { useCallback, useEffect, useRef, useState } from "preact/hooks";
 import type { ImageTileGeneratedPuzzle, TilePuzzlePiece } from "../catalog/types";
@@ -312,6 +314,9 @@ export const ImageTilePuzzlePreview = ({
   const boardCellCount = puzzle.width * puzzle.height;
   const isSliding = puzzle.puzzleId === "sliding-puzzle";
   const isSolved = isImageTileSolved(progress.tiles, progress.emptyIndex, isSliding ? boardCellCount : undefined);
+  const hint = useHintPanel(puzzle.puzzleId, progress, interactionSuspended || isSolved, () =>
+    isSliding ? slideHint(progress.tiles, puzzle.width, puzzle.height, progress.emptyIndex!) :
+      swapHint(progress.tiles, puzzle.width, selectedTileId));
   const showCompletionEffect = isSolved && completionPhase === "celebrating";
   const showSolvedPresentation = isSolved && (completionPhase === undefined || completionPhase === "completed");
   const revealSlidingCompletionGap = isSliding && shouldRevealSlidingCompletionGap(isSolved, completionPhase);
@@ -480,6 +485,7 @@ export const ImageTilePuzzlePreview = ({
         </div>
 
         <div class="image-tile-tools">
+          {hint.control}
           <button
             type="button"
             aria-expanded={showPreview}
@@ -555,7 +561,7 @@ export const ImageTilePuzzlePreview = ({
               aria-disabled={unavailable}
               disabled={unavailable}
               aria-label={`Image tile ${tile.solvedIndex + 1}. ${actionLabel}.`}
-              onClick={() => moveTile(tile)}
+              data-hint-target={hint.highlights(currentIndex)} onClick={() => moveTile(tile)}
               key={tile.id}
             >
               <img

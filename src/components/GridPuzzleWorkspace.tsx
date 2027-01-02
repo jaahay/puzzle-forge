@@ -1,3 +1,6 @@
+import { useHintPanel, useRecentMove } from "./Hints";
+import { numberHint } from "../games/numberHint";
+import { nonogramHint } from "../games/nonogram/hint";
 import type { GridGeneratedPuzzle, PuzzleCell } from "../catalog/types";
 import { useState } from "preact/hooks";
 import { playingTerminalState, solvedTerminalState, type PuzzleTerminalState } from "../app/puzzleTerminalState";
@@ -202,6 +205,12 @@ export const GridPuzzleWorkspace = ({
     </section>
   );
 
+  const recent = useRecentMove(puzzleArrivalIdentity, gridCells);
+  const hint = useHintPanel(selectedDefinition.id, gridCells, isGenerating || isSolved || !(isFutoshiki || isNonogram), () => {
+    if (!terminalPuzzle || !gridCells) return { prompt: "No board available." };
+    return isNonogram ? nonogramHint(terminalPuzzle, gridCells, recent.current.index) :
+      numberHint(terminalPuzzle, gridCells, selectedGridCell ? selectedGridCell.row * terminalPuzzle.width + selectedGridCell.column : undefined, recent.current.index);
+  });
   const gameplay = puzzle?.kind === "grid" && !isWordGuess ? (
     <div class={`gameplay-control-stack${isNonogram && !isSolved ? " nonogram-play-controls" : ""}`}>
       {isNonogram && gridCells && !isSolved ? (
@@ -221,7 +230,8 @@ export const GridPuzzleWorkspace = ({
         />
       ) : (
         <div class={`puzzle-actions gameplay-primary-secondary-actions ${isNonogram ? "nonogram-current-actions" : ""}`.trim()}>
-          <button class="gameplay-primary-action" type="button" onClick={onCheck} disabled={isGenerating}>Check</button>
+          <button class="gameplay-primary-action" type="button" onClick={() => { hint.dismiss(); onCheck(); }} disabled={isGenerating}>Check</button>
+          {hint.control}
           {isNonogram || isFutoshiki || isCalcudoku ? <button class="gameplay-secondary-action" type="button" onClick={() => onReset()} disabled={isGenerating}>Reset</button> : null}
         </div>
       )}
@@ -261,7 +271,7 @@ export const GridPuzzleWorkspace = ({
           onCellInput={handleCellInput}
         />
       ) : puzzle.puzzleId === "futoshiki" && gridCells ? (
-        <FutoshikiBoard
+        <FutoshikiBoard highlights={hint.highlights}
           gameplay={gameplay}
           puzzle={puzzle}
           cells={gridCells}
@@ -272,7 +282,7 @@ export const GridPuzzleWorkspace = ({
           onCellInput={handleCellInput}
         />
       ) : gridCells ? (
-        <GridPuzzlePreview
+        <GridPuzzlePreview highlights={hint.highlights}
           puzzle={puzzle}
           cells={gridCells}
           selectedGridCell={isSolved ? null : selectedGridCell}

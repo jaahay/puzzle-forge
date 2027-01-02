@@ -1,3 +1,5 @@
+import { useHintPanel } from "./Hints";
+import { mineHint } from "../games/minesweeper/hint";
 import { MeasuredBoard } from "./MeasuredBoard";
 import { useState } from "preact/hooks";
 import type { PuzzleDifficulty } from "../catalog/types";
@@ -30,6 +32,9 @@ export const MinesweeperWorkspace = ({
   const disabled = isGenerating || !selectedPuzzleIsGeneratable;
   const draft = minesweeperProfiles[nextPuzzleDraft.difficulty];
   const reset = () => onReset(() => setInteraction({ identity, mode: "reveal", focus: 0 }));
+  const hint = useHintPanel("minesweeper", cells, disabled || terminal, () =>
+    board && cells ? mineHint(board.width, cells.map((c, i) => isRevealed(c.value) ? field?.[i] ?? null : null),
+      cells.map(c => c.value === "F"), focused) : { prompt: "No board available." });
   const controls = board && cells ? (
     <div class="gameplay-control-stack minesweeper-controls">
       {terminal ? <PuzzleTerminalDock state={outcome === "solved" ? solvedTerminalState : failedTerminalState()}
@@ -41,7 +46,7 @@ export const MinesweeperWorkspace = ({
               aria-pressed={mode === action} disabled={disabled}
               onClick={() => setInteraction({ identity, focus: focused, mode: action })}>{action === "reveal" ? "Reveal" : "Flag"}</button>)}
           </div>
-          <div class="puzzle-actions"><button class="gameplay-secondary-action" type="button" disabled={disabled} onClick={reset}>Reset</button></div>
+          <div class="puzzle-actions">{hint.control}<button class="gameplay-secondary-action" type="button" disabled={disabled} onClick={reset}>Reset</button></div>
         </div>}
     </div>
   ) : null;
@@ -86,7 +91,7 @@ export const MinesweeperWorkspace = ({
                 flagged ? "Flagged" : revealed ? clue ? `${clue} adjacent mines` : "Empty" : "Covered";
               const act = (action: MineAction) => { if (!disabled && !terminal) onCellInput(cell, action); };
               return <button key={index} type="button" class={`mine-cell${revealed ? " is-revealed" : ""}${flagged ? " is-flagged" : ""}${hit ? " is-hit" : ""}${wrongFlag ? " is-wrong-flag" : ""}${showMine ? " is-mine" : ""}`}
-                data-clue={revealed ? clue : undefined} data-mine-index={index}
+                data-clue={revealed ? clue : undefined} data-hint-target={hint.highlights(index)} data-mine-index={index}
                 aria-label={`Row ${cell.row + 1}, column ${cell.column + 1}: ${label}`}
                 aria-disabled={terminal || disabled || undefined} tabIndex={focused === index ? 0 : -1}
                 data-workspace-play-focus={focused === index ? "" : undefined}

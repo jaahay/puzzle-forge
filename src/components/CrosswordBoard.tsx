@@ -1,3 +1,5 @@
+import { useHintPanel } from "./Hints";
+import { crosswordHint } from "../games/crossword/hint";
 import { usePuzzleViewportSize } from "./usePuzzleViewportSize";
 import type { ComponentChildren, JSX } from "preact";
 import { useEffect, useId, useLayoutEffect, useRef, useState } from "preact/hooks";
@@ -21,7 +23,7 @@ type Props = {
   disabled?: boolean;
   resetVersion?: number;
   checked?: boolean;
-  controls?: ComponentChildren;
+  renderControls: (hint: ComponentChildren) => ComponentChildren;
   completionPhase: CompletionPresentationPhase;
 };
 
@@ -55,7 +57,7 @@ export const revealWithin = (viewport: HTMLElement, target: HTMLElement) => {
 
 // The parent owns the resource and progress. Only selection and focus live
 // here; no private persistence, generation, or completion state.
-export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, disabled = false, controls, completionPhase, resetVersion = 0, checked = false }: Props) => {
+export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, disabled = false, renderControls, completionPhase, resetVersion = 0, checked = false }: Props) => {
   // Reset only transient selection, not the surrounding controls or their focus.
   const identity = JSON.stringify([board.seed, board.checksum, resetVersion]);
   const [stored, setStored] = useState(() => ({ identity, selection: initialCrosswordSelection(board) }));
@@ -213,6 +215,11 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
     select(action.selection, focus || (focusOnCompletion && isCrosswordComplete(board, action.progress)), scroll);
     return action;
   };
+  const hint = useHintPanel("crossword", [identity, selection.cell, selection.direction, progress.letters, checked].join(":"),
+    disabled || solved, () => crosswordHint(board, progress.letters, selection), {
+      label: "Reveal letter (row " + (Math.floor(selection.cell / board.width) + 1) + ", column " + (selection.cell % board.width + 1) + ")",
+      run: () => { applyKey(board.solution[selection.cell]); },
+    });
   const announceClue = (next: CrosswordSelection) => {
     const clue = activeCrosswordEntry(board, next);
     if (clue) setAnnouncement(`${clue.number} ${directionLabel(clue.direction)}. ${clue.clue}.`);
@@ -308,7 +315,7 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
             const inEntry = entry?.cells.includes(cell);
             return <div key={cell} class={`crossword-cell${inEntry ? " active-entry" : ""}${selected ? " selected" : ""}${incorrect.has(cell) ? " incorrect" : ""}`}>
               {number !== null && <span class="crossword-cell-number" aria-hidden="true">{number}</span>}
-              <button type="button" data-crossword-cell={cell} disabled={disabled} tabIndex={selected ? 0 : -1}
+              <button type="button" data-hint-target={hint.highlights(cell)} data-crossword-cell={cell} disabled={disabled} tabIndex={selected ? 0 : -1}
                 aria-label={`Row ${Math.floor(cell / board.width) + 1}, column ${cell % board.width + 1}${number !== null ? ", number " + number : ""}, ${letter || "empty"}${incorrect.has(cell) ? ", incorrect" : ""}`}
                 aria-current={selected ? "true" : undefined} aria-describedby={selected ? describedBy : undefined}
                 onFocus={() => {
@@ -389,7 +396,7 @@ export const CrosswordBoard = ({ board, progress, onProgressChange, onHistory, d
         <div class="crossword-feedback" role="status">{checked && !solved
           ? incorrect.size ? `${incorrect.size} ${incorrect.size === 1 ? "letter" : "letters"} to review.` : "All entered letters are correct."
           : filled && !solved ? "Grid filled — review your answers." : ""}</div>
-        {controls}
+        {renderControls(hint.control)}
       </div>
       </div>
     </section>

@@ -7,6 +7,7 @@ import { NumericGridDigitPad, useNumericGridInput } from "./NumericGridInput";
 type FutoshikiBoardProps = {
   gameplay?: import("preact").ComponentChildren;
   puzzle: GridGeneratedPuzzle;
+  highlights?: (index: number) => boolean | undefined;
   cells: PuzzleCell[];
   selectedGridCell: GridCellSelection | null;
   disabled?: boolean;
@@ -78,7 +79,7 @@ export const getFutoshikiInequalityPresentation = (inequality: GridPuzzleInequal
   };
 };
 
-export const FutoshikiBoard = ({ gameplay, puzzle, cells, selectedGridCell, disabled = false, onCellClick, onCellInput, onClearGridSelection }: FutoshikiBoardProps) => {
+export const FutoshikiBoard = ({ gameplay, puzzle, cells, highlights, selectedGridCell, disabled = false, onCellClick, onCellInput, onClearGridSelection }: FutoshikiBoardProps) => {
   const inequalities = puzzle.inequalities ?? [];
   const input = useNumericGridInput({
     enabled: !disabled,
@@ -141,7 +142,7 @@ export const FutoshikiBoard = ({ gameplay, puzzle, cells, selectedGridCell, disa
                 disabled={disabled}
                 tabIndex={!disabled && cell === input.tabStop ? 0 : -1}
                 data-grid-cell-column={cell.column}
-                data-grid-cell-row={cell.row}
+                data-hint-target={highlights?.(cell.row * puzzle.width + cell.column)} data-grid-cell-row={cell.row}
                 key={key}
                 onClick={() => onCellClick(cell)}
                 type="button"

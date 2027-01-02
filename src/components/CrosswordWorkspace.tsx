@@ -59,11 +59,12 @@ export const CrosswordWorkspace = ({
     </div>}
     onSeedLoadInputChange={onSeedLoadInputChange} onNewPuzzle={onNewPuzzle} onToday={onToday} onLoadSeed={onLoadSeed}
     />;
-  const controls = board && progress ? (
+  const controls = (hint: import("preact").ComponentChildren) => board && progress ? (
     <div class="completion-control-stage crossword-controls" data-phase={completion.phase}>
       <div class="completion-control-layer completion-control-playing" inert={solved} aria-hidden={solved || undefined}>
         <div class="puzzle-actions">
           <button type="button" disabled={disabled || solved || !/[A-Z]/.test(progress.letters)} onClick={() => setCheckedProgress(progress)}>Check</button>
+          {hint}
           <button class="gameplay-secondary-action" type="button" disabled={disabled || solved} onClick={reset}>Reset</button>
         </div>
       </div>
@@ -78,7 +79,7 @@ export const CrosswordWorkspace = ({
     status={!isGenerating && statusMessage ? <p class="status-line" aria-live="polite">{statusMessage}</p> : null}
     pendingReplacement={isGenerating && Boolean(board && progress)}
     board={board && progress ? <section class={`puzzle-panel crossword-panel${isArriving ? " puzzle-arrival" : ""}`} aria-label="Generated Crossword puzzle" inert={isGenerating}>
-      <CrosswordBoard board={board} progress={progress} disabled={disabled} resetVersion={resetVersion} checked={checked} controls={controls} completionPhase={completion.phase} onHistory={moveHistory}
+      <CrosswordBoard board={board} progress={progress} disabled={disabled} resetVersion={resetVersion} checked={checked} renderControls={controls} completionPhase={completion.phase} onHistory={moveHistory}
         onProgressChange={next => { if (onCrosswordProgressChange?.(board.id, next)) { setCheckedProgress(null); completion.recordCausativeInput(); } }} />
     </section> : isGenerating ? <section class="puzzle-panel puzzle-loading-panel" aria-label="Crossword is generating" aria-live="polite">
       <div class="puzzle-loading-copy"><strong>Generating Crossword</strong></div>

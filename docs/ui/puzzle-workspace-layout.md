@@ -109,6 +109,8 @@ Examples:
 
 Keep rules, reference imagery, solving aids, and display preferences distinct in meaning, even when puzzle-specific Tools disclosures group infrequent operations. Reference imagery should not insert a second board-sized block that pushes the active puzzle down. A button whose label changes to describe the next action does not also advertise a persistent `aria-pressed` state; stable labeled mode controls may.
 
+Solving help starts off. Quick rules and the corresponding Guide entry share one browser preference per puzzle. Hint directs attention, Explain discloses the reasoning, and a named Reveal is an explicit edit through normal history. A suggestion must leave progress untouched. Hide stale advice after a move, reset or change of puzzle. For games with hidden information, use only visible evidence and distinguish deductions from strategy. Minesweeper’s ordinary Reveal is a play action.
+
 ### Action history
 
 Where the mechanic admits a meaningful reversible action, prefer both Undo and Redo.

@@ -1,3 +1,5 @@
+import { useHintPanel } from "./Hints";
+import { jigsawHint } from "../games/imageHint";
 import type { JSX } from "preact";
 import { memo } from "preact/compat";
 import { useCallback, useEffect, useMemo, useRef, useState } from "preact/hooks";
@@ -144,6 +146,7 @@ type IslandPointerActions = {
 };
 
 type IslandVisualProps = {
+  highlighted?: number;
   island: JigsawPositionedVisualIsland;
   puzzle: JigsawGeneratedPuzzle;
   layout: JigsawWorldLayout;
@@ -160,7 +163,7 @@ type IslandVisualProps = {
 
 /** Memoized by immutable membership and individual pose; camera changes do not re-render artwork. */
 const JigsawIslandVisual = memo(({
-  island, puzzle, layout, active, keyboardSelected, anchored, freeDropRank, showEdgeSeams, appearance, isSolved,
+  highlighted, island, puzzle, layout, active, keyboardSelected, anchored, freeDropRank, showEdgeSeams, appearance, isSolved,
   islandElements, pointerActions,
 }: IslandVisualProps) => {
   const clipId = `island-${puzzle.id}-${island.key}`.replace(/[^a-zA-Z0-9_-]/g, "-");
@@ -239,7 +242,7 @@ const JigsawIslandVisual = memo(({
       </svg>
       {island.members.map(({ piece, outline, span }) => (
         <button
-          class={`tile-puzzle-piece ${anchored ? "anchored" : island.members.length > 1 ? "joined" : "loose"} ${active ? "dragging" : ""}`}
+          data-hint-target={highlighted === piece.solvedIndex || undefined} class={`tile-puzzle-piece ${anchored ? "anchored" : island.members.length > 1 ? "joined" : "loose"} ${active ? "dragging" : ""}`}
           key={piece.id}
           style={{
             width: `${layout.pieceWidth * span.width}px`,
@@ -775,6 +778,8 @@ export const TilePuzzlePreview = ({
   const activeIslandKey = activeTileId && dragRef.current?.puzzleId === puzzle.id
     ? visualScene.byPieceId.get(activeTileId)?.key : null;
   const anchoredIslandIds = new Set(activeAssembly.anchoredPieceIds ?? []);
+  const hint = useHintPanel("jigsaw", activeAssembly, inputSuspended || isSolved, () =>
+    jigsawHint(puzzle.tiles, puzzle.width, puzzle.height, id => visualScene.byPieceId.get(id)?.key, anchoredIslandIds, keyboardPieceId));
   const freeDropOrder = freeDropStack.puzzleId === puzzle.id ? freeDropStack.order : [];
 
   useEffect(() => {
@@ -1455,6 +1460,7 @@ export const TilePuzzlePreview = ({
         >
           Restage pieces
         </button>
+        {hint.control}
         {onReset ? <button type="button" onClick={onReset} disabled={inputSuspended}>Reset puzzle</button> : null}
         <label class="jigsaw-appearance-setting">
           Piece appearance
@@ -1539,6 +1545,7 @@ export const TilePuzzlePreview = ({
           {visualIslands.map((island) => (
             <JigsawIslandVisual
               key={island.key}
+              highlighted={island.members.find(({ piece }) => hint.highlights(piece.solvedIndex))?.piece.solvedIndex}
               island={island}
               puzzle={puzzle}
               layout={layout}
